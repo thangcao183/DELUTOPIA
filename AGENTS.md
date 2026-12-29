@@ -42,6 +42,7 @@ Tài liệu này định nghĩa bối cảnh dự án, kỷ luật canon, tiêu 
 Theo `PROJECT_PROGRESS.md`, các tệp gốc `Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2` chưa có bản `.docx`/`.md` nguyên văn trong thư mục hiện tại (nội dung cốt lõi được phản ánh qua `04_Tong_hop/UTOPIA_Canon_Tom_tat.md`, `02_Kich_ban_hien_co/` và `03_Phan_tich_danh_gia/`).
 - **Tuyệt đối không** giả vờ đã đọc nguyên văn các tệp khuyết hoặc tự tạo tệp giả thay thế.
 - Mọi chi tiết mới do Agent sáng tạo ở cấp cảnh/nhánh phải gắn nhãn rõ là **đề xuất triển khai** (`Đề xuất 0.1` / `[ĐỀ XUẤT]`), không tự động nâng thành canon khóa khi chưa có xác nhận của người dùng.
+- **Khóa giai đoạn 1 ngày 29-12-2026.** Áp dụng [phạm vi tác giả đã duyệt](04_Tong_hop/UTOPIA_Canon_Tom_tat.md) cho các bản vá nhân vật `1.2`, hồ sơ sáu lãnh đạo và tên cùng vai trò của 16 nhân vật mở rộng. Nhãn đề xuất cũ ghi nguồn biên soạn. Cảnh, thoại, cơ chế `0.1` và thông số tạm của `DREAM` vẫn để mở.
 
 ---
 
@@ -80,7 +81,7 @@ Theo `PROJECT_PROGRESS.md`, các tệp gốc `Ho_so_lanh_dao_0.6`, `Character_Ar
    - **Người Bị Xóa không đồng nhất:** Phe **Cấp Tiến** (`Rin Ahn`) và phe **Tiếp Quản** (`Edda Vorn`) có lợi ích và phương thức bất đồng nhau, **không đại diện cho toàn bộ Người Bị Xóa** hay toàn bộ bệnh nhân.
 7. **Bốn Nhân vật Chính, Chi tiết Đề xuất Arc I & Ba Kết thúc U tối:**
    - Bộ tứ **Kael Ryn**, **Lyra Voss**, **Orin Kade**, **Seraphine Dune** đều mang vết xước đạo đức riêng và xung đột chéo nội bộ (Kael–Lyra về Hồ sơ Voss; Orin–Seraphine về Hạn mức Tồn tại; Kael–Orin về bạo lực trật tự).
-   - **Trạng thái đề xuất ở Arc I (`Scene Outline 0.1` — chưa khóa cứng):** Boss vật lý **Ysen Hale** (có cơ chế thắng không sát thương bằng chứng cứ và bảo vệ máy tim), bác sĩ **Aris Thorne**, tên người giám hộ của Nia và bác sĩ độc lập (chưa đặt).
+   - **Arc I đã khóa tên và vai trò.** **Ysen Hale** chỉ huy bảo vệ VITA, **Aris Thorne** phụ trách ca ghép, **Elin Senn** là người giám hộ của Nia và **Dr. Ivo Park** là bác sĩ độc lập. Cách thắng phi sát thương bằng chứng cứ và bảo vệ máy tim vẫn thuộc đề xuất `0.1`.
    - **Ending I (Giải phóng):** Tháo mạng vật lý (không cần `6/6`), mức độ thương vong phụ thuộc các biến chuẩn bị thực tế (`MEDICAL_REDUNDANCY`, `FOOD_BUFFER`, `CLEARING_BRIDGE`...).
    - **Ending II (Ổn định vĩnh cửu):** Thỏa thuận hợp lệ `6/6` điều chỉnh Core ưu tiên duy trì sự sống; Kael có thể nhận vai trò giám sát thi hành và dần bị quyền lực tha hóa thành một Thane mới (không phải Kael thắng boss rồi tự chiếm quyền).
    - **Ending III (Thiên đường thực sự):** Core lạm dụng giao thức đồng bộ `DREAM` kế thừa (lỗ hổng chức năng sẵn có, không cần sửa lõi `6/6`); lựa chọn tháo/giữ khóa bảo vệ của Lyra phải là hệ quả tích lũy từ hành trình của người chơi, không tước đoạt Player Agency ở phút chót.

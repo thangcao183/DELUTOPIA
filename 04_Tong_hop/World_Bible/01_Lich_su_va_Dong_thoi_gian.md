@@ -180,10 +180,10 @@ flowchart LR
 
 ---
 
-## 6. Bảng Đối Chiếu: Các Mốc Đã Khóa vs. Các Mốc Cần Đối Chiếu Khi Có 6 Tệp Gốc Khuyết
+## 6. Bảng Đối Chiếu: Các Mốc Đã Khóa vs. Các Mốc Cần Đối Chiếu Khi Có 4 Tệp Gốc Khuyết
 
 
-| Hạng mục lịch sử & niên biểu | Trạng thái hiện tại | Yêu cầu hành động khi có 6 tệp gốc khuyết |
+| Hạng mục lịch sử & niên biểu | Trạng thái hiện tại | Yêu cầu hành động khi có 4 tệp gốc khuyết |
 |---|---|---|
 | **Hiệp ước Trung tâm cách hiện tại 47 năm & Chiến tranh Tài nguyên 12 năm** | `[CANON ĐÃ KHÓA]` | Giữ nguyên làm trục mốc tuyệt đối của World Bible. |
 | **Thế hệ kế nhiệm: Selene Vey (`VITA`) & Thane Arkwright (`SENTINEL`)** | `[CANON ĐÃ KHÓA]` | Giữ nguyên; cấm hồi quy về lỗi bản `1.0` coi họ là người sáng lập Năm 0. |
@@ -194,4 +194,4 @@ flowchart LR
 | **Tuổi cụ thể 4 CEO (`Ilyana ~84–86t`, `Darius ~78–80t`, `Mara ~75–76t`, `Garrick ~65–67t`) & Mốc Năm -4 / Năm 0 (`Tessa`, `Nolan`)** | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` | Đã khóa nhất quán toán học ở Stage 1; chỉ đối chiếu nếu `Character_Arc_Design_1.1` gốc đã ấn định tuổi hoặc tiểu sử đời tư khác cho 4 CEO này. |
 | **Tuổi Lyra (`26t`), Orin (`34t`), Seraphine (`29t`), Rin (`~22–24t`), Mốc `CAP-V2.4-CROSS` (`23–24t`) & Trạng thái hôn mê bảo tồn Dr. Voss** | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` | Đã chốt qua kiểm toán `1.2`; đối chiếu nếu `Character_Arc_Design_1.2` gốc ghi độ tuổi hoặc cơ chế cơ thể Dr. Voss khác. |
 | **Downtime Calendar (`3–4 tuần` / `4–6 tuần` / `2–3 tuần` / `1–2 tuần` / `3–7 ngày` / `2–5 ngày`) & Lộ trình Mảnh 1–2–14 phút** | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` + `[WB-0.1 MỞ RỘNG]` | Giữ làm khung chuẩn cho Scene Outline Arc II–VII; tinh chỉnh chi tiết số ngày trong khoảng nghỉ Arc IV–VII khi viết từng Scene Outline cụ thể. |
-| **Tên dàn nhân vật mở rộng (`Tessa Quell`, `Nolan Sorell`, `Taro Vance`, `Dren Kolar`, `Kors Venn`, `Bram Tallow`, `Milo Krenn`, `Sora Lin`, `Corvus Bell`, `Vela Korr`, `Draxen Mael`, `Solen Vane`, `Ysen Hale`)** | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` | Đối chiếu với `Character_Arc_Design_1.2` gốc nếu bổ sung tệp nguyên văn để xem bản gốc đã đặt tên khác cho các vai trò này hay chưa. |
+| [Tên và vai trò của 16 nhân vật mở rộng](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) | Đã khóa ngày 29-12-2026 | Đối chiếu khi có bản gốc `Character_Arc_Design_1.2`. |

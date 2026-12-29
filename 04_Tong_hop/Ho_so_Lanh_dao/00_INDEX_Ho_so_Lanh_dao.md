@@ -2,7 +2,7 @@
 
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới & Hệ thống nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** `1.2-synth` *(bộ 7 tệp: mục lục + 6 hồ sơ rời, đồng bộ Canon `1.1`, `Story 0.8`, Gói `Character & Arc Design 1.2` đã vá kiểm toán, `World Bible 0.1` và `Scene Outline Arc I–III 0.1`)*  
-**Trạng thái:** **Đã duyệt áp dụng toàn bộ `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]` cho 4 CEO (`Selene`, `Garrick`, `Darius`, `Thane`) và tách thành 6 tệp rời** *(chờ đối chiếu lại khi bổ sung 4 bản gốc khuyết)*  
+**Khóa giai đoạn 1 · 29-12-2026.** Tác giả đã duyệt cả sáu hồ sơ, gồm các phần mở rộng của Selene, Garrick, Darius và Thane. Nhãn cũ ghi nguồn biên soạn. Thoại mẫu và cách triển khai cảnh vẫn là đề xuất.
 **Trung thực nguồn tài liệu (`AGENTS.md` §3.2):** Bộ hồ sơ này **không giả mạo hay thay thế** tệp gốc còn khuyết **`UTOPIA_Ho_so_lanh_dao_0.6`** (cùng `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2` theo [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md)).
 
 > **Quy ước 3 nhãn nguồn:**
@@ -86,7 +86,7 @@ flowchart LR
 | **2. `LABORA`** | **Garrick Sol** *(hoặc Phó Chủ tịch vận hành dự khuyết)* | Gói cảm xúc bề mặt `Seed` & lịch ca tối ưu `Core` *(biết ít nhất)* | Ký dẹp gói cảm xúc `Seed`; nhận phụ lục bảo hộ nếu `LABOR_AUTONOMY` vững. | Chỉ chấp nhận một phần *Ending I* nếu thợ tự chủ; bác *Ending III*. |
 | **3. `DOMUS`** | **Mara Quell** *(hoặc Phó Chủ tịch điều phối dự khuyết nếu tự từ chức)* | Tải điện–làm mát ngầm & đồng vọng cụm từ qua `Seed` | Ký ưu tiên sự sống; mở sổ tầng hầm nếu `FOOD_BUFFER` vững. | Nhắc cái giá bất khả xóa ở *Ending I*; bác *Ending III*. |
 | **4. `AURUM`** | **Darius Dune** *(hoặc Phó Chủ tịch dự khuyết nội bộ; chịu tác động từ số phận Seraphine)* | Sổ cái Ẩn 20 năm `Matrix`, Lệnh 7 & chợ đen buồng kín `DREAM` | Mất đòn bẩy nếu `CLEARING_BRIDGE` vững; giữ mặc cả cứng nếu thiếu. | Bác *Ending I* khi thiếu cầu thanh toán; bác tuyệt đối *Ending III*. |
-| **5. `SENTINEL`** | **Thane Arkwright** *(còn sống & giữ lời)* hoặc **Vela Korr** `[ĐỀ XUẤT]` *(Phe Cải cách)* | Bản cứng Hồ sơ Voss; hiểu nhầm trị liệu phẳng là `"Matrix"` | **Ghế bản lề:** khóa chặt `6/6` nếu giết Thane khi `SENTINEL_REFORM` *Thiếu* để Phe Cực đoan chiếm ghế. | Lo hỗn loạn vũ trang ở *Ending I* (đặc biệt khi `CIVIL_MANDATE` *Thiếu*); bác *Ending III*. |
+| **5. `SENTINEL`** | **Thane Arkwright** khi tại vị hoặc Phó Chủ tịch dự khuyết đã nhận quyền hợp thức, gồm tuyến **Vela Korr** | Bản cứng Hồ sơ Voss; hiểu nhầm trị liệu phẳng là `"Matrix"` | **Ghế bản lề:** khóa chặt `6/6` nếu giết Thane khi `SENTINEL_REFORM` *Thiếu* để Phe Cực đoan chiếm ghế. | Lo hỗn loạn vũ trang ở *Ending I* (đặc biệt khi `CIVIL_MANDATE` *Thiếu*); bác *Ending III*. |
 | **6. `MNEMOS`** | **Ilyana Sorell** *(hoặc Phó Chủ tịch kỹ thuật dự khuyết nếu tự rút sau Arc VI)* | 3 tầng Mạng, trang 4 Voss, buồng bảo tồn Dr. Voss & *Unreset Relay Cascade* | Ký đóng lỗ hổng *Unreset Relay Cascade* sau khi vỡ mặt nạ về Nolan và Dr. Voss. | *Ending I:* tách nguồn giữ `Matrix` khi `DREAM_SAFEGUARD` *Bền vững*. *Ending III:* theo `LYRA_BOUNDARY_STANCE` & Player Agency. |
 
 ---
@@ -96,14 +96,15 @@ flowchart LR
 | Nhóm nhãn | Hạng mục cụ thể | Trạng thái |
 |---|---|---|
 | **`[CANON ĐÃ KHÓA]`** | Tên & chức danh 6 CEO; trục *Moral Parallax* 6 tập đoàn; thế hệ kế nhiệm **Selene Vey** & **Thane Arkwright**; luật `4/6–5/6–6/6`; Hội đồng bệnh nhân không có quyền tự bãi nhiệm Selene; **Mira Ahn** (19t, mất Đêm 47) ≠ **Rin Ahn** (em trai sống) ≠ **Nia Senn** (12t, Arc I); Kael 22t tự ký `47/47` (Thane không ký thay cho Kael, không dùng ký ức giả tẩy trắng), 25t bỏ dở Hồ sơ Voss, 27t báo Lệnh 7; Dr. Voss chỉ đồng thuận liên kết hạn chế; 3 tầng Mạng & ngắt kết nối hành chính ≠ `Matrix`; 3 giới hạn cứng `DREAM`; cơ chế 3 Ending. | **Khóa tuyệt đối** |
-| **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** | Tuổi 6 CEO (`~56–58`, `~65–67`, `~75–76`, `~78–80`, `~60–62`, `~84–86t`); đời tư **Tessa Quell** (`Năm -4`) & **Nolan Sorell** (`Năm 0`); đạo cụ Mara/Ilyana; trạng thái hôn mê bảo tồn Dr. Voss & quy mô mật `Matrix`; kiến trúc 2 băng thông (`Seed` ≠ `DREAM`) & *Unreset Relay Cascade*; `CAP-V2.4-CROSS` do chính Seraphine viết; *Escrow Succession Key*; **Ban Hạ tầng Chung**; ranh giới vũ lực phi sát thương vs. `SENTINEL`; quỹ đen vượt quyền `Lệnh 7`; hiểu nhầm `"Matrix"` của Thane; độ trễ 14 phút Hồ sơ Voss; dàn cast/boss mở rộng (`Ysen Hale`, `Kors Venn`, `Taro Vance`, `Bram Tallow`, `Corvus Bell`, `Sora Lin`, `Milo Krenn`, `Vela Korr`, `Draxen Mael`, `Solen Vane`). | **Đã vá đồng bộ Stage 1 — chờ khóa canon chính thức tổng thể** |
+| **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** | Tuổi 6 CEO (`~56–58`, `~65–67`, `~75–76`, `~78–80`, `~60–62`, `~84–86t`); đời tư **Tessa Quell** (`Năm -4`) & **Nolan Sorell** (`Năm 0`); đạo cụ Mara/Ilyana; trạng thái hôn mê bảo tồn Dr. Voss & quy mô mật `Matrix`; kiến trúc 2 băng thông (`Seed` ≠ `DREAM`) & *Unreset Relay Cascade*; `CAP-V2.4-CROSS` do chính Seraphine viết; *Escrow Succession Key*; **Ban Hạ tầng Chung**; ranh giới vũ lực phi sát thương vs. `SENTINEL`; quỹ đen vượt quyền `Lệnh 7`; hiểu nhầm `"Matrix"` của Thane; độ trễ 14 phút Hồ sơ Voss; [16 nhân vật mở rộng](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md). | **Đã khóa trong phạm vi giai đoạn 1** |
 | **`[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`** | *(Đã được người dùng duyệt áp dụng ngày `29-12-2026`)* **Selene:** Ghost kép (cha mất `Năm +4` — điều chỉnh lại vai trò `Elias Vey` từ nháp `1.0` — và ca mổ van bẻ khóa hai vòng khía `Năm +22`), kính gọng mảnh, phản xạ lật mặt sau vật chứng & thoại mẫu 2–4. **Garrick:** đình công nguội lò `Năm +22` (600 gia đình mất trợ cấp nhà ở), vết chai tay thợ & thoại mẫu 2–4. **Darius:** cái chết niềm tin `72 giờ` tại thành phố cảng (`Năm -2 → -1`), đồng tiền giấy ép kính, thói quen gõ bút im lặng 3 giây & thoại mẫu 3–4. **Thane:** cha bị đánh chết trong vụ cướp kho Cấp 1 (`Năm -4`), đồng hồ thép đếm giây & thoại mẫu 4. | **Đã duyệt áp dụng — đối chiếu lại nếu bổ sung tệp gốc `0.6`** |
 
 ### Hạng mục cần đối chiếu khi bổ sung 4 bản gốc còn khuyết (`PROJECT_PROGRESS.md`)
 1. **`UTOPIA_Ho_so_lanh_dao_0.6`:** Kiểm tra xem bản gốc có chốt tiểu sử, tên người thân hoặc chi tiết mối quan hệ nào khác cho `Selene`, `Garrick`, `Darius`, `Thane`.
 2. **`Character_Arc_Design_1.1` & `1.2`:** Đối chiếu độ tuổi ước tính của 4 CEO không thuộc cặp kế nhiệm khóa canon (`Ilyana`, `Darius`, `Mara`, `Garrick`) và danh sách tên dàn cast/boss mở rộng.
 3. **`Cot_truyen_0.8_Nhip_truyen_DREAM`:** Xác nhận lại thông số tạm dùng **`12 chủ thể / 20 phút / trạm`** cho phiên lâm sàng có dây của `DREAM`.
-4. **Ranh giới đặt tên còn mở ở Arc I:** Tên người giám hộ của **Nia Senn** và bác sĩ độc lập vẫn để trống theo [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md) (chưa tự ý đặt tên mới trong bộ hồ sơ này).
+
+**Arc I đã chốt tên.** Elin Senn là người giám hộ của Nia. Dr. Ivo Park là bác sĩ độc lập.
 
 ---
 

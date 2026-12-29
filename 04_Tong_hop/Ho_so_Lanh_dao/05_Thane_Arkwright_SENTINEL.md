@@ -2,7 +2,7 @@
 
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** `1.2-synth` *(tách tệp rời từ bộ Hồ sơ 6 Lãnh đạo, đã duyệt `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`)*  
-**Trạng thái:** Hồ sơ chuyên sâu độc lập — đồng bộ Canon `1.1`, `Story 0.8`, `Đêm 47`, `World Bible 0.1` và `Character_Arc_1.2_De_xuat/` (`01`, `04`, `05`)  
+**Hồ sơ đã khóa ngày 29-12-2026** theo [quyết định giai đoạn 1](./00_INDEX_Ho_so_Lanh_dao.md). Giữ nhãn gốc để truy nguồn. Thoại và dàn cảnh vẫn là đề xuất.
 **Trung thực nguồn (`AGENTS.md` §3.2):** Không giả mạo hay thay thế tệp gốc còn khuyết `UTOPIA_Ho_so_lanh_dao_0.6` (xem [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md)).  
 **Điều hướng:** ← [04 — Darius Dune (`AURUM`)](./04_Darius_Dune_AURUM.md) · [Mục lục 00](./00_INDEX_Ho_so_Lanh_dao.md) · Tiếp theo → [06 — Ilyana Sorell (`MNEMOS`)](./06_Ilyana_Sorell_MNEMOS.md)
 
@@ -86,7 +86,7 @@ Năm 10 tuổi (`Năm -4`, cuối Chiến tranh Tài nguyên), Thane chứng ki�
   - Boss trực diện 3 pha tại Sảnh Điều phối cũ (không dùng drone vô hồn làm lá chắn). Pha 2: **Draxen Mael** cắt quyền phòng kính tấn công hành lang nhằm thủ tiêu **Rin Ahn** và bảng 47 hồ sơ; nếu `SENTINEL_REFORM` ≥ *Đủ cục bộ*, **Vela Korr** phá khóa vào trợ chiến.
   - Pha 3: Kael tuyên phán quyết (*Giết / Không giết Thane*). *(Tra cứu đầy đủ **18 tổ hợp số phận Rin Ahn** và **3 trạng thái Thane — Giữ lời / Trung lập rút lui / Phản bội ở Arc VII** tại [05_Boss_Cam_xuc_va_Bieu_hien_Bien.md §1.5](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md); không mặc định Rin tử vong vì Thane bị giết và không mặc định Thane phản bội vì được tha.)*
 - **Chuyển giao Arc V → VI (Đối chất Hồ sơ Voss):** Mở khóa kho bản cứng `SENTINEL` để Lyra thu trọn bản gốc kèm **độ trễ 14 phút (`03:58 → 04:12`)**. Câu thoại lộ hiểu nhầm của Thane về tù nhân chuyển sang `MNEMOS` đẩy nhóm (kể cả khi rạn nứt sâu, do ràng buộc thực dụng bắt buộc) bước sang Arc VI `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Arc VII (Ghế bản lề số 5 của `6/6`):** Mở phiếu `6/6` nếu **Thane còn sống & giữ lời** hoặc qua tuyến Phó Chủ tịch dự khuyết hợp thức **Vela Korr** `[ĐỀ XUẤT]`. Nếu giết Thane khi `SENTINEL_REFORM` *Thiếu* để Phe Cực đoan chiếm ghế, **ghế số 5 khóa chặt khả năng đạt `6/6`**. Lo hỗn loạn vũ trang ở *Ending I* (nhất là khi `CIVIL_MANDATE` *Thiếu* để **Edda Vorn** tranh đoạt); phản đối *Ending III* khi hiểu rõ `Core` thay thế trật tự con người `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+- **Arc VII (Ghế bản lề số 5 của `6/6`):** Thane ký khi còn tại vị, có thể ép điều khoản cứng nếu phản bội. Khi ông rút lui hoặc chết, chỉ người kế nhiệm được xác thực mới ký được. Vela Korr trợ chiến chưa đủ để nhận ghế. Nếu giết Thane khi `SENTINEL_REFORM` *Thiếu* để Phe Cực đoan chiếm ghế, **ghế số 5 khóa chặt khả năng đạt `6/6`**. Lo hỗn loạn vũ trang ở *Ending I* (nhất là khi `CIVIL_MANDATE` *Thiếu* để **Edda Vorn** tranh đoạt); phản đối *Ending III* khi hiểu rõ `Core` thay thế trật tự con người `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 
 ---
 

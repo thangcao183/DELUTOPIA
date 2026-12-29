@@ -64,7 +64,7 @@ Theo bản vá **`2A` `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`**, mọi biên k
   - *Nắm giữ:* Hiểu rõ **3 giới hạn cứng của `DREAM`** tại các phòng trị liệu liên kết trong bệnh viện (`12 chủ thể / 20 phút / trạm`, điện & làm mát cục bộ, khóa cách ly vật lý); thấy bệnh nhân sau trị liệu bị phẳng hóa cảm giác sợ; biết dữ liệu sinh học cấy ghép trích định kỳ về hệ phân tích trung tâm.
   - *Bị che giấu:* Tin tầng lưu trữ chỉ là `Memory Archive` (dữ liệu thô); không biết chương trình mật `Consciousness Matrix` chứa ý thức sống có tư cách đạo đức, không biết Hồ sơ Voss hay mục tiêu xóa ranh giới cá nhân của `Core`.
 - **Mô hình thu nhập & Đòn bẩy lên 5 tập đoàn kia `[WB-0.1 MỞ RỘNG]`:** Thu phí thuê bao cấy ghép và hợp đồng y tế lao động (khấu trừ tự động qua `AURUM` từ bảng lương `LABORA`); nắm **đòn bẩy sinh học** lên sức khỏe nhân sự và tuổi thọ của cả 5 tập đoàn (kể cả giới lãnh đạo thế hệ đầu). Ngược lại, VITA lệ thuộc vào nguồn tín dụng vật tư nhập khẩu của `AURUM` và phải chấp nhận hợp đồng đặt trạm `DREAM` của `MNEMOS`.
-- **Phe phái nội bộ & Đối trọng dân sự:** Nội bộ có lực lượng bảo vệ phi sát thương tin tuyệt đối vào an toàn lâm sàng (**Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]`) và nhóm bác sĩ thực chứng nhìn thấy cả rủi ro độc quyền lẫn rủi ro bẻ khóa (**Dr. Aris Thorne** `[ĐỀ XUẤT 0.1]`, bác sĩ độc lập chưa đặt tên). Đối trọng dân sự là **Hội đồng bệnh nhân** (3 nhóm lập trường hợp lý: tin VITA / muốn chuyển ngay / thiết bị cũ không tương thích) — có quyền giám sát thử nghiệm & kiểm toán, **không có quyền tự bãi nhiệm Selene** `[CANON ĐÃ KHÓA]`.
+- **Phe phái nội bộ & Đối trọng dân sự:** Nội bộ có lực lượng bảo vệ phi sát thương tin tuyệt đối vào an toàn lâm sàng (**Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]`) và nhóm bác sĩ thực chứng nhìn thấy cả rủi ro độc quyền lẫn rủi ro bẻ khóa (**Dr. Aris Thorne** `[ĐỀ XUẤT 0.1]`, bác sĩ độc lập **Dr. Ivo Park**). Đối trọng dân sự là **Hội đồng bệnh nhân** (3 nhóm lập trường hợp lý: tin VITA / muốn chuyển ngay / thiết bị cũ không tương thích) — có quyền giám sát thử nghiệm & kiểm toán, **không có quyền tự bãi nhiệm Selene** `[CANON ĐÃ KHÓA]`.
 
 ---
 
@@ -219,7 +219,7 @@ Tại **Arc VII**, cả 5 CEO ngoài Ilyana (và chính Ilyana sau khi bị lay 
 
 ---
 
-## PHỤ LỤC — ĐỐI CHIẾU NGUỒN CANON & HẠNG MỤC MỞ CHO 6 TỆP GỐC KHUYẾT
+## PHỤ LỤC — ĐỐI CHIẾU NGUỒN CANON & HẠNG MỤC MỞ CHO 4 TỆP GỐC KHUYẾT
 
 | Nhóm nội dung | Trạng thái hiện tại | Ghi chú đối chiếu nếu bổ sung các tệp gốc còn khuyết (`PROJECT_PROGRESS.md`) |
 |---|---|---|

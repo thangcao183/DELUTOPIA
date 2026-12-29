@@ -20,7 +20,9 @@ xúc; **không tự động nâng các chi tiết đề xuất thành canon**.
 
 **Ranh giới.** Kael tự xác thực đình chỉ 47/47 người dù đã đọc cảnh báo cấp cứu. Thane chỉ đạo chiến dịch. Mira chết sau chấn thương và chậm tiếp cận cấp cứu. Rin sống sót, giữ bảng khiếu nại. Nia Senn, 12 tuổi, là bệnh nhân khác. Người bị đình chỉ vẫn giữ cơ thể, ký ức và ý chí. Arc I chỉ để lộ triệu chứng đồng bộ.
 
-**Chưa khóa.** Aris Thorne, Ysen Hale, nguồn tin đầu chương, bố trí bệnh viện, lời thoại, lịch 24 cảnh và mọi ngưỡng thử dưới đây là đề xuất. Người giám hộ và bác sĩ độc lập chưa đặt tên. Dùng thông số DREAM tại mục 8 trong lúc chờ Story 0.8.
+**Đã khóa tên và vai trò.** Ysen Hale chỉ huy bảo vệ VITA. Aris Thorne phụ trách ca ghép của Nia. Elin Senn là người giám hộ của em. Dr. Ivo Park đánh giá độc lập phương án bảo trì.
+
+**Đề xuất 0.1.** Nguồn tin đầu chương, bố trí bệnh viện, lời thoại, lịch 24 cảnh và các ngưỡng thử còn để mở. Tạm dùng thông số DREAM tại mục 8 trong lúc chờ Story 0.8.
 
 ## 0.1. Mệnh đề cảm xúc
 
@@ -125,7 +127,7 @@ trợ chiến đấu nếu người chơi chọn tuyến nguy hiểm.
 Kael giữ đường thoát cho nhóm. Tutorial kỹ năng *Đối chiếu*: phát hiện
 dòng dữ liệu sai lệch, không đọc được suy nghĩ.
 
-**Diễn biến.** Người giám hộ đối chiếu mã tiếp nhận và cho phép Lyra xem đúng phần dữ liệu liên quan. Cô tự giới thiệu “Lyra Voss.” Kael khựng nửa giây, ngón tay dừng trên dòng họ. Mục nhật ký mờ hiện lên *Mình đã thấy họ này ở đâu?* Anh khép sổ trước khi cô nhìn sang. Người chơi thấy anh chủ động giấu phản ứng ấy.
+**Diễn biến.** Elin Senn, người giám hộ của Nia, đối chiếu mã tiếp nhận và cho phép Lyra xem đúng phần dữ liệu liên quan. Lyra quay sang Kael, tự giới thiệu bằng cả họ tên. “Lyra Voss.” Kael khựng nửa giây, ngón tay dừng trên dòng họ. Mục nhật ký mờ hiện lên *Mình đã thấy họ này ở đâu?* Anh khép sổ trước khi cô nhìn sang. Người chơi thấy anh chủ động giấu phản ứng ấy.
 
 Lyra chép riêng một mã tham chiếu MNEMOS có dấu chuyển tiếp SENTINEL. Cô chưa thể xác minh hồ sơ của cha. Không hiển thị nội dung hồ sơ cũ, tên người thụ lý hay khoảng thời gian Kael đã xem. Một y tá nhờ họ tránh đường. Chiếc xe đẩy đi qua, một bệnh nhân đang ôm chậu húng quế vừa được phép mang về nhà.
 
@@ -263,7 +265,7 @@ nhân.
 
 **Gameplay.** Dùng bàn mô phỏng và van mẫu. Lyra đối chiếu dấu giờ bị sửa với sổ giấy. Kael bảo vệ kỹ thuật viên khi máy phản ứng quá ngưỡng. Không lắp thử lên bệnh nhân.
 
-**Thứ tự tự do.** Nếu đã qua B05, người chứng kiến do Hội đồng cử tới. Nếu đi B04 trước, bác sĩ độc lập mời một người tự nguyện từ A04 chứng kiến phần mô phỏng và cho họ quyền rút lui. Nếu họ rời đi, lưu phiên ở trạng thái chờ, quay lại với người khác hoặc hoàn tất sau B05. Nhân chứng cho một phiên chưa đủ để thay Hội đồng.
+**Thứ tự tự do.** Nếu đã qua B05, người chứng kiến do Hội đồng cử tới. Nếu đi B04 trước, Dr. Ivo Park mời một người tự nguyện từ A04 chứng kiến phần mô phỏng và cho họ quyền rút lui. Nếu họ rời đi, lưu phiên ở trạng thái chờ, quay lại với người khác hoặc hoàn tất sau B05. Nhân chứng cho một phiên chưa đủ để thay Hội đồng.
 
 **Kết quả.** Đối chiếu đúng đời van của Nia và ghi nhận giới hạn tương thích đạt `TESTED_PROTOCOL` *Đủ cục bộ*. Kiểm thêm đời cũ, lưu cả lỗi và hướng dẫn loại trừ đạt *Bền vững*. Không đọc kết quả âm tính của đời cũ thành thất bại toàn bộ.
 
@@ -402,7 +404,7 @@ sửa chữa với nhóm thiết bị cụ thể, giá và nghĩa vụ công kha
 được kiểm toán; độc quyền chưa hết. Quyền giám sát phải thực chất, không
 tự động tạo ra một nhà độc quyền mới dưới danh nghĩa cứu trợ.
 
-**Quyết định riêng.** Thorne và người giám hộ xác nhận phương án tương thích đã được giải thích cho Nia. Em có thể hỏi, yêu cầu nghe lại hoặc nói điều mình sợ. Đại diện bệnh nhân không bỏ phiếu thay gia đình. Nếu không có phương án độc lập phù hợp, vẫn còn tuyến VITA. Tách màn hình ký thỏa thuận khỏi phiếu điều trị.
+**Quyết định riêng.** Thorne và Elin xác nhận phương án tương thích đã được giải thích cho Nia. Em có thể hỏi, yêu cầu nghe lại hoặc nói điều mình sợ. Đại diện bệnh nhân không bỏ phiếu thay gia đình. Nếu không có phương án độc lập phù hợp, vẫn còn tuyến VITA. Tách màn hình ký thỏa thuận khỏi phiếu điều trị.
 
 ### D02 — “Trong phòng mổ” · Cảnh xen gameplay ngắn
 
@@ -542,11 +544,11 @@ Nếu đầu vào chưa xác định, giữ cảnh điều phối và mở lại
 **Nia:** “Ngày mai em có phải nằm ở đây nữa không? Tuần sau lớp em kiểm
 tra.”
 
-**Người giám hộ:** “Bác sĩ nói con sẽ ổn. Chỉ là… có một khoản phí nữa.”
+**Elin:** “Bác sĩ nói con sẽ ổn. Chỉ là… có một khoản phí nữa.”
 
 **Kael:** “Khoản phí nào?”
 
-**Người giám hộ:** “Khoản phí để cái van tiếp tục được nhận là van của
+**Elin:** “Khoản phí để cái van tiếp tục được nhận là van của
 con bé.”
 
 **Selene** — Anh để hai cái van cạnh nhau cho tôi.
@@ -638,7 +640,7 @@ con bé.”
 
 **Chưa khóa để playtest và biên kịch:** Tổng thời lượng 4–6 giờ; số lần
 gặp quân địch; ngưỡng bất ổn của máy; vị trí phát hiện bản sao Edda;
-cách thức điều trị dự phòng; tên người giám hộ/bác sĩ độc lập; nội dung
+cách thức điều trị dự phòng; nội dung
 hồ sơ thứ cấp của Rin; chi tiết lời thoại; số vật tư tiêu hao. Không
 được vô tình nâng các chi tiết này thành canon ở tài liệu về sau.
 

@@ -2,8 +2,8 @@
 
 > **Tên tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 > **Thể loại:** Dark Science Fiction · Turn-Based JRPG (HD-2D / 2.5D)  
-> **Giai đoạn hiện tại:** **Pre-production Narrative** *(Hoàn thiện World Bible & Scene Outline 7 Arc)*  
-> **Cập nhật lần cuối:** `29-12-2026` · **Mốc Git gần nhất:** `e53722c` (`main`)  
+> **Giai đoạn hiện tại** · Tiền sản xuất tự sự, giai đoạn 3 · Đã có đề cương 3/7 Arc.
+> **Cập nhật lần cuối:** `29-12-2026` · **Mốc Git gần nhất:** `4c816f3` (`main`)
 > **Hậu kiểm canon (`python3 tools/check_utopia.py`):** `25 tệp, 0 ERROR, 0 WARNING`
 
 ---
@@ -13,7 +13,7 @@
 | Giai đoạn | Tiến độ | Trạng thái | Ghi chú chính |
 |---|---:|---|---|
 | **0. Quy chuẩn, lưu trữ & công cụ kiểm định** | `100%` | Hoàn tất | `AGENTS.md`, `CLAUDE.md`, 18 Agent Skills, `tools/check_utopia.py`, kho lưu trữ lịch sử `01_Nguon_goc/` (chỉ đọc). |
-| **1. Canon nền, Kiểm toán & Hồ sơ nhân vật 1.2** | `90%` | Đã vá kiểm toán *(chờ khóa canon)* | Hoàn tất 5 tệp đề xuất `1.2` + mục lục tổng hợp & bản cốt truyện tổng thể hợp nhất; chờ khóa canon chính thức và đối chiếu 4 bản gốc còn khuyết. |
+| **1. Canon nền, Kiểm toán & Hồ sơ nhân vật 1.2** | `100%` | **Đã khóa ngày 29-12-2026** | Tác giả duyệt các bản vá nhân vật, hồ sơ 6 lãnh đạo và tên cùng vai trò của 16 nhân vật mở rộng. Đối chiếu 4 bản gốc khi có theo mục 4. |
 | **2. UTOPIA World Bible (`0.1`)** | `100%` | Hoàn tất bản tiền sản xuất | Đủ 5 tập chuyên đề + mục lục tra cứu sản xuất (`00_INDEX`). |
 | **3. Scene Outline 7 Arc (`0.1` [ĐỀ XUẤT])** | `43%` *(3/7 Arc)* | Đang triển khai | Xong Arc I (`VITA`), Arc II (`LABORA`), Arc III (`DOMUS`); còn Arc IV–VII. |
 | **4. Kịch bản cảnh chi tiết (Scene Script)** | `~5%` | Chưa triển khai đại trà | Hiện có bản lưu 8 cảnh hồi tưởng `Đêm 47`; chưa viết thoại chi tiết cho Arc I–VII. |
@@ -32,22 +32,24 @@
 | Quy chuẩn tự sự, bất biến canon & chọn skill | [AGENTS.md](./AGENTS.md) · [CLAUDE.md](./CLAUDE.md) | Đang áp dụng |
 | Bản ghi nhớ tra cứu canon | [UTOPIA_Canon_Tom_tat.md](./04_Tong_hop/UTOPIA_Canon_Tom_tat.md) | Đang áp dụng |
 | Cốt truyện tổng thể hợp nhất (đồng bộ `0.6`, `0.7`, `1.2` & Arc I–III) | [DELUTOPIA_Cot_truyen_Tong_the.md](./04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md) | Hoàn tất bản tổng hợp duy nhất |
-| Hồ sơ 6 Lãnh đạo Hội đồng UTOPIA (mục lục + 6 tệp rời, đã duyệt `[ĐỀ XUẤT MỞ RỘNG]`) | [00_INDEX_Ho_so_Lanh_dao.md](./04_Tong_hop/Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md) | Hoàn tất bộ 7 tệp *(chờ khóa canon tổng thể & đối chiếu bản gốc `0.6`)* |
+| Hồ sơ 6 Lãnh đạo Hội đồng UTOPIA (mục lục + 6 tệp rời, đã duyệt `[ĐỀ XUẤT MỞ RỘNG]`) | [00_INDEX_Ho_so_Lanh_dao.md](./04_Tong_hop/Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md) | Đã khóa 6 hồ sơ. Chờ đối chiếu bản gốc `Ho_so_lanh_dao_0.6` khi có. |
 | Lưu trữ bản thảo lịch sử (`0.3`–`1.0`, gồm `0.6` & `0.7`) | `01_Nguon_goc/` | Lưu trữ *(read-only)* |
 | Công cụ kiểm định canon tự động (Python 3) | [tools/check_utopia.py](./tools/check_utopia.py) · [tools/README.md](./tools/README.md) | Hoạt động (`0 ERROR / 0 WARNING`) |
 | Bộ 18 Agent Skills chuyên biệt | `.agents/skills/` · `.claude/skills/` | Sẵn sàng |
 
-### 2.2. Kiểm toán & Bộ Hồ sơ Character & Arc Design `1.2` `[ĐỀ XUẤT]`
+### 2.2. Kiểm toán và hồ sơ nhân vật 1.2 đã khóa
+
+Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ sơ lãnh đạo và [16 tên cùng vai trò ở mục 3.2](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md). Arc I đã có **Elin Senn**, người giám hộ của Nia, và **Dr. Ivo Park**, bác sĩ độc lập. Giữ nguyên tên thư mục và nhãn biên soạn cũ để các liên kết và lịch sử đề xuất vẫn tra được.
 
 | Hạng mục | Tệp | Trạng thái |
 |---|---|---|
 | Tổng kiểm toán cốt truyện `1.2` & lưu trữ báo cáo cũ | [UTOPIA_Kiem_toan_Cot_truyen_1.2.md](./03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md) · `03_Phan_tich_danh_gia/Luu_tru_truoc_1.2.zip` | Hoàn tất kiểm toán |
-| Mục lục & xác nhận vá đồng bộ Stage 1 | [00_TONG_HOP_Character_Arc_1.2_De_xuat.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) | Đã vá đồng bộ |
+| Quyết định giai đoạn 1 và danh sách nhân vật | [00_TONG_HOP_Character_Arc_1.2_De_xuat.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) | Đã khóa trong phạm vi trên |
 | Hồ sơ Kael Ryn & Lyra Voss | [01_Ho_so_Kael_Lyra.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/01_Ho_so_Kael_Lyra.md) | Đã vá & đồng bộ Khu 9 |
-| Hồ sơ Orin Kade & Seraphine Dune | [02_Ho_so_Orin_Seraphine.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md) | Đã vá đồng bộ |
+| Hồ sơ Orin Kade & Seraphine Dune | [02_Ho_so_Orin_Seraphine.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md) | Đã tách điều kiện bảo vệ ở Đường 2 và kiểm tra việc chuyển sổ sang Arc V |
 | Ma trận xung đột 6 cặp & 6 Camp Beats | [03_Ma_tran_Xung_dot_Nhom.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/03_Ma_tran_Xung_dot_Nhom.md) | Đã vá & đồng bộ Khu 9 |
 | Đào sâu Mara Quell, Ilyana Sorell & Hội đồng | [04_Dao_sau_Mara_Ilyana_va_Hoi_dong.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/04_Dao_sau_Mara_Ilyana_va_Hoi_dong.md) | Đã vá đồng bộ |
-| Ma trận Boss cảm xúc 7 Arc & Biến 2 tầng HD-2D | [05_Boss_Cam_xuc_va_Bieu_hien_Bien.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md) | Đã vá đồng bộ |
+| Ma trận Boss cảm xúc 7 Arc & Biến 2 tầng HD-2D | [05_Boss_Cam_xuc_va_Bieu_hien_Bien.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md) | Đã rà 18 tổ hợp của Rin, 3 trạng thái của Thane và quyền ký ghế số 5 |
 
 ### 2.3. UTOPIA World Bible (`0.1`)
 
@@ -76,10 +78,10 @@
 
 ## 3. Bảng Theo Dõi Kịch Bản Qua 7 Arc & Hồi Tưởng
 
-| Chặng | Tập đoàn / Bối cảnh | Hình thức xung đột | Boss cảm xúc `[ĐỀ XUẤT]` | Tệp hiện có | Quy mô & Trạng thái |
+| Chặng | Tập đoàn / Bối cảnh | Hình thức xung đột | Đối thủ chính và cơ chế thử | Tệp hiện có | Quy mô & Trạng thái |
 |---|---|---|---|---|---|
 | **Hồi tưởng** | `SENTINEL` · Đêm 47 | Bi kịch quá khứ | *(Không chiến đấu)* | [UTOPIA_Dem_47_Ban_luu_canh.md](./02_Kich_ban_hien_co/UTOPIA_Dem_47_Ban_luu_canh.md) | **Hoàn tất bản lưu** (8 cảnh, chờ đối chiếu bản gốc nếu có). |
-| **Arc I** | `VITA` · Bệnh viện Trung tâm | **Điều tra** | **Ysen Hale** *(chưa khóa cứng)* | [UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md) | **Xong Outline `0.1`** · 24 cảnh / 5 hồi · 4 việc phụ (~4–6h). Đã dọn lỗi sót dòng cuối. |
+| **Arc I** | `VITA` · Bệnh viện Trung tâm | **Điều tra** | **Ysen Hale** | [UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md) | **Xong Outline `0.1`** · 24 cảnh / 5 hồi · 4 việc phụ (~4–6h). Đã đồng bộ Elin Senn và Dr. Ivo Park. |
 | **Arc II** | `LABORA` · Phân xưởng Ép 4 | **Thương lượng** | **Kors Venn** | [UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md) | **Xong Outline `0.1`** · 22 cảnh / 5 hồi · 3 việc phụ (~4–5h). Chờ vòng rà soát sâu & thử thẻ bảng ca. |
 | **Arc III** | `DOMUS` · Kho Lạnh Khu 7–9 | **Sinh tồn** | **Bram Tallow** *(không thanh HP)* | [UTOPIA_Arc_III_DOMUS_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_III_DOMUS_Scene_Outline_0.1.md) | **Xong Outline `0.1` + Đã sửa sau rà soát** · 24 cảnh / 5 hồi · 3 việc phụ (~4–5h). |
 | **Arc IV** | `AURUM` · Sàn & Tiệm Marcus | **Đấu trí tài chính** | **Corvus Bell** *(3 Trụ Thanh toán)* | *(Chưa tạo)* | **Chưa viết** · Seraphine vào đội combat; `Sora Lin`; buồng kín `DREAM` lậu; Mảnh 2 Hồ sơ Voss; `CLEARING_BRIDGE`. |
@@ -94,10 +96,10 @@
 1. **Đối chiếu 4 bản gốc còn khuyết:**
    - Hai bản gốc `UTOPIA_Cot_truyen_0.6.md` và `UTOPIA_Cot_truyen_0.7_Dong_bo_Character_1.1.md` đã được lưu trữ nguyên văn tại `01_Nguon_goc/` và tổng hợp thành 1 bản duy nhất tại [DELUTOPIA_Cot_truyen_Tong_the.md](./04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md).
    - Chưa có bản nguyên văn của `Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2`. *(Bộ 7 tệp mới [00_INDEX_Ho_so_Lanh_dao.md](./04_Tong_hop/Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md) đã đồng bộ đủ 6 lãnh đạo theo canon `1.1`/`1.2` và áp dụng `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`, nhưng không thay thế tệp gốc `Ho_so_lanh_dao_0.6`.)*
-   - Khi bổ sung bản gốc, ưu tiên xác nhận lại thông số tạm dùng **`12 chủ thể / 20 phút / trạm`** của giao thức `DREAM` trong `Story 0.8` và đối chiếu tên/tuổi dàn nhân vật đề xuất.
-2. **Khóa canon các đề xuất `1.2` và `0.1`:**
-   - Duyệt khóa tên dàn cast/boss mở rộng (`Ysen Hale`, `Aris Thorne`, `Kors Venn`, `Taro Vance`, `Dren Kolar`, `Bram Tallow`, `Tessa Quell`, `Corvus Bell`, `Sora Lin`, `Milo Krenn`, `Vela Korr`, `Draxen Mael`, `Solen Vane`, `Nolan Sorell`).
-   - Đặt tên còn để trống ở Arc I: người giám hộ của Nia và bác sĩ độc lập.
+   - Khi bổ sung bản gốc, ưu tiên xác nhận lại thông số tạm dùng **`12 chủ thể / 20 phút / trạm`** của giao thức `DREAM` trong `Story 0.8` và đối chiếu tên và tuổi với danh sách đã duyệt.
+2. **Phần triển khai còn mở sau khi khóa giai đoạn 1**
+   - Cảnh, thoại mẫu, số lượt, cơ chế chiến đấu và cân bằng `0.1` vẫn là đề xuất. Đối chiếu [bản ghi nhớ canon](./04_Tong_hop/UTOPIA_Canon_Tom_tat.md) trước khi sửa.
+   - Khi thử Arc IV, kiểm tra riêng bản sao đã gửi và sổ thu hồi sau biến cố. Khi thử Arc VII, kiểm tra Rin có thể đến sảnh hay không và người nào có quyền ký ghế SENTINEL.
 3. **Thử nghiệm trên giấy (Paper Playtest) trước khi viết thoại chi tiết:**
    - Arc II (`LABORA`): chạy thẻ giấy `P04 → B03 → C03 → D01`.
    - Arc III (`DOMUS`): chạy sơ đồ 2 tầng lưới sắt, ngân sách 5 thẻ ca và 6–8 lượt trận sân kho (`B01 → C01–C04`).
@@ -110,7 +112,7 @@
 - [ ] **Bước 2 — Lập Scene Outline `0.1` cho Arc IV (`AURUM`):** Trọng tâm Seraphine vào đội combat, tiệm Marcus, `Sora Lin`, trận 3 Trụ Thanh toán với `Corvus Bell`, biến `CLEARING_BRIDGE`, Mảnh 2 Hồ sơ Voss và ma trận 7 trường hợp số phận Seraphine.
 - [ ] **Bước 3 — Lập Scene Outline `0.1` cho Arc V (`SENTINEL`) & Arc VI (`MNEMOS`):** Khớp 18 tổ hợp Rin / 3 trạng thái Thane, bản cứng Hồ sơ Voss (độ trễ 14 phút), đối chất Kael–Lyra và trận 2 giai đoạn với `Solen Vane` + Dr. Voss.
 - [ ] **Bước 4 — Lập Scene Outline `0.1` cho Arc VII (`Thành phố Trung tâm`):** Triển khai 3 Kết thúc U tối và hậu kỳ theo đủ 8 Biến Trường tồn + `LYRA_BOUNDARY_STANCE`.
-- [ ] **Bước 5 — Kiểm toán chéo trọn chiến dịch 7 Arc & Chốt khóa Canon:** Rà thủ công toàn bộ đường đi xuyên 7 Arc, mở rộng bộ kiểm định `tools/check_utopia.py` nếu cần.
+- [ ] **Bước 5 — Kiểm toán chéo trọn chiến dịch 7 Arc & chốt các đề xuất triển khai còn mở:** Rà thủ công toàn bộ đường đi xuyên 7 Arc, mở rộng bộ kiểm định `tools/check_utopia.py` nếu cần.
 - [ ] **Bước 6 — Chuyển sang Scene Script chi tiết & GDD:** Viết thoại chi tiết từng cảnh (bắt đầu từ Arc I), soạn GDD (`game-docs`) và cấu trúc cây thoại (`Ink / Yarn / JSON`).
 
 ---
@@ -127,3 +129,4 @@
 | `29-12-2026` | Tổng hợp cốt truyện | Kiểm tra `UTOPIA_Cot_truyen_0.6.md` & `UTOPIA_Cot_truyen_0.7_Dong_bo_Character_1.1.md`, lưu trữ nguyên văn vào `01_Nguon_goc/` và hợp nhất đồng bộ thành bản duy nhất `04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md`. |
 | `29-12-2026` | `e53722c` | Áp dụng toàn bộ `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]` cho 4 CEO (`Selene`/`Garrick`/`Darius`/`Thane`) và tách thành bộ 7 tệp rời `04_Tong_hop/Ho_so_Lanh_dao/` (`00_INDEX` + `01`–`06`, thay bản gộp tạm; không thay thế bản gốc khuyết `Ho_so_lanh_dao_0.6`); hậu kiểm `python3 tools/check_utopia.py` đạt `25 tệp, 0 ERROR, 0 WARNING`. |
 | `29-12-2026` | Dọn `README_BAT_DAU.md` | Xóa tệp `README_BAT_DAU.md` theo yêu cầu người dùng và dọn toàn bộ liên kết/tham chiếu trỏ sang `PROJECT_PROGRESS.md` trên `AGENTS.md`, `PROJECT_PROGRESS.md`, `04_Tong_hop/` và `02_Kich_ban_hien_co/`. |
+| `29-12-2026` | Hoàn tất giai đoạn 1 | Khóa bản vá nhân vật `1.2`, 6 hồ sơ lãnh đạo và 16 tên cùng vai trò theo xác nhận của tác giả. Đồng bộ `AGENTS.md`, `Character_Arc_1.2_De_xuat/`, Arc I và `04_Tong_hop/`. Rà các nhánh Seraphine, Rin và Thane. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Bốn bản gốc chờ đối chiếu khi có. |

@@ -2,7 +2,7 @@
 
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** `1.2-synth` *(tách tệp rời, đồng bộ trọn vẹn từ `04_Dao_sau_Mara_Ilyana_va_Hoi_dong.md`, `World Bible 0.1` và `Character_Arc_1.2_De_xuat/`)*  
-**Trạng thái:** Hồ sơ chuyên sâu độc lập `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` *(chờ khóa canon chính thức tổng thể)*  
+**Hồ sơ đã khóa ngày 29-12-2026** theo [quyết định giai đoạn 1](./00_INDEX_Ho_so_Lanh_dao.md). Giữ nhãn gốc để truy nguồn. Thoại và dàn cảnh vẫn là đề xuất.
 **Trung thực nguồn (`AGENTS.md` §3.2):** Không giả mạo hay thay thế tệp gốc còn khuyết `UTOPIA_Ho_so_lanh_dao_0.6` (xem [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md)).  
 **Điều hướng:** ← [05 — Thane Arkwright (`SENTINEL`)](./05_Thane_Arkwright_SENTINEL.md) · [Mục lục 00](./00_INDEX_Ho_so_Lanh_dao.md)
 

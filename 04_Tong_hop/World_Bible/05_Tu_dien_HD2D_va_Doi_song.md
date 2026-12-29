@@ -166,10 +166,10 @@ flowchart LR
 
 ---
 
-## 5. BẢNG ĐỐI CHIẾU TÍNH TRUNG THỰC NGUỒN (6 TỆP GỐC KHUYẾT)
+## 5. BẢNG ĐỐI CHIẾU TÍNH TRUNG THỰC NGUỒN (4 TỆP GỐC KHUYẾT)
 
 
-| Nhóm Nội dung trong Tập 5 | Trạng thái Nguồn | Ghi chú Đối chiếu Khi Khôi phục 6 Tệp Gốc |
+| Nhóm Nội dung trong Tập 5 | Trạng thái Nguồn | Ghi chú Đối chiếu Khi Khôi phục 4 Tệp Gốc |
 |---|---|---|
 | 10 Bất biến Canon (tách Mira 19t / Rin / Nia 12t; tội thật Kael 22t/25t/27t; 3 tầng `Archive`/`Matrix`/`Core`; ngắt kết nối hành chính ≠ Matrix; luật `4/6–5/6–6/6` & thế hệ kế nhiệm Selene/Thane; Hội đồng bệnh nhân không có quyền bãi nhiệm Selene; Dr. Voss chỉ đồng thuận liên kết hạn chế; 3 giới hạn cứng `DREAM`) | `[CANON ĐÃ KHÓA]` | Bất biến tuyệt đối; riêng thông số thử nghiệm **`12 chủ thể / 20 phút / trạm`** cần xác nhận lại với nguyên bản `UTOPIA_Cot_truyen_0.8_Nhip_truyen_DREAM`. |
 | Trọn bộ bản vá kiểm toán 1.2 (2 băng thông `Seed` vs. `DREAM`, *Unreset Relay Cascade*, Khóa Chống Nối Tầng, Phó Chủ tịch dự khuyết, Ban Hạ tầng Chung, cơ thể Dr. Voss hôn mê bảo tồn, `CAP-V2.4-CROSS` do Seraphine viết, 8 Biến Trường tồn với mã `LABOR_AUTONOMY`, `LYRA_BOUNDARY_STANCE`, boss `Bram Tallow`, máy ghi âm Dr. Voss, Downtime Calendar, Seraphine vào combat từ Arc IV, tuổi 6 CEO & Rin `~22–24t`) | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` | Đã được người dùng duyệt chốt đồng bộ trên toàn bộ 6 tệp `Character_Arc_1.2_De_xuat/`; chỉ cần đối chiếu lại tên riêng/tuổi tác nếu bản nguyên văn `Character_Arc_Design_1.1` / `1.2` đã định danh khác. |

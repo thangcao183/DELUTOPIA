@@ -2,7 +2,7 @@
 
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** `1.2-synth` *(tách tệp rời từ bộ Hồ sơ 6 Lãnh đạo, đã duyệt `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`)*  
-**Trạng thái:** Hồ sơ chuyên sâu độc lập — đồng bộ Canon `1.1`, `Story 0.8`, `World Bible 0.1` và `Arc I — VITA Scene Outline 0.1`  
+**Hồ sơ đã khóa ngày 29-12-2026** theo [quyết định giai đoạn 1](./00_INDEX_Ho_so_Lanh_dao.md). Giữ nhãn gốc để truy nguồn. Thoại và dàn cảnh vẫn là đề xuất.
 **Trung thực nguồn (`AGENTS.md` §3.2):** Không giả mạo hay thay thế tệp gốc còn khuyết `UTOPIA_Ho_so_lanh_dao_0.6` (xem [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md)).  
 **Điều hướng:** [Mục lục 00](./00_INDEX_Ho_so_Lanh_dao.md) · Tiếp theo → [02 — Garrick Sol (`LABORA`)](./02_Garrick_Sol_LABORA.md)
 
@@ -76,7 +76,7 @@ Selene lớn lên trong thời kỳ chuyển giao sớm sau Hiệp ước Trung 
 | **Darius Dune (`AURUM`)** | Đối trọng căng thẳng — Darius dùng tín dụng vật tư nhập khẩu ép Selene siết khóa thuê bao; Selene coi việc định giá sự sống bằng biên lãi phạt là thô bạo. |
 | **Thane Arkwright (`SENTINEL`)** | Đồng minh lạnh nhạt — cần `SENTINEL` bảo vệ vòng ngoài nhưng từ chối để đặc nhiệm vũ trang bước vào phòng mổ khi có sự cố `B06`/`C01`. |
 | **Ilyana Sorell (`MNEMOS`)** | Hợp tác lâm sàng (`DREAM` đặt tại bệnh viện `VITA`); **vỡ niềm tin tuyệt đối ở Arc VI** khi phát hiện dữ liệu sinh học `VITA` bị nối vào `Matrix` và mục tiêu xóa ranh giới cá thể của `Core`. |
-| **Dàn đối trọng Arc I** | Bác sĩ thực chứng **Dr. Aris Thorne** `[ĐỀ XUẤT 0.1]`; đội trưởng bảo vệ phi sát thương **Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]` *(boss vật lý Arc I, chưa khóa cứng)*; **Hội đồng bệnh nhân** (3 lập trường hợp lý: tin `VITA` / muốn chuyển ngay / thiết bị cũ không tương thích — **không có quyền tự bãi nhiệm Selene**); **Nia Senn** (12t, Khu 7); **Edda Vorn** (phe Tiếp Quản lén chép firmware ở `B06`); **Kael Ryn & Lyra Voss** *(lưu ý đội hình: Seraphine chỉ hỗ trợ đọc hóa đơn từ xa ở `D04`, chưa tham chiến ở Arc I)*. |
+| **Dàn đối trọng Arc I** | **Aris Thorne** phụ trách ca ghép, **Elin Senn** là người giám hộ của Nia, **Dr. Ivo Park** đánh giá bảo trì độc lập và **Ysen Hale** chỉ huy đội bảo vệ phi sát thương. **Hội đồng bệnh nhân** (3 lập trường hợp lý: tin `VITA` / muốn chuyển ngay / thiết bị cũ không tương thích — **không có quyền tự bãi nhiệm Selene**); **Nia Senn** (12t, Khu 7); **Edda Vorn** (phe Tiếp Quản lén chép firmware ở `B06`); **Kael Ryn & Lyra Voss** *(lưu ý đội hình: Seraphine chỉ hỗ trợ đọc hóa đơn từ xa ở `D04`, chưa tham chiến ở Arc I)*. |
 
 ---
 

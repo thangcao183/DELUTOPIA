@@ -1,7 +1,7 @@
 # UTOPIA — Ma trận Xung đột Nội bộ 6 Cặp (Bộ tứ Nhân vật Chính)
 
 - **Phiên bản:** Character & Arc Design 1.2 `[ĐỀ XUẤT 1.2 — ĐÃ VÁ THEO KIỂM TOÁN]`
-- **Trạng thái:** Đề xuất đã vá đồng bộ theo Gói Khuyến nghị kiểm toán (`03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md`), chờ hoàn tất kiểm định Stage 1 trước khi người dùng khóa canon (không thay thế hoặc giả mạo tệp gốc `Character_Arc_Design_1.2` bị khuyết trong gói tài liệu hiện tại)
+- **Đã khóa bản vá nhân vật ngày 29-12-2026** theo [phạm vi giai đoạn 1](./00_TONG_HOP_Character_Arc_1.2_De_xuat.md). Nhãn cũ ghi nguồn đề xuất. Cảnh, thoại mẫu và cơ chế chơi vẫn để thử nghiệm.
 - **Phạm vi:** Ma trận xung đột 6 cặp giữa **Kael Ryn**, **Lyra Voss**, **Orin Kade**, **Seraphine Dune** xuyên suốt Arc I → VII và 6 Nhịp Cảnh Đời thường Nội bộ Nhóm (Camp / Transit Beats)
 - **Nguồn đối chiếu ưu tiên:** `Character & Arc Design 1.1` (qua `UTOPIA_Canon_Tom_tat.md`) → `Story Synopsis 0.8` (diễn biến & 3 giới hạn kỹ thuật `DREAM`) → `Phân tích Character 1.1`, `Story 0.7` & `Tổng Kiểm toán 1.2` → `Arc I — VITA Scene Outline 0.1` & `Đêm 47 (Bản lưu cảnh)`
 
@@ -429,9 +429,9 @@ Mỗi Arc bố trí **một cảnh nghỉ ngắn không chiến đấu** (khoả
 
 ---
 
-## 5. Danh mục Chi tiết `[ĐỀ XUẤT]` Đã Vá Theo Kiểm Toán (Chờ Duyệt Khóa Canon)
+## 5. Các bản vá đã đối chiếu và đề xuất triển khai
 
-Tất cả các bất biến của `Character 1.1`, `Story 0.8` và `Arc I Scene Outline 0.1` đã được giữ nguyên vẹn và vá kín đồng bộ theo `UTOPIA_Kiem_toan_Cot_truyen_1.2.md`. Những nội dung triển khai dưới đây đang ở trạng thái **`[ĐỀ XUẤT 1.2 — ĐÃ VÁ THEO KIỂM TOÁN]`**:
+Các mục dưới đây ghi lại nguồn bản vá. Áp dụng phạm vi đã duyệt ở [mục lục 1.2](./00_TONG_HOP_Character_Arc_1.2_De_xuat.md) khi dùng các ví dụ để viết cảnh.
 
 1. **Thiết kế xung đột chi tiết cho 3 cặp mở rộng & ràng buộc Arc VI:** `Kael ↔ Seraphine` (trách nhiệm bàn tay vs. trách nhiệm bản vá phạt chéo `CAP-V2.4-CROSS`), `Lyra ↔ Orin` (xác thực ký ức vs. mỏ neo vật chất), `Lyra ↔ Seraphine` (hai người con gái dưới bóng di sản cha tinh hoa), cùng hợp đồng sinh tồn bắt buộc để cả nhóm bước vào `MNEMOS` kể cả khi rạn nứt không hàn gắn.
 2. **Lịch gia nhập đội hình của Seraphine (`5B(i)`) & Downtime Calendar (`7C`):** Hỗ trợ từ xa Arc I–II, hiện diện thực địa lần đầu vào cuối Arc III (`DOMUS`), chính thức vào đội chiến đấu từ Arc IV (`AURUM`); khoảng nghỉ Arc I → IV kéo dài ~3–4 tháng.

@@ -188,7 +188,7 @@ Mọi kịch bản cảnh, thoại NPC, nhiệm vụ phụ, thiết kế màn ch
 
 ---
 
-## PHỤ LỤC — ĐỐI CHIẾU PHÂN TẦNG CANON & HẠNG MỤC CHỜ 6 TỆP GỐC KHUYẾT
+## PHỤ LỤC — ĐỐI CHIẾU PHÂN TẦNG CANON & HẠNG MỤC CHỜ 4 TỆP GỐC KHUYẾT
 
 | Hạng mục kỹ thuật trong Tập 2 | Mức độ Canon hiện tại | Ghi chú đối chiếu nếu bổ sung các tệp gốc còn khuyết (`PROJECT_PROGRESS.md`) |
 |---|---|---|

@@ -1,7 +1,7 @@
 # UTOPIA — Hồ Sơ Nhân Vật Chính: Kael Ryn & Lyra Voss
 
 **Phiên bản:** Character & Arc Design 1.2 `[ĐỀ XUẤT 1.2 — ĐÃ VÁ THEO KIỂM TOÁN]`  
-**Trạng thái:** Đề xuất đã vá đồng bộ theo gói khuyến nghị chốt từ báo cáo kiểm toán `03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md` (`1A`, `2A+2B`, `4A`, `5C`, `6A+6B`, `7A+7C`, `M5`, `M6`, `M8`, `M9`, `B.3#3/#5`), chờ khóa canon cuối cùng. Tài liệu được biên soạn từ canon khóa `1.1`, định hướng nhịp truyện `0.8`, báo cáo phản biện `Story 0.7` / `Character 1.1` và các kịch bản hiện có (`Đêm 47`, `Arc I — VITA 0.1`); **không giả mạo hay thay thế** tệp gốc `UTOPIA_Character_Arc_Design_1.2` hiện đang khuyết trong gói lưu trữ.  
+**Đã khóa bản vá nhân vật ngày 29-12-2026** theo [phạm vi giai đoạn 1](./00_TONG_HOP_Character_Arc_1.2_De_xuat.md). Nhãn cũ ghi nguồn đề xuất. Cảnh, thoại mẫu và cơ chế chơi vẫn để thử nghiệm.
 **Phạm vi:** Đào sâu hồ sơ hai nhân vật trung tâm **Kael Ryn** và **Lyra Voss** ngang tầm chiều sâu hồ sơ 6 lãnh đạo tập đoàn, giải quyết trọn vẹn các bài toán nền tảng: (1) hành vi trả giá cụ thể của Kael ngay từ giờ chơi đầu và khử POV cheat ở `P04`, (2) "khoảnh khắc vỡ" của cả hai nhân vật, (3) tháo gỡ ngược pha Hướng A/B ở Ending II & lựa chọn số phận `Matrix` ở Ending I, và (4) cơ chế bảo toàn **Player Agency** gắn với kiến trúc 2 băng thông (`Seed` vs. `DREAM`) và *Chuỗi Nối tầng Không Đặt lại* ở Ending III.
 
 > **Quy ước Canon & Hệ thống Biến Đồng bộ:**

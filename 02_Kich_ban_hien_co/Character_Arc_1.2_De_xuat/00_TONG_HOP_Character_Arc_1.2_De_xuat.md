@@ -1,9 +1,10 @@
-# DELUTOPIA — Mục Lục Tổng Hợp & Báo Cáo Kiểm Định Gói Đề Xuất Character & Arc Design 1.2
+# DELUTOPIA — Character & Arc Design 1.2 · Kiểm định và quyết định giai đoạn 1
 
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Nền văn minh & Hệ thống nội tại:** **`UTOPIA` / `UTOPIA Core`**  
-**Phiên bản:** Character & Arc Design 1.2 `[ĐỀ XUẤT 1.2 — ĐÃ VÁ THEO KIỂM TOÁN]`  
-**Trạng thái:** Đã hoàn tất **Stage 1 — Vá đồng bộ toàn bộ 7 lỗ hổng nghiêm trọng, 9 rủi ro trung bình (`M1–M9`) và 7 lưu ý nhỏ (`B.3#1–#7`)** theo trọn bộ Gói Khuyến nghị từ `03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md` đã được người dùng chốt khóa — **sẵn sàng làm nguồn nền khóa chuẩn 1.2 cho Stage 2 (UTOPIA World Bible) và Scene Outline Arc II–VII**.  
-**Lưu ý trung thực nguồn tài liệu:** Theo `PROJECT_PROGRESS.md`, các tệp gốc `Character_Arc_Design_1.1`, `Story_0.8` và `Character_Arc_Design_1.2` chưa có bản nguyên văn trong gói lưu trữ hiện tại. Bộ tài liệu này biên soạn từ canon tổng hợp (`04_Tong_hop/UTOPIA_Canon_Tom_tat.md`), các báo cáo kiểm toán/đánh giá (`03_Phan_tich_danh_gia/`) và kịch bản hiện có (`Arc I — VITA Scene Outline 0.1`, `Đêm 47`), **không giả mạo hay tự động thay thế** tệp gốc 1.2 bị khuyết.  
+**Khóa giai đoạn 1 · 29-12-2026**
+Tác giả đã duyệt các bản vá nhân vật ở mục 2, [hồ sơ sáu lãnh đạo](../../04_Tong_hop/Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md) và tên cùng vai trò của 16 nhân vật ở mục 3.2. Giữ đường dẫn và nhãn biên soạn cũ để truy nguồn. Cảnh, thoại mẫu, cách đánh, cân bằng và chi tiết triển khai mới vẫn là đề xuất.
+
+Đã lưu bản cốt truyện `0.6` và `0.7` trong `01_Nguon_goc/`. [Bản tổng hợp](../../04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md) và bộ hồ sơ này dựa trên tài liệu hiện có. Bốn bản nguyên văn ở mục 3.3 còn thiếu.
 
 ---
 
@@ -21,7 +22,7 @@
 
 ## 2. Xác Nhận Khóa Các Quyết Định Kiến Trúc Sau Kiểm Toán (Stage 1)
 
-Toàn bộ **7 lỗ hổng nghiêm trọng**, **9 rủi ro trung bình (`M1–M9`)** và **7 lưu ý nhỏ (`B.3#1–#7`)** từ báo cáo `03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md` đã được vá kín và đối chiếu chéo 100% trên cả 5 tệp:
+Bảng dưới đây đối chiếu 7 vấn đề nghiêm trọng, 9 rủi ro trung bình và 7 lưu ý nhỏ trong [báo cáo kiểm toán](../../03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md) với hồ sơ đang dùng.
 
 | Mã bản vá | Quyết định đã chốt khóa trên toàn bộ gói `1.2` | Xác minh đồng bộ liên tệp |
 |---|---|---|
@@ -32,12 +33,13 @@ Toàn bộ **7 lỗ hổng nghiêm trọng**, **9 rủi ro trung bình (`M1–M9
 | **`5A` + `5B(i)` + `5C` + `M9` + `B.3#2`** | **Chuẩn hóa hồ sơ & mạch sống/chết Seraphine:** Chính Seraphine viết & ký nghiệm thu bản vá hàm phạt chéo **`CAP-V2.4-CROSS`** năm 23–24t trên khung nền Hạn mức Tồn tại có sẵn (giữ tội thật trước `Sora Lin`), còn Darius khóa nút ân hạn thủ công & trích lãi sang Sổ cái Ẩn tài trợ Lệnh 7 vượt quyền `4/6`. Lịch gia nhập thống nhất: **từ xa Arc I–II** (không vào đội combat tuyến đầu Arc II) → **hiện diện thực địa cuối Arc III** → **đội chiến đấu chính thức Arc IV**. Khóa cơ chế chuyển giao bắt buộc **cuốn sổ tính bìa xám** qua `Marcus` + kế thừa **thiết bị đối soát** (mở 1–2 kỹ năng *Cầu Chuyển Mạch*) và trợ chiến `Vela Korr`/`Solen Vane` khi cô vắng mặt Arc V–VII. | Khớp 5/5 (`01`–`05`) |
 | **`6A` + `6B` + `6C`** | **Kiến trúc 2 Tầng Biến, Luật Khóa Ending III & Phủ 100% Tổ hợp:** Tách Biến Cục bộ foldback cuối Arc khỏi đúng **8 Biến Trường tồn** (`MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`, **`LABOR_AUTONOMY`**, `FOOD_BUFFER`, `CLEARING_BRIDGE`, `SENTINEL_REFORM`, `DREAM_SAFEGUARD`) + trục tâm lý duy nhất **`LYRA_BOUNDARY_STANCE`** (hợp nhất 3 trục quan hệ `03` & mất/rời nhóm Seraphine). Khóa cứng Ending III theo `01` (bị khóa khi *Giữ ranh giới*, trừ nhánh buông xuôi có báo hiệu từ Arc VI). Bảng Rin xét 18 tổ hợp đầu vào (Rin: sống / bị thương rút lui / chết; Thane: *Giữ lời / Trung lập rút lui / Phản bội*) và tập trung 7 trường hợp Seraphine tại `02`, mục 5.2. | Khớp `01`, `02`, `03`, `05` |
 | **`7A` + `7C` + `M1–M5` + `M7–M8` + `B.3#3/#5/#6`** | **Khử POV cheat, Downtime Calendar & Liên kết chéo:** Kael khựng nửa giây ngay `P04` khi nghe họ "Voss" (mở mục nhật ký mờ). **Downtime Calendar:** Arc I→II `3–4 tuần`, II→III `4–6 tuần`, III→IV `2–3 tuần` (tổng ~3–4 tháng; rau thủy canh chỉ mọc khi quay lại hậu kỳ; câu *"sáu tháng"* của Seraphine tính từ lúc âm thầm dựng mô hình trước `D04`). Mảnh 1 Hồ sơ Voss Arc III = nhật ký điện & làm mát ngầm DOMUS Khu 7 sau trận **`Bram Tallow`** `[ĐỀ XUẤT]`; độ trễ 14 phút (`03:58 → 04:12`) nằm ở bản cứng gốc kho SENTINEL Arc V. Quy đạo cụ Lyra về **máy ghi âm băng từ cơ học Dr. Voss** (song ánh cuộn băng Nolan của Ilyana). Hoàn thiện **Ban Hạ tầng Chung**, phạm vi thực `CLEARING_BRIDGE` 4 mắt xích, phân quyền vũ lực nội bộ vs. SENTINEL, mắt xích kép `LABORA→DOMUS`, tù nhân SENTINEL chỉ bị trị liệu làm phẳng cảm xúc, tuyến **Edda Vorn** (Arc IV/V/VII), tuổi **Rin Ahn `~22–24t`** (Arc III–IV + hậu kỳ Ending I/III) & nhà **Nia** ở Khu 7 + hậu kỳ Ending I trung thực. | Khớp 5/5 (`01`–`05`) |
+| **`B.3#7`** | **Ba lần gặp người bị hại.** Rin biết Kael đã ký và không tha thứ. Taro đối chất Orin nhưng vẫn cần việc ở LABORA. Sora cảm ơn Seraphine khi chưa biết cô đã viết bản vá phạt chéo. | `01`, `02`, `03` |
 
 ---
 
-## 3. Bảng Tra Cứu Nhanh 10 Bất Biến Canon & Dàn Cast Đề Xuất 1.2 (Đã Chuẩn Hóa)
+## 3. Bất biến canon và danh sách nhân vật đã khóa
 
-### 3.1. Xác minh 10 Bất biến Canon Khóa (6/6 tệp đạt 100%)
+### 3.1. Xác minh 10 bất biến canon (6/6 tệp đạt 100%)
 1. **Phân biệt nhân vật:** **Mira Ahn** (19t, mất Đêm 47, chị gái Rin Ahn). **Rin Ahn** (`~22–24t [ĐỀ XUẤT]`, em trai sống sót, phe Cấp Tiến, giữ 47 hồ sơ, không tha thứ dễ dãi). **Nia Senn** (12t, bệnh nhân ghép tim Arc I VITA, nhà ở Khu 7, không huyết thống với Mira/Rin). **Edda Vorn** (phe Tiếp Quản, bất đồng với Rin).
 2. **Tội thật Kael Ryn:** 22t ký `47/47` Đêm 47 (Thane không ký thay) → 25t bỏ dở Hồ sơ Voss (độ trễ 14 phút trên bản cứng SENTINEL) → 27t báo cáo Lệnh 7 → 29t hiện tại; tuyệt đối không dùng ký ức giả tẩy trắng.
 3. **Lộ trình Hồ sơ Voss:** Gợi mầm Arc I (`P04`, Kael khựng lại) → Mảnh 1 Arc III (nhật ký điện/làm mát ngầm DOMUS Khu 7 sau trận Bram Tallow) → Mảnh 2 Arc IV (phí niêm phong + ngày duyệt chi + mã đơn vị cũ Kael từ Sổ cái Ẩn / sổ giấy bìa xám) → Bản cứng gốc kho SENTINEL (độ trễ 14 phút) & đối chất trực diện chuyển **Arc V → VI** (Kael trao toàn quyền công bố/giữ kín cho Lyra).
@@ -49,19 +51,28 @@ Toàn bộ **7 lỗ hổng nghiêm trọng**, **9 rủi ro trung bình (`M1–M9
 9. **Ba Kết thúc U tối & Player Agency:** Ending I (tháo mạng vật lý, không cần `6/6`, kèm lựa chọn tách nguồn/tắt `Matrix` & cái giá bất khả xóa) · Ending II (thỏa thuận hợp lệ `6/6` hội tụ cả Hướng A & Hướng B, không phải Kael thắng boss rồi tự chiếm quyền) · Ending III (*Unreset Relay Cascade*, không cần `6/6`, giữ luật khóa cứng `LYRA_BOUNDARY_STANCE` & quyền xác quyết cuối của người chơi).
 10. **Chuẩn tự sự JRPG:** Không lộ số điểm biến, tên mã biến hay thuật ngữ cơ chế game trong lời thoại; mọi biểu hiện biến tuân theo thang *Thiếu / Đủ cục bộ / Bền vững*.
 
-### 3.2. Danh mục Dàn Cast Mở rộng `[ĐỀ XUẤT 1.2]` (Đã Chuẩn hóa Tên)
+### 3.2. Tên và vai trò đã khóa của 16 nhân vật mở rộng
 
-| Arc / Tuyến | Nhân vật đề xuất | Vai trò đã đồng bộ | Tệp nguồn |
+| Arc / Tuyến | Nhân vật | Vai trò đã đồng bộ | Tệp nguồn |
 |---|---|---|---|
-| **Arc I (`VITA`)** | **Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]` · **Aris Thorne** `[ĐỀ XUẤT 0.1]` | Boss bảo vệ bệnh viện (chưa khóa cứng) · Bác sĩ trực tiếp mổ cho Nia. | `05` *(đồng bộ `01–04`)* |
-| **Arc II (`LABORA`)** | **Taro Vance** · **Dren Kolar** · **Kors Venn** `[ĐỀ XUẤT]` | Nạn nhân Đấu Trường đối chất đời thường không tha thứ (`02`, giữ tách biệt với boss) · Đại diện thợ trẻ nhận bàn giao đình công rồi thất bại (`02`) · Tổ trưởng ca ép Phân xưởng 4, Boss cảm xúc Arc II (`05`). | `02`, `05` |
-| **Arc III (`DOMUS`)** | **Bram Tallow** `[ĐỀ XUẤT]` · **Tessa Quell** `[ĐỀ XUẤT 1.2]` | Thủ lĩnh dân phòng Khu 9, Boss sinh tồn đếm ngược nhiệt độ kho lạnh (`05`, đổi từ `Maren Tallow` tách âm `Mara`) · Em gái 14t quá cố của Mara Quell ở Năm -4 (`04`). | `04`, `05` *(đồng bộ `01`, `03`)* |
-| **Arc IV (`AURUM`)** | **Milo Krenn** · **Sora Lin** · **Corvus Bell** `[ĐỀ XUẤT]` | Đồng nghiệp quá cố bị Seraphine báo cáo kỷ luật (`02`) · Chủ xưởng sửa máy lạnh nhỏ bị bản vá `CAP-V2.4-CROSS` khóa tài khoản mà không biết tác giả (`02`, `03`) · Trưởng đội cưỡng chế thanh khoản gánh bảo lãnh 18 hộ, Boss đấu trí 3 Trụ Thanh toán (`05`). | `02`, `03`, `05` |
-| **Arc V (`SENTINEL`)** | **Vela Korr** · **Draxen Mael** `[ĐỀ XUẤT]` | Phó Chỉ huy Kiểm tra Nội bộ (Phe Cải cách, Phó Chủ tịch dự khuyết ký quỹ tiềm năng) · Đội trưởng Tác chiến Đặc biệt (Phe Cực đoan, mối đe dọa trực tiếp tới Rin Ahn). | `05` *(đồng bộ `02`, `04`)* |
-| **Arc VI (`MNEMOS`)** | **Solen Vane** `[ĐỀ XUẤT]` · **Nolan Sorell** `[ĐỀ XUẤT 1.2]` | Kỹ sư trưởng trạm lâm sàng `DREAM`, Boss 2 giai đoạn vật lý vs. tranh luận (`05`) · Con trai 17t quá cố của Ilyana tại Năm 0 (`04`). | `04`, `05` |
+| **Arc I (`VITA`)** | **Ysen Hale** · **Aris Thorne** | Đội trưởng bảo vệ VITA, đối thủ trực tiếp ở bệnh viện · Bác sĩ phụ trách ca ghép cho Nia. | `05`, [Arc I](../UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md) |
+| **Arc I (`VITA`)** | **Elin Senn** · **Dr. Ivo Park** | Người giám hộ của Nia, xác nhận phương án điều trị cùng Thorne · Bác sĩ độc lập đánh giá thử nghiệm bảo trì. | [Arc I](../UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md), P04, B04 và D02 |
+| **Arc II (`LABORA`)** | **Taro Vance** · **Dren Kolar** · **Kors Venn** | Nạn nhân Đấu Trường đối chất đời thường không tha thứ (`02`, giữ tách biệt với boss) · Đại diện thợ trẻ nhận bàn giao đình công rồi thất bại (`02`) · Tổ trưởng ca ép Phân xưởng 4, Boss cảm xúc Arc II (`05`). | `02`, `05` |
+| **Arc III (`DOMUS`)** | **Bram Tallow** · **Tessa Quell** | Thủ lĩnh dân phòng Khu 9, Boss sinh tồn đếm ngược nhiệt độ kho lạnh (`05`, đổi từ `Maren Tallow` tách âm `Mara`) · Em gái 14t quá cố của Mara Quell ở Năm -4 (`04`). | `04`, `05` *(đồng bộ `01`, `03`)* |
+| **Arc IV (`AURUM`)** | **Milo Krenn** · **Sora Lin** · **Corvus Bell** | Đồng nghiệp quá cố bị Seraphine báo cáo kỷ luật (`02`) · Chủ xưởng sửa máy lạnh nhỏ bị bản vá `CAP-V2.4-CROSS` khóa tài khoản mà không biết tác giả (`02`, `03`) · Trưởng đội cưỡng chế thanh khoản gánh bảo lãnh 18 hộ, Boss đấu trí 3 Trụ Thanh toán (`05`). | `02`, `03`, `05` |
+| **Arc V (`SENTINEL`)** | **Vela Korr** · **Draxen Mael** | Phó Chỉ huy Kiểm tra Nội bộ (Phe Cải cách, Phó Chủ tịch dự khuyết ký quỹ tiềm năng) · Đội trưởng Tác chiến Đặc biệt (Phe Cực đoan, mối đe dọa trực tiếp tới Rin Ahn). | `05` *(đồng bộ `02`, `04`)* |
+| **Arc VI (`MNEMOS`)** | **Solen Vane** · **Nolan Sorell** | Kỹ sư trưởng trạm lâm sàng `DREAM`, Boss 2 giai đoạn vật lý vs. tranh luận (`05`) · Con trai 17t quá cố của Ilyana tại Năm 0 (`04`). | `04`, `05` |
 
-### 3.3. Hạng mục duy nhất còn để mở cho đối chiếu tệp gốc khuyết
-Theo `PROJECT_PROGRESS.md`, nếu người dùng bổ sung các tệp gốc còn khuyết (`Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM`, `Character_Arc_Design_1.2`) vào kho lưu trữ, chỉ cần đối chiếu lại thông số `12 chủ thể / 20 phút / trạm` trong `Story 0.8` gốc và tuổi/tên riêng (nếu bản `1.1`/`1.2` nguyên bản đã ấn định khác).
+### 3.3. Đối chiếu nguồn khi có bản gốc
+
+| Bản còn thiếu | Nội dung cần so với quyết định ngày 29-12-2026 |
+|---|---|
+| `Ho_so_lanh_dao_0.6` | Tiểu sử, thế hệ và thẩm quyền của từng ghế. |
+| `Character_Arc_Design_1.1` | Tuổi, quan hệ, hai chữ ký của Kael và thứ tự sự kiện. |
+| `Cot_truyen_0.8_Nhip_truyen_DREAM` | Nhịp lộ diện của Core và mức tạm **12 chủ thể / 20 phút / trạm**. |
+| `Character_Arc_Design_1.2` | Tên và vai trò ở mục 3.2, xung đột nhóm, điều kiện chuyển nhánh. |
+
+Ghi mọi khác biệt vào [tiến độ dự án](../../PROJECT_PROGRESS.md) để tác giả quyết định trước khi thay đổi canon.
 
 ---
 
