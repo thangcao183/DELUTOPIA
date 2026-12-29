@@ -124,7 +124,7 @@ Kai trải năm thẻ trực lên nắp máy bơm. Mỗi thẻ huy động đư�
 
 Đi theo đường hành lang băng sang Khu 9. Bram Tallow đang dùng chiếc thang P04 làm đường trượt cho xe kéo. Anh từng điều phối kho DOMUS, bị giáng cấp sau một lần phát quá hạn mức. Anh biết cả cách mở cửa số 2 lẫn vị trí những người ngủ dưới sàn.
 
-**Chơi.** Cùng Bram đẩy xe đến tầng trung chuyển. Hàng của Khu 9 vẫn có niêm nhận nhưng thiếu xác nhận thanh toán. Cho kiểm tận tay một thùng, không thể lấy cả lô qua cửa đã khóa. Bram đưa danh sách 1.400 cư dân, hơn 200 người già và trẻ nhỏ cần được đưa vào chỗ ấm trước.
+**Chơi.** Cùng Bram đẩy xe đến tầng trung chuyển. Hàng gửi sang Khu 9 mang dấu tiệm **Marcus** vẫn có niêm nhận nhưng thiếu xác nhận thanh toán. Cho kiểm tận tay một thùng, không thể lấy cả lô qua cửa đã khóa. Bram nhận ra chữ ký của chủ tiệm Marcus và bảo ông vẫn giữ kho nhỏ bên Khu Thương mại, có thể ký phiếu đổi hàng tay bằng lô sẵn có nếu hai khu lập được tuyến. Bram đưa danh sách 1.400 cư dân, hơn 200 người già và trẻ nhỏ cần được đưa vào chỗ ấm trước.
 
 > **Bram** — Anh mang cái kẹp về thật à?  
 > **Kael** — Anh bảo mượn.  
@@ -140,7 +140,7 @@ Kai đang ăn thì nghe tiếng gõ vào đường ống. Anh đậy nắp bát,
 > **Kai** — Tôi tự ăn được.  
 > **Mara** — Tôi biết. Tôi giữ cái van cho cậu.
 
-**Chơi.** Đặt thẻ thứ ba. Cho Kai chỉ người có thể trực cùng. Anh đánh dấu trên bản đồ vị trí cáng cứu trợ duy nhất có thể qua cầu băng. Nếu bơm chính chưa chạy, Kai phải vận hành bơm tay. Khi bơm ngừng, các nhà cuối tuyến mất nước trước. Nếu cáng đi trạm, mười hai người đang trú ở dãy ngoài Khu 9 phải đợi. Người chơi đi tận dãy, gặp ba đứa trẻ đang tranh nhau cầm đèn.
+**Chơi.** Đặt thẻ thứ ba. Cho Kai chỉ người có thể trực cùng. Anh đánh dấu trên bản đồ chiếc cáng cứu trợ cùng bộ tiếp tế duy nhất của Khu 7 đủ pin phá khóa cửa trạm trú. Nếu bơm chính chưa chạy, Kai phải vận hành bơm tay. Khi bơm ngừng, các nhà cuối tuyến mất nước trước. Nếu chưa có người thay ca và cũng không mở được kíp phối hợp của Khu 9, cáng đi trạm thì mười hai người đang trú ở dãy ngoài Khu 9 phải đợi. Người chơi đi tận dãy, gặp ba đứa trẻ đang tranh nhau cầm đèn.
 
 ### B04 — Sổ của những người trực đêm · Giờ 46–56
 
@@ -156,7 +156,7 @@ Bà lấy bút sửa chữ “trống” thành “đang có người ở” tr�
 
 ### B05 — Cuộc gọi bị ngắt ở cửa kho · Giờ 56–66
 
-Selene đề nghị Hội đồng cho mở kho trung tâm theo diện điều phối khẩn. Darius và Thane phản đối. Màn hình cho thấy chỉ ba ghế đồng ý, một ghế chưa biểu quyết. Chưa đủ 4/6. Nếu có đầu mối giám sát VITA, Selene có thể chuyển một lô dinh dưỡng trong phạm vi bệnh viện cho bệnh nhân đã xác nhận, không trừ vào phần của người khác. Nia chỉ xuất hiện trên lịch khi còn sống.
+Selene đề nghị Hội đồng cho mở kho trung tâm theo diện điều phối khẩn. Darius và Thane phản đối. Màn hình cho thấy ba ghế đồng ý; ghế của Mara còn để trống chưa biểu quyết. Bà nhìn lại bản kiểm kê vừa sửa ở B04, vẫn giữ tay ngoài nút xác nhận vì sợ lặp lại mùa đông mở kho của Tessa nếu hai khu chưa chứng minh giữ nổi tải. Chưa đủ 4/6. Nếu có đầu mối giám sát VITA, Selene chuyển riêng một lô dinh dưỡng trong phạm vi bệnh viện tới trạm xá Khu 7 cho bệnh nhân đã xác nhận, không trừ vào phần của người khác. Nia chỉ xuất hiện trên lịch khi còn sống.
 
 **Chơi.** Xếp thẻ thứ năm. Trước khi xác nhận, thử kéo xe hàng từ cửa số 3 qua giếng sưởi tới Khu 9. Đường bị đứt ở đâu, người chơi nhìn thấy đúng chỗ ấy. Hiển thị rõ khả năng chia phần, ca thay Kai và nơi cáng sẽ không tới kịp. Cho đổi thẻ cuối trước khi tổ rời vị trí.
 
@@ -180,7 +180,7 @@ Kael dùng *Can thiệp* để chắn đường cắt hoặc *Khống chế phi 
 
 ### C03 — Một cáng qua cầu · Giờ 70–71
 
-Trên bộ đàm, Kai gọi tên người nhận ca. Nước tràn vào buồng van, lối ra của anh đóng băng. Người nhận ca có chìa cửa trên và mang bộ tiếp tế, đủ sức kéo anh lên khi máy đã chạy. Nếu còn phải ghì bơm tay, cần thêm đội cáng. Nếu có người trả lời và đường nước đã chạy, tổ thay đưa anh xuống nghỉ. Nếu còn dự trữ đủ cho hai khu, xe từ khoang chia phần có thể chở kíp cứu trợ thứ hai. Nếu cả hai cách đều hụt, chỉ còn một chuyến.
+Trên bộ đàm, Kai gọi tên người nhận ca. Nước tràn vào buồng van, lối ra của anh đóng băng. Người nhận ca có chìa cửa trên và mang bộ tiếp tế, đủ sức kéo anh lên khi máy đã chạy. Nếu còn phải ghì bơm tay, cần thêm đội cáng. Nếu có người trả lời và đường nước đã chạy, tổ thay đưa anh xuống nghỉ. Nếu đã lập tuyến trao đổi với Khu 9 và kho đủ mở chung, đội xe kéo của Bram nhận ngay bộ tiếp tế từ khoang chia phần để quay về đón dãy ngoài, giải phóng chiếc cáng Khu 7 cho trạm bơm. Nếu thiếu cả hai điều kiện phối hợp đó, chỉ còn đúng một kíp cứu hộ đi được một đầu tuyến.
 
 **Chơi.** Khi không đủ cả hai, kéo đường đi của cáng tới phòng bơm hoặc dãy ngoài Khu 9. Màn hình giữ cả hai đầu tuyến, ghi rõ người sẽ phải đợi ở mỗi đầu. Kai có quyền từ chối ở lại. Anh nhờ đưa cáng sang dãy ngoài nếu có người thay, còn khi một mình anh nói thật rằng anh sợ chết. Kael chịu trách nhiệm điều xe, không có quyền ra lệnh cho Kai ở lại hy sinh.
 
@@ -190,14 +190,14 @@ Trên bộ đàm, Kai gọi tên người nhận ca. Nước tràn vào buồng 
 
 Cầu chì tổng nổ. Màn hình tối trong một nhịp. Bàn tay Bram hiện dưới đèn xe. Anh đứng trước thùng hàng chứ không giơ máy cắt lên.
 
-- **Mở khoang số 3 và nối ống sưởi chung.** Khi kho và đường sưởi đủ dùng, Orin chèn trục, Lyra tách tải, Kael mời Bram đặt tay lên đầu nối bên kia. Mỗi bên giữ một đầu cho tới khi hơi nóng chạy qua. Hai khu chia phần qua đêm. Nếu còn tuyến cứu trợ dự phòng, cho thấy chiếc xe thứ hai xuất phát.
+- **Mở khoang số 3 và nối ống sưởi chung.** Khi kho và đường sưởi đủ dùng, Orin chèn trục, Lyra tách tải, Kael mời Bram đặt tay lên đầu nối bên kia. Mỗi bên giữ một đầu cho tới khi hơi nóng chạy qua. Hai khu chia phần qua đêm. Nếu đã lập tuyến trao đổi, đội xe của Bram nhận bộ tiếp tế và xuất phát ngay về dãy ngoài Khu 9 cùng lúc cáng Khu 7 rời sân. Nếu chưa có cả người thay Kai lẫn tuyến trao đổi, dù chia được phần ăn và hơi nóng, chỉ còn một kíp đủ pin phá khóa đi cứu hộ theo hướng đã chọn ở C03.
 - **Khóa cửa kho.** Khi nguồn lực thiếu, khoang chia phần không hoạt động. Nếu đã đủ mà vẫn chọn giữ hàng, Bram yêu cầu Kael nhìn ra bên ngoài trước khi xác nhận. Kael hạ cửa sau khi dân phòng đã qua vạch. Cửa đóng giữ phần ăn và nhiệt cho Khu 7, dãy ngoài Khu 9 mất chuyến hàng. Không cho đánh chết dân phòng.
 
 **Ra trận.** Đi cùng chuyến xe đã chọn. Hiện nơi xe thực sự đến rồi chuyển sang D01. Mọi tổn thất ở mục 5 được báo trước khi chọn.
 
 ### D01 — Trả từng chiếc bát · Sau bão, đầu tối
 
-Quay lại đường giao hàng của P01. Người chơi tự gỡ từng dấu sau khi có xác nhận. Nếu ai đó đã chuyển chỗ, cô phụ bếp sửa địa chỉ ngay trên bát. Khi thiếu hàng, đừng biến mọi im lặng thành cái chết. Một số người không mở vì đang trực bếp ở tầng trên.
+Quay lại đường giao hàng của P01. Người chơi tự gỡ từng dấu sau khi có xác nhận. Nếu ai đó đã chuyển chỗ, cô phụ bếp sửa địa chỉ ngay trên bát. Khi thiếu hàng, đừng biến mọi im lặng thành cái chết. Một số người không mở vì đang trực bếp ở tầng trên. Nếu Selene đã gửi lô dinh dưỡng từ B05, trạm xá Khu 7 ghi nhận bàn giao riêng cho các bệnh nhân có tên trong lịch y tế (chỉ hiện tên Nia khi em còn sống).
 
 **Nhánh mất mười hai người.** Trạm cứu trợ Khu 9 xác nhận mười hai người ở dãy ngoài không qua khỏi, trong đó có ba trẻ em. Xe tiếp viện đến muộn mang về phần chưa giao. Orin giúp dân phòng lo hậu sự. Tách mười hai **cư dân dãy ngoài** khỏi mười hai **dân phòng** đang làm việc và các **dấu giao đồ Khu 7**. Không dùng lại tên người ở ba danh sách.
 
@@ -209,7 +209,7 @@ Quay lại đường giao hàng của P01. Người chơi tự gỡ từng dấu
 
 Không nhạc. Không hồi tưởng. Không có câu tự bào chữa. Giữ khung hình đến khi người chơi tự bấm *Đứng dậy*. Kael đặt chiếc ca sâu vào trong thùng để nó khỏi rơi.
 
-**Biến thể.** Nếu mất Kai, tiếng bơm đứt đoạn, người trực thay đọc từng bước từ tờ giấy ẩm. Nếu cả hai tuyến được cứu, Kael vẫn ngồi ở bậc ấy. Lần này có người nhờ anh dịch chân để kéo ống nước qua. Không dựng tang vật cho người còn sống.
+**Biến thể.** Nếu mất Kai, tiếng bơm đứt đoạn, người trực thay đọc từng bước từ tờ giấy ẩm. Nếu cả hai tuyến được cứu, Kael vẫn ngồi ở bậc ấy, trong tay còn chiếc kẹp gỗ số 9 của Bram và tờ kiểm kê mới chỉ đủ xoay vài ngày. Tiếng máy bơm chạy đều vẫn làm anh nhớ nhịp đèn phòng chỉ huy năm xưa — chỉ cần lệch thêm một cầu chì, tay anh đã lại phải chọn ai đứng ngoài cửa. Giữ nhịp im lặng cho tới khi có người nhờ anh dịch chân để kéo ống nước qua và người chơi tự bấm *Đứng dậy*. Không dựng tang vật cho người còn sống.
 
 ### D03 — Nửa bát phần mình · Bếp dã chiến · Đời thường
 
@@ -225,13 +225,24 @@ Marcus đưa người kiểm toán theo chuyến hàng mắc khóa tới tận c
 
 **Cả bốn người lần đầu ngồi chung.** Nếu mười hai người mất, có mười hai suất khô trên nắp thùng. Seraphine đặt tay lên đó, chờ cho máy hết rung để đếm. Nếu dãy ngoài đã được cứu, thay khay thừa bằng tờ giao nhận đủ dấu, không tạo mười hai suất thừa giả. Nếu mất Kai, bản bàn giao có khoảng trống ở ô người nhận ca.
 
-Orin đẩy nước về phía Kael. Lyra ghim bản in vào sổ riêng. Seraphine trải bản đồ tín dụng xuống sàn. Người chơi nối dấu kho của Marcus với điểm thanh toán AURUM. Có thể yêu cầu cô chờ tổ trực mới vào ca hoặc chuẩn bị hồ sơ ngay. Cả hai đều để lại bản đồ thay ca cho người ở lại. Trước khi rời phòng, nếu đã mở kho, cho hai đại diện xác nhận kiểm kê chung hoặc giữ sổ riêng. Hiển thị mức dự trữ sẽ giữ được theo bảng 5.2.
+Orin đẩy nước về phía Kael. Lyra ghim bản in vào sổ riêng. Seraphine trải bản đồ tín dụng xuống sàn; nếu Kael từng chọn *Mượn mã trống* ở A04, cô chỉ ngay vết lệch mã căn hộ trên tờ kiểm kê và cảnh báo một lệnh kiểm toán bất ngờ có thể đóng băng cả khu kế bên. Khi thấy Lyra cất bản đối chiếu tải lạnh, Seraphine giữ mép sổ lại.
+
+> **Seraphine** — Đừng gửi bản đối chiếu tải lạnh đó ra ngoài trước khi gỡ khóa cho tiệm Marcus. Chỉ cần một lệnh kiểm toán khẩn, tuyến xe gạo khu nam sẽ đứng trước bình minh.  
+> **Lyra** — Lần nào người ta đóng một tập hồ sơ lại cũng bảo là để chờ sáng mai.  
+> **Seraphine** — Tôi không bảo cô đóng nó lại. Tôi hỏi sáng mai cô lấy gì trả cho xe gạo nếu tôi sai.
+
+Người chơi nối dấu kho của Marcus với điểm thanh toán AURUM. Có thể yêu cầu cô chờ tổ trực mới vào ca hoặc chuẩn bị hồ sơ ngay. Cả hai đều để lại bản đồ thay ca cho người ở lại. Trước khi rời phòng, nếu đã mở kho, cho hai đại diện xác nhận kiểm kê chung hoặc giữ sổ riêng. Hiển thị mức dự trữ sẽ giữ được theo bảng 5.2.
 
 ### D05 — Ba góc quảng trường · Sáng hôm sau
 
 Tại phân khu kiểu mẫu, loa công bố cắt **40%** định mức. Cả trăm người cùng hạ vai, cùng bước đi. Một người gấp túi đựng bánh. Ở góc thứ hai, một người đang dắt xe. Ở góc thứ ba, một người phụ nữ lật mặt găng tay cho khô. Không ai nhìn ai.
 
-Đi qua ba vị trí theo bất kỳ thứ tự nào. Mỗi người đều buột miệng đúng câu **“Cắt đi một chút cho nhẹ lòng.”** Không phát câu ấy trên loa. Lyra tắt máy ghi sau lần thứ hai. Lần thứ ba chỉ có người chơi nghe thấy.
+Đi qua ba vị trí theo bất kỳ thứ tự nào. Mỗi người đều buột miệng đúng câu **“Cắt đi một chút cho nhẹ lòng.”** Không phát câu ấy trên loa. Sau người thứ hai, Orin dừng bước nhìn thẳng vào hàng vai hạ đều tăm tắp trước khi quay sang bản ghi của Lyra.
+
+> **Orin** — Họ đứng như đang chờ còi bấm giờ ca đêm.  
+> **Lyra** — Anh nhìn thấy rồi đấy.
+
+Lyra tắt máy ghi sau lần thứ hai. Lần thứ ba chỉ có người chơi nghe thấy.
 
 **Cho biên kịch.** Sự bình tĩnh là điều tiết cảm xúc bề mặt qua Seed. Câu nói lặp là dấu hiệu chưa giải thích. Không có liên kết sâu DREAM ngoài trạm, không có diễn văn của Core. Lời thông báo cắt định mức áp dụng cho phân khu kiểu mẫu, tách khỏi kết quả cứu trợ Khu 7–9.
 
@@ -239,7 +250,7 @@ Tại phân khu kiểu mẫu, loa công bố cắt **40%** định mức. Cả t
 
 Mara trả lại sổ tay có dấu xác nhận ca trực. Nếu hai khu đã hợp tác, bà cử người tới kiểm kê cùng cư dân. Nếu kho đóng, bà giữ nguyên số tử vong trong biên bản, nhận yêu cầu mở lại sổ và chưa chịu áp dụng cách chia mới toàn khu.
 
-**Rin và Edda.** Khi lời khai của Kael đã công khai, Rin báo sớm có người bám theo danh sách hàng, Marcus kịp cất bản sao. Nếu Kael chỉ nhận riêng, Rin nhắn ngắn khi xe đã đi, còn giữ được mã chuyến. Nếu Kael vẫn né tránh, không có tin báo. Marcus tự phát hiện phiếu bị lục. Dù ở nhánh nào, Rin không tha thứ và nhóm vẫn lần được đầu mối AURUM.
+**Rin và Edda.** Khi lời khai của Kael đã công khai, Rin báo sớm có người của Edda Vorn bám theo danh sách hàng để chào mua lại đầu mối thanh toán, Marcus kịp cất bản sao. Nếu Kael chỉ nhận riêng, Rin nhắn ngắn khi xe đã đi, còn giữ được mã chuyến. Nếu Kael vẫn né tránh, không có tin báo; Marcus tự phát hiện phiếu bị lục cùng tờ đề nghị đổi cầu thanh toán mang dấu phe Tiếp Quản đặt dưới quầy. Dù ở nhánh nào, Rin không tha thứ và nhóm vẫn lần được đầu mối AURUM.
 
 **Móc sang Arc IV.** Seraphine bảo Marcus đặt hai phiếu cạnh nhau. Ô giao hàng có hai chữ ký. Ô thanh toán ghi số không. Marcus thử dùng chính tờ phiếu ấy mua lại một hộp sữa từ cửa hàng của mình. Ngăn kéo không mở.
 
@@ -281,18 +292,18 @@ Mara trả lại sổ tay có dấu xác nhận ca trực. Nếu hai khu đã h�
 
 | Đợt | Dấu báo trước | Việc phải bảo vệ |
 |---|---|---|
-| 1 | Máy cắt chuyển sang chốt sát đường ống | Kael che đường cắt. Orin có thể đặt nêm giữ tải trước. |
-| 2 | Điện dồn về máy nén, hơi thở trắng dưới sàn | Lyra cân tải. Orin vá mối nối nếu đã rò. |
-| Đệm sau 2 | Có van từ LABORA | Một vòng sửa sai, chuyển thùng hoặc di tản. |
-| 3 | Xe trượt trên lưới, nêm cửa bật ra | Kael giữ xe và Orin chèn trục. Nếu đã đặt nêm ở đợt 1, Orin được rảnh. |
-| 4 | Tuyết lấp giếng sưởi và máy nén hút tải cùng lúc | Orin mở giếng, Lyra cân tải. Người đã đưa ra khỏi hầm vẫn cần đường sưởi cho phần còn lại. |
-| Đệm sau 4 | Có cả van và bơm mới | Một vòng tập kết xe, vá ống hoặc hồi nhiệt. |
+| 1 | Máy cắt chuyển sang chốt sát đường ống; máy nén giật tải kéo sụt áp trạm bơm | Kael che đường cắt. Lyra giữ áp suất trạm. Orin có thể đặt nêm giữ tải trước cho đợt 3. |
+| 2 | Điện dồn về máy nén, hơi thở trắng dưới sàn; dân phòng đóng nêm vào cửa phụ làm rung khớp ống | Lyra cân tải. Orin giữ khớp chặn nêm cửa phụ (hoặc vá nếu đã rò). Kael đẩy thùng nặng khỏi lưới. |
+| Đệm sau 2 | Có van từ LABORA | Một vòng sửa sai, xả áp khớp cơ cho Orin, chuyển thùng hoặc di tản. |
+| 3 | Xe trượt trên lưới, nêm cửa bật ra | Kael giữ xe và Orin chèn trục. Nếu đã đặt nêm ở đợt 1, Orin được rảnh để xả áp khớp tay. Lyra đưa người dưới lưới lên bếp (hoặc hồi nhiệt nếu có pin). |
+| 4 | Tuyết lấp giếng sưởi và máy nén hút tải cùng lúc | Orin mở giếng, Lyra cân tải. Người đã đưa ra khỏi hầm vẫn cần đường sưởi cho phần còn lại. Kael che đường rút hoặc đỡ tải nếu Orin kẹt khớp. |
+| Đệm sau 4 | Có cả van và bơm mới | Một vòng tập kết xe, xả áp khớp cơ, vá ống hoặc hồi nhiệt. |
 | 5 · C03 | Kai gọi thay ca, mối nối căng dưới tải | Orin giữ khớp, Lyra duy trì nhiệt, Kael chọn đường cáng. Cho xem dự báo ngay khi đặt lệnh. |
 | 6 · C04 | Cầu chì tổng nổ | Dừng để đọc trạng thái. Hai người giữ mạch và tải, người còn lại xác nhận cửa kho cùng tuyến cứu trợ. |
 
 ### 4.2. Hai đồng hồ và một xe kéo
 
-**Độ kín ống** đi từ *Kín → Rò → Vỡ*. **Nhiệt hầm** đi từ *Đủ ấm → Lạnh → Nguy kịch*. Khởi đầu ống kín. Có pin thì hầm đủ ấm, thiếu pin thì lạnh. Mỗi người một hành động mỗi lượt. Ở đợt 5, Lyra giữ nhiệt hiện có bằng cách cân tải ngay cả khi thiếu pin. Chỉ hành động hồi nhiệt mới cần pin. Lệnh người chơi được giải quyết trước sự cố. Mỗi việc bỏ lỡ ở đợt 1, 3 hoặc phần giữ khớp đợt 5 làm ống mất một mức. Mỗi việc bỏ lỡ ở đợt 2, 4 hoặc phần giữ nhiệt đợt 5 làm hầm mất một mức.
+**Độ kín ống** đi từ *Kín → Rò → Vỡ*. **Nhiệt hầm** đi từ *Đủ ấm → Lạnh → Nguy kịch*. Khởi đầu ống kín. Có pin thì hầm đủ ấm, thiếu pin thì lạnh. Mỗi người một hành động mỗi lượt. Cánh tay cơ khí thủ công của Orin chịu tối đa **hai lượt ép lực liên tiếp** (*đặt nêm, giữ khớp, mở giếng, vá ống*); sau hai lượt nặng, Orin cần một lượt xả áp để không kẹt khớp (hoặc nhờ Kael đỡ tải thay ở đợt kế). Ở đợt 5, Lyra giữ nhiệt hiện có bằng cách cân tải ngay cả khi thiếu pin. Chỉ hành động hồi nhiệt mới cần pin. Lệnh người chơi được giải quyết trước sự cố. Mỗi việc bỏ lỡ ở phần giữ ống/cắt/xe của đợt 1, 2, 3 hoặc phần giữ khớp đợt 5 làm ống mất một mức. Mỗi việc bỏ lỡ ở phần điện/tải/giếng sưởi của đợt 1, 2, 4 hoặc phần giữ nhiệt đợt 5 làm hầm mất một mức (ở đợt 4, bỏ lỡ cả hai việc làm hầm tụt hai mức).
 
 - Orin dùng lượt rảnh vá một mức ống. Lyra hồi một mức nhiệt nếu có pin và ống chưa vỡ. Kael có thể giữ tải thay Orin khi đã đưa xe khỏi lưới. Lệnh đánh mạnh vào cửa cho xem trước hậu quả vỡ ống và tụt nhiệt, không cho nhắm sát thương vào dân phòng.
 - Lần đầu chạm *Vỡ* hoặc *Nguy kịch*, đội trực dùng lớp cách ly dự phòng cứu dân, kéo đồng hồ đó lên một mức. Vỡ ống làm hỏng một lô hàng, hầm nguy kịch tiêu hết một cụm pin. Ở mức bền vững, tuyến trao đổi có sẵn một lô và một cụm pin dự phòng. Nếu thiếu ngay từ đầu, đội trực chỉ đủ đưa người ra khỏi vùng nguy hiểm. Hạ dự trữ một bậc cho mỗi lần mất. Nếu tiếp tục chạm đáy khi không còn lớp bảo vệ, rút người khỏi sân và cho thử lại từ C01. Không dùng cái chết bất ngờ của cả hầm làm hình phạt.
@@ -305,14 +316,15 @@ Mara trả lại sổ tay có dấu xác nhận ca trực. Nếu hai khu đã h�
 
 ### 5.1. Ai tới kịp?
 
-**Điều kiện cụ thể.** Tổ thay chỉ cứu được Kai tại chỗ nếu đã tập ca và nước đang chạy. Nếu chưa, Kai cần cáng tới trạm. Mở khoang chung cho xe thứ hai chở đội cứu trợ Khu 9. Đóng kho thì chỉ còn một cáng. Các chuyến tới dãy ngoài cứu người bằng cách đưa họ vào trạm trú ấm. Xe cáng mang đội mở đường, khẩu phần và pin để vận hành cửa trạm trú. Khi đưa cáng về trạm nước, kíp này ưu tiên phần nóng cho Kai và kéo anh ra. Mười hai suất trên xe lúc quay về là phần khô chưa kịp giao lấy từ chuyến tiếp viện đến muộn.
+**Điều kiện cụ thể.** Tổ thay chỉ cứu được Kai tại chỗ nếu đã tập ca và nước đang chạy; nếu chưa, Kai cần cáng tới trạm. Khi mở khoang chung và đã lập tuyến trao đổi từ trước, đội xe kéo của Bram nhận ngay bộ tiếp tế từ khoang số 3 quay về đón dãy ngoài Khu 9, giải phóng chiếc cáng Khu 7 cho trạm bơm. Nếu đóng kho, hoặc mở kho nhưng thiếu cả người thay Kai lẫn tuyến trao đổi đã khớp kíp, Khu 7 chỉ có đúng một kíp cứu hộ mang bộ pin mở khóa trạm trú. Các chuyến tới dãy ngoài cứu người bằng cách đưa họ vào trạm trú ấm; khi về trạm nước, kíp ưu tiên phần nóng cho Kai và kéo anh ra. Mười hai suất trên xe lúc quay về là phần khô chưa kịp giao lấy từ chuyến tiếp viện đến muộn.
 
-| Cửa kho | Người thay Kai có thể trực | Ưu tiên | Hậu quả hiện ngay |
+| Cửa kho | Điều kiện phối hợp cứu hộ | Ưu tiên | Hậu quả hiện ngay |
 |---|---|---|---|
-| Mở | Có hoặc không | Hai tuyến có phương tiện | Kai sống, dãy ngoài vào trạm ấm. Chia phần qua đêm. |
-| Khóa | Có | Cáng đi dãy ngoài | Kai sống, mười hai người được đón. Các dãy khác ở Khu 9 vẫn chịu lạnh và thiếu ăn. Hiện thông báo thương vong do hạ thân nhiệt ở điểm trú khác, không tái dùng khay mười hai suất. |
-| Khóa | Không | Trạm nước | Kai sống. Mười hai người dãy ngoài mất, gồm ba trẻ em. Khi đường nước đã chạy, giữ trọn cảnh bậc thang với nhịp máy đều. Nếu bơm chính chưa khôi phục, Kai giữ bơm tay, âm thanh là nhịp cần bơm thay thế. |
-| Khóa | Không | Dãy ngoài | Mười hai người tới trạm trú. Kai không qua khỏi trước khi cứu hộ trở lại. Mất người trực, nước cuối tuyến gián đoạn. Cộng đồng chuyển sang phát nước dự trữ và bàn giao trạm khẩn. |
+| Mở | Có người thay Kai **hoặc** đã lập tuyến trao đổi | Hai tuyến cùng có kíp cứu hộ | Kai sống, dãy ngoài vào trạm ấm. Chia phần và nối sưởi qua đêm. |
+| Mở | Không có người thay Kai **và** chưa lập tuyến trao đổi | Trạm nước hoặc Dãy ngoài | Hai khu chia phần ăn và sưởi chung qua đêm, nhưng chỉ một đầu tuyến có kíp tới kịp (Kai sống và mất mười hai người dãy ngoài, hoặc ngược lại). |
+| Khóa | Có người thay Kai | Cáng đi dãy ngoài | Kai sống, mười hai người được đón. Các dãy khác ở Khu 9 vẫn chịu lạnh và thiếu ăn. Hiện thông báo thương vong do hạ thân nhiệt ở điểm trú khác, không tái dùng khay mười hai suất. |
+| Khóa | Không có người thay Kai | Trạm nước | Kai sống. Mười hai người dãy ngoài mất, gồm ba trẻ em. Khi đường nước đã chạy, giữ trọn cảnh bậc thang với nhịp máy đều. Nếu bơm chính chưa khôi phục, Kai giữ bơm tay, âm thanh là nhịp cần bơm thay thế. |
+| Khóa | Không có người thay Kai | Dãy ngoài | Mười hai người tới trạm trú. Kai không qua khỏi trước khi cứu hộ trở lại. Mất người trực, nước cuối tuyến gián đoạn. Cộng đồng chuyển sang phát nước dự trữ và bàn giao trạm khẩn. |
 
 **Báo trước.** Khi đã có tổ thay, không cho tiêu cáng vào trạm trống. Khi không còn đường cứu cả hai, hiển thị hình ảnh từ hai đầu tuyến và lời xác nhận của người điều xe. Cảnh báo Khu 9 mất sưởi chung khi khóa dù có cứu được dãy ngoài. Những tổn thất cụ thể mới là đề xuất để thử nhịp, không mặc định giết người vì chọn một nhãn đạo đức.
 
@@ -333,7 +345,7 @@ Mara trả lại sổ tay có dấu xác nhận ca trực. Nếu hai khu đã h�
 | Mã | Việc làm | Hồi đáp |
 |---|---|---|
 | D-S01 · Đường phấn | Trước bão, tìm mái hiên cho trẻ vẽ đường tới lớp. Nếu Nia vắng, nhóm trẻ khác vẫn làm. | Dấu phấn dưới tuyết cho biết vị trí cầu thang cạnh giếng sưởi. Không khóa đường chính. |
-| D-S02 · Cái thang của Bram | Tại B02, buộc lại một bậc thang lỏng cho đội kéo xe và xin tên người nhận. | Ở C02, gọi đích danh người giữ xe. Anh tự chặn bánh ở đợt 3, Kael có thể di tản sớm. |
+| D-S02 · Cái thang của Bram | Tại B02, buộc lại một bậc thang lỏng cho đội kéo xe và xin tên người nhận. | Ở C02, gọi đích danh người giữ xe. Anh tự chặn bánh ở đợt 3, giải phóng Kael để di tản cư dân dưới lưới hoặc đỡ trục thay Orin nếu Orin chưa đặt nêm từ đợt 1. |
 | D-S03 · Chiếc ca thứ hai | Cùng cô phụ bếp khứa một chiếc ca cho tổ thay, hỏi từng người xem họ đong phần của ai. | Nếu tổ thay được lập, họ dùng chiếc ca ở B04. Nếu không, nó nằm bên cạnh ô trực bỏ trống. Không thay thế ca của Tessa. |
 
 ## 7. Tình huống thử trên giấy
@@ -346,9 +358,9 @@ Mara trả lại sổ tay có dấu xác nhận ca trực. Nếu hai khu đã h�
 | Đủ cục bộ | 3 ca | Cần 6 ca, vượt 1 | 5 ca |
 | Bền vững | 1 ca | 4 ca | 3 ca |
 
-**Lượt thử không cần phụ tùng mới.** Lượt 1 Kael chắn máy cắt, Orin đặt nêm. Lượt 2 Lyra cân tải, Kael đưa người dưới lưới ra bếp. Lượt 3 Kael giữ xe, nêm đã giữ trục. Lượt 4 Orin mở giếng, Lyra cân tải. Lượt 5 Orin giữ khớp, Lyra giữ nhiệt, Kael chỉ đường cáng. Lượt 6 mở khoang và nối sưởi nếu đã dành bốn ca cho nước, lương và pin. Không cần việc phụ hay Seraphine.
+**Lượt thử không cần phụ tùng mới.** Lượt 1 Kael chắn máy cắt, Lyra giữ áp suất trạm, Orin đặt nêm (lượt ép 1/2). Lượt 2 Lyra cân tải, Orin giữ khớp chặn cửa phụ (lượt ép 2/2), Kael đẩy thùng khỏi lưới. Lượt 3 Kael giữ xe (nêm đã giữ trục), Orin xả áp khớp tay, Lyra đưa người dưới lưới lên bếp. Lượt 4 Orin mở giếng (1/2), Lyra cân tải, Kael che đường rút. Lượt 5 Orin giữ khớp (2/2), Lyra giữ nhiệt, Kael chỉ đường cáng. Lượt 6 mở khoang và nối sưởi nếu đã dành bốn ca cho nước, lương và pin. Không cần việc phụ hay Seraphine.
 
-1. **LABORA thiếu, không có bàn dân sự, bỏ cả ba việc phụ.** Làm van, thử bơm, kiểm lô, đưa pin, tập ca thay. Dùng dấu trên bát và đối chiếu hai tầng. Đủ cục bộ, sáu lượt. Chia kho cứu được cả hai tuyến.
+1. **LABORA thiếu, không có bàn dân sự, bỏ cả ba việc phụ.** Làm van, thử bơm, kiểm lô, đưa pin, tập ca thay (khít đúng 5/5 ca). Dùng dấu trên bát và đối chiếu hai tầng. Đủ cục bộ, sáu lượt. Chia kho kèm tổ thay cứu được cả hai tuyến; nếu bỏ cả tập ca lẫn tuyến trao đổi, vẫn phải chọn một đầu cáng dù đã mở kho.
 2. **LABORA đủ cục bộ, đã có bàn.** Thử bơm, kiểm lô, đưa pin, tập ca, lập tuyến trao đổi. Bảy lượt. Nếu chia và xác nhận kiểm kê, có thể đạt bền vững.
 3. **LABORA bền vững, bàn dân sự thiếu.** Đã có nước và pin. Kiểm lô, lập tuyến, nối bàn, tập ca, trả một ca nghỉ. Tám lượt. Nếu mất một cụm pin trong trận, hạ một mức, vẫn cho chia.
 4. **Kho mỏng, trạm không người thay.** Giữ nước chạy nhưng bỏ pin và không tập ca. Thử cả hai hướng cáng. Chỉ hướng trạm có khay mười hai suất và tiếng bơm đều. Hướng dãy ngoài không có Kai ở D04.

@@ -653,4 +653,3 @@ twist; (vi) nhánh cuối để lại thay đổi hữu hình ở bệnh viện 
 LABORA.
 
 **Hình cuối chương.** Người thợ định gấp phiếu bằng một tay. Kael giữ hộ mép giấy. Người thợ miết móng tay ngang dòng thứ năm rồi mới chịu buông.
-quyền được sống.
