@@ -20,6 +20,7 @@ Tài liệu này định nghĩa bối cảnh dự án, kỷ luật canon, tiêu 
 
 | Thư mục / Tệp | Vai trò | Quy tắc thao tác của Agent |
 |---|---|---|
+| `PROJECT_PROGRESS.md` | Tiến độ chung và nhật ký công việc | Đọc khi bắt đầu công việc, cập nhật theo mục 7 trước khi bàn giao. |
 | `README_BAT_DAU.md` | Chỉ dẫn gói tài liệu & danh sách tệp khuyết bản gốc | **Chỉ đọc** trừ khi người dùng yêu cầu cập nhật mục lục dự án. |
 | `01_Nguon_goc/` | Bản thảo lịch sử (`0.3`, `0.4`, `0.5`, `0.5-final`, `Character 1.0`) | **Lưu trữ lịch sử (Read-only archive).** Không tự ý sửa; **không** dùng chi tiết cũ ở đây để ghi đè canon bản `1.1`/`1.2`/`0.8`. |
 | `02_Kich_ban_hien_co/` | Scene Outlines & kịch bản cảnh đang triển khai (`Arc I VITA 0.1`, `Đêm 47`) | Không gian làm việc chính cho đề cương hồi/cảnh, kịch bản hội thoại và phân nhánh nhiệm vụ. |
@@ -143,3 +144,10 @@ python3 tools/check_utopia.py
 - Mặc định quét Markdown và văn bản trong `02_Kich_ban_hien_co/` và `04_Tong_hop/`. Có thể truyền đường dẫn để kiểm tra nhanh. Khi đối chiếu nhiều hồ sơ, chạy lại toàn bộ.
 - Xử lý `ERROR` trong phạm vi chỉnh sửa. Đọc từng `WARNING` theo nguồn và nhánh liên quan. Các ngưỡng DREAM và bảng đề xuất 1.2 vẫn giữ trạng thái nguồn ban đầu. Khi chỉ kiểm toán, báo cáo phát hiện và giữ nguyên bản thảo.
 - Xem [phạm vi kiểm tra và cách rà thủ công](tools/README.md). Kết quả sạch chỉ áp dụng cho những mẫu và bảng đã kiểm tra.
+
+## 7. Cập nhật tiến độ dự án
+
+- Trước khi làm việc, đọc [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) để nắm trạng thái hiện tại, việc còn mở và ưu tiên tiếp theo.
+- Khi công việc làm thay đổi tiến độ, quyết định, quy chuẩn hoặc kế hoạch, **cập nhật trực tiếp `PROJECT_PROGRESS.md` trong cùng lượt, trước khi bàn giao**. Ghi cả phần đang làm dở và vướng mắc nếu có. Không cần ghi thêm khi chỉ trao đổi hoặc đọc tài liệu mà trạng thái dự án không đổi.
+- Cập nhật ngày ở đầu tệp và các mục liên quan trong phần 1–5. Thêm một dòng vào nhật ký mục 6 ghi ngày, mốc công việc, kết quả và tệp liên quan. Giữ nguyên các mốc cũ, gộp các chỉnh sửa cùng một đầu việc vào một dòng.
+- Chỉ ghi mã commit đã tồn tại và kết quả kiểm tra đã chạy. Khi chưa commit, dùng tên mốc công việc. Giữ rõ trạng thái đề xuất, đã kiểm tra và đã khóa canon.

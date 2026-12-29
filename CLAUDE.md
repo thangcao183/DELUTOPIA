@@ -2,6 +2,8 @@
 
 @AGENTS.md
 
+Đọc [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) khi bắt đầu công việc. Khi tiến độ thay đổi, cập nhật tệp này trước khi bàn giao theo mục 7 của `AGENTS.md`.
+
 > **Lưu ý nạp quy tắc:** Claude Code tự động nhúng nội dung `AGENTS.md` qua dòng `@AGENTS.md` phía trên. Nếu bạn đang chạy trên công cụ không tự mở rộng cú pháp `@file`, **hãy đọc trực tiếp tệp `AGENTS.md` ở thư mục gốc trước khi thực hiện bất kỳ tác vụ nào**.
 
 ---
