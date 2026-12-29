@@ -3,7 +3,7 @@
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** `1.2-synth` *(tách tệp rời từ bộ Hồ sơ 6 Lãnh đạo, đã duyệt `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`)*  
 **Trạng thái:** Hồ sơ chuyên sâu độc lập — đồng bộ Canon `1.1`, `Story 0.8`, `Đêm 47`, `World Bible 0.1` và `Character_Arc_1.2_De_xuat/` (`01`, `04`, `05`)  
-**Trung thực nguồn (`AGENTS.md` §3.2):** Không giả mạo hay thay thế tệp gốc còn khuyết `UTOPIA_Ho_so_lanh_dao_0.6` (xem [README_BAT_DAU.md](../../README_BAT_DAU.md)).  
+**Trung thực nguồn (`AGENTS.md` §3.2):** Không giả mạo hay thay thế tệp gốc còn khuyết `UTOPIA_Ho_so_lanh_dao_0.6` (xem [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md)).  
 **Điều hướng:** ← [04 — Darius Dune (`AURUM`)](./04_Darius_Dune_AURUM.md) · [Mục lục 00](./00_INDEX_Ho_so_Lanh_dao.md) · Tiếp theo → [06 — Ilyana Sorell (`MNEMOS`)](./06_Ilyana_Sorell_MNEMOS.md)
 
 ---

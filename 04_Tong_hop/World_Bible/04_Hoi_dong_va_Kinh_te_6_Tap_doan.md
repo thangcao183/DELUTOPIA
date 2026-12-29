@@ -221,7 +221,7 @@ Tại **Arc VII**, cả 5 CEO ngoài Ilyana (và chính Ilyana sau khi bị lay 
 
 ## PHỤ LỤC — ĐỐI CHIẾU NGUỒN CANON & HẠNG MỤC MỞ CHO 6 TỆP GỐC KHUYẾT
 
-| Nhóm nội dung | Trạng thái hiện tại | Ghi chú đối chiếu nếu bổ sung 6 tệp gốc (`README_BAT_DAU.md`) |
+| Nhóm nội dung | Trạng thái hiện tại | Ghi chú đối chiếu nếu bổ sung các tệp gốc còn khuyết (`PROJECT_PROGRESS.md`) |
 |---|---|---|
 | **Luật `4/6 – 5/6 – 6/6`, thế hệ kế nhiệm (`Selene`/`Thane`), giới hạn Hội đồng bệnh nhân, 3 tầng Mạng, 3 giới hạn `DREAM`, lập trường Dr. Voss, tội thật Kael & 3 Ending** | **`[CANON ĐÃ KHÓA]`** | Không thay đổi; riêng thông số `12 chủ thể / 20 phút / trạm` đối chiếu lại với nguyên bản `Story 0.8` nếu được bổ sung. |
 | **Tuổi 4 CEO còn lại (`Ilyana ~84–86t`, `Darius ~78–80t`, `Mara ~75–76t`, `Garrick ~65–67t`), đời tư `Tessa`/`Nolan`, `CAP-V2.4-CROSS`, 2 băng thông, Phó Chủ tịch dự khuyết, Ban Hạ tầng Chung, `CLEARING_BRIDGE` 4 mắt xích, `LABOR_AUTONOMY`, `Bram Tallow`** | **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** | Đã vá đồng bộ toàn bộ 6 tệp `Character_Arc_1.2_De_xuat/`; kiểm tra lại nếu `Character 1.1` / `1.2` nguyên bản đã ấn định tên hoặc tuổi khác. |

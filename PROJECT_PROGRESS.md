@@ -3,7 +3,7 @@
 > **Tên tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 > **Thể loại:** Dark Science Fiction · Turn-Based JRPG (HD-2D / 2.5D)  
 > **Giai đoạn hiện tại:** **Pre-production Narrative** *(Hoàn thiện World Bible & Scene Outline 7 Arc)*  
-> **Cập nhật lần cuối:** `29-12-2026` · **Mốc Git gần nhất:** `69d4034` (`main`)  
+> **Cập nhật lần cuối:** `29-12-2026` · **Mốc Git gần nhất:** `e53722c` (`main`)  
 > **Hậu kiểm canon (`python3 tools/check_utopia.py`):** `25 tệp, 0 ERROR, 0 WARNING`
 
 ---
@@ -29,7 +29,6 @@
 
 | Hạng mục | Tệp / Thư mục | Trạng thái |
 |---|---|---|
-| Chỉ dẫn gói tài liệu & danh sách bản gốc khuyết | [README_BAT_DAU.md](./README_BAT_DAU.md) | Khóa *(chỉ đọc)* |
 | Quy chuẩn tự sự, bất biến canon & chọn skill | [AGENTS.md](./AGENTS.md) · [CLAUDE.md](./CLAUDE.md) | Đang áp dụng |
 | Bản ghi nhớ tra cứu canon | [UTOPIA_Canon_Tom_tat.md](./04_Tong_hop/UTOPIA_Canon_Tom_tat.md) | Đang áp dụng |
 | Cốt truyện tổng thể hợp nhất (đồng bộ `0.6`, `0.7`, `1.2` & Arc I–III) | [DELUTOPIA_Cot_truyen_Tong_the.md](./04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md) | Hoàn tất bản tổng hợp duy nhất |
@@ -92,7 +91,7 @@
 
 ## 4. Hạng Mục Mở & Rủi Ro Cần Chốt
 
-1. **Đối chiếu 4 bản gốc còn khuyết (theo [README_BAT_DAU.md](./README_BAT_DAU.md)):**
+1. **Đối chiếu 4 bản gốc còn khuyết:**
    - Hai bản gốc `UTOPIA_Cot_truyen_0.6.md` và `UTOPIA_Cot_truyen_0.7_Dong_bo_Character_1.1.md` đã được lưu trữ nguyên văn tại `01_Nguon_goc/` và tổng hợp thành 1 bản duy nhất tại [DELUTOPIA_Cot_truyen_Tong_the.md](./04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md).
    - Chưa có bản nguyên văn của `Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2`. *(Bộ 7 tệp mới [00_INDEX_Ho_so_Lanh_dao.md](./04_Tong_hop/Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md) đã đồng bộ đủ 6 lãnh đạo theo canon `1.1`/`1.2` và áp dụng `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`, nhưng không thay thế tệp gốc `Ho_so_lanh_dao_0.6`.)*
    - Khi bổ sung bản gốc, ưu tiên xác nhận lại thông số tạm dùng **`12 chủ thể / 20 phút / trạm`** của giao thức `DREAM` trong `Story 0.8` và đối chiếu tên/tuổi dàn nhân vật đề xuất.
@@ -126,4 +125,5 @@
 | `29-12-2026` | Khởi tạo | Khởi tạo tệp theo dõi tiến độ dự án `PROJECT_PROGRESS.md`. |
 | `29-12-2026` | Quy tắc cập nhật tiến độ | Thêm quy tắc đọc và cập nhật `PROJECT_PROGRESS.md` vào `AGENTS.md` và `CLAUDE.md`. |
 | `29-12-2026` | Tổng hợp cốt truyện | Kiểm tra `UTOPIA_Cot_truyen_0.6.md` & `UTOPIA_Cot_truyen_0.7_Dong_bo_Character_1.1.md`, lưu trữ nguyên văn vào `01_Nguon_goc/` và hợp nhất đồng bộ thành bản duy nhất `04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md`. |
-| `29-12-2026` | Tổng hợp hồ sơ lãnh đạo | Áp dụng toàn bộ `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]` cho 4 CEO (`Selene`/`Garrick`/`Darius`/`Thane`) và tách thành bộ 7 tệp rời `04_Tong_hop/Ho_so_Lanh_dao/` (`00_INDEX` + `01`–`06`, thay bản gộp tạm; không thay thế bản gốc khuyết `Ho_so_lanh_dao_0.6`); hậu kiểm `python3 tools/check_utopia.py` đạt `25 tệp, 0 ERROR, 0 WARNING`. |
+| `29-12-2026` | `e53722c` | Áp dụng toàn bộ `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]` cho 4 CEO (`Selene`/`Garrick`/`Darius`/`Thane`) và tách thành bộ 7 tệp rời `04_Tong_hop/Ho_so_Lanh_dao/` (`00_INDEX` + `01`–`06`, thay bản gộp tạm; không thay thế bản gốc khuyết `Ho_so_lanh_dao_0.6`); hậu kiểm `python3 tools/check_utopia.py` đạt `25 tệp, 0 ERROR, 0 WARNING`. |
+| `29-12-2026` | Dọn `README_BAT_DAU.md` | Xóa tệp `README_BAT_DAU.md` theo yêu cầu người dùng và dọn toàn bộ liên kết/tham chiếu trỏ sang `PROJECT_PROGRESS.md` trên `AGENTS.md`, `PROJECT_PROGRESS.md`, `04_Tong_hop/` và `02_Kich_ban_hien_co/`. |

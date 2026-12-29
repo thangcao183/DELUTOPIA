@@ -3,7 +3,7 @@
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** `1.2-synth` *(tách tệp rời, đồng bộ trọn vẹn từ `04_Dao_sau_Mara_Ilyana_va_Hoi_dong.md`, `World Bible 0.1` và `Arc III — DOMUS Scene Outline 0.1`)*  
 **Trạng thái:** Hồ sơ chuyên sâu độc lập `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` *(chờ khóa canon chính thức tổng thể)*  
-**Trung thực nguồn (`AGENTS.md` §3.2):** Không giả mạo hay thay thế tệp gốc còn khuyết `UTOPIA_Ho_so_lanh_dao_0.6` (xem [README_BAT_DAU.md](../../README_BAT_DAU.md)).  
+**Trung thực nguồn (`AGENTS.md` §3.2):** Không giả mạo hay thay thế tệp gốc còn khuyết `UTOPIA_Ho_so_lanh_dao_0.6` (xem [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md)).  
 **Điều hướng:** ← [02 — Garrick Sol (`LABORA`)](./02_Garrick_Sol_LABORA.md) · [Mục lục 00](./00_INDEX_Ho_so_Lanh_dao.md) · Tiếp theo → [04 — Darius Dune (`AURUM`)](./04_Darius_Dune_AURUM.md)
 
 ---

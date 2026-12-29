@@ -1,7 +1,7 @@
 # UTOPIA — Đào Sâu Hồ Sơ Mara Quell, Ilyana Sorell & Động Lực Can Thiệp Chéo Hội Đồng
 
 **Phiên bản:** Character & Arc Design 1.2 `[ĐỀ XUẤT 1.2 — ĐÃ VÁ THEO KIỂM TOÁN]`  
-**Trạng thái:** Đã cập nhật trọn bộ Gói Khuyến nghị từ báo cáo kiểm toán `03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md` — chờ rà soát đồng bộ cuối trước khi khóa canon `1.2` và viết World Bible. Tài liệu này không giả mạo hay thay thế các tệp gốc `Character_Arc_Design_1.1` / `1.2` / `Story_0.8` hiện chưa có bản nguyên văn trong kho lưu trữ (theo `README_BAT_DAU.md`).  
+**Trạng thái:** Đã cập nhật trọn bộ Gói Khuyến nghị từ báo cáo kiểm toán `03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md` — chờ rà soát đồng bộ cuối trước khi khóa canon `1.2` và viết World Bible. Tài liệu này không giả mạo hay thay thế các tệp gốc `Character_Arc_Design_1.1` / `1.2` / `Story_0.8` hiện chưa có bản nguyên văn trong kho lưu trữ (theo `PROJECT_PROGRESS.md`).  
 **Phạm vi tài liệu:** Giải quyết khuyến nghị ưu tiên #3 (nâng chiều sâu đời tư cho **Mara Quell** và **Ilyana Sorell** ngang tầm 4 lãnh đạo còn lại), khóa kiến trúc 2 băng thông (`Seed` ≠ `DREAM`), quy trình kế nhiệm hợp thức & cơ chế biểu quyết `4/6 – 5/6 – 6/6`, phân mảnh 2 lớp bí mật `UTOPIA Core` và bản đồ can thiệp chéo Hội đồng qua Arc I–VI.  
 **Nguồn canon đối chiếu:** Ưu tiên (1) Canon nền `Character & Arc Design 1.1` (qua `04_Tong_hop/UTOPIA_Canon_Tom_tat.md` và `AGENTS.md`), (2) `Story Synopsis 0.8` (nhịp cài cắm Core & 3 giới hạn `DREAM`), (3) Gói bản vá đã chốt từ `UTOPIA_Kiem_toan_Cot_truyen_1.2.md`, (4) triển khai `Arc I — VITA Scene Outline 0.1` và `Đêm 47`. Không sử dụng chi tiết lỗi thời của bản `0.3–1.0` làm canon.
 

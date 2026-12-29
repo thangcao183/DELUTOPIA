@@ -20,9 +20,8 @@ Tài liệu này định nghĩa bối cảnh dự án, kỷ luật canon, tiêu 
 
 | Thư mục / Tệp | Vai trò | Quy tắc thao tác của Agent |
 |---|---|---|
-| `PROJECT_PROGRESS.md` | Tiến độ chung và nhật ký công việc | Đọc khi bắt đầu công việc, cập nhật theo mục 7 trước khi bàn giao. |
-| `README_BAT_DAU.md` | Chỉ dẫn gói tài liệu & danh sách tệp khuyết bản gốc | **Chỉ đọc** trừ khi người dùng yêu cầu cập nhật mục lục dự án. |
-| `01_Nguon_goc/` | Bản thảo lịch sử (`0.3`, `0.4`, `0.5`, `0.5-final`, `Character 1.0`) | **Lưu trữ lịch sử (Read-only archive).** Không tự ý sửa; **không** dùng chi tiết cũ ở đây để ghi đè canon bản `1.1`/`1.2`/`0.8`. |
+| `PROJECT_PROGRESS.md` | Tiến độ chung, danh sách bản gốc còn khuyết và nhật ký công việc | Đọc khi bắt đầu công việc, cập nhật theo mục 7 trước khi bàn giao. |
+| `01_Nguon_goc/` | Bản thảo lịch sử (`0.3`–`1.0`, gồm `0.6` & `0.7`) | **Lưu trữ lịch sử (Read-only archive).** Không tự ý sửa; **không** dùng chi tiết cũ ở đây để ghi đè canon bản `1.1`/`1.2`/`0.8`. |
 | `02_Kich_ban_hien_co/` | Scene Outlines & kịch bản cảnh đang triển khai (`Arc I VITA 0.1`, `Đêm 47`) | Không gian làm việc chính cho đề cương hồi/cảnh, kịch bản hội thoại và phân nhánh nhiệm vụ. |
 | `03_Phan_tich_danh_gia/` | Kiểm toán 1.2 và `Luu_tru_truoc_1.2.zip` (ba báo cáo cũ cùng bản Word Arc I) | Tham chiếu các lỗ hổng đã được nhận diện để không lặp lại lỗi cũ; lưu các bài audit/review mới tại đây. |
 | `04_Tong_hop/` | Bản ghi nhớ tra cứu nhanh (`UTOPIA_Canon_Tom_tat.md`) | Bảng chỉ dẫn canon tóm tắt; cập nhật khi người dùng chính thức khóa (lock) thay đổi canon mới. |
@@ -40,7 +39,7 @@ Tài liệu này định nghĩa bối cảnh dự án, kỷ luật canon, tiêu 
 5. **Bản thảo lịch sử (`01_Nguon_goc/` 0.3–1.0)** — Chỉ dùng để hiểu tiến trình biên tập, không có hiệu lực canon nếu trái với các bản sau.
 
 ### 3.2. Quy tắc trung thực về tệp khuyết bản gốc
-Theo `README_BAT_DAU.md`, các tệp gốc `Cot_truyen_0.6`, `Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.7`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2` chưa có bản `.docx`/`.md` nguyên văn trong thư mục hiện tại (nội dung cốt lõi được phản ánh qua `04_Tong_hop/UTOPIA_Canon_Tom_tat.md`, `02_Kich_ban_hien_co/` và `03_Phan_tich_danh_gia/`).
+Theo `PROJECT_PROGRESS.md`, các tệp gốc `Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2` chưa có bản `.docx`/`.md` nguyên văn trong thư mục hiện tại (nội dung cốt lõi được phản ánh qua `04_Tong_hop/UTOPIA_Canon_Tom_tat.md`, `02_Kich_ban_hien_co/` và `03_Phan_tich_danh_gia/`).
 - **Tuyệt đối không** giả vờ đã đọc nguyên văn các tệp khuyết hoặc tự tạo tệp giả thay thế.
 - Mọi chi tiết mới do Agent sáng tạo ở cấp cảnh/nhánh phải gắn nhãn rõ là **đề xuất triển khai** (`Đề xuất 0.1` / `[ĐỀ XUẤT]`), không tự động nâng thành canon khóa khi chưa có xác nhận của người dùng.
 

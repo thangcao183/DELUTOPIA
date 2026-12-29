@@ -190,7 +190,7 @@ Mọi kịch bản cảnh, thoại NPC, nhiệm vụ phụ, thiết kế màn ch
 
 ## PHỤ LỤC — ĐỐI CHIẾU PHÂN TẦNG CANON & HẠNG MỤC CHỜ 6 TỆP GỐC KHUYẾT
 
-| Hạng mục kỹ thuật trong Tập 2 | Mức độ Canon hiện tại | Ghi chú đối chiếu nếu bổ sung 6 tệp gốc khuyết (`README_BAT_DAU.md`) |
+| Hạng mục kỹ thuật trong Tập 2 | Mức độ Canon hiện tại | Ghi chú đối chiếu nếu bổ sung các tệp gốc còn khuyết (`PROJECT_PROGRESS.md`) |
 |---|---|---|
 | Hạt giống chuyển đỏ ≠ trích xuất ý thức; 3 tầng Mạng (`Archive`/`Matrix`/`Core`); Dr. Voss chỉ đồng thuận liên kết hạn chế; 3 nhóm giới hạn `DREAM` & không thể hồi sinh người chết; luật `4/6–5/6–6/6` | **`[CANON ĐÃ KHÓA]`** | Giữ bất biến; riêng thông số **12 chủ thể / 20 phút / trạm** cần xác nhận nguyên văn với `UTOPIA_Cot_truyen_0.8_Nhip_truyen_DREAM` khi bổ sung. |
 | Kiến trúc 2 băng thông (`Seed` vs. `DREAM`); *Unreset Relay Cascade* & Khóa Chống Nối Tầng; buồng kín chợ đen `DREAM` 20 phút; cơ thể hôn mê bảo tồn Dr. Voss & quy mô mật `Matrix`; bản vá `CAP-V2.4-CROSS` do Seraphine viết; phạm vi 4 mắt xích `CLEARING_BRIDGE`; Ban Hạ tầng Chung; phân quyền vũ lực nội bộ vs. `SENTINEL`; 8 Biến Trường tồn (`LABOR_AUTONOMY`) + `LYRA_BOUNDARY_STANCE`; máy ghi âm băng từ Dr. Voss | **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** | Đã được người dùng chốt khóa toàn gói sau kiểm toán `UTOPIA_Kiem_toan_Cot_truyen_1.2.md`; đối chiếu tên riêng/chi tiết nhỏ nếu bản `1.1`/`1.2` nguyên bản có tên khác. |

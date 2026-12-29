@@ -3,7 +3,7 @@
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới & Hệ thống nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** `1.2-synth` *(bộ 7 tệp: mục lục + 6 hồ sơ rời, đồng bộ Canon `1.1`, `Story 0.8`, Gói `Character & Arc Design 1.2` đã vá kiểm toán, `World Bible 0.1` và `Scene Outline Arc I–III 0.1`)*  
 **Trạng thái:** **Đã duyệt áp dụng toàn bộ `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]` cho 4 CEO (`Selene`, `Garrick`, `Darius`, `Thane`) và tách thành 6 tệp rời** *(chờ đối chiếu lại khi bổ sung 4 bản gốc khuyết)*  
-**Trung thực nguồn tài liệu (`AGENTS.md` §3.2):** Bộ hồ sơ này **không giả mạo hay thay thế** tệp gốc còn khuyết **`UTOPIA_Ho_so_lanh_dao_0.6`** (cùng `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2` theo [README_BAT_DAU.md](../../README_BAT_DAU.md)).
+**Trung thực nguồn tài liệu (`AGENTS.md` §3.2):** Bộ hồ sơ này **không giả mạo hay thay thế** tệp gốc còn khuyết **`UTOPIA_Ho_so_lanh_dao_0.6`** (cùng `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2` theo [PROJECT_PROGRESS.md](../../PROJECT_PROGRESS.md)).
 
 > **Quy ước 3 nhãn nguồn:**
 > - **`[CANON ĐÃ KHÓA]`** — Bất biến từ Canon `1.1`, `Story 0.8`, [AGENTS.md](../../AGENTS.md) và [UTOPIA_Canon_Tom_tat.md](../UTOPIA_Canon_Tom_tat.md).
@@ -99,7 +99,7 @@ flowchart LR
 | **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** | Tuổi 6 CEO (`~56–58`, `~65–67`, `~75–76`, `~78–80`, `~60–62`, `~84–86t`); đời tư **Tessa Quell** (`Năm -4`) & **Nolan Sorell** (`Năm 0`); đạo cụ Mara/Ilyana; trạng thái hôn mê bảo tồn Dr. Voss & quy mô mật `Matrix`; kiến trúc 2 băng thông (`Seed` ≠ `DREAM`) & *Unreset Relay Cascade*; `CAP-V2.4-CROSS` do chính Seraphine viết; *Escrow Succession Key*; **Ban Hạ tầng Chung**; ranh giới vũ lực phi sát thương vs. `SENTINEL`; quỹ đen vượt quyền `Lệnh 7`; hiểu nhầm `"Matrix"` của Thane; độ trễ 14 phút Hồ sơ Voss; dàn cast/boss mở rộng (`Ysen Hale`, `Kors Venn`, `Taro Vance`, `Bram Tallow`, `Corvus Bell`, `Sora Lin`, `Milo Krenn`, `Vela Korr`, `Draxen Mael`, `Solen Vane`). | **Đã vá đồng bộ Stage 1 — chờ khóa canon chính thức tổng thể** |
 | **`[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`** | *(Đã được người dùng duyệt áp dụng ngày `29-12-2026`)* **Selene:** Ghost kép (cha mất `Năm +4` — điều chỉnh lại vai trò `Elias Vey` từ nháp `1.0` — và ca mổ van bẻ khóa hai vòng khía `Năm +22`), kính gọng mảnh, phản xạ lật mặt sau vật chứng & thoại mẫu 2–4. **Garrick:** đình công nguội lò `Năm +22` (600 gia đình mất trợ cấp nhà ở), vết chai tay thợ & thoại mẫu 2–4. **Darius:** cái chết niềm tin `72 giờ` tại thành phố cảng (`Năm -2 → -1`), đồng tiền giấy ép kính, thói quen gõ bút im lặng 3 giây & thoại mẫu 3–4. **Thane:** cha bị đánh chết trong vụ cướp kho Cấp 1 (`Năm -4`), đồng hồ thép đếm giây & thoại mẫu 4. | **Đã duyệt áp dụng — đối chiếu lại nếu bổ sung tệp gốc `0.6`** |
 
-### Hạng mục cần đối chiếu khi bổ sung 4 bản gốc còn khuyết (`README_BAT_DAU.md`)
+### Hạng mục cần đối chiếu khi bổ sung 4 bản gốc còn khuyết (`PROJECT_PROGRESS.md`)
 1. **`UTOPIA_Ho_so_lanh_dao_0.6`:** Kiểm tra xem bản gốc có chốt tiểu sử, tên người thân hoặc chi tiết mối quan hệ nào khác cho `Selene`, `Garrick`, `Darius`, `Thane`.
 2. **`Character_Arc_Design_1.1` & `1.2`:** Đối chiếu độ tuổi ước tính của 4 CEO không thuộc cặp kế nhiệm khóa canon (`Ilyana`, `Darius`, `Mara`, `Garrick`) và danh sách tên dàn cast/boss mở rộng.
 3. **`Cot_truyen_0.8_Nhip_truyen_DREAM`:** Xác nhận lại thông số tạm dùng **`12 chủ thể / 20 phút / trạm`** cho phiên lâm sàng có dây của `DREAM`.

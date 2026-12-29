@@ -9,7 +9,7 @@
 - `[CANON ĐÃ KHÓA]` áp dụng cho các bất biến đã xác nhận trong [quy chuẩn dự án](../../AGENTS.md) và [bản ghi nhớ canon](../UTOPIA_Canon_Tom_tat.md).
 - `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` chỉ phương án đã áp dụng sau kiểm toán trong bộ hồ sơ 1.2. Giữ mã bản vá để truy nguồn. Tên boss, lịch gia nhập, tuổi ước tính và cách biểu diễn biến giữ trạng thái của từng hồ sơ.
 - `[WB-0.1 MỞ RỘNG]` và `[ĐỀ XUẤT 0.1]` đánh dấu chi tiết có thể điều chỉnh khi viết cảnh hoặc thử nghiệm. Trong hàng có nhiều nhãn, chỉ phần bất biến được coi là canon khóa.
-- [Danh sách sáu bản gốc còn thiếu](../../README_BAT_DAU.md) là nguồn tra cứu chung. Ba giới hạn DREAM vẫn áp dụng. Tạm dùng **12 chủ thể trong 20 phút mỗi trạm** cho phiên lâm sàng có giám sát, chờ đối chiếu Story 0.8.
+- [Danh sách các bản gốc còn thiếu](../../PROJECT_PROGRESS.md) là nguồn tra cứu chung. Ba giới hạn DREAM vẫn áp dụng. Tạm dùng **12 chủ thể trong 20 phút mỗi trạm** cho phiên lâm sàng có giám sát, chờ đối chiếu Story 0.8.
 
 ---
 

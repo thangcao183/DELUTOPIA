@@ -3,7 +3,7 @@
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Nền văn minh & Hệ thống nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 **Phiên bản:** Character & Arc Design 1.2 `[ĐỀ XUẤT 1.2 — ĐÃ VÁ THEO KIỂM TOÁN]`  
 **Trạng thái:** Đã hoàn tất **Stage 1 — Vá đồng bộ toàn bộ 7 lỗ hổng nghiêm trọng, 9 rủi ro trung bình (`M1–M9`) và 7 lưu ý nhỏ (`B.3#1–#7`)** theo trọn bộ Gói Khuyến nghị từ `03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md` đã được người dùng chốt khóa — **sẵn sàng làm nguồn nền khóa chuẩn 1.2 cho Stage 2 (UTOPIA World Bible) và Scene Outline Arc II–VII**.  
-**Lưu ý trung thực nguồn tài liệu:** Theo `README_BAT_DAU.md`, các tệp gốc `Character_Arc_Design_1.1`, `Story_0.8` và `Character_Arc_Design_1.2` chưa có bản nguyên văn trong gói lưu trữ hiện tại. Bộ tài liệu này biên soạn từ canon tổng hợp (`04_Tong_hop/UTOPIA_Canon_Tom_tat.md`), các báo cáo kiểm toán/đánh giá (`03_Phan_tich_danh_gia/`) và kịch bản hiện có (`Arc I — VITA Scene Outline 0.1`, `Đêm 47`), **không giả mạo hay tự động thay thế** tệp gốc 1.2 bị khuyết.  
+**Lưu ý trung thực nguồn tài liệu:** Theo `PROJECT_PROGRESS.md`, các tệp gốc `Character_Arc_Design_1.1`, `Story_0.8` và `Character_Arc_Design_1.2` chưa có bản nguyên văn trong gói lưu trữ hiện tại. Bộ tài liệu này biên soạn từ canon tổng hợp (`04_Tong_hop/UTOPIA_Canon_Tom_tat.md`), các báo cáo kiểm toán/đánh giá (`03_Phan_tich_danh_gia/`) và kịch bản hiện có (`Arc I — VITA Scene Outline 0.1`, `Đêm 47`), **không giả mạo hay tự động thay thế** tệp gốc 1.2 bị khuyết.  
 
 ---
 
@@ -61,7 +61,7 @@ Toàn bộ **7 lỗ hổng nghiêm trọng**, **9 rủi ro trung bình (`M1–M9
 | **Arc VI (`MNEMOS`)** | **Solen Vane** `[ĐỀ XUẤT]` · **Nolan Sorell** `[ĐỀ XUẤT 1.2]` | Kỹ sư trưởng trạm lâm sàng `DREAM`, Boss 2 giai đoạn vật lý vs. tranh luận (`05`) · Con trai 17t quá cố của Ilyana tại Năm 0 (`04`). | `04`, `05` |
 
 ### 3.3. Hạng mục duy nhất còn để mở cho đối chiếu tệp gốc khuyết
-Theo `README_BAT_DAU.md`, nếu người dùng bổ sung 6 tệp gốc (`Cot_truyen_0.6`, `Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.7`, `Cot_truyen_0.8_Nhip_truyen_DREAM`, `Character_Arc_Design_1.2`) vào kho lưu trữ, chỉ cần đối chiếu lại thông số `12 chủ thể / 20 phút / trạm` trong `Story 0.8` gốc và tuổi/tên riêng (nếu bản `1.1`/`1.2` nguyên bản đã ấn định khác).
+Theo `PROJECT_PROGRESS.md`, nếu người dùng bổ sung các tệp gốc còn khuyết (`Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM`, `Character_Arc_Design_1.2`) vào kho lưu trữ, chỉ cần đối chiếu lại thông số `12 chủ thể / 20 phút / trạm` trong `Story 0.8` gốc và tuổi/tên riêng (nếu bản `1.1`/`1.2` nguyên bản đã ấn định khác).
 
 ---
 
