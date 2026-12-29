@@ -57,7 +57,8 @@ Bốn bản gốc vẫn còn thiếu, liệt kê trong [PROJECT_PROGRESS](../../
 | Sao không tắt Core đi? | Cắt nguồn cần `6/6`. Đóng trạm chỉ cần `4/6` nhưng không ai gạt nổi hàng nghìn cầu dao. | Tập 2, mục 5.2 |
 | Có ai được phủ quyết không? | Không. Người ta chỉ giữ lại phiếu hoặc từ chối trong quyền của mình. | Tập 4, mục 1 |
 | Draxen có chiếm được ghế không? | Không. Draxen chỉ chặn được người khác ngồi vào. | Tập 4, mục 1.4 |
-| Bên ngoài thành phố có gì? | Vùng đệm và vài chục khu định cư. Họ bán khoáng và hợp chất, không cứu được ai. | Tập 3, mục 1.2 |
+| Bên ngoài thành phố có gì? | Vùng đệm, khoảng sáu mươi khu định cư và ba trạm chờ. Chừng một triệu người. | Tập 3, mục 1.2 |
+| Sao họ muốn vào, và sao không được vào? | Vì thuốc, nước, mùa đông. Mỗi năm 90 nghìn đơn, 6 nghìn suất, sáu lý do bị gạt. | Tập 3, mục 1.3 và 1.4 |
 | Số phận Rin và Seraphine? | Tra bảng, đừng nhớ. | [Hồ sơ 05](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md) và [hồ sơ 02](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md) |
 
 ---

@@ -44,32 +44,116 @@ Sóng `Seed` phủ từ Cấp 1 lên tới Trung tâm. Nó đủ để mở cử
 
 Những con số này để giữ tỉ lệ khi dựng cảnh, không để đọc thành thoại.
 
-| Nhóm | Ước tính |
-|---|---:|
-| Trung tâm | 200 nghìn |
-| Cấp 2 | 3,5 triệu |
-| Cấp 1 | 9 triệu, khoảng ba triệu hộ |
-| Cấp 0 | 1 triệu |
-| Ngoài sổ | DOMUS công bố số không. Edda tin là khoảng 300 nghìn. |
+| Nhóm | Ước tính | Là ai |
+|---|---:|---|
+| Trung tâm | 200 nghìn | Người làm cho Hội đồng và gia đình họ. |
+| Cấp 2 | 3,5 triệu | Bác sĩ, kỹ sư, kiểm toán viên. |
+| Cấp 1 | 9 triệu, khoảng ba triệu hộ | Thợ, bảo vệ, tiểu thương. Trong đó chừng 50 nghìn là thợ hợp đồng từ Bên Ngoài. |
+| Cấp 0 | 1 triệu | Còn tên trong sổ, nhưng hạn mức đã bị cắt bớt. |
+| **Cộng trong sổ** | **13,7 triệu** | |
+| Ngoài sổ | khoảng 300 nghìn | DOMUS công bố số không. Con số này là của Edda. |
+| Bên Ngoài | khoảng 1 triệu | Không ai đếm chắc. SENTINEL đoán theo số bếp lửa nhìn thấy từ trên cao. |
+
+**Ba trăm nghìn người ngoài sổ gồm ba nhóm.** Chừng 150 nghìn từ Bên Ngoài lọt vào và ở lại. Chừng 90 nghìn từng có tên rồi bị đình chỉ. Chừng 60 nghìn sinh ra dưới hầm và chưa bao giờ có tên. Ba nhóm ở chung một tầng hầm mà không giống nhau. Người bị đình chỉ muốn lấy lại thứ đã mất. Người từ ngoài vào thấy cái hầm này đã ấm hơn nhà cũ. Bọn trẻ thì không biết phải đòi cái gì.
+
+**Thành phố lớn lên thế nào.** Lúc ngừng bắn có khoảng 6 triệu người. Bốn năm sau là 9 triệu, vì ai còn đi được đều đi về phía có đèn. Rồi Mara đóng sổ. Từ đó dân số tăng chậm, gần như chỉ nhờ trẻ con sinh trong những nhà có tên và người già sống rất lâu.
 
 - **“Khu” là một đơn vị chia hàng, không phải một quận.** Mỗi khu có vài nghìn người ăn chung một kho lạnh. Khu 9 có 1.400 cư dân. Nhiều quận đánh số lại từ đầu, nên thành phố có không chỉ một Khu 7. Người ở đây nói “Khu 7 mình” là đủ hiểu.
 - **Tầng hầm Khu 7 có vài trăm người.** Đủ ít để cô phụ bếp nhớ mặt, đủ nhiều để làm vỡ một bảng kê.
 - **Mười hai người chết ở dãy ngoài Khu 9 không hiện lên bảng của thành phố.** Đó là lý do phải có ai đó đếm bằng tay.
 
-*Nguồn. Duyệt 1.2: 1.400 cư dân Khu 9. Đề xuất 0.1: tổng dân số, cách đánh số khu.*
+*Nguồn. Duyệt 1.2: 1.400 cư dân Khu 9. Duyệt 29-12-2026: dân số trong sổ, 300 nghìn người ngoài sổ, cách đánh số khu. Đề xuất 0.1: ba nhóm ngoài sổ, dân số Bên Ngoài, đà tăng dân.*
 
 ### 1.2. Bên ngoài
 
-Không có bức tường nào. Hết dãy tháp thủy canh cuối cùng là **vùng đệm**: ruộng bỏ hoang, đường ray còn dùng một chiều, vài trạm bơm có lính SENTINEL gác. Xa hơn là **các khu định cư**, vài chục nơi sống sót sau chiến tranh, ven biển hoặc quanh những mỏ cũ. Người thành phố gọi chung là Bên Ngoài, và phần lớn chưa từng gặp ai từ đó tới.
+Không có bức tường nào. Hết dãy tháp thủy canh cuối cùng là **vùng đệm**: ruộng bỏ hoang, đường ray còn dùng một chiều, vài trạm bơm có lính SENTINEL gác. Xa hơn là **các khu định cư**, khoảng sáu mươi nơi sống sót sau chiến tranh, ven biển hoặc quanh những mỏ cũ. Người thành phố gọi chung là Bên Ngoài. Ở Cấp 2, phần lớn chưa từng gặp ai từ đó tới. Ở Cấp 1, có thể họ đang đứng cạnh một người như thế trong hàng cháo mà không biết.
+
+| Nơi | Bao nhiêu người | Sống bằng gì |
+|---|---:|---|
+| Khu định cư | khoảng 800 nghìn. Nơi lớn nhất vài chục nghìn, nơi nhỏ nhất hai trăm. | Mỏ khoáng, muối, đánh cá, ươm hạt giống cây. |
+| Trong vùng đệm và trên đường | khoảng 150 nghìn | Nhặt sắt, chăn dê, chở hàng thuê, trồng khoai trên ruộng cũ. |
+| **Ba trạm chờ** sát cổng | khoảng 60 nghìn. Riêng Trạm chờ Bắc 25 nghìn. | Chờ. |
 
 - **Họ bán** khoáng hiếm cho mạch cấy ghép, hợp chất nền cho thuốc và hạt giống cây. Đây là “vật tư nhập khẩu” mà AURUM siết để ép VITA.
 - **Họ không nhận `Cred` của một người.** Họ chỉ nhận giấy bảo lãnh của AURUM, vì trong nhiều chục năm đó là lời hứa duy nhất chưa bị nuốt. Đây là một phần thật trong lý lẽ của Darius.
-- **Họ không cứu được ai ở quy mô lớn.** Khu lớn nhất cũng chỉ vài chục nghìn người. Nếu thành phố sập ở Ending I, không có đoàn xe nào từ ngoài tới.
-- **Ai cũng được phép rời đi.** Cổng không khóa. Chỉ có điều ra khỏi vùng phủ sóng thì không còn nơi nào bảo trì van tim, và thẻ khẩu phần hết hạn sau ba mươi ngày. Mỗi năm vẫn có vài trăm người đi. DOMUS xóa họ khỏi sổ bằng đúng thủ tục dành cho người chết.
+- **Họ không cứu được ai ở quy mô lớn.** Nếu thành phố sập ở Ending I, không có đoàn xe nào từ ngoài tới.
+- **Ai cũng được phép rời đi.** Cổng ra không khóa. Chỉ có điều ra khỏi vùng phủ sóng thì không còn nơi nào bảo trì van tim, và thẻ khẩu phần hết hạn sau ba mươi ngày. Mỗi năm vẫn có vài trăm người đi. DOMUS xóa họ khỏi sổ bằng đúng thủ tục dành cho người chết.
 
-Bão lạnh ở Arc III đến từ phía này. Một người thợ già từng ở vùng đệm có thể nhận ra màu trời trước khi trạm khí tượng báo.
+**Ngoài đó khó ở chỗ nào**
 
-*Nguồn. Duyệt 1.2: vùng đệm phía Bắc trong ký ức của Mara, vật tư nhập khẩu, bão lạnh từ ngoài thành phố. Đề xuất 0.1: toàn bộ phần còn lại.*
+- **Nước.** Giếng gần mỏ có vị kim loại, giếng ven biển thì mặn. Màng lọc chỉ có trong thành phố, hai năm phải thay một lần. Khu nào đổi không kịp thì nhìn răng trẻ con là biết.
+- **Thuốc.** Một vết cắt ở chân có thể giết người trong chín ngày. Phụ nữ sắp sinh viết sẵn tên cho đứa bé, phòng khi mình không kịp gọi. Sống trung bình khoảng năm mươi tuổi, trong khi bên trong là một trăm hai mươi.
+- **Mùa đông.** Không có kho lạnh nên không giữ được thức ăn qua hè, không có lưới điện nên không giữ được hơi ấm qua đông. Mỗi nhà có một cái tủ chỉ để đựng củi, và ai cũng nhìn tủ củi của nhà khác. Bão lạnh ở Arc III đi qua đây trước khi tới thành phố.
+- **Điện.** Vài tiếng mỗi tối từ tua-bin cũ. Hỏng một ổ bi là tối cả làng, có khi cả mùa, vì ổ bi do LABORA làm.
+- **Đường.** SENTINEL gác đường ray và trạm bơm, không gác người. Giữa hai khu định cư có những đoạn phải trả tiền cho kẻ có súng, và năm nào kẻ có súng cũng là một người khác.
+- **Người.** Ai trẻ và khỏe thì đã đi về phía có đèn. Nhiều khu chỉ còn ông bà, trẻ con và một thầy thuốc già không dám ốm.
+
+**Vì sao bốn mươi bảy năm rồi vẫn vậy.** Đất và nước hỏng từ chiến tranh, chuyện đó không ai cố ý. Phần còn lại thì có người được lợi. Thành phố mua quặng thô và bán lại màng lọc, ổ bi, thuốc. Một khu từng xin mua cả dây chuyền làm màng lọc. AURUM trả lời là không có mẫu bảo lãnh cho loại hàng ấy. Câu trả lời đúng sự thật, và ba lần xin sau cũng vậy.
+
+**Thứ họ còn giữ được.** Ngoài đó không ai có `Seed`. Người ta họp ở sân để chia nước và cãi nhau tới khuya. Đám tang kéo ba ngày, ai cũng khóc to. Có những người già được con xin cho suất vào mà không chịu đi. Họ bảo ở đây ít ra còn biết ai lấy nước của mình. Số ấy ít thôi. Đừng dựng họ thành những người khôn ngoan hơn, vì con họ vẫn đang ho.
+
+*Nguồn. Duyệt 1.2: vùng đệm phía Bắc trong ký ức của Mara, vật tư nhập khẩu, bão lạnh từ ngoài thành phố. Duyệt 29-12-2026: khung chung của Bên Ngoài, hàng họ bán, giấy bảo lãnh, quyền rời đi. Đề xuất 0.1: con số, các khó khăn, ba trạm chờ.*
+
+### 1.3. Vì sao ai cũng muốn vào
+
+Ban đêm, từ Trạm chờ Bắc nhìn thấy cả thành phố sáng. Người mẹ nào ở đó cũng từng bế con ra chỉ cho nó xem.
+
+- **Để đứa bé khỏi chết.** Phần lớn đơn xin vào bắt đầu từ một cơn sốt. Bên trong, cơn sốt ấy là ba ngày thuốc.
+- **Để được già.** Ngoài đó gặp một người tám mươi tuổi thì cả làng ra xem. Trong thành phố, tám mươi tuổi còn điều hành một tập đoàn.
+- **Vì nước nóng.** Người ta nói về mười hai phút nước nóng buổi sáng như nói về một phép lạ, và thật ra họ không sai.
+- **Vì ngủ được.** Không phải canh cửa, canh củi hay canh con đường. Có người chỉ xin vào để được ngủ một đêm liền.
+- **Vì những thùng hàng gửi về.** Người đã vào không gửi được tiền, nên họ gửi thuốc, kim khâu, ổ bi giấu trong thùng rỗng theo chuyến tàu quặng. Trong thùng không có lá thư nào kể về Hạn mức Tồn tại. Họ ngại kể. Người ở nhà mở thùng, thấy đồ tốt, rồi viết đơn.
+
+**Nếu biết trước cái giá, họ có vào nữa không?** Hầu hết vẫn vào. Bạn kể với họ rằng trong kia trễ nợ là khoang ngủ khóa cửa, họ sẽ hỏi lại: có cả khoang ngủ à? Đây là chỗ khó nhất cho nhóm Kael. Cái mà nhóm muốn từ chối là cái người ta đi bộ hai trăm cây số để xin.
+
+*Nguồn. Khóa: thành tựu thật của UTOPIA. Đề xuất 0.1: toàn bộ mục 1.3.*
+
+### 1.4. Vào bằng cách nào, và vì sao bị từ chối
+
+Ai cũng có thể đi bộ vào thành phố. Vấn đề là sau đó. Không có `Seed` thì không cửa nào mở, không quầy nào bán, không ai được phép phát cháo cho bạn. Tuần tra gặp thì đưa về trạm chờ. Thành phố không cần tường. Nó chỉ cần không biết bạn là ai.
+
+Muốn vào đúng cách thì nộp đơn ở trạm chờ. Mỗi năm có khoảng 90 nghìn lá đơn và chừng 6 nghìn suất. Số suất do Hội đồng biểu quyết `4/6` mỗi mùa thu.
+
+| Đường vào | Mỗi năm | Phải đổi gì |
+|---|---:|---|
+| **Hợp đồng lao động**, LABORA | 5 nghìn | Từ 16 đến 30 tuổi, khỏe, đi một mình. Được cấy `Seed` ngay ở cổng và nợ phí cấy mười hai năm. Mất việc thì có ba mươi ngày để tìm việc khác hoặc quay ra. |
+| **Người nhà bảo lãnh**, AURUM | 600 | Người trong sổ gánh nợ thay. Người mới trễ một kỳ thì cả hai nhà cùng chớp vàng. |
+| **Nhận con nuôi**, DOMUS | 400 | Dưới mười tuổi và phải có hộ nhận. Cha mẹ ký giấy không tìm lại. |
+
+Ngoài ra, Selene giữ riêng khoảng 300 giường mỗi năm cho người không có sổ. Chữa xong thì họ phải về. Bà không ghép tim cho họ, vì ngoài kia không ai bảo trì được quả tim. Bà biết từng ca bị từ chối, và chưa bao giờ nhờ ai ký thay.
+
+**Sáu lý do bị gạt**
+
+| Lý do | Ai gạt | Phần đúng của nó | Người bị gạt thấy gì |
+|---|---|---|---|
+| **Hết suất** | DOMUS | Mara từng mở cổng một lần, và gần nửa trại đã chết. Mỗi miệng ăn thêm phải có một khay thật. | Kho vẫn chất đầy sau hàng rào. |
+| **Không ai bảo lãnh** | AURUM | Không có lịch sử nợ thì không ai biết người này có trả hay không. | Muốn có lịch sử nợ thì phải ở trong đó trước đã. |
+| **Có bệnh** | VITA | Năm +9, một đợt sốt đi theo đoàn người vào đã giết hơn hai nghìn người ở Cấp 1. | Đứa bé bị từ chối vì chính cơn ho đã đưa nó tới đây. |
+| **Quá tuổi, quá yếu** | LABORA | Hợp đồng tính theo số năm còn làm được. | Ba mươi mốt tuổi là già. |
+| **Khu có tiền sự** | SENTINEL | Có khu từng giấu những toán cướp tàu thật. | Một người làm, cả khu chờ năm năm. |
+| **Đã từng rời đi** | DOMUS | Tên bị xóa để không ai lĩnh hộ khẩu phần. | Trong sổ họ là người đã mất, và người đã mất thì không nộp đơn được. |
+
+Tờ trả lời không ghi lý do nào trong số này. Nó chỉ ghi: *“Hồ sơ chưa phù hợp với định mức kỳ này.”* Năm bàn, mỗi bàn đóng một dấu, và không bàn nào nói không. Người ta cầm tờ giấy ấy ra ngoài, gấp lại cẩn thận, vì kỳ sau phải nộp kèm.
+
+**Có một lý do không ai viết ra.** Cần có người đứng ngoài. Quặng rẻ vì ngoài đó không ai mặc cả nổi. Còn bên trong, mỗi khi có người than về hạn mức, thế nào cũng có người khác nói: *“Hay là ra trạm chờ mà ở?”* Câu ấy luôn được nói đùa.
+
+*Nguồn. Khóa: các ngưỡng phiếu. Duyệt 1.2: trại tị nạn trong quá khứ của Mara. Đề xuất 0.1: số đơn, số suất, ba đường vào, giường của Selene, sáu lý do, đợt sốt Năm +9.*
+
+### 1.5. Đưa vào cảnh
+
+Đây là các móc có thể dùng. Chúng không thêm Arc và không thêm biến. Móc ở Arc II đã đưa vào `P04`, `B03` và `D01`. Các Arc khác chưa dùng.
+
+- **Arc I.** Trên hành lang VITA có một người phụ nữ ngồi với đứa con đã khỏi, túi buộc sẵn. Ngày mai hết hạn giường. Cô xin Lyra tờ hướng dẫn uống thuốc, rồi xin thêm mấy tờ nữa cho cả làng.
+- **Arc II.** Trong Xưởng 4 có sáu thợ hợp đồng từ Bên Ngoài. Họ không ký đình công, cũng không ký chống. Mất việc thì họ có ba mươi ngày. Dren tưởng họ hèn, cho tới khi có một dòng bảo vệ họ và họ ký ngay dưới tên anh.
+- **Arc III.** Thane bỏ phiếu chống vì sợ một kho mở ra sẽ kéo cả ba trạm chờ về phía cổng. Nỗi sợ ấy có thật: Trạm chờ Bắc nằm gần đúng chỗ trại cũ của Mara. Trong tầng hầm Khu 7 có người từ đó vào. Nghe gió đổi tiếng, họ là người đầu tiên đi nhét giẻ vào khe cửa.
+- **Arc IV.** Darius đưa Seraphine xem xấp giấy bảo lãnh. *“Con xé tờ này thì ngoài kia không ai bán cho ta một cân quặng nào nữa.”* Ở tiệm Marcus, có người mua kim khâu bằng nửa tháng lương để gửi về nhà.
+- **Ending I.** Cổng không còn ai đếm. Người ở trạm chờ đi vào đúng lúc kho đang cạn. Họ là thêm miệng ăn, và cũng là những người duy nhất biết sống qua mùa đông mà không có điện.
+- **Ending II.** Số suất tăng lên tám nghìn. Bản tin gọi đó là một bước tiến.
+- **Ending III.** Người ta kéo cáp và dựng trạm `DREAM` ngay tại trạm chờ. Lần đầu tiên sau bốn mươi ba năm, không ai bị từ chối.
+
+**Viết sao cho đúng.** Đừng dùng người ở trạm chờ để dạy nhóm Kael biết ơn, cũng đừng dùng họ để kết tội thành phố trong một câu. Cho họ một việc đang dở: vá túi, đổi chỗ trong hàng, tập cho con đọc đúng tên mình.
+
+*Nguồn. Duyệt 1.2: phiếu của Thane ở Arc III, trại cũ của Mara. Đề xuất 0.1: toàn bộ các móc.*
 
 ---
 

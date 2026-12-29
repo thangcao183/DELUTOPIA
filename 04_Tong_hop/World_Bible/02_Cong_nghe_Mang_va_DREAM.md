@@ -25,6 +25,7 @@ Trẻ em được cấy ở tuổi mười bốn, cùng ngày nhận thẻ khẩ
 
 - **Nia mười hai tuổi nên chưa có `Seed`.** Quả tim của em được đăng ký vào tài khoản của Elin Senn. Nếu Elin trễ phí, người bị báo đỏ là Elin, còn người phải nằm viện là Nia.
 - **Đình chỉ một người lớn là đình chỉ cả những đứa trẻ sau lưng người đó.** Trong lệnh của SENTINEL có một dòng đếm “người phụ thuộc”. Ít ai mở ra xem.
+- **Người từ Bên Ngoài được cấy ngay ở cổng**, nếu đơn được nhận. Phí cấy trả góp mười hai năm. Xem [Tập 3, mục 1.4](./03_Dia_ly_Xa_hoi_va_Phe_phai.md).
 - **Trẻ sinh dưới tầng hầm không theo ai cả.** Không có giấy khai sinh, không tới tuổi được cấy. Các em là những người đầu tiên lớn lên hoàn toàn ngoài hệ thống.
 
 ### 1.3. Khi Seed chuyển đỏ
@@ -47,7 +48,7 @@ Quanh `Seed` mọc lên cả một nền văn hóa đồ cũ. Chúng chậm và 
 - **Sổ giấy.** Sổ bìa xám của Seraphine. Sổ gáy vải của Kael, nơi anh chép tên thật thay cho mã số. Sổ chia phần của tầng hầm.
 - **Ổ khóa cơ, con dấu gỗ, sổ hiệu chuẩn van in giấy, cầu dao cam.** Tấm bảng của Mira tuy là đồ điện tử nhưng không nối mạng, nên bốn mươi bảy cái tên vẫn còn đó.
 
-*Nguồn mục 1. Khóa: `Seed`, đình chỉ hành chính khác trích xuất ý thức. Duyệt 1.2: đồ vật ngoại tuyến, gói làm dịu bề mặt. Đề xuất 0.1: tuổi cấy mười bốn, quyền theo người giám hộ, người bị đình chỉ hết được làm dịu.*
+*Nguồn mục 1. Khóa: `Seed`, đình chỉ hành chính khác trích xuất ý thức. Duyệt 1.2: đồ vật ngoại tuyến, gói làm dịu bề mặt. Duyệt 29-12-2026: tuổi cấy mười bốn, quyền theo người giám hộ, người bị đình chỉ hết được làm dịu. Đề xuất 0.1: cấy ở cổng cho người từ Bên Ngoài.*
 
 ---
 

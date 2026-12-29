@@ -88,7 +88,7 @@ Người chơi không được hỏi câu này ở màn hình lựa chọn đầ
 
 **Diễn biến.** Muốn tới VITA mà không qua cổng chính thì phải đi nhờ xe hàng, và người lái chuyến ấy là Orin. Anh nhìn Kael một lượt, không hỏi tên, chỉ nói tiền công là một đôi tay. Bà cụ ở cuối hành lang bị kẹt ổ khóa đã mấy hôm. Kael sẽ ở lại phụ cho tới khi bà tự mở được cửa từ cả hai phía.
 
-**Đời thường.** Orin bảo Kael đứng vào trong căn hộ rồi đóng thử cửa. Tay nắm xoay trơn, không ăn vào đâu cả. Cựu thanh tra bị nhốt trong nhà một bà cụ, còn bà thì đứng ngoài hành lang hỏi vọng vào: “Nếu cậu là tôi, cậu gọi ai?” Anh không có câu trả lời, đành chờ bà luồn chiếc thìa dẹt qua khe dưới cửa. Orin thay tạm cái lẫy, hẹn trước ca đêm sẽ quay lại lắp chốt mới, lời hẹn anh giữ ở Arc II. Cuộc đụng độ trên đường vận chuyển kết thúc trước nhịp này.
+**Đời thường.** Orin bảo Kael đứng vào trong căn hộ rồi đóng thử cửa. Tay nắm xoay trơn, không ăn vào đâu cả. Cựu thanh tra bị nhốt trong nhà một bà cụ, còn bà thì đứng ngoài hành lang hỏi vọng vào: “Nếu cậu là tôi, cậu gọi ai?” Anh không có câu trả lời, đành chờ bà luồn chiếc thìa dẹt qua khe dưới cửa. Orin thay tạm cái lẫy, hẹn khi nào kiếm được chốt đúng cỡ sẽ quay lại. Gần một tháng sau, ở Arc II, anh giữ lời hẹn ấy. Cuộc đụng độ trên đường vận chuyển kết thúc trước nhịp này.
 
 **Nút nối.** Lúc chia tay, Orin khắc mã gọi kho lên cán chiếc thìa rồi đưa cho Kael. Giữ liên lạc thì về sau có anh cùng đi chuyến hàng ở B03. Nếu Kael từ chối, kỹ thuật viên VITA vẫn nhận kiện tại bệnh viện.
 

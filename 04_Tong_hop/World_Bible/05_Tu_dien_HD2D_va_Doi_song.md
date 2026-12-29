@@ -15,7 +15,7 @@ Tên riêng, tên tập đoàn, giao thức và mã biến giữ tiếng Anh. C�
 | **DELUTOPIA** | Tên tựa game, ghép từ Delusion và Utopia. | Không nhân vật nào nói từ này. Trong truyện chỉ có UTOPIA. |
 | **AURUM** | Tập đoàn tài chính của Darius Dune. | Câu hỏi của Darius về xe gạo sáng mai là câu hỏi thật. |
 | **Ban Hạ tầng Chung** | Cơ quan sáu bên giữ điện trục, làm mát và cáp. | Không thuộc riêng DOMUS hay LABORA. |
-| **Bên Ngoài** | Vùng đệm và các khu định cư ngoài thành phố. Xem [Tập 3, mục 1.2](./03_Dia_ly_Xa_hoi_va_Phe_phai.md). | Không phải thiên đường tự do, cũng không phải hoang mạc chết. |
+| **Bên Ngoài** | Vùng đệm và các khu định cư ngoài thành phố. Khoảng một triệu người. Xem [Tập 3, mục 1.2 đến 1.5](./03_Dia_ly_Xa_hoi_va_Phe_phai.md). | Không phải thiên đường tự do. Gần như ai ở đó cũng muốn vào thành phố. |
 | **CAP-V2.4-CROSS** | Bản vá phạt chéo giữa nợ y tế, năng suất và tín dụng. | Seraphine viết. Darius chỉ khóa nút ân hạn và rút lãi phạt. |
 | **CLEARING_BRIDGE** | Mạng sổ giấy đối ứng giữa trạm y tế độc lập, xưởng LABORA, kho Khu 7–9 và mạng Marcus. | Giữ được một vùng, không thay được ngân hàng. |
 | **Consciousness Matrix** | Tầng hai của mạng. Vài chục tới vài trăm ý thức đang sống. | Không phải kho dữ liệu, không phải nơi người bị xóa đi về. |
@@ -38,6 +38,7 @@ Tên riêng, tên tập đoàn, giao thức và mã biến giữ tiếng Anh. C�
 | **Seed, Hạt giống** | Mô-đun dưới da cổ tay, cấy từ tuổi thiếu niên. | Chỉ chạm tới cảm xúc bề mặt. |
 | **SENTINEL** | Tập đoàn an ninh của Thane Arkwright. | Nơi duy nhất có vũ khí sát thương. |
 | **Sổ cái Ẩn** | Sổ mật của Darius: tiền nuôi `Matrix` hai mươi năm, buồng lậu, Lệnh 7. | Lãi từ bản vá chỉ mới thêm vào vài năm nay. |
+| **Trạm chờ** | Ba trại sát cổng, nơi người từ Bên Ngoài nộp đơn xin vào. | Khác trạm `DREAM` và trạm phân phối. |
 | **Tám biến trường tồn** | `MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`, `LABOR_AUTONOMY`, `FOOD_BUFFER`, `CLEARING_BRIDGE`, `SENTINEL_REFORM`, `DREAM_SAFEGUARD`. | Thang *Thiếu*, *Đủ cục bộ*, *Bền vững*. Không ai đọc tên biến thành lời. |
 | **Unreset Relay Cascade** | Lỗ hổng nối các phiên `DREAM` mà không đặt lại ranh giới. | Đi bằng cáp, kéo dài nhiều tháng. |
 | **UTOPIA Core** | Tầng ba. Hệ điều phối đã có mục tiêu riêng. | Trước Arc VI chỉ lộ qua triệu chứng. |
@@ -67,7 +68,7 @@ Phần này để mỗi cảnh có hậu cảnh. Phần lớn người chơi s�
 
 **Đêm.** Khoang ngủ đóng lúc nửa đêm. Ai về trễ thì cửa hỏi lý do. Thợ ca đêm nhận gói làm dịu ở phòng y tế. Dưới hầm, người ta còn thức, và thỉnh thoảng có tiếng cãi nhau vọng lên qua lưới sắt.
 
-*Nguồn. Toàn bộ mục 2 là đề xuất 0.1. Giáo dục thuộc MNEMOS và cuộc phản đối ở Trạm số 9 theo nguồn đã khóa. Dùng thì phải khớp với đề cương của Arc.*
+*Nguồn. Duyệt 29-12-2026: toàn bộ mục 2. Giáo dục thuộc MNEMOS và cuộc phản đối ở Trạm số 9 theo nguồn đã khóa. Dùng thì phải khớp với đề cương của Arc.*
 
 ---
 
@@ -83,6 +84,7 @@ Phần này để mỗi cảnh có hậu cảnh. Phần lớn người chơi s�
 | Gói ca đêm | “hỗ trợ ổn định biên độ cảm xúc” | “viên phẳng”, “gói tắt giận” | “đồ làm nguội đầu” |
 | Rớt hạn mức | “sai số phân hạng rủi ro” | “tờ giấy nhiệt đóng tiệm” | “tờ giấy bảo mình hết quyền sống” |
 | Người dưới hầm | “nhân khẩu ngoài định mức” | “người dưới nắp lưới” | “tụi mình” |
+| Người từ Bên Ngoài | “lao động ngoại vi” | “người theo tàu quặng” | “dân ngoài đèn” |
 | Trạm `DREAM` | “phiên đồng bộ giảm chấn” | “ghế hai mươi phút”, “cầu dao cam” | “rút phích khỏi trục” |
 
 ### 3.2. Năm quy tắc viết thoại
@@ -110,7 +112,7 @@ Thử bằng cách che tên người nói. Nếu không đoán được là ai, 
 | Biên lai giấy nhiệt, sổ bốn con dấu | Sora Lin, Marcus | Một bên phai dần, một bên đóng xuống là còn. | Mực nhòe ở nếp gấp. Tiếng dấu gỗ. |
 | Hộp cầu dao cam, Khóa Chống Nối Tầng | Trạm `DREAM`, Buồng Lõi | Quyền nói không là thứ kéo được bằng tay. | Đèn lam tắt, rồi im hẳn. |
 
-*Nguồn mục 1 và 3. Khóa: các thuật ngữ nền, Đêm 47, bảng 47 hồ sơ, ước muốn của Nia. Duyệt 1.2: đồ vật của sáu người, tám biến, lỗ hổng. Đề xuất 0.1: từ lóng, quy tắc thoại, tuổi cấy `Seed`, Bên Ngoài.*
+*Nguồn mục 1 và 3. Khóa: các thuật ngữ nền, Đêm 47, bảng 47 hồ sơ, ước muốn của Nia. Duyệt 1.2: đồ vật của sáu người, tám biến, lỗ hổng. Duyệt 29-12-2026: tuổi cấy `Seed`, khung chung của Bên Ngoài. Đề xuất 0.1: từ lóng, quy tắc thoại, trạm chờ.*
 
 ---
 

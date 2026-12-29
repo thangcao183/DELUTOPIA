@@ -14,7 +14,7 @@
 |---|---:|---|---|
 | **0. Quy chuẩn, lưu trữ & công cụ kiểm định** | `100%` | Hoàn tất | `AGENTS.md`, `CLAUDE.md`, 18 Agent Skills, `tools/check_utopia.py`, kho lưu trữ lịch sử `01_Nguon_goc/` (chỉ đọc). |
 | **1. Canon nền, Kiểm toán & Hồ sơ nhân vật 1.2** | `100%` | **Đã khóa ngày 29-12-2026** | Tác giả duyệt các bản vá nhân vật, hồ sơ 6 lãnh đạo và tên cùng vai trò của 16 nhân vật mở rộng. Đối chiếu 4 bản gốc khi có theo mục 4. |
-| **2. UTOPIA World Bible (`0.2`)** | `100%` | Hoàn tất bản tiền sản xuất | Đã viết lại 5 tập và mục lục ngày 29-12-2026. Các phần mở rộng mới vẫn là đề xuất `0.1`. |
+| **2. UTOPIA World Bible (`0.2`)** | `100%` | Hoàn tất bản tiền sản xuất | Đã viết lại 5 tập và mục lục ngày 29-12-2026. Tác giả đã duyệt năm phần mở rộng. Phần viết thêm về Bên Ngoài là đề xuất `0.1`. |
 | **3. Scene Outline 7 Arc (`0.1` [ĐỀ XUẤT])** | `43%` *(3/7 Arc)* | Đang triển khai | Xong Arc I (`VITA`), Arc II (`LABORA`), Arc III (`DOMUS`); còn Arc IV–VII. |
 | **4. Kịch bản cảnh chi tiết (Scene Script)** | `~5%` | Chưa triển khai đại trà | Hiện có bản lưu 8 cảnh hồi tưởng `Đêm 47`; chưa viết thoại chi tiết cho Arc I–VII. |
 | **5. GDD, Đặc tả hệ thống & Hội thoại (Ink/Yarn/JSON)** | `0%` | Chưa bắt đầu | Thực hiện sau khi chốt khung Scene Outline và vòng thử trên giấy (paper playtest). |
@@ -83,7 +83,7 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 |---|---|---|---|---|---|
 | **Hồi tưởng** | `SENTINEL` · Đêm 47 | Bi kịch quá khứ | *(Không chiến đấu)* | [UTOPIA_Dem_47_Ban_luu_canh.md](./02_Kich_ban_hien_co/UTOPIA_Dem_47_Ban_luu_canh.md) | **Hoàn tất bản lưu** (8 cảnh, chờ đối chiếu bản gốc nếu có). |
 | **Arc I** | `VITA` · Bệnh viện Trung tâm | **Điều tra** | **Ysen Hale** | [UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md) | **Xong Outline `0.1`** · 24 cảnh / 5 hồi · 4 việc phụ (~4–6h). Đã đồng bộ Elin Senn và Dr. Ivo Park. |
-| **Arc II** | `LABORA` · Phân xưởng Ép 4 | **Thương lượng** | **Kors Venn** | [UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md) | **Xong Outline `0.1`** · 22 cảnh / 5 hồi · 3 việc phụ (~4–5h). Chờ vòng rà soát sâu & thử thẻ bảng ca. |
+| **Arc II** | `LABORA` · Phân xưởng Ép 4 | **Thương lượng** | **Kors Venn** | [UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md) | **Xong Outline `0.1`** · 22 cảnh / 5 hồi · 3 việc phụ (~4–5h). Đã sửa sau rà soát ngày 29-12-2026. Chờ thử thẻ bảng ca. |
 | **Arc III** | `DOMUS` · Kho Lạnh Khu 7–9 | **Sinh tồn** | **Bram Tallow** *(không thanh HP)* | [UTOPIA_Arc_III_DOMUS_Scene_Outline_0.1.md](./02_Kich_ban_hien_co/UTOPIA_Arc_III_DOMUS_Scene_Outline_0.1.md) | **Xong Outline `0.1` + Đã sửa sau rà soát** · 24 cảnh / 5 hồi · 3 việc phụ (~4–5h). |
 | **Arc IV** | `AURUM` · Sàn & Tiệm Marcus | **Đấu trí tài chính** | **Corvus Bell** *(3 Trụ Thanh toán)* | *(Chưa tạo)* | **Chưa viết** · Seraphine vào đội combat; `Sora Lin`; buồng kín `DREAM` lậu; Mảnh 2 Hồ sơ Voss; `CLEARING_BRIDGE`. |
 | **Arc V** | `SENTINEL` · Sảnh Điều phối | **Xét xử / Phán quyết** | **Thane Arkwright** *(+ Vela Korr / Draxen Mael)* | *(Chưa tạo)* | **Chưa viết** · Hai chữ ký Đêm 47 & Lệnh 7; 18 tổ hợp Rin Ahn; bản cứng Hồ sơ Voss (14 phút); đối chất Arc V → VI. |
@@ -104,7 +104,7 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 3. **Để mở tới khi viết cảnh**
    - Arc V: ai mở két của Thane khi ông chết hoặc không chịu hợp tác.
    - Arc VII: xử lý những ý thức trong `Matrix` không kịp trả lời ở phiên cuối.
-   - World Bible `0.2`: tác giả đọc và chọn giữ hay bỏ các đề xuất mới gồm dân số, Bên Ngoài, tuổi cấy `Seed` 14, người bị đình chỉ hết được làm dịu cảm xúc và mục đời sống một ngày.
+   - World Bible `0.2`: tác giả đọc phần viết thêm về Bên Ngoài ở Tập 3, mục 1.2 đến 1.5. Năm phần mở rộng trước đó đã duyệt.
 4. **Thử nghiệm trên giấy (Paper Playtest) trước khi viết thoại chi tiết:**
    - Arc II (`LABORA`): chạy thẻ giấy `P04 → B03 → C03 → D01`.
    - Arc III (`DOMUS`): chạy sơ đồ 2 tầng lưới sắt, ngân sách 5 thẻ ca và 6–8 lượt trận sân kho (`B01 → C01–C04`).
@@ -114,7 +114,7 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 ## 5. Kế Hoạch Ưu Tiên Tiếp Theo
 
 - [x] **Bước 0 — Chốt sáu phương án và tám chi tiết nhỏ** ngày 29-12-2026 và áp dụng vào bản thảo.
-- [ ] **Bước 1 — Rà soát sâu Arc II (`LABORA`):** Kiểm tra nhịp thương lượng, cân bằng trận Kors Venn và khớp nối `Arc I → Arc II → Arc III` tương tự vòng rà soát Arc III.
+- [x] **Bước 1 — Rà soát sâu Arc II (`LABORA`)** ngày 29-12-2026. Kết quả và quyết định ở [bản rà soát](./03_Phan_tich_danh_gia/UTOPIA_Ra_soat_Arc_II_LABORA_29-12-2026.md).
 - [ ] **Bước 2 — Lập Scene Outline `0.1` cho Arc IV (`AURUM`):** Trọng tâm Seraphine vào đội combat, tiệm Marcus, `Sora Lin`, trận 3 Trụ Thanh toán với `Corvus Bell`, biến `CLEARING_BRIDGE`, Mảnh 2 Hồ sơ Voss và ma trận 7 trường hợp số phận Seraphine.
 - [ ] **Bước 3 — Lập Scene Outline `0.1` cho Arc V (`SENTINEL`) & Arc VI (`MNEMOS`):** Khớp 18 tổ hợp Rin / 3 trạng thái Thane, bản cứng Hồ sơ Voss (độ trễ 14 phút), đối chất Kael–Lyra và trận 2 giai đoạn với `Solen Vane` + Dr. Voss.
 - [ ] **Bước 4 — Lập Scene Outline `0.1` cho Arc VII (`Thành phố Trung tâm`):** Triển khai 3 Kết thúc U tối và hậu kỳ theo đủ 8 Biến Trường tồn + `LYRA_BOUNDARY_STANCE`.
@@ -140,3 +140,6 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 | `29-12-2026` | Chốt sáu quyết định cốt truyện | Tác giả duyệt 1A, 2B, 3A, 4A, 5A, 6A. Đồng bộ canon tóm tắt, cốt truyện tổng thể, đề cương Arc II–III, gói nhân vật `1.2`, hồ sơ lãnh đạo và World Bible. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
 | `29-12-2026` | Chốt tám chi tiết nhỏ | Tác giả duyệt cả tám đề xuất ở mục 7 của tệp quyết định. Đồng bộ canon tóm tắt, cốt truyện tổng thể, Arc I, gói nhân vật `1.2`, hồ sơ Garrick, Darius, Thane và World Bible. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
 | `29-12-2026` | World Bible `0.2` | Tác giả duyệt gói sửa World Bible. Viết lại 5 tập và mục lục, đổi cách ghi nguồn, sửa quyền phủ quyết, ghế của Draxen, nguồn điện của Core và lúc Seraphine biết Lệnh 7. Bổ sung dân số, Bên Ngoài và đời sống dưới nhãn đề xuất. Đồng bộ hồ sơ lãnh đạo, gói nhân vật `1.2`, canon tóm tắt, cốt truyện tổng thể và tệp quyết định. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
+| `29-12-2026` | Duyệt năm phần mở rộng và viết thêm Bên Ngoài | Tác giả giữ dân số, Bên Ngoài, tuổi cấy `Seed` 14, người bị đình chỉ hết được làm dịu và mục đời sống. Rà bảng dân số, viết thêm khó khăn ở Bên Ngoài, lý do muốn vào, đường vào và lý do bị từ chối tại Tập 3, mục 1.1 đến 1.5. Đồng bộ Tập 1, 2, 5, mục lục và canon tóm tắt. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
+| `29-12-2026` | Rà soát sâu Arc II | Viết lại luật trận Kors và duyệt thử mọi cách sắp lượt bằng chương trình. Thêm bài tập Orin ở A01, tờ đề nghị của Garrick ở B03, sáu thợ hợp đồng từ Bên Ngoài và ba câu thoại đã duyệt. Sửa khoảng cách một tháng với Arc I, giờ thử ở D01 và việc SENTINEL vào xưởng. Đồng bộ Arc I, hồ sơ 05, hồ sơ Garrick, cốt truyện tổng thể và World Bible tập 3. Thêm bản rà soát trong `03_Phan_tich_danh_gia/`. Tác giả chốt: ở B01, Thane không thấy Kael, lần đối mặt đầu tiên để dành cho Arc V. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
+| `29-12-2026` | Chuẩn bị Arc IV | Đọc nguồn và soạn ba hướng cho đề cương `AURUM`, chờ tác giả chọn. Sửa tệp 03: cánh tay của Orin bị thu theo khung Hạn mức Tồn tại cũ, trước bản vá của Seraphine. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |

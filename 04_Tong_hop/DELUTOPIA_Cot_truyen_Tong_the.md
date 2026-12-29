@@ -129,9 +129,11 @@ Trên đường về, một người thợ hàn cho họ xem phiếu lương c�
 
 Người thợ hàn chỉ xin nghỉ nửa ca chiều thứ năm để đi họp phụ huynh. Kael tưởng mình giúp được, bèn gạch tên anh khỏi cả tuần làm. Từ sai lầm nhỏ ấy, nhóm bước vào Phân xưởng Ép 4 và hiểu rằng ở đây, ai nghỉ thì sẽ có người khác phải gánh.
 
-Đây là nơi Orin từng sống. **Taro Vance** vẫn bám ca với bên vai hỏng, và không cho Orin sửa nẹp cho mình. **Lena** cần tiền tăng ca để đóng học phí cho con. **Dren Kolar** muốn cả tổ dừng máy. **Kors Venn** thì đứng được, đi được và nuôi được hai con là nhờ khung trợ lực của xưởng. **Garrick Sol** cũng từ dưới xưởng đi lên. Ông muốn giãn nợ cho thợ nhưng Darius không chịu. Trong phòng y tế, một thợ trẻ khâu lại tay áo và không biết kim đã xuyên qua da mình. Gói thuốc của ca đêm đã tắt cơn đau đi, tắt luôn cả cơn giận.
+Đây là nơi Orin từng sống. **Taro Vance** vẫn bám ca với bên vai hỏng, và không cho Orin sửa nẹp cho mình. **Lena** cần tiền tăng ca để đóng học phí cho con. **Dren Kolar** muốn cả tổ dừng máy. **Kors Venn** thì đứng được, đi được và nuôi được hai con là nhờ khung trợ lực của xưởng. **Garrick Sol** cũng từ dưới xưởng đi lên. Ông muốn giãn nợ cho thợ nhưng Darius không chịu. Trong phòng y tế, một thợ trẻ khâu lại tay áo và không biết kim đã xuyên qua da mình. Gói thuốc của ca đêm đã tắt cơn đau đi, tắt luôn cả cơn giận. Ở mép bảng ca còn sáu cái tên viết bằng bút chì, là những người từ Bên Ngoài vào làm. Mất việc quá ba mươi ngày thì họ phải rời thành phố, nên họ không ký vào đâu cả.
 
 Ngoài cổng, Thane cho họ bốn mươi tám giờ. Rin đặt tấm bảng 47 hồ sơ lên bàn phát thanh, chừa một ô trống cho tên Kael. Anh có thể đọc nó trước mọi người, nhận lỗi riêng với Rin, hoặc im lặng.
+
+Garrick cũng đặt lên bàn một tờ giấy của mình. Từ nay nửa ca nghỉ nào cũng được trả công, đổi lại kíp đêm vẫn dùng gói thuốc, và ai muốn thì ký riêng ngay. Người thợ hàn đọc nó ba lần, vì trong đó có đúng chiều thứ năm của anh.
 
 Đám đông muốn Orin cầm loa. Anh sợ chính mình, nên đưa loa cho Dren. Dren, trong cơn cuống, giữ thẻ của cả hai kíp, và hệ thống khóa toàn bộ dây chuyền. Lò chỉ còn bốn giờ nhiệt dư trước khi bốn trăm người bị trừ lương. Kors tưởng nhóm tới để tắt lò nên chặn đường họ, giữa lúc một toán quá khích lao vào cầu dao tổng và người của Edda tranh thủ chép hợp đồng.
 

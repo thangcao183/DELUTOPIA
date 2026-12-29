@@ -86,8 +86,10 @@ Cột cuối ghi nguồn: **K** đã khóa, **D** duyệt 1.2, **X** đề xuấ
 | **-12 → 0** | 59–47 | Chiến tranh Tài nguyên. | K |
 | **-4** | 51 | Mùa đông Mất mùa thứ hai. Tessa Quell mất. | D |
 | **0** | 47 | Ngừng bắn, ký Hiệp ước, lập Hội đồng. Cùng năm, ngay đêm trước khi nguyên mẫu `DREAM` hoàn thành, Nolan tự kết liễu ở tuổi 17. Cậu để lại một cuộn băng mà mẹ chưa bao giờ nạp lên mạng. | K · D |
+| **0 → +4** | 47–43 | Khoảng ba triệu người dồn về thành phố. | X |
 | **+4** | 43 | Mara từ chối ghi thêm một gia đình quen cũ khi phân khu đã quá tải 104%. Từ đó sổ DOMUS chỉ đếm người trong sổ. | D |
 | **+5 → +20** | 42–27 | `Seed` phổ cập. Trạm `DREAM` mở rộng, `Memory Archive` ra đời, Core bắt đầu điều phối hạ tầng dưới chốt `6/6`. | K · X |
+| **+9** | 38 | Một đợt sốt đi theo đoàn người vào giết hơn hai nghìn người ở Cấp 1. Từ đó đơn xin vào phải qua VITA. | X |
 | **+13** | 34 | Orin Kade ra đời ở Cấp 1. | D |
 | **+18** | 29 | Kael Ryn và Seraphine Dune ra đời. | K · D |
 | **+19** | 28 | Kai ra đời. | D |

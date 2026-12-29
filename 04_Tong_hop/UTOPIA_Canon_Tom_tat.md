@@ -33,7 +33,21 @@ Tác giả đã duyệt sáu phương án trong [tệp quyết định](../03_Ph
 1. **Không có lối tắt để tắt Core.** Điện và làm mát nuôi Core là một phần kiến trúc lõi, nên cắt chúng cần `6/6`. Lệnh đóng các trạm `DREAM` chỉ cần `4/6` và thông qua được, nhưng bệnh nhân và bệnh viện không chịu gạt cầu dao tay ở từng trạm. Bản vá của Ilyana chỉ chặn được trạm lắp mới. Ending I tháo mạng mà không xin phiếu.
 2. **Seraphine chỉ biết tên Lệnh 7 và `Matrix` từ Arc IV.** Năm 27 tuổi, cô thấy Darius khóa nút ân hạn và lãi phạt chảy tới hai mã nhận mà cô không đọc được. Khi mở Sổ cái Ẩn cùng Lyra, cô mới khớp ra tên.
 
-Các phần mở rộng trong [World Bible 0.2](./World_Bible/00_INDEX_UTOPIA_World_Bible.md), như dân số, Bên Ngoài, tuổi cấy `Seed` và đời sống thường ngày, vẫn là đề xuất `0.1`.
+## Một quyết định khi rà Arc II · 29-12-2026
+
+Ở cổng LABORA (B01), Thane không thấy Kael. Lần đối mặt đầu tiên giữa hai người trong hiện tại nằm ở Arc V.
+
+## Năm phần mở rộng đã duyệt · 29-12-2026
+
+Chi tiết nằm trong [World Bible 0.2](./World_Bible/00_INDEX_UTOPIA_World_Bible.md).
+
+1. **Dân số.** Khoảng 13,7 triệu người trong sổ. Edda tin còn khoảng 300 nghìn người ngoài sổ, trong khi DOMUS công bố số không.
+2. **Bên Ngoài.** Vùng đệm và vài chục khu định cư bán khoáng, hợp chất, hạt giống cây. Họ chỉ nhận giấy bảo lãnh của AURUM. Ai cũng được rời thành phố.
+3. **`Seed` được cấy ở tuổi 14.** Trước đó, quyền của trẻ đi theo người giám hộ. Nia chưa có `Seed`.
+4. **Người bị đình chỉ hoàn toàn không còn được làm dịu cảm xúc.** Người chỉ trễ nợ thì mất đúng dịch vụ đang nợ.
+5. **Một ngày bình thường**, theo Tập 5, mục 2.
+
+Phần viết thêm về Bên Ngoài ở Tập 3, mục 1.2 đến 1.5, gồm ba trạm chờ, số đơn, số suất, đường vào và sáu lý do bị gạt, vẫn là đề xuất `0.1`.
 
 ## Tiền đề
 
