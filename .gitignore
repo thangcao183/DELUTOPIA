@@ -1,0 +1,28 @@
+# Tệp hệ thống macOS và Windows
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Tệp khóa và bản lưu tạm của Word, LibreOffice và trình soạn thảo
+~$*.docx
+~$*.doc
+.~lock.*#
+*.swp
+*.swo
+*~
+*.tmp
+
+# Môi trường và bộ nhớ đệm Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Cấu hình cá nhân và biến môi trường cục bộ
+.claude/settings.local.json
+.env
+.env.local
+.env.*.local
