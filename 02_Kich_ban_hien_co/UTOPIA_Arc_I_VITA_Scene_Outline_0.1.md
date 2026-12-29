@@ -8,11 +8,9 @@
 
 **Phạm vi:** Mở đầu + Arc I — VITA, trước khi bước sang LABORA
 
-**Độ dài mục tiêu:** Khoảng 4–6 giờ chơi chính, chưa tính khám phá tự do
-và nhiệm vụ phụ mở rộng
+**Độ dài mục tiêu:** Khoảng 4–6 giờ chơi chính, chưa tính khám phá tự do và nhiệm vụ phụ mở rộng
 
-**Trạng thái:** Bản thảo scene outline để kiểm tra gameplay và nhịp cảm
-xúc; **không tự động nâng các chi tiết đề xuất thành canon**.
+**Trạng thái:** Bản thảo scene outline để kiểm tra gameplay và nhịp cảm xúc; **không tự động nâng các chi tiết đề xuất thành canon**.
 
 # 0. HƯỚNG DẪN SỬ DỤNG VÀ NGUỒN CANON
 
@@ -26,32 +24,19 @@ xúc; **không tự động nâng các chi tiết đề xuất thành canon**.
 
 ## 0.1. Mệnh đề cảm xúc
 
-“Nếu cứu được một người hôm nay nhưng buộc họ phải phụ thuộc vào mình
-mãi mãi, ta đã cứu họ hay đã mua quyền quyết định sự sống của họ?”
+“Nếu cứu được một người hôm nay nhưng buộc họ phải phụ thuộc vào mình mãi mãi, ta đã cứu họ hay đã mua quyền quyết định sự sống của họ?”
 
-Người chơi không được hỏi câu này ở màn hình lựa chọn đầu tiên. Họ phải
-**nhìn thấy Nia**, **hiểu công nghệ VITA thực sự cứu mạng**, **nhận bằng
-chứng trái chiều**, **tự giữ máy sống còn hoạt động**, rồi mới có quyền
-chọn. Chương phải kết thúc bằng một chiến thắng cụ thể có khả năng tồn
-tại lâu dài, không cần một thảm họa đột ngột để tạo cảm giác u tối.
+Người chơi không được hỏi câu này ở màn hình lựa chọn đầu tiên. Họ phải **nhìn thấy Nia**, **hiểu công nghệ VITA thực sự cứu mạng**, **nhận bằng chứng trái chiều**, **tự giữ máy sống còn hoạt động**, rồi mới có quyền chọn. Chương phải kết thúc bằng một chiến thắng cụ thể có khả năng tồn tại lâu dài, không cần một thảm họa đột ngột để tạo cảm giác u tối.
 
 ## 0.2. Nguyên tắc trình diễn JRPG
 
-- Luật pháp, bản quyền firmware, nợ và giấy phép nằm dưới tầng giao
-  diện/nhật ký; cảnh chơi đặt người, vật dụng và hậu quả phía trước: cửa
-  khoang ngủ khóa, tay người giám hộ run khi nhận hóa đơn, tiếng nhịp
-  máy tim, khay dụng cụ y tế không được cấp quyền mở.
+- Luật pháp, bản quyền firmware, nợ và giấy phép nằm dưới tầng giao diện/nhật ký; cảnh chơi đặt người, vật dụng và hậu quả phía trước: cửa khoang ngủ khóa, tay người giám hộ run khi nhận hóa đơn, tiếng nhịp máy tim, khay dụng cụ y tế không được cấp quyền mở.
 
-- Combat có ba tác dụng: bảo vệ mục tiêu sống, mua thời gian để kiểm tra
-  sự thật, làm rõ niềm tin đối thủ. Không dùng drone như câu trả lời duy
-  nhất cho xung đột cảm xúc.
+- Combat có ba tác dụng: bảo vệ mục tiêu sống, mua thời gian để kiểm tra sự thật, làm rõ niềm tin đối thủ. Không dùng drone như câu trả lời duy nhất cho xung đột cảm xúc.
 
-- Người chơi cần ít nhất hai cảnh đời thường không có đánh nhau: Nia
-  muốn về trường; Orin sửa một chiếc khóa hỏng; Lyra hỏi bệnh nhân về
-  cảm xúc sau trị liệu.
+- Người chơi cần ít nhất hai cảnh đời thường không có đánh nhau: Nia muốn về trường; Orin sửa một chiếc khóa hỏng; Lyra hỏi bệnh nhân về cảm xúc sau trị liệu.
 
-- Phe Cấp Tiến và phe Tiếp Quản là hai bên có năng lực và lợi ích riêng,
-  **không đại diện cho mọi Người Bị Xóa**.
+- Phe Cấp Tiến và phe Tiếp Quản là hai bên có năng lực và lợi ích riêng, **không đại diện cho mọi Người Bị Xóa**.
 
 # 1. HÀNH TRÌNH CHƯƠNG: NĂM HỒI VÀ 24 CẢNH
 
@@ -73,36 +58,25 @@ tại lâu dài, không cần một thảm họa đột ngột để tạo cảm
 
 ### P01 — “Hạn mức không đủ” · Khoang ngủ tầng Cấp 1
 
-**Mục đích:** Đặt người chơi vào tình trạng bị tước quyền tồn tại qua
-một hành động nhỏ, không bằng lời dẫn thế giới.
+**Mục đích:** Đặt người chơi vào tình trạng bị tước quyền tồn tại qua một hành động nhỏ, không bằng lời dẫn thế giới.
 
-**Gameplay:** Đi bộ, tương tác, hướng dẫn kiểm tra Seed và nhật ký hợp
-đồng. Không có đánh nhau.
+**Gameplay:** Đi bộ, tương tác, hướng dẫn kiểm tra Seed và nhật ký hợp đồng. Không có đánh nhau.
 
-**Diễn biến:** Kael thử gia hạn khoang ngủ. Cửa báo nợ quá hạn, khóa
-lại. Bên kia hành lang, một người có gói cao hơn được mở cửa bằng một
-cái chạm. Kael có thể yêu cầu xem cơ sở tính nợ hoặc bỏ đi; cả hai không
-làm cửa mở, nhưng ảnh hưởng thái độ với các thủ tục hợp đồng trong nhật
-ký nhân vật.
+**Diễn biến.** Kael về tới khoang ngủ sau một ngày dài và chạm tay vào cửa như mọi hôm. Đèn báo nợ quá hạn, chốt sập xuống. Ngay bên kia hành lang, một người trả gói cao hơn cũng vừa về tới, chạm cửa rồi đi vào, không để ý gì đến anh. Kael có thể đòi xem người ta tính khoản nợ này ra sao, hoặc quay lưng bỏ đi. Cách nào cửa cũng không mở, nhưng nhật ký sẽ ghi lại thái độ của anh với những tờ hợp đồng.
 
-**Khoảnh khắc nhân vật:** Kael đứng nhìn đôi giày của mình trên sàn
-lạnh, rồi kiểm tra vết sẹo dưới da nơi Hạt giống đang nhấp đỏ. Anh không
-phát biểu diễn văn về tự do.
+**Khoảnh khắc nhân vật.** Anh cúi nhìn đôi giày của mình trên nền lạnh, đôi giày đáng lẽ đã được cởi ra. Dưới da cổ tay, cạnh vết sẹo, Hạt giống nhấp nháy đỏ. Kael biết rõ thứ đang xảy ra với mình, vì anh từng làm điều này với người khác. Anh không nói gì.
 
-**Nút nối.** Máy nhận thư ở hành lang nhả một phiếu không cần tài khoản. “Mang bệnh án này tới một người vẫn còn được chữa.” Mặt sau là sơ đồ cửa hậu cần, có dấu bút chì đánh chéo ở lối Kael từng mở khi còn làm thanh tra.
+**Nút nối.** Trong lúc anh còn chưa biết đêm nay ngủ ở đâu, chiếc máy nhận thư cũ ở cuối hành lang nhả ra một tờ phiếu không đòi tài khoản. “Mang bệnh án này tới một người vẫn còn được chữa.” Mặt sau là sơ đồ một cửa hậu cần. Ai đó đã dùng bút chì đánh chéo đúng lối mà Kael từng lén mở hồi còn làm thanh tra. Người viết biết anh là ai, và vẫn chọn nhờ anh.
 
 **Cho biên kịch [ĐỀ XUẤT M8].** Người gửi là cư dân Cấp 1 từng đi qua lối ấy, biết Kael đã rời SENTINEL và từ chối trợ cấp tái định cư. Chỉ cho người chơi thấy nét bút. Món nợ khóa khoang ngủ riêng của Kael. Việc đình chỉ toàn bộ quyền hành chính ở P02 là tình trạng của người đưa tin.
 
 ### P02 — “Một người không có mã” · Hành lang hậu cần
 
-**Mục đích:** Giới thiệu Người Không Tồn Tại như một con người cụ thể,
-không phải một phe trừu tượng.
+**Mục đích:** Giới thiệu Người Không Tồn Tại như một con người cụ thể, không phải một phe trừu tượng.
 
-**Gameplay:** Tìm đường qua hệ thống cổng nhận dạng; mini-puzzle tắt
-quét trong khoảng thời gian giới hạn bằng một ngắt kết nối vật lý, không
-phải hack cả mạng UTOPIA.
+**Gameplay:** Tìm đường qua hệ thống cổng nhận dạng; mini-puzzle tắt quét trong khoảng thời gian giới hạn bằng một ngắt kết nối vật lý, không phải hack cả mạng UTOPIA.
 
-**Diễn biến.** Người đưa tin đang giữ giấy chuyển hồ sơ của Nia. Họ nhớ mã kho và chỉ cho Kael chỗ băng tay dù cổng cứ báo không có người đứng trước máy. Đội thu hồi tới lấy túi hồ sơ.
+**Diễn biến.** Lần theo sơ đồ, Kael gặp người đưa tin đang kẹt trước một cánh cổng. Họ đứng ngay đó, thở hổn hển, tay ôm giấy chuyển hồ sơ của Nia, còn máy cứ lặp lại rằng không có ai trước cửa. Họ đã quen với chuyện này tới mức không buồn cãi, chỉ nhờ Kael giữ hộ miếng băng trên tay rồi đọc mã kho thuộc lòng. Phía sau, đội thu hồi đang tới. Chúng chỉ cần chiếc túi.
 
 **Hai lượt hướng dẫn.** Dùng *Can thiệp → Che chắn* để đưa người bị thương ra khỏi đường quét, rồi chọn giữ túi hoặc giữ cửa cho họ. Cứu được cả hai nếu đã mở chốt tay. Nếu mất túi, người đưa tin còn cuống biên nhận. Nếu hụt cửa, nhân viên hậu cần đưa họ sang lối phụ, mất lời khai trực tiếp. Luôn còn mã tiếp nhận để người giám hộ xin lại hồ sơ ở P04.
 
@@ -110,105 +84,81 @@ phải hack cả mạng UTOPIA.
 
 **Mục đích:** Cho Orin xuất hiện bằng năng lực của mình.
 
-**Gameplay:** Đường đi phân nhánh, chuyển vật liệu qua cổng, một lần hỗ
-trợ chiến đấu nếu người chơi chọn tuyến nguy hiểm.
+**Gameplay:** Đường đi phân nhánh, chuyển vật liệu qua cổng, một lần hỗ trợ chiến đấu nếu người chơi chọn tuyến nguy hiểm.
 
-**Diễn biến.** Orin nhận chở Kael theo tuyến giao hàng ngoài hợp đồng. Tiền công là một đôi tay phụ sửa khóa cho bà cụ cuối hành lang. Kael phải ở lại đến khi bà tự mở được cửa từ cả hai phía.
+**Diễn biến.** Muốn tới VITA mà không qua cổng chính thì phải đi nhờ xe hàng, và người lái chuyến ấy là Orin. Anh nhìn Kael một lượt, không hỏi tên, chỉ nói tiền công là một đôi tay. Bà cụ ở cuối hành lang bị kẹt ổ khóa đã mấy hôm. Kael sẽ ở lại phụ cho tới khi bà tự mở được cửa từ cả hai phía.
 
-**Đời thường.** Orin bảo Kael đứng bên trong căn hộ rồi đóng thử cửa. Tay nắm xoay trơn. Bà cụ bên ngoài hỏi vọng vào “Nếu cậu là tôi, cậu gọi ai?” Kael phải chờ bà đưa chiếc thìa dẹt qua khe dưới cửa. Orin thay lẫy tạm, hẹn lắp chốt mới trước ca đêm ở Arc II. Cuộc đụng độ trên đường vận chuyển kết thúc trước nhịp này.
+**Đời thường.** Orin bảo Kael đứng vào trong căn hộ rồi đóng thử cửa. Tay nắm xoay trơn, không ăn vào đâu cả. Cựu thanh tra bị nhốt trong nhà một bà cụ, còn bà thì đứng ngoài hành lang hỏi vọng vào: “Nếu cậu là tôi, cậu gọi ai?” Anh không có câu trả lời, đành chờ bà luồn chiếc thìa dẹt qua khe dưới cửa. Orin thay tạm cái lẫy, hẹn trước ca đêm sẽ quay lại lắp chốt mới, lời hẹn anh giữ ở Arc II. Cuộc đụng độ trên đường vận chuyển kết thúc trước nhịp này.
 
-**Nút nối.** Orin để lại mã gọi kho trên cán thìa. Giữ liên lạc mở đường vận chuyển có Orin ở B03. Nếu từ chối, kỹ thuật viên VITA vẫn nhận kiện tại bệnh viện.
+**Nút nối.** Lúc chia tay, Orin khắc mã gọi kho lên cán chiếc thìa rồi đưa cho Kael. Giữ liên lạc thì về sau có anh cùng đi chuyến hàng ở B03. Nếu Kael từ chối, kỹ thuật viên VITA vẫn nhận kiện tại bệnh viện.
 
 ### P04 — “Người có quyền sửa ký ức” · Cổng bệnh viện VITA
 
 **Mục đích:** Lyra gia nhập, hình thành sự phụ thuộc lẫn nhau.
 
-**Gameplay:** Lyra mở một cổng dữ liệu lâm sàng được cấp quyền hợp pháp;
-Kael giữ đường thoát cho nhóm. Tutorial kỹ năng *Đối chiếu*: phát hiện
-dòng dữ liệu sai lệch, không đọc được suy nghĩ.
+**Gameplay:** Lyra mở một cổng dữ liệu lâm sàng được cấp quyền hợp pháp; Kael giữ đường thoát cho nhóm. Tutorial kỹ năng *Đối chiếu*: phát hiện dòng dữ liệu sai lệch, không đọc được suy nghĩ.
 
-**Diễn biến.** Elin Senn, người giám hộ của Nia, đối chiếu mã tiếp nhận và cho phép Lyra xem đúng phần dữ liệu liên quan. Lyra quay sang Kael, tự giới thiệu bằng cả họ tên. “Lyra Voss.” Kael khựng nửa giây, ngón tay dừng trên dòng họ. Mục nhật ký mờ hiện lên *Mình đã thấy họ này ở đâu?* Anh khép sổ trước khi cô nhìn sang. Người chơi thấy anh chủ động giấu phản ứng ấy.
+**Diễn biến.** Elin Senn đợi ở cổng đã lâu. Nghe Kael đọc mã tiếp nhận, chị dò từng số trên tờ giấy của mình rồi mới thở ra, và cho phép Lyra mở đúng phần hồ sơ của Nia, không hơn. Xong việc, cô kỹ thuật viên quay sang Kael, giới thiệu đàng hoàng cả họ lẫn tên: “Lyra Voss.” Ngón tay Kael dừng lại trên dòng họ. Chỉ nửa giây. Trong nhật ký hiện lên một dòng mờ, *Mình đã thấy họ này ở đâu?*, rồi anh khép sổ. Lyra kịp thấy bàn tay ấy dừng lại, nhưng không thấy dòng chữ. Người chơi biết anh vừa giấu một điều, và từ đây phải giữ kín cùng anh.
 
-Lyra chép riêng một mã tham chiếu MNEMOS có dấu chuyển tiếp SENTINEL. Cô chưa thể xác minh hồ sơ của cha. Không hiển thị nội dung hồ sơ cũ, tên người thụ lý hay khoảng thời gian Kael đã xem. Một y tá nhờ họ tránh đường. Chiếc xe đẩy đi qua, một bệnh nhân đang ôm chậu húng quế vừa được phép mang về nhà.
+Lyra cũng có điều giấu lại. Trong lúc đối chiếu, cô thấy một mã tham chiếu MNEMOS mang dấu chuyển tiếp của SENTINEL và lặng lẽ chép nó vào sổ riêng. Cô chưa thể xác minh điều gì về cha mình. Không hiển thị nội dung hồ sơ cũ, tên người thụ lý hay khoảng thời gian Kael đã xem. Một y tá nhờ hai người tránh đường cho xe đẩy. Người bệnh ngồi trên xe đang ôm chậu húng quế, vừa được phép mang nó về nhà.
 
 ## HỒI A — NGƯỜI BỆNH CÓ TÊN
 
 ### A01 — “Em chỉ muốn đi học” · Phòng bệnh Nia
 
-**Mục đích:** Trao cho lựa chọn cuối một khuôn mặt và ước muốn không
-liên quan chính trị.
+**Mục đích:** Trao cho lựa chọn cuối một khuôn mặt và ước muốn không liên quan chính trị.
 
-**Đời thường.** Nia nhờ người chơi vẽ đường từ cổng trường đến chỗ em ngồi. Kael chọn lối ngắn nhất. Em xóa đi, vòng qua sân sau.
+**Đời thường.** Nia không hỏi hai người khách là ai. Em đang vẽ dở đường từ cổng trường vào lớp và cần người giữ hộ mép giấy. Kael nhìn sơ đồ rồi vạch luôn lối ngắn nhất, thói quen của người từng lên kế hoạch cho các cuộc vây ráp. Em lấy tẩy xóa đi, vẽ lại một đường vòng qua sân sau.
 
 > **Nia** — Lối kia cô thấy.  
 > **Kael** — Em đi trễ à?  
 > **Nia** — Chưa. Em tính trước thôi.
 
-Em ghi “Khu 7” vào ô địa chỉ để bạn gửi bài. Cho phép cất bức vẽ hoặc cùng em viết thư ở V-S04. Nếu bỏ qua nhiệm vụ, người chơi vẫn biết nhà em ở đâu.
+Rồi em ghi “Khu 7” vào ô địa chỉ, để bạn biết chỗ mà gửi bài. Người chơi có thể cất bức vẽ, hoặc cùng em viết thư ở V-S04. Nếu bỏ qua nhiệm vụ, họ vẫn biết nhà em ở đâu.
 
-**Diễn biến:** Nia Senn, 12 tuổi, hỏi có thể trở lại trường sau ghép tim
-không. Người giám hộ muốn cứu em; bác sĩ cảnh báo ca ghép cần linh kiện
-tương thích và gói bảo trì. Không để Nia tự đóng vai người đại diện cho
-tất cả bệnh nhân, cũng không xem lời nói của trẻ nhỏ là thay thế cho sự
-đồng thuận y khoa của người giám hộ.
+**Diễn biến.** Nia hỏi sau khi ghép tim em có được đi học lại không. Trong phòng không ai trả lời ngay. Elin muốn cứu em bằng mọi giá, nhưng bác sĩ vừa nhắc rằng quả tim nhân tạo phải đi với đúng đời van, và cái van ấy sẽ cần bảo trì suốt nhiều năm sau mổ. Em nghe người lớn im lặng và hiểu nhiều hơn họ tưởng. Dù vậy, em chỉ nói cho mình. Đừng để em thành người đại diện cho mọi bệnh nhân, và đừng coi lời của em là sự đồng thuận y khoa thay cho người giám hộ.
 
-**Dấu hiệu thế giới:** Nia nói không muốn ai dùng tên em trên áp phích.
+**Dấu hiệu thế giới.** Ngoài hành lang có dán áp phích gây quỹ. Nia dặn: đừng ai in tên em lên đó.
 
 ### A02 — “Một điều đã biến mất” · Khu trị liệu DREAM
 
-**Mục đích:** Foreshadow Core bằng một triệu chứng nhỏ, chưa giải thích
-siêu hình.
+**Mục đích:** Foreshadow Core bằng một triệu chứng nhỏ, chưa giải thích siêu hình.
 
-**Gameplay:** Quan sát bệnh nhân sau trị liệu và một buổi đồng bộ mẫu có
-đủ điều kiện lâm sàng.
+**Gameplay:** Quan sát bệnh nhân sau trị liệu và một buổi đồng bộ mẫu có đủ điều kiện lâm sàng.
 
-**Diễn biến:** Một người kể đã hết sợ phẫu thuật nhưng không diễn tả
-được cảm giác sợ trước đây. Lyra hỏi về mức độ đồng thuận và được đưa
-xem nhật ký điều trị chỉ giới hạn cho ca ấy.
+**Diễn biến.** Lyra từng ngồi ở phía bên kia của những chiếc ghế này, nên cô biết phải hỏi gì. Một bệnh nhân vừa xong phiên, vui vẻ kể rằng mình không còn sợ mổ nữa. Cô hỏi trước đây nỗi sợ ấy thế nào. Người kia nghĩ một lúc, cười, rồi lại nghĩ. Họ không tìm ra. Lyra hỏi thêm về giấy đồng thuận và được cho xem nhật ký điều trị, chỉ trong phạm vi ca này.
 
 **Thao tác.** Đồng hồ trên trạm có dây đếm từ 20:00. Kỹ thuật viên kiểm ghế, điện, làm mát và niêm khóa. Khi phiên kết thúc, họ ngắt dây thử trước mặt Lyra. Một lệnh từ bàn trực dừng ở đầu cáp ngoài. Người chơi chỉ quan sát lần này, tự thao tác ở C05.
 
-**Dư âm:** Kael cho rằng đó là thuốc tốt; Lyra không bác bỏ, nhưng ghi
-lại một dấu hỏi.
+**Dư âm.** Ra tới hành lang, Kael nói đó là một loại thuốc tốt. Anh nghĩ thế thật. Lyra không cãi. Cô chỉ vẽ một dấu hỏi vào sổ, đậm hơn bình thường.
 
 ### A03 — “Thorne không muốn thắng tranh luận” · Phòng trực bác sĩ
 
-**Mục đích:** Giới thiệu Aris Thorne như một bác sĩ hiểu cả rủi ro từ
-độc quyền lẫn nguy cơ từ bản bẻ khóa.
+**Mục đích:** Giới thiệu Aris Thorne như một bác sĩ hiểu cả rủi ro từ độc quyền lẫn nguy cơ từ bản bẻ khóa.
 
 **Gameplay:** Mở bảng tương thích thiết bị, lựa chọn thứ tự đọc hồ sơ.
 
-**Diễn biến:** Thorne chỉ ra một giao thức bảo trì độc lập cho van tim
-của Nia, nhưng dữ liệu an toàn trên các thế hệ khác còn thiếu. Một ca
-thử nghiệm thất bại trước đó là có thật. Kael có thể trách Thorne chậm
-chạp; Thorne đáp rằng chính bệnh nhân gánh hậu quả nếu họ quá tự tin.
+**Diễn biến.** Aris Thorne tiếp họ giữa hai ca trực và không có thì giờ để thuyết phục ai. Ông thừa nhận có một cách bảo trì van của quả tim nhân tạo sắp ghép cho Nia mà không cần VITA. Ông cũng nói luôn điều họ không muốn nghe: với các đời van khác, dữ liệu còn thiếu, và một ca thử trước đây đã thất bại. Kael có thể trách ông chậm chạp. Thorne không giận. Ông chỉ bảo rằng nếu mình tự tin quá, người trả giá sẽ là bệnh nhân.
 
-**Mở sổ điều tra.** Thorne đặt ba khay cạnh nhau. Khay thứ nhất cần nhật ký kỹ thuật có nguồn. Khay thứ hai còn trống vì bệnh nhân ngừng tái khám. Khay cuối chờ kết quả thử theo đời van. Người chơi lắp thẻ mẫu từ A01 vào đúng khay và thấy lịch kiểm tra bị bỏ trống. Thorne giữ chỗ mổ cho Nia và chỉ cho người giám hộ tuyến VITA dự phòng.
+**Mở sổ điều tra.** Thay vì tranh luận tiếp, ông đặt ba cái khay xuống bàn. Khay thứ nhất chờ nhật ký kỹ thuật có nguồn. Khay thứ hai trống trơn, vì những người đáng lẽ nằm trong đó đã thôi tái khám. Khay cuối chờ kết quả thử theo đời van. Người chơi lắp thẻ mẫu từ A01 vào đúng chỗ và nhìn thấy lịch kiểm tra bị bỏ trống. Dù cuộc điều tra đi tới đâu, Thorne vẫn giữ chỗ mổ cho Nia và chỉ cho Elin tuyến VITA dự phòng.
 
 ### A04 — “Người cứu mạng và người gửi hóa đơn” · Khu tiếp nhận
 
 **Mục đích:** Cho thấy người ủng hộ VITA có lý lẽ thật.
 
-**Gameplay:** Nói chuyện với ba đại diện bệnh nhân: muốn tiếp tục VITA,
-muốn chuyển ngay, không thể chuyển vì thiết bị cũ.
+**Gameplay:** Nói chuyện với ba đại diện bệnh nhân: muốn tiếp tục VITA, muốn chuyển ngay, không thể chuyển vì thiết bị cũ.
 
-**Diễn biến:** Một bệnh nhân đã sống hơn hai mươi năm nhờ cấy ghép nói
-thẳng: họ không tham gia thử nghiệm tự phát. Bệnh nhân khác bị cắt gói
-bảo trì muốn có lựa chọn. Nhóm thiết bị cũ sợ cả hai phương án bỏ rơi
-mình.
+**Diễn biến.** Sau khi nghe Thorne, dễ nghĩ rằng ai cũng đang chờ được giải thoát khỏi VITA. Khu tiếp nhận cho thấy khác. Một người đã sống thêm hơn hai mươi năm nhờ cấy ghép nói thẳng rằng họ không tham gia thử nghiệm tự phát của ai hết. Người ngồi cạnh vừa bị cắt gói bảo trì, chỉ muốn có một nơi khác để đi. Cuối dãy ghế là những người mang thiết bị đời cũ. Họ nghe cả hai bên và lo rằng bên nào thắng thì mình cũng bị bỏ lại.
 
-**Tác dụng:** Không biến “bệnh nhân tự chọn” thành một lá phiếu tập thể
-xóa quyền quyết định lâm sàng của từng người.
+**Tác dụng:** Không biến “bệnh nhân tự chọn” thành một lá phiếu tập thể xóa quyền quyết định lâm sàng của từng người.
 
 ### A05 — “Selene đưa ra người đã chết” · Phòng họp y đức
 
-**Mục đích:** Đưa phản diện tư tưởng vào trực diện trước khi người chơi
-có đủ bằng chứng.
+**Mục đích:** Đưa phản diện tư tưởng vào trực diện trước khi người chơi có đủ bằng chứng.
 
-**Gameplay:** Đối thoại có hai bộ hồ sơ, người chơi phải phân biệt dữ
-liệu được xác nhận và suy đoán.
+**Gameplay:** Đối thoại có hai bộ hồ sơ, người chơi phải phân biệt dữ liệu được xác nhận và suy đoán.
 
-**Diễn biến.** Selene đặt van cũ trong túi niêm phong cạnh hồ sơ tử vong do firmware bẻ khóa. Người chơi thử ghép hồ sơ với ca Nia. Mã đời van khác nhau. Kael đưa danh sách những người không còn tái khám. Selene lật đến cột nguyên nhân. Cột này cũng trống.
+**Diễn biến.** Selene Vey không cho gọi bảo vệ. Bà mời họ ngồi, đặt lên bàn một chiếc van cũ trong túi niêm phong, bên cạnh hồ sơ của người đã chết vì firmware bẻ khóa. Bà nhớ tên người đó. Người chơi thử ghép hồ sơ này với ca của Nia và thấy mã đời van không khớp. Đến lượt Kael, anh đưa ra danh sách những người không còn tái khám. Selene đọc hết, lật tới cột nguyên nhân. Cột ấy trống, và lần đầu tiên bà không có sẵn câu trả lời.
 
 > **Selene** — Tôi biết người này chết vì đâu. Còn những người của anh?  
 > **Kael** — Bà ngừng đếm họ từ ngày nào?
@@ -221,13 +171,9 @@ liệu được xác nhận và suy đoán.
 
 **Mục đích:** Điều tra có đối chứng, không chỉ hack lấy bí mật.
 
-**Gameplay:** Ghép ba bảng ca bệnh: theo dõi đủ kỳ, rơi khỏi bảo trì, và
-biến chứng có xác nhận; mini-puzzle số liệu.
+**Gameplay:** Ghép ba bảng ca bệnh: theo dõi đủ kỳ, rơi khỏi bảo trì, và biến chứng có xác nhận; mini-puzzle số liệu.
 
-**Diễn biến:** Lyra phát hiện mẫu an toàn chính thức đã loại một nhóm
-không còn đủ Cred để tái khám. Bản báo cáo không nói dối mọi chỉ số,
-nhưng định nghĩa “bệnh nhân được theo dõi” che mất những người biến mất
-khỏi dữ liệu.
+**Diễn biến.** Lyra ngồi với các bảng số liệu tới khuya. Không có con số nào bị bịa. Phải tới khi đặt ba bảng cạnh nhau, cô mới thấy chỗ hổng: người nào hết Cred để tái khám thì thôi được tính là “bệnh nhân được theo dõi”. Họ không nằm trong cột an toàn, cũng không nằm trong cột tử vong. Họ chỉ đơn giản là không còn ở đó.
 
 **Kết quả.** Tách “mất theo dõi” khỏi “tử vong đã xác nhận”. Lưu đối chứng có dấu giờ và chữ ký để đạt `CLINICAL_EVIDENCE` *Đủ cục bộ*. Nếu chỉ chép con số, người chơi thấy ngay ô nguồn trống. Có thể trở lại xin xác nhận đến trước B06. Tạo thêm bản ngoại tuyến có chữ ký cho Lyra để giữ cả hai mục tiêu ở B06. V-S02 giúp tìm người làm chứng, không buộc họ công khai tên.
 
@@ -237,11 +183,11 @@ khỏi dữ liệu.
 
 **Gameplay:** Đối thoại không có nút “xin lỗi để tăng quan hệ”.
 
-**Diễn biến.** Rin đưa người bị thương tới quầy cấp cứu. Để xe qua trước. Sau đó anh đặt bảng 47 đơn khiếu nại nứt kính lên chiếc ghế trống bên Kael. Đọc [đoạn đối chất hiện tại trong Đêm 47](./UTOPIA_Dem_47_Ban_luu_canh.md) làm mẫu cho nhánh nhận trách nhiệm. Kael không nhận ra Rin. Bảy năm trước, anh chỉ thấy mã `47-19` và đã chọn không xin xem tên người chết. Giờ anh không thể trả lời. Rin nói “Mira Ahn.” Giữ cảnh Kael từ chối tra tên cho hồi tưởng gần Arc V.
+**Diễn biến.** Rin đưa một người bị thương vào cấp cứu. Kael nép sang bên nhường xe đẩy như mọi người khác. Chỉ khi bệnh nhân đã qua cửa, Rin mới quay lại, đặt tấm bảng nứt kính ghi 47 đơn khiếu nại xuống chiếc ghế trống cạnh Kael. Kael không nhận ra anh. Bảy năm trước, trên màn hình chỉ có mã `47-19`, và anh đã chọn không xem người chết tên gì. Bây giờ em trai cô đứng trước mặt, hỏi đúng điều đó. Đọc [đoạn đối chất trong Đêm 47](./UTOPIA_Dem_47_Ban_luu_canh.md) làm mẫu cho nhánh nhận trách nhiệm. Giữ cảnh Kael từ chối tra tên cho phần hồi tưởng gần Arc V.
 
 **Ba cách đáp.** Viện dẫn thủ tục để né trách nhiệm giữ `RIN_RECORD` ở *Thiếu*. Im lặng nghe hết hoặc nhận riêng việc đã ký đạt *Đủ cục bộ*. Nhận trách nhiệm rồi ký công khai lời khai của chính mình tại bàn dân sự đạt *Bền vững*. Không đưa danh tính người khiếu nại lên màn hình chung. Rin giữ bản gốc, không tha thứ. Arc II còn cơ hội công khai nếu trước đó Kael chưa làm được.
 
-**Sau khi Rin đi.** Lyra thấy Kael viết “Mira Ahn” lên mặt sau phiếu gửi đồ. Anh viết rất nhỏ, chừa gần nguyên tờ giấy. Giữ tờ phiếu đến D04.
+**Sau khi Rin đi.** Lyra quay lại tìm Kael và bắt gặp anh đang viết “Mira Ahn” lên mặt sau tờ phiếu gửi đồ. Chữ rất nhỏ, nằm sát mép, phần giấy còn lại để trắng gần hết. Cô không hỏi. Giữ tờ phiếu đến D04.
 
 **Mở B03–B05.** Chọn thứ tự tự do, có thể bỏ qua cả ba. Trước B06, Thorne báo rõ thứ gì đã thử, ai sẽ giám sát và kệ nào còn trống. Đi tiếp chỉ đóng các chuyến đi xa. C01 còn một việc khẩn cấp tại bệnh viện.
 
@@ -249,19 +195,15 @@ khỏi dữ liệu.
 
 **Mục đích:** Xây MEDICAL_REDUNDANCY bằng vật tư thật.
 
-**Gameplay:** Dungeon ngắn: kiểm tra bộ phận tương thích, chọn vận
-chuyển an toàn thay vì lấy tất cả; Orin hỗ trợ nếu đã giữ liên lạc P03.
+**Gameplay:** Dungeon ngắn: kiểm tra bộ phận tương thích, chọn vận chuyển an toàn thay vì lấy tất cả; Orin hỗ trợ nếu đã giữ liên lạc P03.
 
-**Diễn biến:** Một kho phụ tùng hợp chuẩn cũ tồn tại nhưng chưa có người
-hiệu chuẩn. Có thể lấy linh kiện, nhưng nếu không có bác sĩ kiểm tra thì
-phụ tùng không tự động trở thành an toàn.
+**Diễn biến.** Thorne nhắc tới một kho phụ tùng cũ, hàng hợp chuẩn hẳn hoi nhưng đã lâu không ai hiệu chuẩn. Đứng giữa những kệ đầy ắp, rất dễ muốn vơ hết mang về. Nhưng một chiếc van chưa qua tay người kiểm tra thì mới chỉ là một chiếc van. Lấy gì, lấy bao nhiêu và ai sẽ đứng tên nhận là việc người chơi phải tính ngay tại đây.
 
 **Kết quả.** Giao kiện còn niêm cho tổ kỹ thuật của Thorne. Nếu người chơi chờ hiệu chuẩn và ghi tên người nhận ca, mở dự phòng tại chỗ. Nếu chỉ giao kiện, vật tư chờ kiểm và chưa thể dùng. Tổ nhận ca hoặc kỹ thuật viên hoàn tất B04 có thể giữ tuyến thứ ba ở C02.
 
 ### B04 — “Một chữ ký chưa chắc là đồng thuận” · Phòng thử nghiệm \[nhánh chuẩn bị\]
 
-**Mục đích:** Hình thành bằng chứng thử nghiệm và quyền chọn của bệnh
-nhân.
+**Mục đích:** Hình thành bằng chứng thử nghiệm và quyền chọn của bệnh nhân.
 
 **Gameplay.** Dùng bàn mô phỏng và van mẫu. Lyra đối chiếu dấu giờ bị sửa với sổ giấy. Kael bảo vệ kỹ thuật viên khi máy phản ứng quá ngưỡng. Không lắp thử lên bệnh nhân.
 
@@ -271,39 +213,29 @@ nhân.
 
 ### B05 — “Ai đại diện cho người bệnh?” · Hội đồng bệnh nhân \[nhánh chuẩn bị\]
 
-**Mục đích:** Tách quyền giám sát tập thể khỏi đồng thuận điều trị từng
-người.
+**Mục đích:** Tách quyền giám sát tập thể khỏi đồng thuận điều trị từng người.
 
-**Gameplay:** Ba phiên gặp riêng; trình bằng chứng và cam kết; có thể từ
-chối đòi phiếu nếu một bệnh nhân không muốn bị công khai hồ sơ.
+**Gameplay:** Ba phiên gặp riêng; trình bằng chứng và cam kết; có thể từ chối đòi phiếu nếu một bệnh nhân không muốn bị công khai hồ sơ.
 
-**Diễn biến:** Hội đồng có thể phê duyệt quan sát thử nghiệm, yêu cầu
-kiểm toán và cử người chứng kiến. Họ **không có quyền bãi nhiệm
-Selene**, không áp đặt thay quyết định của bác sĩ/người giám hộ.
+**Diễn biến.** Những người ở A04 giờ ngồi quanh cùng một bàn, và họ không dễ đồng ý với nhau. Có người không muốn hồ sơ của mình bị đem ra đọc, và họ được quyền từ chối. Hội đồng có thể cho phép quan sát thử nghiệm, yêu cầu kiểm toán, cử người chứng kiến. Họ **không có quyền bãi nhiệm Selene**, cũng không quyết định thay bác sĩ hay người giám hộ. Quyền lực của họ nhỏ hơn Kael mong đợi. Nhưng đây là lần đầu tiên họ có được nó.
 
-**Kết quả:** PATIENT_OVERSIGHT tăng khi thủ tục minh bạch, CIVIL_MANDATE
-bắt đầu có bằng chứng nhân dân tự tổ chức.
+**Kết quả:** PATIENT_OVERSIGHT tăng khi thủ tục minh bạch, CIVIL_MANDATE bắt đầu có bằng chứng nhân dân tự tổ chức.
 
 ### B06 — “Bản sao của Edda” · Trung tâm liên lạc dịch vụ
 
-**Mục đích:** Đưa phe Tiếp Quản vào như tác nhân cạnh tranh có hiệu quả
-thật.
+**Mục đích:** Đưa phe Tiếp Quản vào như tác nhân cạnh tranh có hiệu quả thật.
 
-**Gameplay:** Theo dấu một lệnh sao chép firmware đi qua mạng dịch vụ;
-chọn bảo vệ hồ sơ bệnh án đang dùng hoặc truy vết bản sao.
+**Gameplay:** Theo dấu một lệnh sao chép firmware đi qua mạng dịch vụ; chọn bảo vệ hồ sơ bệnh án đang dùng hoặc truy vết bản sao.
 
-**Diễn biến.** Người của Edda muốn lập tuyến bảo trì riêng. Trạm nhận hai yêu cầu đồng thời. Nếu Lyra đã giữ bản ngoại tuyến có chữ ký ở B01, cô bảo toàn hồ sơ và lần theo đường sao chép. Nếu chưa, chọn giữ bản gốc tại viện hoặc bám dấu bản sao. Chọn bám dấu khiến nhóm mất chuỗi xác thực kỹ thuật, vẫn còn hồ sơ điều trị của Thorne. Kết quả hiện trực tiếp trên hai ô *Nguồn còn xác thực* và *Đã định vị đường rò*. Chỉ khóa đường rò ở C05.
+**Diễn biến.** Đúng lúc chứng cứ bắt đầu thành hình, trạm liên lạc báo có hai việc cùng xảy ra: hồ sơ bệnh án đang bị truy cập, và một bản firmware đang được sao đi nơi khác. Người của Edda làm việc này, vì họ muốn dựng một tuyến bảo trì riêng và không định chờ ai cho phép. Nếu Lyra đã giữ bản ngoại tuyến có chữ ký từ B01, cô vừa bảo toàn được hồ sơ vừa lần theo đường sao chép. Nếu chưa, phải chọn giữ bản gốc tại viện hoặc bám theo dấu bản sao. Bám dấu thì mất chuỗi xác thực kỹ thuật, nhưng hồ sơ điều trị của Thorne vẫn còn. Kết quả hiện trên hai ô *Nguồn còn xác thực* và *Đã định vị đường rò*. Chỉ khóa được đường rò ở C05.
 
-**Lưu ý:** Phe Cấp Tiến có thể đề nghị hỗ trợ tiết lộ bí mật nhưng không
-mặc nhiên đồng tình với việc Edda chiếm dữ liệu. Hai phe bất đồng về chủ
-quyền của bệnh nhân, không cùng một “phe xấu”.
+**Lưu ý:** Phe Cấp Tiến có thể đề nghị hỗ trợ tiết lộ bí mật nhưng không mặc nhiên đồng tình với việc Edda chiếm dữ liệu. Hai phe bất đồng về chủ quyền của bệnh nhân, không cùng một “phe xấu”.
 
 ## HỒI C — PHÒNG GHÉP TIM
 
 ### C01 — “Đèn đỏ trước cửa mổ” · Sảnh khu phẫu thuật
 
-**Mục đích:** Chuyển từ điều tra sang căng thẳng theo thời gian y tế,
-không tạo đồng hồ vô lý.
+**Mục đích:** Chuyển từ điều tra sang căng thẳng theo thời gian y tế, không tạo đồng hồ vô lý.
 
 **Gameplay.** Thorne đặt lịch mổ, bộ van được phép dùng và phiếu trực cạnh nhau. Người chơi được nhờ một tổ hoàn tất **một** việc tại chỗ trước khi phong tỏa khép lại.
 
@@ -313,11 +245,7 @@ không tạo đồng hồ vô lý.
 
 Không việc nào khôi phục bản gốc mất dấu ở B06. Dù chọn gì, ê-kíp vẫn chuẩn bị cả phương án cứu hộ VITA. Thorne chỉ vào ô nguồn tạm trên phiếu. “Nó chỉ đủ đưa con bé qua hành lang. Vào trong kia phải có người đem bộ thứ hai tới.” Hiển thị khoản nợ và nguy cơ mất hỗ trợ nếu bỏ lượt chuyển bộ cuối.
 
-**Diễn biến:** Lệnh an ninh kích hoạt vì có dấu hiệu firmware bị sao
-chép. Nia vẫn cần được phẫu thuật, nhưng cổng thiết bị bị phong tỏa để
-điều tra. Selene ra lệnh giữ máy hỗ trợ sống hoạt động và điều tra xâm
-nhập; đội trưởng Ysen Hale hiểu lệnh này như phải ngăn mọi nhóm không có
-quyền vào khu thiết bị.
+**Diễn biến.** Vụ sao chép làm còi an ninh kêu đúng đêm Nia lên bàn mổ. Nếu để chuyện vỡ to, SENTINEL sẽ có cớ bước vào phòng mổ, nên Selene xử lý bằng người của mình. Bà ra lệnh giữ máy hỗ trợ sống hoạt động và điều tra xâm nhập. Lệnh xuống tới đội trưởng Ysen Hale thì thành một ý đơn giản hơn: không ai lạ được vào khu thiết bị. Nia vẫn cần ca mổ ấy. Cánh cửa thì vừa khóa lại.
 
 ### C02 — “Ba đường dưới sàn kính” · Tầng kỹ thuật
 
@@ -339,22 +267,17 @@ quyền vào khu thiết bị.
 
 **Chơi.** Trên tấm khiên trong của Ysen có một con cá gấp từ dây đeo tay bệnh viện của con anh. Anh giữ cửa vì từng thấy một ca tử vong do firmware chưa kiểm định. Nếu cho anh xem biên bản thử đúng đời van, anh cho kỹ thuật viên qua và việc chờ ở C02 được xử lý trước trận. Nếu giữ kín hoặc chưa thử, tự xử lý ở lượt mở màn.
 
-**Điểm vênh.** Lệnh gốc yêu cầu duy trì hỗ trợ sống và điều tra xâm nhập. Ysen khóa cả lối của Thorne. Kael có thể biết ai đang lấy bản sao mà vẫn chưa biết ai phát lệnh cảnh báo.
+**Điểm vênh.** Lệnh của Selene yêu cầu duy trì hỗ trợ sống và điều tra xâm nhập. Ysen làm đúng theo cách anh hiểu, và khóa luôn lối vào của Thorne, người duy nhất có thể mổ cho Nia. Kael có thể đã biết ai lấy bản sao mà vẫn chưa biết ai phát lệnh cảnh báo.
 
-**Mấu chốt:** Hai bên muốn giữ bệnh nhân sống, nhưng không tin công cụ
-và thẩm quyền của nhau.
+**Mấu chốt.** Hai bên đều đang cố giữ cho cùng một đứa trẻ được sống. Họ chỉ không tin người đứng đối diện.
 
 ### C04 — BOSS: YSEN HALE · “Quyền vào phòng điều trị”
 
-**Loại trận:** Turn-based phòng vệ mục tiêu, có điều kiện kết thúc không
-sát thương.
+**Loại trận:** Turn-based phòng vệ mục tiêu, có điều kiện kết thúc không sát thương.
 
-**Đội hình khuyến nghị:** Kael + Lyra; Orin có thể xuất hiện như hỗ trợ
-môi trường nếu đã hoàn thành tuyến vận chuyển, không bắt buộc để thắng.
+**Đội hình khuyến nghị:** Kael + Lyra; Orin có thể xuất hiện như hỗ trợ môi trường nếu đã hoàn thành tuyến vận chuyển, không bắt buộc để thắng.
 
-**Mục tiêu thắng:** Giữ máy hỗ trợ sống trên ngưỡng an toàn, ngăn khóa
-phòng điều trị và khiến Ysen rút lệnh phong tỏa hoặc bị khống chế mà
-không phá hủy phòng máy.
+**Mục tiêu thắng:** Giữ máy hỗ trợ sống trên ngưỡng an toàn, ngăn khóa phòng điều trị và khiến Ysen rút lệnh phong tỏa hoặc bị khống chế mà không phá hủy phòng máy.
 
 **Luật thử [ĐỀ XUẤT 0.1].** Mỗi vòng Kael và Lyra có một hành động mỗi người. Hình khiên chỉ tuyến sẽ bị chặn, đèn trên sàn chỉ sự cố ở vòng kế tiếp. Ysen và hai thiết bị khống chế dùng phương tiện phi sát thương trong bệnh viện.
 
@@ -382,34 +305,21 @@ không phá hủy phòng máy.
 
 ### D01 — “Chọn đường bảo trì” · Trước phòng ghép
 
-**Mục đích:** Quyết định đạo đức chỉ xuất hiện sau khi người chơi đã
-hiểu hậu quả và có cơ hội chuẩn bị.
+**Mục đích:** Quyết định đạo đức chỉ xuất hiện sau khi người chơi đã hiểu hậu quả và có cơ hội chuẩn bị.
 
 **Chơi.** Trong khi ê-kíp chuẩn bị, người chơi xếp thẻ ba bệnh nhân A04 lên bảng phương án. Mỗi người tự nhận hoặc trả thẻ. Hiển thị người vẫn được bảo trì, người chưa có thiết bị tương thích và ai trả chi phí. Bảng chuyển cho Selene và đại diện bệnh nhân, không điều khiển máy tim. Nếu Nia cần cứu hộ ngay, đưa phiếu điều trị riêng lên trước, cắt thẳng tới D02 rồi trở lại hoàn tất D01 trước D03. Mã cảnh giữ nguyên.
 
-**Đường A — Chuyển đổi song song có đồng thuận:** Người muốn ở lại VITA
-vẫn được bảo trì, nhóm tương thích đủ điều kiện có thể dùng chuẩn độc
-lập. Cần khả năng kiểm tra liên tục, bác sĩ độc lập và đại diện bệnh
-nhân giám sát. Đây là phương án tốn người và vật tư, **không mặc định
-Nia chết vì tốn thời gian**.
+**Đường A — Chuyển đổi song song có đồng thuận:** Người muốn ở lại VITA vẫn được bảo trì, nhóm tương thích đủ điều kiện có thể dùng chuẩn độc lập. Cần khả năng kiểm tra liên tục, bác sĩ độc lập và đại diện bệnh nhân giám sát. Đây là phương án tốn người và vật tư, **không mặc định Nia chết vì tốn thời gian**.
 
-**Đường B — Công bố mở chuẩn nhanh:** Công bố giao thức kỹ thuật có căn
-cứ và đòi quyền sửa chữa, tăng tiếp cận nhanh. Nếu thiếu dữ liệu theo
-thế hệ thiết bị/đào tạo, biến chứng tăng; nếu chuẩn bị tốt, có thể đạt
-lợi ích lớn mà không bị kịch bản trừng phạt cố định. Không buộc mọi bệnh
-nhân phải chuyển đổi.
+**Đường B — Công bố mở chuẩn nhanh:** Công bố giao thức kỹ thuật có căn cứ và đòi quyền sửa chữa, tăng tiếp cận nhanh. Nếu thiếu dữ liệu theo thế hệ thiết bị/đào tạo, biến chứng tăng; nếu chuẩn bị tốt, có thể đạt lợi ích lớn mà không bị kịch bản trừng phạt cố định. Không buộc mọi bệnh nhân phải chuyển đổi.
 
-**Đường C — Thỏa thuận chuyển tiếp có giám sát:** Selene nhượng quyền
-sửa chữa với nhóm thiết bị cụ thể, giá và nghĩa vụ công khai số liệu
-được kiểm toán; độc quyền chưa hết. Quyền giám sát phải thực chất, không
-tự động tạo ra một nhà độc quyền mới dưới danh nghĩa cứu trợ.
+**Đường C — Thỏa thuận chuyển tiếp có giám sát:** Selene nhượng quyền sửa chữa với nhóm thiết bị cụ thể, giá và nghĩa vụ công khai số liệu được kiểm toán; độc quyền chưa hết. Quyền giám sát phải thực chất, không tự động tạo ra một nhà độc quyền mới dưới danh nghĩa cứu trợ.
 
-**Quyết định riêng.** Thorne và Elin xác nhận phương án tương thích đã được giải thích cho Nia. Em có thể hỏi, yêu cầu nghe lại hoặc nói điều mình sợ. Đại diện bệnh nhân không bỏ phiếu thay gia đình. Nếu không có phương án độc lập phù hợp, vẫn còn tuyến VITA. Tách màn hình ký thỏa thuận khỏi phiếu điều trị.
+**Quyết định riêng.** Trong lúc người lớn bàn chuyện chính sách, Thorne và Elin ngồi xuống bên giường Nia, giải thích lại phương án cho em lần nữa. Em có thể hỏi, xin nghe lại, hoặc nói ra điều mình sợ. Đại diện bệnh nhân không bỏ phiếu thay gia đình. Nếu không có phương án độc lập phù hợp, vẫn còn tuyến VITA. Tách màn hình ký thỏa thuận khỏi phiếu điều trị.
 
 ### D02 — “Trong phòng mổ” · Cảnh xen gameplay ngắn
 
-**Mục đích:** Cho người chơi cảm nhận hậu quả vật chất, không chỉ xem
-bảng thưởng/phạt.
+**Mục đích:** Cho người chơi cảm nhận hậu quả vật chất, không chỉ xem bảng thưởng/phạt.
 
 **Chơi.** Thorne đọc lại kế hoạch đã thống nhất. Người chơi ở ngoài phòng mổ. Khi tuyến thường ổn định, Kael kiểm tra tên người nhận ca. Nếu đang dùng nguồn vận chuyển tạm hoặc tuyến thường mất tải, Kael phải chuyển bộ dự trữ hoặc gọi tổ trực VITA đưa bộ thứ hai tới. Hụt thao tác sẽ tạm dừng để chọn lại.
 
@@ -417,7 +327,7 @@ bảng thưởng/phạt.
 
 ### D03 — “Người được cứu không phải bằng chứng của ta” · Hành lang sáng sớm
 
-**Chơi.** Đi lại hành lang đã qua ở C03. Tấm khiên chắn lối được dựng sát tường. Nếu Ysen tự mở cửa, anh đang giữ lối cho xe đẩy và vẫn từ chối ký ủng hộ công bố rộng. Nếu bị khống chế, một đồng nghiệp thay anh. Người bệnh mang thiết bị cũ ở A04 vẫn tới quầy lấy số.
+**Chơi.** Trời sáng. Người chơi đi lại đúng hành lang đã qua ở C03, lần này không ai chặn. Tấm khiên chắn lối được dựng sát tường. Nếu Ysen đã tự mở cửa, anh đang giữ lối cho xe đẩy, và vẫn từ chối ký ủng hộ việc công bố rộng. Nếu anh bị khống chế, một đồng nghiệp đứng thay. Ở quầy, người mang thiết bị cũ hôm trước vẫn tới lấy số như thường lệ.
 
 | Kết quả D02 | Vật người chơi chạm vào | Phản ứng |
 |---|---|---|
@@ -425,24 +335,21 @@ bảng thưởng/phạt.
 | Sống phụ thuộc bảo trì khẩn | Phiếu trực kèm hóa đơn mới | Người giám hộ gạch ngày lĩnh lương trên lịch, đếm số ngày tới lần kiểm tra tiếp. Cho người chơi chép lịch, không hứa xóa khoản nợ. |
 | Không qua khỏi | Túi đồ ở quầy trả vật dụng | Người giám hộ kéo khóa túi, mở lại để bỏ nốt chiếc giày còn dưới ghế. Kael có thể giữ cửa hoặc lùi sang bên. Không xuất hiện lời thoại hậu phẫu, lịch tái khám hay cảnh Nia đi học. |
 
-**Dư âm.** Qua cửa kính, người bệnh muốn ở lại VITA ở A04 tự đặt thẻ lên máy quét. Người chơi nhìn thấy phần việc mình đã thay đổi qua bảng D01 bên cạnh.
+**Dư âm.** Qua cửa kính, người bệnh từng nói muốn ở lại VITA tự tay đặt thẻ lên máy quét. Bảng D01 treo ngay bên cạnh cho người chơi thấy phần nào trong buổi sáng này là do mình thay đổi, và phần nào thì không.
 
 ### D04 — “Hóa đơn đi qua nhà máy” · Trạm thanh toán / lối về
 
-**Mục đích:** Móc nối trực tiếp sang LABORA, không phải hiện thông báo
-“Arc II đã mở khóa”.
+**Mục đích:** Móc nối trực tiếp sang LABORA, không phải hiện thông báo “Arc II đã mở khóa”.
 
-**Chơi.** Người thợ hàn dùng răng kéo găng qua hai ngón tay giả bị kẹt. Anh cho phép đối chiếu hai dòng trên phiếu của chính mình. Lyra che tên, giữ giờ và mã khấu trừ. Orin nhận ra dấu ca của Phân xưởng Ép 4. Nếu đã rời đội ở P03, anh có mặt tại quầy để nhận lại thùng vận chuyển. Không cần truy cập bệnh án Nia ở bất kỳ nhánh nào.
+**Chơi.** Ở quầy thanh toán, một người thợ hàn đang dùng răng kéo găng qua hai ngón tay giả bị kẹt. Thấy Kael nhìn, anh chìa luôn phiếu lương ra, chắc cũng muốn có ai giải thích giúp. Anh cho phép đối chiếu hai dòng trên phiếu của chính mình. Lyra che tên, giữ giờ và mã khấu trừ. Orin nhận ra ngay dấu ca của Phân xưởng Ép 4. Nếu đã rời đội ở P03, anh có mặt tại quầy để nhận lại thùng vận chuyển. Không cần truy cập bệnh án Nia ở bất kỳ nhánh nào.
 
-**Seraphine bắt máy.** Mã VITA–LABORA trùng định dạng từng xuất hiện trong hồ sơ Milo Krenn. Đây là lý do riêng khiến cô trả lời trên kênh kiểm toán độc lập. Người chơi chỉ nghe cô yêu cầu đọc lại dấu giữa hai mã rồi nhận bản đối chiếu. Cô chưa đến bệnh viện.
+**Seraphine bắt máy.** Kênh kiểm toán độc lập lẽ ra chỉ trả lời tự động. Nhưng mã VITA–LABORA trên phiếu trùng định dạng với thứ từng nằm trong hồ sơ Milo Krenn, nên lần này có người nhấc máy. Người chơi chỉ nghe một giọng nữ yêu cầu đọc lại dấu giữa hai mã, im lặng một lúc, rồi gửi bản đối chiếu. Cô chưa đến bệnh viện.
 
-**Cảnh lặng · Bản sao không có tên chị.** Bên máy nước, người chơi đặt hai cốc xuống ghế. Kael cứ gấp mở mép phiếu ghi tên Mira. Lyra nhìn tay anh và nhớ khoảnh khắc anh dừng lại ở P04. Cô giữ mảnh mã trong túi, đẩy cốc nước sang. “Qua xưởng anh định giải thích dòng trừ này thế nào?” Kael mở tờ phiếu ra, lần này để nó nằm yên.
+**Cảnh lặng · Bản sao không có tên chị.** Xong việc, hai người ngồi lại bên máy nước. Người chơi đặt hai cốc xuống ghế. Kael cứ gấp rồi mở mép tờ phiếu có tên Mira. Lyra nhìn tay anh và nhớ tới lúc nó dừng lại ở cổng bệnh viện, khi cô nói họ của mình. Cô giữ mảnh mã trong túi, không nhắc gì tới nó, chỉ đẩy cốc nước sang. “Qua xưởng anh định giải thích dòng trừ này thế nào?” Kael mở tờ phiếu ra. Lần này anh để nó nằm yên.
 
-**Nối việc.** Phe Cấp Tiến muốn công khai hợp đồng, phe Tiếp Quản muốn quản quỹ. Người thợ lật mặt sau tờ bảng ca. Anh khoanh nửa ca thứ năm của kỳ phân công tới. Kael chỉ thấy mặt trước ghi “xin nghỉ”. Để người thợ lật tờ giấy và sửa nét gạch của Kael ở [Arc II, P01](./UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md).
+**Nối việc.** Tin về phiếu lương lan nhanh. Phe Cấp Tiến muốn công khai hợp đồng, phe Tiếp Quản muốn đứng ra quản quỹ. Người thợ thì chỉ cần đúng một việc. Anh lật mặt sau tờ bảng ca, khoanh nửa ca thứ năm của kỳ phân công tới. Kael mới kịp thấy mặt trước ghi “xin nghỉ”. Để người thợ lật tờ giấy và sửa nét gạch của Kael ở [Arc II, P01](./UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md).
 
-**Câu cuối đề xuất:** “Nếu nghỉ làm, tôi mất tay. Nếu tiếp tục làm, tôi
-mất thời gian còn lại với con.” (Lời công nhân, không phải kết luận của
-người dẫn chuyện.)
+**Câu cuối đề xuất.** “Nghỉ thì mất hai ngón này. Làm tiếp thì tối nào về con cũng ngủ rồi.” (Lời người thợ, không phải kết luận của người dẫn chuyện.)
 
 **Màn chuyển.** Máy dập vang lên giữa tiếng hóa đơn chạy. Qua 3–4 tuần, tiếng máy nối sang tiếng bấm thẻ. Kael bước vào hàng đợi thay người thợ.
 
@@ -455,31 +362,19 @@ người dẫn chuyện.)
 | V-S03  | **Quyền nói không**                  | Tổ chức đại diện ba nhóm bệnh nhân và giám sát thử nghiệm                         | Tăng PATIENT_OVERSIGHT; mở phương án song song đủ chứng thực             |
 | V-S04  | **Một lá thư về trường**             | Giúp Nia liên lạc với lớp mà không dùng hồ sơ em cho tuyên truyền                 | Cảnh đời thường; hậu cảnh nếu Nia sống, không cộng điểm cứu mạng máy móc |
 
-**Thiết kế mức độ bắt buộc:** Không đòi hoàn thành 100% nhiệm vụ phụ để
-thấy một kết cục tử tế. Một số nhiệm vụ tăng biên an toàn hoặc mở phương
-án khác; tuyến chính vẫn có can thiệp cấp cứu với cái giá cụ thể nếu
-người chơi chưa chuẩn bị.
+**Thiết kế mức độ bắt buộc:** Không đòi hoàn thành 100% nhiệm vụ phụ để thấy một kết cục tử tế. Một số nhiệm vụ tăng biên an toàn hoặc mở phương án khác; tuyến chính vẫn có can thiệp cấp cứu với cái giá cụ thể nếu người chơi chưa chuẩn bị.
 
 # 4. NHỊP COMBAT VÀ DUNGEON
 
-**Encounter 1 — Cổng thu hồi (P02):** 2 lượt hướng dẫn phòng hộ, kẻ địch
-có thể bị vô hiệu hóa. Kael học *Can thiệp*, một hành động đánh đổi lượt
-cá nhân để bảo vệ NPC.
+**Encounter 1 — Cổng thu hồi (P02):** 2 lượt hướng dẫn phòng hộ, kẻ địch có thể bị vô hiệu hóa. Kael học *Can thiệp*, một hành động đánh đổi lượt cá nhân để bảo vệ NPC.
 
 **Encounter 2 — Tuyến phụ tùng (B03, tùy chọn).** Robot kiểm kê sắp giữ lại kiện hàng. Kael chặn băng tải, Lyra đối chiếu phiếu nhận. Có Orin thì anh đỡ thùng để giữ niêm. Nếu vắng anh, chuyển kiện qua bàn đệm trước khi mở cổng.
 
-**Encounter 3 — Phòng thử nghiệm (B04, tùy chọn):** Một thiết bị phản
-ứng quá ngưỡng; Lyra khóa vùng, Kael bảo vệ kỹ thuật viên. Đây là bài
-học rằng công nghệ mở cũng có rủi ro thật.
+**Encounter 3 — Phòng thử nghiệm (B04, tùy chọn):** Một thiết bị phản ứng quá ngưỡng; Lyra khóa vùng, Kael bảo vệ kỹ thuật viên. Đây là bài học rằng công nghệ mở cũng có rủi ro thật.
 
-**Encounter 4 — Khu phẫu thuật (C02–C04):** Chuỗi căng thẳng về dòng
-điện, làm mát và vị trí; boss Ysen có HP/giáp nhưng mục tiêu phụ mới
-quyết định chất lượng thắng.
+**Encounter 4 — Khu phẫu thuật (C02–C04):** Chuỗi căng thẳng về dòng điện, làm mát và vị trí; boss Ysen có HP/giáp nhưng mục tiêu phụ mới quyết định chất lượng thắng.
 
-**Nguyên tắc chỉ số:** Số lượt, sát thương, ngưỡng an toàn và lượng vật
-tư là tham số cân bằng game **chưa khóa**, không tự ý diễn giải thành
-các định luật thế giới. Các cảnh phải hoạt động bằng mục tiêu rõ ràng kể
-cả khi game designer thay số ở vòng playtest.
+**Nguyên tắc chỉ số:** Số lượt, sát thương, ngưỡng an toàn và lượng vật tư là tham số cân bằng game **chưa khóa**, không tự ý diễn giải thành các định luật thế giới. Các cảnh phải hoạt động bằng mục tiêu rõ ràng kể cả khi game designer thay số ở vòng playtest.
 
 # 5. HỆ THỐNG BIẾN — DỮ LIỆU VÀ BIỂU HIỆN
 
@@ -541,15 +436,13 @@ Nếu đầu vào chưa xác định, giữ cảnh điều phối và mở lại
 
 # 6. MẪU LỜI THOẠI KIỂM TRA GIỌNG NHÂN VẬT
 
-**Nia:** “Ngày mai em có phải nằm ở đây nữa không? Tuần sau lớp em kiểm
-tra.”
+**Nia:** “Ngày mai em có phải nằm ở đây nữa không? Tuần sau lớp em kiểm tra.”
 
 **Elin:** “Bác sĩ nói con sẽ ổn. Chỉ là… có một khoản phí nữa.”
 
 **Kael:** “Khoản phí nào?”
 
-**Elin:** “Khoản phí để cái van tiếp tục được nhận là van của
-con bé.”
+**Elin:** “Khoản phí để cái van tiếp tục được nhận là van của con bé.”
 
 **Selene** — Anh để hai cái van cạnh nhau cho tôi.
 
@@ -581,9 +474,7 @@ con bé.”
 
 **Ysen** — Thorne.
 
-**Lyra** — Bác sĩ đang đứng sau lưng anh.
-**Orin:** “Họ trừ tiền từ lương trước khi người ta chạm vào đồng tiền
-đó.”
+**Lyra** — Bác sĩ đang đứng sau lưng anh. **Orin:** “Họ trừ tiền từ lương trước khi người ta chạm vào đồng tiền đó.”
 
 **Seraphine (qua liên lạc):** “Đó là cơ chế bảo đảm thanh toán.”
 
@@ -593,21 +484,15 @@ con bé.”
 
 # 7. CAMERA, ÂM THANH, HD-2D
 
-- **P01:** hành lang chật, camera thấp, ánh lạnh. Khi cổng từ chối, âm
-  báo nhỏ hơn tiếng chân người khác bước về phòng; không cần nhạc bi
-  tráng.
+- **P01:** hành lang chật, camera thấp, ánh lạnh. Khi cổng từ chối, âm báo nhỏ hơn tiếng chân người khác bước về phòng; không cần nhạc bi tráng.
 
-- **A01:** ánh sáng ấm trong phòng Nia tương phản với mã thuê bao trên
-  mặt kính; tiếng trẻ em ngoài sân trường truyền từ màn hình cũ.
+- **A01:** ánh sáng ấm trong phòng Nia tương phản với mã thuê bao trên mặt kính; tiếng trẻ em ngoài sân trường truyền từ màn hình cũ.
 
-- **A02:** giai điệu chữa lành nhưng có nhịp gần giống nhịp tim, bị lệch
-  một phách khi bệnh nhân không nhớ nỗi sợ.
+- **A02:** giai điệu chữa lành nhưng có nhịp gần giống nhịp tim, bị lệch một phách khi bệnh nhân không nhớ nỗi sợ.
 
-- **B02:** Rin đứng trong ánh sáng trắng bệnh viện; Kael chìm nhẹ trong
-  bóng khi anh không biết tên Mira. Không dùng flashback tẩy trắng.
+- **B02:** Rin đứng trong ánh sáng trắng bệnh viện; Kael chìm nhẹ trong bóng khi anh không biết tên Mira. Không dùng flashback tẩy trắng.
 
-- **C04:** nhạc boss bắt đầu như nhịp máy hỗ trợ sống; mỗi lần trạm có
-  nguy cơ, tiếng nhịp vỡ hoặc gắt, không che thông tin gameplay.
+- **C04:** nhạc boss bắt đầu như nhịp máy hỗ trợ sống; mỗi lần trạm có nguy cơ, tiếng nhịp vỡ hoặc gắt, không che thông tin gameplay.
 
 - **D03–D04.** Giữ cùng khung cửa ở ba nhánh. Tùy kết quả, lấy tiếng kéo ghế, tiếng máy in lịch trực hoặc khóa túi đồ làm âm thanh gần nhất. Tiếng xưởng chỉ vào sau khi người thợ đưa phiếu.
 
@@ -615,43 +500,24 @@ con bé.”
 
 **Continuity bắt buộc:**
 
-1.  Mira Ahn (Đêm 47) không xuất hiện sống trong hiện tại; Rin là em
-    trai cô, Nia Senn không có quan hệ huyết thống với hai người này.
+1.  Mira Ahn (Đêm 47) không xuất hiện sống trong hiện tại; Rin là em trai cô, Nia Senn không có quan hệ huyết thống với hai người này.
 
-2.  Kael **ký và thực thi** lệnh Đêm 47 theo chỉ thị Thane; không viết
-    rằng Thane ký thay anh. Hồ sơ Voss chỉ gợi mầm ở Arc I; Lyra xác
-    minh dần Arc III–IV và đối chất khi chuyển Arc V → VI.
+2.  Kael **ký và thực thi** lệnh Đêm 47 theo chỉ thị Thane; không viết rằng Thane ký thay anh. Hồ sơ Voss chỉ gợi mầm ở Arc I; Lyra xác minh dần Arc III–IV và đối chất khi chuyển Arc V → VI.
 
-3.  Ysen là boss vật lý của VITA, Selene là đối thủ tư tưởng. Hội đồng
-    bệnh nhân chỉ có thẩm quyền giám sát và giới hạn thử nghiệm, không
-    tự bãi nhiệm CEO.
+3.  Ysen là boss vật lý của VITA, Selene là đối thủ tư tưởng. Hội đồng bệnh nhân chỉ có thẩm quyền giám sát và giới hạn thử nghiệm, không tự bãi nhiệm CEO.
 
 4.  DREAM cần trạm tại chỗ, điện, làm mát và giám sát. Tạm dùng tối đa 12 chủ thể trong 20 phút mỗi trạm, chờ đối chiếu Story 0.8. Khi dây đã ngắt, lệnh từ xa dừng bên ngoài. Không hồi sinh người chết.
 
-5.  Người Bị Xóa không đồng nhất; Edda có thể đánh cắp bản sao, Rin có
-    thể chỉ muốn làm lộ sự thật. Cả hai không được phép quyết định thay
-    tất cả bệnh nhân.
+5.  Người Bị Xóa không đồng nhất; Edda có thể đánh cắp bản sao, Rin có thể chỉ muốn làm lộ sự thật. Cả hai không được phép quyết định thay tất cả bệnh nhân.
 
-6.  MEDICAL_REDUNDANCY là năng lực vật chất, không phải điểm thiện cảm;
-    các trạng thái phải tiếp tục sang LABORA và cuối game.
+6.  MEDICAL_REDUNDANCY là năng lực vật chất, không phải điểm thiện cảm; các trạng thái phải tiếp tục sang LABORA và cuối game.
 
-7.  Nia sống/chết phụ thuộc tình trạng y tế, chuẩn bị và cứu hộ, không
-    phụ thuộc một nhãn lựa chọn mang tên “tự do” hoặc “dân chủ”.
+7.  Nia sống/chết phụ thuộc tình trạng y tế, chuẩn bị và cứu hộ, không phụ thuộc một nhãn lựa chọn mang tên “tự do” hoặc “dân chủ”.
 
-**Chưa khóa để playtest và biên kịch:** Tổng thời lượng 4–6 giờ; số lần
-gặp quân địch; ngưỡng bất ổn của máy; vị trí phát hiện bản sao Edda;
-cách thức điều trị dự phòng; nội dung
-hồ sơ thứ cấp của Rin; chi tiết lời thoại; số vật tư tiêu hao. Không
-được vô tình nâng các chi tiết này thành canon ở tài liệu về sau.
+**Chưa khóa để playtest và biên kịch:** Tổng thời lượng 4–6 giờ; số lần gặp quân địch; ngưỡng bất ổn của máy; vị trí phát hiện bản sao Edda; cách thức điều trị dự phòng; nội dung hồ sơ thứ cấp của Rin; chi tiết lời thoại; số vật tư tiêu hao. Không được vô tình nâng các chi tiết này thành canon ở tài liệu về sau.
 
 # 9. ĐIỀU KIỆN CHUYỂN TỪ OUTLINE SANG SCENE SCRIPT
 
-Chỉ chuyển sang thoại chi tiết khi nhóm thiết kế đã xác nhận: (i) mỗi
-cảnh có mục tiêu gameplay hoặc tác dụng nhân vật; (ii) có mô hình không
-khóa đường chính nếu bỏ lỡ một nhiệm vụ phụ; (iii) trận Ysen có cách
-thắng không sát thương và biết chắc vật thể nào phải bảo vệ; (iv) kết
-quả Nia rõ về nguyên nhân; (v) dấu hiệu Core không vô tình tiết lộ
-twist; (vi) nhánh cuối để lại thay đổi hữu hình ở bệnh viện và dẫn tới
-LABORA.
+Chỉ chuyển sang thoại chi tiết khi nhóm thiết kế đã xác nhận: (i) mỗi cảnh có mục tiêu gameplay hoặc tác dụng nhân vật; (ii) có mô hình không khóa đường chính nếu bỏ lỡ một nhiệm vụ phụ; (iii) trận Ysen có cách thắng không sát thương và biết chắc vật thể nào phải bảo vệ; (iv) kết quả Nia rõ về nguyên nhân; (v) dấu hiệu Core không vô tình tiết lộ twist; (vi) nhánh cuối để lại thay đổi hữu hình ở bệnh viện và dẫn tới LABORA.
 
 **Hình cuối chương.** Người thợ định gấp phiếu bằng một tay. Kael giữ hộ mép giấy. Người thợ miết móng tay ngang dòng thứ năm rồi mới chịu buông.

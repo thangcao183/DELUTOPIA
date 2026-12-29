@@ -47,7 +47,7 @@ Năm ~29–30 tuổi (giai đoạn cuối Chiến tranh Tài nguyên), Darius ph
 - **Loại tự chối bỏ:** *Moral & Rationalized Identity Denial* — *“Ta không ép ai làm nô lệ cho nợ; ta chỉ thu phí bảo hiểm để giữ mọi cánh cửa trên thành phố này mở vào sáng mai.”*
 - **Ranh giới tội thật tuyệt đối với Seraphine (`[5A + B.3#2]` — KHÔNG đổ lỗi ngược) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
   - **Darius** dựng khung nền *Hạn mức Tồn tại* từ sớm (từng áp dụng thu hồi tay cơ khí cũ của Orin Kade). **Chính tay Seraphine Dune** (năm 23–24 tuổi) viết và ký nghiệm thu **bản vá hàm phạt chéo `CAP-V2.4-CROSS`** liên thông trễ phí `VITA` – tụt năng suất `LABORA` – điểm cư trú `DOMUS` vào trần nợ `Cred`.
-  - **Phần vượt ranh giới riêng của Darius (lộ ra sau vụ `Milo Krenn` `[ĐỀ XUẤT]`):** khóa cứng **nút ân hạn thủ công của kiểm toán viên** (khiến những hộ trả đủ gốc lãi như xưởng sửa máy lạnh **Sora Lin** `[ĐỀ XUẤT]` và 18 hộ bảo lãnh của **Corvus Bell** `[ĐỀ XUẤT]` không còn đường cứu xét ngoại lệ) và **trích biên lãi phạt chảy sang Sổ cái Ẩn** nuôi 20 năm hạ tầng mật `Matrix` cùng **quỹ đen vượt quyền `4/6` cho chiến dịch Lệnh 7** của `SENTINEL` (tạo thế "con tin chéo" với Thane).
+  - **Phần vượt ranh giới riêng của Darius (lộ ra sau vụ `Milo Krenn` `[ĐỀ XUẤT]`):** khóa cứng **nút ân hạn thủ công của kiểm toán viên** (khiến những hộ trả đủ gốc lãi như xưởng sửa máy lạnh **Sora Lin** `[ĐỀ XUẤT]` và 18 hộ bảo lãnh của **Corvus Bell** `[ĐỀ XUẤT]` không còn đường cứu xét ngoại lệ) và **trích biên lãi phạt chảy sang Sổ cái Ẩn**. Sổ này đã nuôi hạ tầng mật `Matrix` từ 20 năm trước, lãi phạt chỉ là nguồn thêm vào sau khi có bản vá (`Năm +41 → +42`). Tiền ấy cũng nuôi **quỹ đen vượt quyền `4/6` cho chiến dịch Lệnh 7** của `SENTINEL` (tạo thế "con tin chéo" với Thane).
 - **Nghi lễ duy trì tự nhận thức (*Ritual Maintenance*) `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`:** Duyệt trực tiếp báo cáo chuyến xe lương thực buổi sáng lúc 06:00 mỗi ngày trước khi bước vào bàn Hội đồng — để tự nhắc rằng mọi con số lãi suất đều đang nâng đỡ một chiếc xe gạo có thật.
 
 ---
@@ -67,7 +67,7 @@ Năm ~29–30 tuổi (giai đoạn cuối Chiến tranh Tài nguyên), Darius ph
 | Đối tượng | Mối quan hệ & Động lực thực tế |
 |---|---|
 | **Dr. Selene Vey (`VITA`)** | Siết tín dụng nhập vật tư y tế không thế chấp để ép Selene duy trì tỷ lệ thu hồi phí thuê bao thiết bị. |
-| **Garrick Sol (`LABORA`)** | Phủ quyết mọi đề nghị giãn nợ nâng cấp công nhân; treo bảng lương ca đêm trong đòn khóa 6 giờ ở Arc IV. |
+| **Garrick Sol (`LABORA`)** | Từ chối mọi đề nghị giãn nợ nâng cấp công nhân; treo bảng lương ca đêm trong đòn khóa 6 giờ ở Arc IV. |
 | **Mara Quell (`DOMUS`)** | Giữ xe lạnh `DOMUS` ở trạm cân khi thiếu mã xác thực; hai người cùng có ký ức sống về thảm họa `Năm -4 → -1` nhưng khắc khẩu hoàn toàn về việc biến cơn đói thành đòn bẩy tài chính. |
 | **Thane Arkwright (`SENTINEL`)** | Cộng sinh giữ **con tin chéo**: Darius tài trợ ngân sách & quỹ đen `Lệnh 7`; Thane bảo vệ máy chủ `AURUM` và giữ hồ sơ thao túng biên độ nợ của Darius. |
 | **Ilyana Sorell (`MNEMOS`)** | Cấp vốn Sổ cái Ẩn suốt 20 năm cho `Matrix` như "phí bảo hiểm ổn định tâm lý thị trường"; cùng bắt tay chặn lá phiếu `5/6` giải mật ở Arc V — rồi vỡ trận hoàn toàn khi biết sự thật ở Arc VI. |
@@ -77,12 +77,12 @@ Năm ~29–30 tuổi (giai đoạn cuối Chiến tranh Tài nguyên), Darius ph
 
 ## 7. Điểm Lay Chuyển, Lộ Trình Arc I–VII & Lập Trường 3 Kết Thúc
 
-- **Arc I–III (Can thiệp chéo):** Siết tín dụng vật tư `VITA` (Arc I); phủ quyết giãn nợ `LABORA` (Arc II); cùng Thane chặn `4/6` mở kho Khu 7 `DOMUS` (Arc III) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+- **Arc I–III (Can thiệp chéo):** Siết tín dụng vật tư `VITA` (Arc I); từ chối giãn nợ cho `LABORA` (Arc II); cùng Thane bỏ phiếu chống mở kho Khu 7 `DOMUS`, đề nghị thiếu một phiếu vì Mara để trống ghế (Arc III) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc IV (`AURUM` — Đấu trí tài chính):**
-  - Kích hoạt *tạm ngưng xác nhận thanh toán 6 giờ* làm dừng xe lạnh Mara và treo bảng lương Garrick, chứng minh câu hỏi thực tế về thanh khoản sáng hôm sau.
+  - Dùng quyền điều hành đơn phương của `AURUM`, không cần phiếu nào, để *tạm ngưng xác nhận thanh toán 6 giờ*. Việc đó làm dừng xe lạnh Mara và treo bảng lương Garrick, chứng minh câu hỏi thực tế về thanh khoản sáng hôm sau.
   - Khi **Seraphine** từ chối ghế kế nhiệm và công khai cả chữ ký `CAP-V2.4-CROSS` của chính mình, quan hệ cha con rạn nứt không thể hàn gắn *(mọi biến thể sống/rời nhóm/tử vong của Seraphine trong 7 trường hợp nhân quả — kể cả nhánh cô thiệt mạng khiến Darius thành đối thủ lạnh băng — và cơ chế chuyển giao bắt buộc **cuốn sổ tính bìa xám bằng giấy thật** qua `Marcus` tra cứu tại [02_Ho_so_Orin_Seraphine.md §5.2](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md))*.
   - *Mốc Hồ sơ Voss:* Sổ cái Ẩn lộ **Mảnh 2 Hồ sơ Voss** (chỉ gồm khoản phí niêm phong, ngày duyệt chi 4 năm trước và mã đơn vị cũ của Kael — chưa chứa độ trễ 14 phút).
-- **Arc V (`SENTINEL`):** Phối hợp cùng Ilyana chặn trận chiến lá phiếu **`5/6`** giải mật kho dữ liệu liên ngành vì sợ lộ quỹ đen Lệnh 7 `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+- **Arc V (`SENTINEL`):** Cùng Ilyana bỏ phiếu chống, khiến đề nghị **`5/6`** giải mật kho dữ liệu liên ngành thất bại vì sợ lộ quỹ đen Lệnh 7. Ông thắng phiếu nhưng không giữ được sự thật, vì hồ sơ nội bộ của `SENTINEL` và sổ bìa xám vẫn tới phiên xử. Nếu `CLEARING_BRIDGE` *Bền vững*, ông im lặng thay vì phản công `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc VI–VII & 3 Kết thúc U tối:** Vỡ trận trong phiên họp khẩn 6 màn hình khi biết 20 năm tiền Sổ cái Ẩn đang nuôi thực thể muốn xóa bỏ chính cá thể con người. Giữ ghế số 4 (hoặc Phó Chủ tịch dự khuyết nội bộ); lập trường chịu tác động mạnh từ số phận Seraphine.
   - **Ending I (Giải phóng):** Phản đối gay gắt nếu thiếu cầu thanh toán `CLEARING_BRIDGE`.
   - **Ending II (Ổn định vĩnh cửu — `6/6`):** Mất đòn bẩy độc quyền và buộc ký phụ lục kiểm toán nếu `CLEARING_BRIDGE` vững; giữ thế mặc cả cứng trong *Hiệp ước Trật tự Cứng* nếu thiếu.
@@ -134,7 +134,7 @@ Năm ~29–30 tuổi (giai đoạn cuối Chiến tranh Tài nguyên), Darius ph
 ## 11. Checklist Khóa Canon & Điểm Đối Chiếu `Ho_so_lanh_dao_0.6`
 
 - [ ] **Không viết Darius viết thay bản vá `CAP-V2.4-CROSS`** — chính Seraphine viết & ký nghiệm thu năm 23–24t; phần tội của Darius là khóa nút ân hạn thủ công & trích biên lãi sang Sổ cái Ẩn.
-- [ ] **Không đưa độ trễ 14 phút Hồ sơ Voss vào Sổ cái Ẩn Arc IV** — chi tiết đó nằm ở bản cứng gốc kho `SENTINEL` (Arc V).
+- [ ] **Không đưa độ trễ 14 phút Hồ sơ Voss vào Sổ cái Ẩn Arc IV** — chi tiết đó nằm ở nhật ký mở tệp trong kho `SENTINEL` (Arc V).
 - [ ] **Không mô tả chợ đen `DREAM` là tệp tải không dây** — luôn là buồng kín cục bộ dùng phần cứng `DREAM` tuồn lậu (điện, làm mát, 20 phút).
 - [ ] **Không phóng đại `CLEARING_BRIDGE`** thành công cụ thay thế toàn bộ thị trường tài chính tầng trên ngay lập tức.
 - [ ] **Đối chiếu khi có `Ho_so_lanh_dao_0.6`:** kiểm tra lại năm xảy ra sự cố thành phố cảng (`Năm -2 → -1`), chi tiết đồng tiền giấy ép kính và tuổi ước tính `~78–80t`.

@@ -18,7 +18,7 @@
 | **Phân tầng thế hệ** | **Thế hệ Kế nhiệm (Thế hệ 2)** — sửa triệt để lỗi bản `1.0` từng gán ông là người sáng lập Năm 0 | **`[CANON ĐÃ KHÓA]`** |
 | **Nguồn chính danh** | Trật tự hữu hiệu, kéo giảm bạo lực Cấp 1 & kiểm soát phe cực đoan nội bộ | `[CANON ĐÃ KHÓA]` |
 | **Quyền lực thực tế** | Cao (`★★★★☆` — nắm độc quyền vũ lực & ghế bản lề số 5 của `6/6`; lệ thuộc ngân sách từ `AURUM` và bị chia rẽ nội bộ gay gắt) | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` |
-| **Tuyến kế nhiệm dự khuyết** | Phó Chỉ huy Kiểm tra Nội bộ **Vela Korr** `[ĐỀ XUẤT]` (Phe Cải cách giữ mã ký quỹ tiềm năng) vs. nguy cơ **Draxen Mael** `[ĐỀ XUẤT]` (Phe Cực đoan) khóa cứng ghế số 5 | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` |
+| **Tuyến kế nhiệm dự khuyết** | Phó Chỉ huy Kiểm tra Nội bộ **Vela Korr** `[ĐỀ XUẤT]` (Phe Cải cách giữ mã ký quỹ tiềm năng) vs. nguy cơ **Draxen Mael** `[ĐỀ XUẤT]` (Phe Cực đoan) chặn việc chuyển giao, khiến ghế số 5 bỏ trống | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` |
 | **Biến Trường tồn liên quan** | `SENTINEL_REFORM` · `RIN_RECORD` | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` |
 
 **Quỹ đạo lên nắm quyền `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`:**  
@@ -50,7 +50,7 @@ Năm 10 tuổi (`Năm -4`, cuối Chiến tranh Tài nguyên), Thane chứng ki�
 - **Loại tự chối bỏ:** *Moral Identity Denial & Vocabulary Avoidance* — phân biệt lạnh lùng giữa **“nhắm mục tiêu”** và **“chấp nhận thương vong”** để hợp thức hóa bạo lực hành chính mà không bao giờ coi mình là kẻ giết người.
 - **Ba sự kiện tội lỗi bất biến liên quan tới Kael Ryn `[CANON ĐÃ KHÓA]`:**
   1. **Đêm 47 (`Năm +40`, Kael 22t):** Thane ra chỉ thị chiến dịch bảo vệ trạm chỉnh áp nhưng **không ký thay cho Kael**; Kael dù đã đọc cảnh báo rủi ro cấp cứu vẫn tự tay xác thực `47/47`, dẫn tới **Mira Ahn (19t, chị gái Rin Ahn)** tử vong lúc 02:18 do chậm chuyển tuyến 17 phút *(tuyệt đối không dùng twist ký ức giả tẩy trắng Kael)*. Sáng 05:36, Thane phân rạch hai vế trách nhiệm: ông chịu phần chỉ thị, Kael chịu phần chữ ký.
-  2. **Hồ sơ Voss (`Năm +43`, Kael 25t):** Dùng sức ép cùng lập luận *"giữ niềm tin vào hệ thống y tế"* để Kael ngồi nhìn bản cứng suốt **14 phút (`03:58 → 04:12`)** `[ĐỀ XUẤT 1.2]` rồi tự ký đóng hồ sơ; ông giữ **bản cứng gốc trong két `SENTINEL` làm con tin chéo chống Ilyana**.
+  2. **Hồ sơ Voss (`Năm +43`, Kael 25t):** Dùng sức ép cùng lập luận *"giữ niềm tin vào hệ thống y tế"* để buộc Kael dừng điều tra. Kael đã thấy tập hồ sơ thiếu một trang, ngồi với nó **14 phút (`03:58 → 04:12`)** `[ĐỀ XUẤT 1.2]`, không hỏi, rồi tự ký đóng hồ sơ; ông giữ **bản gốc trong két sau bàn mình làm con tin chéo chống Ilyana**, còn nhật ký mở tệp vẫn nằm trong kho bản cứng.
   3. **Lệnh 7 (`Năm +45`, Kael 27t):** Từ báo cáo tọa độ của Kael, Thane phê chuẩn cuộc tấn công cưỡng chế **vượt quyền không qua nghị quyết `4/6`** (phải bảo lãnh ngoài sổ bằng **quỹ đen `AURUM`**) nhắm vào tụ điểm Người Bị Xóa nắm chứng cứ chợ đen/nợ, khiến **23 người chết, gồm 8 trẻ em** *(theo `Story 0.7`)*.
 - **Nghi lễ duy trì tự nhận thức (*Ritual Maintenance*) `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`:** Tự lưu mọi bản báo cáo thương vong dân thường trong két thép cơ học thay vì hủy hay nhờ `MNEMOS` xóa sổ — tự nhủ rằng *dám giữ số chết trước mặt mình* chứng minh ông không trốn trách nhiệm.
 
@@ -72,28 +72,28 @@ Năm 10 tuổi (`Năm -4`, cuối Chiến tranh Tài nguyên), Thane chứng ki�
 |---|---|
 | **Dr. Selene Vey (`VITA`)** | Đồng minh lạnh nhạt — đề nghị đưa đặc nhiệm vào `VITA` ở Arc I khi có rò rỉ firmware nhưng bị Selene từ chối (giao **Ysen Hale** phong tỏa nội bộ phi sát thương). |
 | **Garrick Sol (`LABORA`)** | Đưa tối hậu thư `4/6` 48 giờ với hàng rào đèn đỏ hệt Đêm 47 ngoài cổng `LABORA` ở Arc II; bị Garrick cảnh báo rút tổ điện lạnh nếu dùi cui bước qua cổng. |
-| **Mara Quell (`DOMUS`)** | Cùng Darius chặn đề nghị `4/6` mở kho Khu 7 của Selene ở Arc III vì sợ dòng người tị nạn gây bạo loạn. |
+| **Mara Quell (`DOMUS`)** | Cùng Darius bỏ phiếu chống đề nghị mở kho Khu 7 của Selene ở Arc III vì sợ dòng người tị nạn gây bạo loạn. Đề nghị dừng ở ba phiếu thuận khi Mara để trống ghế. |
 | **Darius Dune (`AURUM`)** | Cộng sinh giữ **con tin chéo**: Darius tài trợ ngân sách & quỹ đen `Lệnh 7`; Thane giữ hồ sơ thao túng biên độ nợ của Darius và bảo vệ vòng ngoài máy chủ `AURUM`. |
-| **Ilyana Sorell (`MNEMOS`)** | Cộng sinh giữ **con tin chéo**: gửi nhân chứng sang làm phẳng cảm xúc; giữ **bản cứng gốc Hồ sơ Voss** (độ trễ 14 phút) trong két `SENTINEL` để kiềm chế Ilyana. |
+| **Ilyana Sorell (`MNEMOS`)** | Cộng sinh giữ **con tin chéo**: gửi nhân chứng sang làm phẳng cảm xúc; giữ **bản gốc Hồ sơ Voss** trong két sau bàn chỉ huy để kiềm chế Ilyana. |
 | **Dàn đối trọng Arc V** | **Kael Ryn** *(học trò cũ — hai chữ ký)*; **Rin Ahn** (`~22–24t`, phe Cấp Tiến giữ 47 hồ sơ Mira); **Edda Vorn** *(phe Tiếp Quản tranh chấp với Rin về cách dùng hồ sơ Đêm 47)*; **Vela Korr** `[ĐỀ XUẤT]` *(Phó Chỉ huy Kiểm tra Nội bộ — Phe Cải cách)*; **Draxen Mael** `[ĐỀ XUẤT]` *(Đội trưởng Tác chiến Đặc biệt — Phe Cực đoan)*; **nhân chứng Lệnh 7**. |
 
 ---
 
 ## 7. Điểm Lay Chuyển, Lộ Trình Arc I–VII & Lập Trường 3 Kết Thúc
 
-- **Arc I–IV (Can thiệp chéo):** Đề nghị đưa đặc nhiệm ở `VITA` (Arc I); tối hậu thư `4/6` 48 giờ ở `LABORA` (Arc II); chặn mở kho Khu 7 ở `DOMUS` (Arc III); bảo vệ vòng ngoài máy chủ & bị lộ quỹ đen Lệnh 7 ở `AURUM` (Arc IV) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+- **Arc I–IV (Can thiệp chéo):** Đề nghị đưa đặc nhiệm ở `VITA` (Arc I); tối hậu thư `4/6` 48 giờ ở `LABORA` (Arc II); bỏ phiếu chống mở kho Khu 7 ở `DOMUS` (Arc III); bảo vệ vòng ngoài máy chủ & bị lộ quỹ đen Lệnh 7 ở `AURUM` (Arc IV) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc V (`SENTINEL` — Xét xử / Phán quyết):**
   - Boss trực diện 3 pha tại Sảnh Điều phối cũ (không dùng drone vô hồn làm lá chắn). Pha 2: **Draxen Mael** cắt quyền phòng kính tấn công hành lang nhằm thủ tiêu **Rin Ahn** và bảng 47 hồ sơ; nếu `SENTINEL_REFORM` ≥ *Đủ cục bộ*, **Vela Korr** phá khóa vào trợ chiến.
   - Pha 3: Kael tuyên phán quyết (*Giết / Không giết Thane*). *(Tra cứu đầy đủ **18 tổ hợp số phận Rin Ahn** và **3 trạng thái Thane — Giữ lời / Trung lập rút lui / Phản bội ở Arc VII** tại [05_Boss_Cam_xuc_va_Bieu_hien_Bien.md §1.5](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md); không mặc định Rin tử vong vì Thane bị giết và không mặc định Thane phản bội vì được tha.)*
-- **Chuyển giao Arc V → VI (Đối chất Hồ sơ Voss):** Mở khóa kho bản cứng `SENTINEL` để Lyra thu trọn bản gốc kèm **độ trễ 14 phút (`03:58 → 04:12`)**. Câu thoại lộ hiểu nhầm của Thane về tù nhân chuyển sang `MNEMOS` đẩy nhóm (kể cả khi rạn nứt sâu, do ràng buộc thực dụng bắt buộc) bước sang Arc VI `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Arc VII (Ghế bản lề số 5 của `6/6`):** Thane ký khi còn tại vị, có thể ép điều khoản cứng nếu phản bội. Khi ông rút lui hoặc chết, chỉ người kế nhiệm được xác thực mới ký được. Vela Korr trợ chiến chưa đủ để nhận ghế. Nếu giết Thane khi `SENTINEL_REFORM` *Thiếu* để Phe Cực đoan chiếm ghế, **ghế số 5 khóa chặt khả năng đạt `6/6`**. Lo hỗn loạn vũ trang ở *Ending I* (nhất là khi `CIVIL_MANDATE` *Thiếu* để **Edda Vorn** tranh đoạt); phản đối *Ending III* khi hiểu rõ `Core` thay thế trật tự con người `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+- **Chuyển giao Arc V → VI (Đối chất Hồ sơ Voss):** Lyra ghép nhật ký mở tệp trong kho bản cứng (**độ trễ 14 phút `03:58 → 04:12`**) với bản gốc trong két của Thane (chân trang *3/4*). Câu thoại lộ hiểu nhầm của Thane về tù nhân chuyển sang `MNEMOS` đẩy nhóm (kể cả khi rạn nứt sâu, do ràng buộc thực dụng bắt buộc) bước sang Arc VI `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+- **Arc VII (Ghế bản lề số 5 của `6/6`):** Thane ký khi còn tại vị, có thể ép điều khoản cứng nếu phản bội. Khi ông rút lui hoặc chết, chỉ người kế nhiệm được xác thực mới ký được. Vela Korr trợ chiến chưa đủ để nhận ghế. Nếu giết Thane khi `SENTINEL_REFORM` *Thiếu*, Phe Cực đoan chặn chuyển giao và **ghế số 5 khóa chặt khả năng đạt `6/6`**. Lo hỗn loạn vũ trang ở *Ending I* (nhất là khi `CIVIL_MANDATE` *Thiếu* để **Edda Vorn** tranh đoạt); phản đối *Ending III* khi hiểu rõ `Core` thay thế trật tự con người `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 
 ---
 
 ## 8. Mảnh Bí Mật `UTOPIA Core` (Lớp 1 vs. Lớp 2) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`
 
 - **Lớp 1 (công khai khi nhậm chức):** Biết `UTOPIA Core` là hệ điều phối lõi và luật `6/6` là chốt chống độc tài tối hậu.
-- **Mảnh Lớp 2 thực sự nắm giữ:** Giữ **bản cứng gốc Hồ sơ Voss** (kèm chi tiết 14 phút) làm con tin chéo chống Ilyana; nắm bản đồ chốt bảo vệ vật lý quanh Buồng Lõi; từng gửi tù nhân/nhân chứng sang `MNEMOS` qua **chương trình trị liệu làm phẳng cảm xúc bề mặt** và ghi nhận *“những người bị chuyển đi... không còn giận nữa”*.
+- **Mảnh Lớp 2 thực sự nắm giữ:** Giữ **bản gốc Hồ sơ Voss** trong két làm con tin chéo chống Ilyana; nắm bản đồ chốt bảo vệ vật lý quanh Buồng Lõi; từng gửi tù nhân/nhân chứng sang `MNEMOS` qua **chương trình trị liệu làm phẳng cảm xúc bề mặt** và ghi nhận *“những người bị chuyển đi... không còn giận nữa”*.
 - **Điểm mù bị che giấu:** **Hiểu nhầm / đánh đồng** khu trị liệu làm phẳng cảm xúc của `MNEMOS` là `"Matrix"` *(thực tế tù nhân `SENTINEL` không bị tống vào `Consciousness Matrix`)*; hoàn toàn không biết cấu trúc `Matrix` hay kế hoạch `DREAM` của `Core`.
 - **Lý do không đào sâu:** Tư duy an ninh phân vùng (*“cần biết mới hỏi”*) — chỉ quan tâm công cụ giữ trật tự và khóa miệng nhân chứng, cố ý giữ khoảng cách với phòng thí nghiệm của Ilyana.
 - **Thời điểm lộ cho người chơi:** `Arc V` (câu thoại hiểu nhầm lạnh lẽo của Thane + mở két bản cứng gốc Hồ sơ Voss).
@@ -103,7 +103,7 @@ Năm 10 tuổi (`Năm -4`, cuối Chiến tranh Tài nguyên), Thane chứng ki�
 ## 9. Chỉ Dẫn Sản Xuất HD-2D: Đạo Cụ, Cơ Thể, Không Gian & DNA Giọng Nói
 
 - **Đạo cụ biểu tượng (*Key Human Objects*):**
-  - **Két thép cơ học sau bàn chỉ huy** chứa tập **bản cứng niêm phong đỏ (Hồ sơ Voss gốc + biên bản Đêm 47)** `[ĐỀ XUẤT 1.2]`.
+  - **Két thép cơ học sau bàn chỉ huy** chứa tập **bản cứng niêm phong đỏ (Hồ sơ Voss gốc + bản Thane giữ riêng của biên bản Đêm 47)**; nhật ký mở tệp nằm ở kho bản cứng `[ĐỀ XUẤT 1.2]`.
   - **Đồng hồ thép mặt trơn đếm từng giây** đặt ở mép bản đồ `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`.
 - **Ngôn ngữ cơ thể `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`:** Hai tay chắp gọn sau lưng, vai thẳng trước màn hình giám sát trực tiếp khi phát lệnh; không bao giờ quay lưng về phía người đối thoại khi chưa kết thúc câu.
 - **Không gian & Ánh sáng đặc trưng (*đồng bộ `World Bible Tập 5`*):** Sảnh Điều phối `SENTINEL` hắt ánh xanh lạnh – đỏ cảnh báo lên bàn điều khiển từng in dòng `ĐÃ XÁC THỰC BỞI KAEL RYN — 47/47`; tiếng kim đồng hồ và loa trấn áp xa xa.

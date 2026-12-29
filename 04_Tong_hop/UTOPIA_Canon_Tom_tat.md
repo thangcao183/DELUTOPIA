@@ -6,6 +6,35 @@ Tác giả đã duyệt [các bản vá nhân vật 1.2 và danh sách 16 nhân 
 
 Cảnh, thoại mẫu, cơ chế chơi và cân bằng `0.1` vẫn được phép sửa khi thử nghiệm. Quyết định này dựa trên hồ sơ hiện có. Khi nhận được [bốn bản gốc còn thiếu](../PROJECT_PROGRESS.md), đối chiếu từng bản theo mục 3.3 của hồ sơ 1.2.
 
+## Sáu quyết định cốt truyện · 29-12-2026
+
+Tác giả đã duyệt sáu phương án trong [tệp quyết định](../03_Phan_tich_danh_gia/UTOPIA_Quyet_dinh_can_chot_29-12-2026.md). Lời thoại, dàn cảnh và số lượt vẫn được sửa khi thử nghiệm.
+
+1. **Phiếu `5/6` ở Arc V thất bại.** Darius và Ilyana cùng chống. Vela Korr nộp hồ sơ nội bộ của SENTINEL, cùng bảng 47 hồ sơ của Rin và các bản sao từ Arc I–IV.
+2. **Kael đã thấy Hồ sơ Voss thiếu một trang.** Anh đọc hết ba trang, thấy chân trang ghi 3/4, ngồi mười bốn phút, không hỏi rồi tự ký. Nội dung trang bốn chỉ lộ ở Arc VI.
+3. **`DREAM_SAFEGUARD` *Đủ cục bộ* có kết cục riêng.** `Matrix` chỉ giữ được một phần. Các ý thức bên trong tự quyết ai ở lại.
+4. **Edda sao được hợp đồng ở Arc II không khóa đường thương lượng với Kors.** Hậu quả tới ở D01 và Arc IV.
+5. **Orin không ép lực quá hai lượt liền ở Arc III.** Chèn trục là động tác nặng. Kael có thể giữ khớp thay và điều cáng qua bộ đàm.
+6. **Darius ngưng xác nhận thanh toán bằng quyền đơn phương của AURUM.** Không ghế nào có quyền phủ quyết.
+
+## Tám chi tiết đã thống nhất · 29-12-2026
+
+1. Ở cổng VITA, Lyra thấy bàn tay Kael dừng lại nhưng không thấy dòng nhật ký.
+2. Dòng nhật ký ấy là “Mình đã thấy họ này ở đâu?”. Có thể anh đang tự né.
+3. Seraphine chỉ phát hiện việc mượn mã dân cư sau khi nó đã xảy ra, ở D04 Arc III.
+4. Nia ghép tim nhân tạo. Van là bộ phận cần bảo trì của quả tim.
+5. Bản gốc Hồ sơ Voss nằm trong két sau bàn Thane. Nhật ký mở tệp nằm trong kho bản cứng SENTINEL. Lyra cần cả hai.
+6. Sổ cái Ẩn nuôi `Matrix` từ hai mươi năm trước. Lãi phạt là nguồn thêm vào sau bản vá của Seraphine.
+7. Năm +22 Garrick vào ban quản lý LABORA. Vài năm sau ông mới lên ghế.
+8. Nhánh buông xuôi dẫn tới Ending III được Lyra báo hiệu ở Arc VI và nhắc lại một lần trước Buồng Lõi.
+
+## Hai quyết định khi rà World Bible · 29-12-2026
+
+1. **Không có lối tắt để tắt Core.** Điện và làm mát nuôi Core là một phần kiến trúc lõi, nên cắt chúng cần `6/6`. Lệnh đóng các trạm `DREAM` chỉ cần `4/6` và thông qua được, nhưng bệnh nhân và bệnh viện không chịu gạt cầu dao tay ở từng trạm. Bản vá của Ilyana chỉ chặn được trạm lắp mới. Ending I tháo mạng mà không xin phiếu.
+2. **Seraphine chỉ biết tên Lệnh 7 và `Matrix` từ Arc IV.** Năm 27 tuổi, cô thấy Darius khóa nút ân hạn và lãi phạt chảy tới hai mã nhận mà cô không đọc được. Khi mở Sổ cái Ẩn cùng Lyra, cô mới khớp ra tên.
+
+Các phần mở rộng trong [World Bible 0.2](./World_Bible/00_INDEX_UTOPIA_World_Bible.md), như dân số, Bên Ngoài, tuổi cấy `Seed` và đời sống thường ngày, vẫn là đề xuất `0.1`.
+
 ## Tiền đề
 
 UTOPIA là một nền văn minh kỹ trị được vận hành bằng mạng lưới Hạt giống, AI điều phối và sáu tập đoàn độc quyền dịch vụ sống còn. Nó có những thành tựu thực sự: cải thiện sức khỏe, đời sống, phân phối lương thực và an ninh. Nhưng sự phụ thuộc của dân cư vào hệ thống khiến quyền được từ chối dần biến mất.
@@ -26,7 +55,7 @@ Câu hỏi trung tâm: **Nếu một nền văn minh thực sự cứu được 
 ## Bốn nhân vật chính
 
 - **Kael Ryn, 29 tuổi.** Năm 22 tuổi, anh đọc cảnh báo cấp cứu rồi tự tay ký đình chỉ hành chính `47/47` người theo chỉ thị của Thane. Năm 25 tuổi, anh bỏ dở Hồ sơ Voss. Trong Lệnh 7, anh báo tọa độ dẫn tới cuộc tấn công. Kael chịu trách nhiệm về cả ba việc.
-- **Lyra Voss, 26 tuổi.** Hồ sơ Voss chỉ được gợi ở Arc I. Lyra lần theo nhật ký làm mát ở III, phí niêm phong ở IV, rồi thấy độ trễ 14 phút trên bản cứng ở V. Cô đối chất Kael khi chuyển V → VI. Dr. Voss còn sống trong buồng bảo tồn, chỉ đồng thuận liên kết hạn chế theo phụ lục trang 4.
+- **Lyra Voss, 26 tuổi.** Hồ sơ Voss chỉ được gợi ở Arc I. Lyra lần theo nhật ký làm mát ở III, phí niêm phong ở IV, rồi ở V ghép nhật ký mở tệp (độ trễ 14 phút, trong kho bản cứng) với bản gốc (trong két của Thane). Cô đối chất Kael khi chuyển V → VI. Dr. Voss còn sống trong buồng bảo tồn, chỉ đồng thuận liên kết hạn chế theo phụ lục trang 4.
 - **Orin Kade, 34 tuổi.** Cựu công nhân và đấu sĩ LABORA từng làm Taro Vance bị thương. Orin gia nhập lâu dài từ Arc II và phải học cách trao quyền cho những người cùng làm việc.
 - **Seraphine Dune, 29 tuổi.** Cô viết bản vá phạt chéo `CAP-V2.4-CROSS`. Darius khóa nút ân hạn thủ công. Cô hỗ trợ từ xa ở I–II, đến thực địa ở cuối III và vào đội chiến đấu từ IV. Nếu cô vắng mặt, sổ bìa xám giữ đường chứng cứ sang V.
 
@@ -34,7 +63,7 @@ Câu hỏi trung tâm: **Nếu một nền văn minh thực sự cứu được 
 
 - **Mira Ahn:** 19 tuổi, chết sau Đêm 47; chị của Rin Ahn.
 - **Rin Ahn:** em trai Mira, sống sót, tham gia phong trào Người Bị Xóa.
-- **Nia Senn**, 12 tuổi, cần ghép tim ở Arc I. **Elin Senn** là người giám hộ, **Aris Thorne** phụ trách ca ghép và **Dr. Ivo Park** đánh giá bảo trì độc lập. **Ysen Hale** chỉ huy bảo vệ VITA. D01 quyết định chính sách chung. D02 xét riêng phương án điều trị của Nia.
+- **Nia Senn**, 12 tuổi, cần ghép tim nhân tạo ở Arc I. Van là bộ phận phải bảo trì định kỳ của quả tim ấy. **Elin Senn** là người giám hộ, **Aris Thorne** phụ trách ca ghép và **Dr. Ivo Park** đánh giá bảo trì độc lập. **Ysen Hale** chỉ huy bảo vệ VITA. D01 quyết định chính sách chung. D02 xét riêng phương án điều trị của Nia.
 
 ## Mạng UTOPIA
 
@@ -49,7 +78,7 @@ Câu hỏi trung tâm: **Nếu một nền văn minh thực sự cứu được 
 
 - Điều chỉnh vận hành liên tập đoàn: **4/6**.
 - Thay đổi quyền truy cập dữ liệu: **5/6**.
-- Thay đổi mục tiêu/kiến trúc lõi: **6/6** từ các ghế hợp lệ, gồm cả kế nhiệm theo quy định.
+- Thay đổi mục tiêu/kiến trúc lõi, gồm cả nguồn điện và làm mát của Core: **6/6** từ các ghế hợp lệ, gồm cả kế nhiệm theo quy định.
 
 Selene và Thane thuộc thế hệ kế nhiệm. Mỗi ghế chỉ biết một phần bí mật về Core. Phó Chủ tịch dự khuyết phải có mã ký quỹ và chuyển giao hợp lệ. Hội đồng bệnh nhân có quyền giám sát và yêu cầu kiểm toán, không có quyền bãi nhiệm Selene.
 

@@ -7,7 +7,7 @@
 
 > **Quy ước 3 nhãn nguồn:**
 > - **`[CANON ĐÃ KHÓA]`** — Bất biến từ Canon `1.1`, `Story 0.8`, [AGENTS.md](../../AGENTS.md) và [UTOPIA_Canon_Tom_tat.md](../UTOPIA_Canon_Tom_tat.md).
-> - **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** — Nội dung đã vá đồng bộ sau kiểm toán trong [Character_Arc_1.2_De_xuat/](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.1](../World_Bible/00_INDEX_UTOPIA_World_Bible.md) và các đề cương cảnh `Arc I–III 0.1`.
+> - **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** — Nội dung đã vá đồng bộ sau kiểm toán trong [Character_Arc_1.2_De_xuat/](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.2](../World_Bible/00_INDEX_UTOPIA_World_Bible.md) và các đề cương cảnh `Arc I–III 0.1`.
 > - **`[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`** — Chi tiết đời tư, vết thương (*Ghost*), đạo cụ HD-2D, thói quen cơ thể và thoại mẫu bổ sung cho 4 lãnh đạo (`Selene Vey`, `Garrick Sol`, `Darius Dune`, `Thane Arkwright`) đã được người dùng duyệt áp dụng ngày `29-12-2026` *(giữ lưu ý đối chiếu nếu sau này bổ sung tệp gốc `Ho_so_lanh_dao_0.6`)*.
 
 > **Câu hỏi triết học trung tâm (*Moral Parallax*):** *“Nếu một nền văn minh thực sự cứu được con người, liệu nó có quyền tước khả năng từ chối của họ?”* Không lãnh đạo nào trong Hội đồng là phản diện hoạt hình ác thuần túy; tất cả đều có thành tựu cứu người thật và điểm mù đạo đức thật.
@@ -74,7 +74,7 @@ flowchart LR
 | **`LABORA` ↔ `DOMUS`** | Cùng giữ **Ban Hạ tầng Chung** (điện, nước, chuỗi lạnh). | Tranh chấp khẩu phần công nhân vs. dân cư; Garrick dọa rút tổ bảo trì Khu 7. |
 | **`DOMUS` ↔ `AURUM`** | Xe lạnh `DOMUS` cần cổng xác thực `Cred` của `AURUM`. | Mara khinh việc biến cơn đói thành nợ; Darius giữ trần chi phí kho dự trữ. |
 | **`AURUM` ↔ `SENTINEL`** | Darius tài trợ ngân sách & quỹ đen; Thane bảo vệ máy chủ và tài sản. | **Con tin chéo:** Darius giữ dấu chi vượt quyền `Lệnh 7`; Thane giữ hồ sơ thao túng biên độ nợ. |
-| **`SENTINEL` ↔ `MNEMOS`** | Thane gửi nhân chứng làm phẳng cảm xúc; Ilyana nhờ bảo mật vật lý. | **Con tin chéo:** Thane giữ **bản cứng gốc Hồ sơ Voss** (độ trễ 14 phút); Ilyana khinh sự đạo đức giả của Thane. |
+| **`SENTINEL` ↔ `MNEMOS`** | Thane gửi nhân chứng làm phẳng cảm xúc; Ilyana nhờ bảo mật vật lý. | **Con tin chéo:** Thane giữ **bản gốc Hồ sơ Voss** trong két sau bàn chỉ huy; Ilyana khinh sự đạo đức giả của Thane. |
 | **`VITA` ↔ `MNEMOS`** | Trạm `DREAM` tại bệnh viện giảm sốc đại phẫu; dữ liệu sinh học trích lên hệ phân tích. | Khi lộ `Matrix` và *Unreset Relay Cascade* ở Arc VI, Selene coi đó là sự phản bội tuyệt đối y đức. |
 
 ### 3.3. So sánh mức nắm bí mật Lớp 2 & Lập trường 6 ghế tại Arc VII (`6/6`)
@@ -86,8 +86,8 @@ flowchart LR
 | **2. `LABORA`** | **Garrick Sol** *(hoặc Phó Chủ tịch vận hành dự khuyết)* | Gói cảm xúc bề mặt `Seed` & lịch ca tối ưu `Core` *(biết ít nhất)* | Ký dẹp gói cảm xúc `Seed`; nhận phụ lục bảo hộ nếu `LABOR_AUTONOMY` vững. | Chỉ chấp nhận một phần *Ending I* nếu thợ tự chủ; bác *Ending III*. |
 | **3. `DOMUS`** | **Mara Quell** *(hoặc Phó Chủ tịch điều phối dự khuyết nếu tự từ chức)* | Tải điện–làm mát ngầm & đồng vọng cụm từ qua `Seed` | Ký ưu tiên sự sống; mở sổ tầng hầm nếu `FOOD_BUFFER` vững. | Nhắc cái giá bất khả xóa ở *Ending I*; bác *Ending III*. |
 | **4. `AURUM`** | **Darius Dune** *(hoặc Phó Chủ tịch dự khuyết nội bộ; chịu tác động từ số phận Seraphine)* | Sổ cái Ẩn 20 năm `Matrix`, Lệnh 7 & chợ đen buồng kín `DREAM` | Mất đòn bẩy nếu `CLEARING_BRIDGE` vững; giữ mặc cả cứng nếu thiếu. | Bác *Ending I* khi thiếu cầu thanh toán; bác tuyệt đối *Ending III*. |
-| **5. `SENTINEL`** | **Thane Arkwright** khi tại vị hoặc Phó Chủ tịch dự khuyết đã nhận quyền hợp thức, gồm tuyến **Vela Korr** | Bản cứng Hồ sơ Voss; hiểu nhầm trị liệu phẳng là `"Matrix"` | **Ghế bản lề:** khóa chặt `6/6` nếu giết Thane khi `SENTINEL_REFORM` *Thiếu* để Phe Cực đoan chiếm ghế. | Lo hỗn loạn vũ trang ở *Ending I* (đặc biệt khi `CIVIL_MANDATE` *Thiếu*); bác *Ending III*. |
-| **6. `MNEMOS`** | **Ilyana Sorell** *(hoặc Phó Chủ tịch kỹ thuật dự khuyết nếu tự rút sau Arc VI)* | 3 tầng Mạng, trang 4 Voss, buồng bảo tồn Dr. Voss & *Unreset Relay Cascade* | Ký đóng lỗ hổng *Unreset Relay Cascade* sau khi vỡ mặt nạ về Nolan và Dr. Voss. | *Ending I:* tách nguồn giữ `Matrix` khi `DREAM_SAFEGUARD` *Bền vững*. *Ending III:* theo `LYRA_BOUNDARY_STANCE` & Player Agency. |
+| **5. `SENTINEL`** | **Thane Arkwright** khi tại vị hoặc Phó Chủ tịch dự khuyết đã nhận quyền hợp thức, gồm tuyến **Vela Korr** | Bản cứng Hồ sơ Voss; hiểu nhầm trị liệu phẳng là `"Matrix"` | **Ghế bản lề:** khóa chặt `6/6` nếu giết Thane khi `SENTINEL_REFORM` *Thiếu*, vì Phe Cực đoan chặn chuyển giao. | Lo hỗn loạn vũ trang ở *Ending I* (đặc biệt khi `CIVIL_MANDATE` *Thiếu*); bác *Ending III*. |
+| **6. `MNEMOS`** | **Ilyana Sorell** *(hoặc Phó Chủ tịch kỹ thuật dự khuyết nếu tự rút sau Arc VI)* | 3 tầng Mạng, trang 4 Voss, buồng bảo tồn Dr. Voss & *Unreset Relay Cascade* | Ký đóng lỗ hổng *Unreset Relay Cascade* sau khi vỡ mặt nạ về Nolan và Dr. Voss. | *Ending I:* tách nguồn giữ `Matrix` khi `DREAM_SAFEGUARD` *Bền vững*, giữ một phần khi *Đủ cục bộ*. *Ending III:* theo `LYRA_BOUNDARY_STANCE` & Player Agency. |
 
 ---
 

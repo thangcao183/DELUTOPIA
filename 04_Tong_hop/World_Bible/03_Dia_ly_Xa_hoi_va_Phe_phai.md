@@ -1,218 +1,269 @@
-# UTOPIA World Bible — Tập 3: Địa lý Đô thị, Phân tầng Xã hội & Bản đồ Phe phái
+# UTOPIA World Bible · Tập 3: Thành phố, người sống trong đó và các phe
 
-**Phiên bản:** `World Bible 0.1` (đồng bộ Canon `1.1`, `Story 0.8` và trọn bộ Bản vá `Character & Arc Design 1.2` sau Stage 1)
-**Trạng thái** · Tài liệu tiền sản xuất. Xem [quy ước nguồn và các bản gốc còn thiếu](./00_INDEX_UTOPIA_World_Bible.md). Các thông số DREAM dùng tạm đến khi đối chiếu được Story 0.8.
+**Phiên bản:** World Bible 0.2 · **Trạng thái:** tài liệu tiền sản xuất. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
+
+**Dùng tập này khi** cần biết một cảnh diễn ra ở đâu, chỗ ấy trông và nghe ra sao, ai có mặt, và họ bất đồng với nhau vì chuyện gì. Luật của `Seed` và `DREAM` ở [Tập 2](./02_Cong_nghe_Mang_va_DREAM.md). Lịch từng Arc ở [Tập 1](./01_Lich_su_va_Dong_thoi_gian.md).
 
 ---
 
-## 1. Sơ đồ Đô thị Đa tầng UTOPIA
+## 1. Thành phố bốn tầng
 
-Nền văn minh UTOPIA không được quy hoạch theo biên giới quốc gia cổ điển mà là một **siêu đô thị kỹ trị đồng tâm – phân tầng theo độ tin cậy hạ tầng** hình thành suốt 47 năm sau **Hiệp ước Trung tâm** `[CANON ĐÃ KHÓA]`. Không gian vật lý vừa phản ánh thành tựu cứu sống có thật của 6 tập đoàn, vừa là bộ máy tạo **Khoảng cách Đạo đức (*Moral Parallax*)** tự nhiên: người sống ở tầng trên chỉ nhìn thấy thành quả ổn định và ánh sáng ấm, còn cái giá của sự ổn định ấy (khấu trừ lương, khoang ngủ báo đỏ, tầng hầm ngoài sổ hộ khẩu) bị đẩy xuống các vành đai thấp và không gian dưới mặt đất `[WB-0.1 MỞ RỘNG]`.
+UTOPIA là một siêu đô thị duy nhất, lớn lên quanh những hạ tầng đầu tiên được sửa lại sau chiến tranh. Chỗ nào có điện và nước sớm thì thành trung tâm. Chỗ nào có muộn thì thành rìa. Bốn mươi bảy năm sau, khoảng cách ấy vẫn còn, chỉ khác là giờ nó được gọi là Cấp.
 
-### 1.1. Kiến trúc 4 Tầng Đô thị & Trục Hạ tầng Liên thông
+Người ở tầng trên không cần độc ác mới sống yên được. Họ chỉ cần không nhìn thấy. Căn hộ Cấp 2 luôn ấm, và không có thông báo nào nói hơi ấm ấy vừa được rút từ đường ống của ai.
 
 ```mermaid
 flowchart TD
-    CORE["Thành phố Trung tâm - Tầng Thượng (Buồng Lõi Core, Phòng Hội đồng 6 Ghế, Ban Hạ tầng Chung)"]
-    ELITE["Tổ hợp Điều hành Tập đoàn (Tháp AURUM, Phòng sạch MNEMOS và Matrix mật, Tổng hành dinh SENTINEL)"]
-    TIER2["Vành đai Cấp 2 - Trung lưu Tin Hệ thống (Phân khu Kiểu mẫu DOMUS, Bệnh viện Trung tâm VITA, Trường học chuẩn)"]
-    TIER1["Khu Cấp 1 - Lao động Tay nghề và Thuê bao (Khoang ngủ Cấp 1, Tổ hợp LABORA, Khu 7 và Khu 9, Khu Thương mại Marcus)"]
-    TIER0["Khu Cấp 0 và Tầng hầm Ngầm (Người Không Tồn Tại, Tầng hầm Khu 7, Xưởng thủ công Orin, Tuyến hàng không chính thức)"]
-    INFRA["Mạng Lưới Ban Hạ tầng Chung (Điện áp cao, Đường ống Làm mát ngầm, Cáp trục trung tâm, Tuyến vận tải lạnh)"]
+    CORE["Thành phố Trung tâm: Buồng Lõi, phòng Hội đồng, tháp AURUM, phòng sạch MNEMOS, tổng hành dinh SENTINEL"]
+    TIER2["Vành đai Cấp 2: phân khu kiểu mẫu DOMUS, Bệnh viện Trung tâm VITA, trường học chuẩn"]
+    TIER1["Khu Cấp 1: khoang ngủ thuê bao, xưởng LABORA, Khu 7 và Khu 9, chợ của Marcus"]
+    TIER0["Khu Cấp 0 và các tầng hầm: Người Không Tồn Tại, xưởng của Orin"]
+    INFRA["Ban Hạ tầng Chung: điện trục, làm mát, cáp"]
+    OUT["Bên ngoài: vùng đệm và các khu định cư"]
 
-    CORE --> ELITE
-    ELITE --> TIER2
-    TIER2 --> TIER1
-    TIER1 --> TIER0
+    CORE --> TIER2 --> TIER1 --> TIER0
     INFRA -.-> CORE
-    INFRA -.-> ELITE
     INFRA -.-> TIER2
     INFRA -.-> TIER1
-    TIER0 -.->|"Rò rỉ nhiệt, nước phụ và phụ tùng tái chế"| TIER1
+    TIER0 -.->|"nhiệt thừa, nước phụ, phụ tùng cũ"| TIER1
+    OUT -.->|"khoáng, hợp chất, hạt giống cây"| TIER1
 ```
 
-### 1.2. Đặc trưng Kiểm soát Không gian & Quy chế Hạ tầng Xuyên Tầng
-
-| Tầng đô thị | Cơ chế kiểm soát lãnh thổ (`governance-systems`) | Hạ tầng cốt lõi & ranh giới vật lý | Dấu hiệu nhận diện trực quan (Visibility Markers) `[WB-0.1 MỞ RỘNG]` |
-|---|---|---|---|
-| **Thành phố Trung tâm & Cụm Điều hành** `[CANON ĐÃ KHÓA]` | **Kiểm soát Tuyệt đối:** Cổng xác thực sinh trắc + `Seed` bậc cao; **Ban Hạ tầng Chung liên tập đoàn** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` quản lý lưới điện tổng, dàn làm mát và cáp trục nối 6 tập đoàn. | Buồng Lõi `UTOPIA Core`, Sảnh Biểu quyết `4/6–5/6–6/6`, cụm máy chủ thanh toán `AURUM`, phòng sạch `MNEMOS` (chứa phân vùng mật `Consciousness Matrix` quy mô vài chục–vài trăm ca), Sảnh Điều phối & Kho bản cứng `SENTINEL`. | Kiến trúc kính và đá sáng không vết ẩm; hành lang rộng, ít tiếng động cơ khí; không khí mát đều 21°C bất kể bão lạnh bên ngoài; không có màn hình quảng cáo ồn ào — chỉ có bảng trạng thái hạ tầng màu xanh lam trầm. |
-| **Vành đai Cấp 2 (Trung lưu & Kiểu mẫu)** `[WB-0.1 MỞ RỘNG]` | **Kiểm soát Hiệu quả dựa trên Đồng thuận:** Dân cư tuân thủ tự nguyện vì được hưởng y tế `VITA`, lương thực `DOMUS` và tín dụng lãi thấp `AURUM`. | Khu căn hộ có ban công cây xanh, quảng trường phân khu kiểu mẫu `DOMUS`, cánh chính Bệnh viện Trung tâm `VITA` (khu trị liệu `DREAM` hợp chuẩn 12 chủ thể/20 phút có cầu dao cách ly vật lý). | Đèn đường vàng ấm ổn định; cửa nhà mở bằng một cái chạm `Seed` không tiếng báo lỗi; âm thanh đời thường êm ái — đôi lúc pha nhịp âm chữa lành hơi lệch một phách quanh trạm `DREAM` hoặc khoảnh khắc đám đông bình tĩnh đồng nhất bất thường. |
-| **Khu Cấp 1 (Lao động & Thương mại)** `[CANON ĐÃ KHÓA]` | **Kiểm soát Chồng lớp:** Trạm kiểm tra `Seed` dày đặc; bảo vệ nội bộ từng tập đoàn chỉ mang công cụ **phi sát thương** trong khuôn viên (`Ysen Hale` ở VITA, `Corvus Bell` ở AURUM), còn **vũ lực sát thương và lệnh đình chỉ `Seed` diện rộng là độc quyền của `SENTINEL`** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`. | Hành lang khoang ngủ thuê bao (`P01`), Tổ hợp `LABORA` (Phân xưởng Ép 4, Đấu trường cũ), **Khu 7** (nhà **Nia Senn**, trạm nước **Kai**, Kho Lạnh số 7), **Khu 9** (**Bram Tallow**), khu chợ thương mại (**Marcus**, **Sora Lin**), Trạm phân phối số 9 & Trạm y tế phụ số 4 (`Đêm 47`). | Tương phản mạnh giữa đèn quảng cáo rực rỡ của UTOPIA và sàn bê tông ẩm/dầu máy phía dưới; tiếng bíp cổng nhận dạng liên tục; bảng niêm yết định mức ca làm và đèn trạng thái hạn mức (xanh/vàng/đỏ) gắn ngay trước cửa từng khoang ngủ và cửa tiệm. |
-| **Khu Cấp 0 & Tầng hầm Ngầm** `[CANON ĐÃ KHÓA]` | **Vùng Tranh chấp & Tự quản Cục bộ:** Ngoài sổ hộ khẩu `DOMUS` và ngoài phạm vi thanh toán chính ngạch; tồn tại song song xưởng tự sửa của **Orin Kade**, mạng lưới **Phe Cấp Tiến** (**Rin Ahn**) và điểm móc nối của **Phe Tiếp Quản** (**Edda Vorn**). | Đường ống kỹ thuật rò rỉ nước/nhiệt dưới sàn lưới sắt Kho Lạnh Khu 7, lối vận chuyển công nghiệp ngoài hợp đồng (`P03`), kho phụ tùng cũ chưa hiệu chuẩn (`B03`), xưởng cơ khí chạy nguồn tái chế tách hoàn toàn khỏi mạng `Seed`. | Ánh sáng dây tóc vàng chập chờn và đèn pin cầm tay; **không có máy quét `Seed`** — thay bằng ổ khóa cơ học, sổ giấy ghi tay bằng bút chì, dấu mộc đổi hàng và những chi tiết cơ khí thô nhưng tự sửa được bằng cờ-lê. |
-
-> **Quy tắc Kiến trúc 2 Băng thông trên Không gian Đô thị `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:** Toàn bộ không gian công cộng từ Cấp 1 lên Trung tâm phủ sóng **băng thông `Seed` bề mặt** (đủ xác thực mở cửa, thanh toán và điều tiết hóa sinh/cảm xúc bề mặt — giải thích gói cảm xúc ca đêm `LABORA` và hiệu ứng làm dịu đám đông ngoài quảng trường `DOMUS`, tuyệt đối không đủ trích xuất hay hợp nhất ý thức). Mọi thao tác đồng bộ nhận thức sâu bắt buộc phải diễn ra bên trong **trạm có dây `DREAM`** có nguồn điện, hệ làm mát cục bộ, giới hạn **12 chủ thể / 20 phút** và bị chặn 100% khi gạt cầu dao **Cách ly Vật lý** `[CANON ĐÃ KHÓA]`.
-
----
-
-## 2. Hồ sơ 7 Địa điểm Trọng yếu của Chiến dịch (Đặc tả Level Design HD-2D)
-
-Các địa điểm dưới đây được thiết kế bám sát **Downtime Calendar** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` (Arc I → II: `3–4 tuần`; Arc II → III: `4–6 tuần`; Arc III → IV: `2–3 tuần`; tổng Arc I → IV kéo dài `~3–4 tháng`), bảo đảm mỗi bản đồ HD-2D đều phản ánh tiến độ thực tế của **8 Biến Trường tồn** (*Thiếu / Đủ cục bộ / Bền vững*).
-
-### 2.1. Địa điểm 1 — Cụm Bệnh viện `VITA` & Hành lang Khoang ngủ Cấp 1 *(Arc I — Điều tra)*
-- **Các khu vực chính (`Arc I 0.1`):** Khoang ngủ tầng Cấp 1 (`P01`) · Hành lang hậu cần & cổng nhận dạng (`P02`) · Lối công nghiệp ngoài hợp đồng (`P03`) · Cổng & Khu tiếp nhận Bệnh viện Trung tâm `VITA` (`P04`, `A04`) · Phòng bệnh **Nia Senn** (`A01`) · Khu trị liệu `DREAM` (`A02`, `C05`) · Phòng trực **Aris Thorne** `[ĐỀ XUẤT 0.1]` (`A03`) · Phòng họp y đức & Hội đồng bệnh nhân (`A05`, `B05`) · Kho lưu dữ liệu y tế & Kho phụ tùng ngoài hệ thống (`B01`, `B03`, `B04`) · Trung tâm liên lạc dịch vụ (`B06`) · Hành lang cấp cứu (`B02`) · Tầng kỹ thuật & Cầu hành lang vô trùng phòng ghép tim (`C01–C04`, `D01–D04`).
-- **Kiến trúc, Ánh sáng & Âm thanh HD-2D:**
-  - *Khoang ngủ Cấp 1 (`P01`):* Hành lang chật, camera đặt thấp, ánh sáng lạnh trắng xám. Tiếng từ chối mở cửa báo nợ quá hạn nhỏ hơn tiếng bước chân người hàng xóm gói cao hơn chạm cửa mở cái *tách* — không dùng nhạc bi tráng `[CANON ĐÃ KHÓA]`.
-  - *Bệnh viện `VITA`:* Không phải "dungeon phản diện" mà là một bệnh viện thật đang cứu người. Phòng của **Nia Senn** (12t, nhà ở Khu 7) sáng ấm nắng cửa sổ nhưng bị chia cắt bởi mã thuê bao in mờ trên tấm kính; khu trị liệu `DREAM` bật giai điệu chữa lành giống nhịp tim nhưng **lệch một phách** khi bệnh nhân không nhớ nỗi sợ cũ; hành lang cấp cứu `B02` sáng trắng gắt (Kael chìm nửa bóng khi không biết tên **Mira Ahn**); trận **Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]` trên cầu kính vô trùng lấy chính nhịp máy hỗ trợ tim làm nhạc nền, rạn phách khi điện áp tụt.
-- **Hạ tầng sống còn & Luật vật lý:** Ba tuyến kỹ thuật tách biệt tại `C02` (*điện dự phòng*, *làm mát*, *khóa truy cập*) dùng chung một phần lưới giữa máy hỗ trợ tim và trạm `DREAM` — phải chuyển tải an toàn khi rút điện cách ly trạm `DREAM` để không làm tắt máy tim của Nia. Trạm `DREAM` đặt nổi đồng hồ **20:00**, công tắc ngắt dây vật lý (khi rút, màn hình báo mất hoàn toàn điều khiển từ xa) và tủ làm mát `[CANON ĐÃ KHÓA]`.
-- **Vật thể kể chuyện (Environmental Props) & Biến đổi theo biến:**
-  - Đèn đỏ khoang ngủ và vết sẹo `Seed` nhấp đỏ của Kael (`P01`); bức vẽ sân trường và đôi giày đi học của Nia (`A01`, `V-S04`); khay dụng cụ phẫu thuật khóa quyền mở; tờ hóa đơn *"khoản phí để cái van tiếp tục được nhận là van của con bé"* trên tay người giám hộ; chiếc khóa hành lang cơ học **Orin** vừa sửa (`P03`); ổ đĩa bị rút nóng để lộ dấu vết **Edda Vorn** (`B06`); bảng 47 cái tên nứt kính trên tay **Rin Ahn** (`B02`).
-  - *Biến đổi HD-2D theo `MEDICAL_REDUNDANCY`:* Từ tủ phụ tùng niêm phong đỏ và máy phát dự phòng chớp tắt (*Thiếu*) → kệ linh kiện có dấu ký tên Orin và kỹ thuật viên hiệu chuẩn (*Đủ cục bộ*) → trạm bảo trì độc lập sáng đèn ấm tách lưới cạnh cánh nam bệnh viện (*Bền vững*).
-
-### 2.2. Địa điểm 2 — Trạm Phân phối số 9 & Trạm Y tế phụ số 4 *(Đêm 47 — Năm 40, Hồi tưởng Arc I → V)*
-- **Các khu vực chính (`Đêm 47`):** Sân tập trung trước Trạm phân phối số 9 (Khu Cấp 1, 20:43–21:15) · Hành lang lối thoát phía đông · Cổng tự động Trạm y tế phụ số 4 (21:32) · Trung tâm chỉ huy `SENTINEL` (21:08–05:36) · Hành lang Bệnh viện khu nam (02:18).
-- **Kiến trúc, Ánh sáng & Âm thanh HD-2D:** Đêm mưa nặng hạt, nước hắt ánh sáng màn hình quảng cáo khổng lồ của UTOPIA (lời hứa *"một cuộc sống xứng đáng"*) xuống mặt nhựa ướt nơi hàng trăm công dân không vũ khí đứng giơ mã khiếu nại `[CANON ĐÃ KHÓA]`. Không có tiếng súng — chỉ có tiếng rít chói tai của loa giải tán `SENTINEL` khiến đám đông hiểu nhầm, tiếng phanh trượt của xe vận chuyển không người lái mất quyền xác thực chắn cứng lối thoát phía đông, và tiếng mưa gõ đều lên mái kính phòng cấp cứu.
-- **Hạ tầng sống còn & Luật vật lý:** Trạm chỉnh áp liền kề cấp điện dự phòng cho hai cơ sở y tế (căn cứ thực tế để **Thane** ra chỉ thị chiến dịch và **Kael**, 22t, tự tay bấm xác nhận `47/47` dù đã đọc cảnh báo rủi ro cấp cứu). Điểm nghẽn chí mạng là **17 phút** gián đoạn chuyển tuyến do tuyến tự động cũ vẫn chặn xe cứu thương bất chấp lệnh bảo lãnh khẩn cấp từ ngân sách `SENTINEL` `[CANON ĐÃ KHÓA]`.
-- **Vật thể kể chuyện (Environmental Props):** Màn hình bảng dữ liệu nứt kính giữ nguyên 47 hồ sơ khiếu nại có chữ ký **Mira Ahn** (19t); đèn cổ tay `Seed` của 47 người đồng loạt chuyển đỏ (chứng minh đình chỉ hành chính làm khóa cửa/thanh toán/y tế chứ không trích xuất ý thức); bảng trạng thái bảo lãnh chuyển tuyến nhấp nháy mãi dòng *"Chưa hoàn tất"* ngoài cửa Trạm y tế phụ số 4; dòng chữ lạnh lùng *"Trật tự được khôi phục"* và mã nạn nhân vô danh `47-19` trên màn hình chỉ huy lúc 05:36 sáng.
-
-### 2.3. Địa điểm 3 — Tổ hợp `LABORA`, Phân xưởng Ép 4 & Đấu trường Năng suất cũ *(Arc II — Thương lượng · ~3–4 tuần sau Arc I)*
-- **Các khu vực chính (`02`, `03`, `05`):** Sàn gang trên cao Phân xưởng Ép 4 (trận **Kors Venn** `[ĐỀ XUẤT]`) · Phòng điều khiển van lò ép & tủ dữ liệu hợp đồng · Phòng y tế xưởng & trạm phát gói tối ưu cảm xúc ca đêm · Cổng kho kiểm soát nơi **Taro Vance** `[ĐỀ XUẤT]` trực gác · Khu phế liệu & **Xưởng sửa thiết bị thủ công của Orin Kade** (rìa Cấp 0–1) · **Đấu trường Năng suất cũ** (nơi Orin từng thi đấu tuổi 23–27).
-- **Kiến trúc, Ánh sáng & Âm thanh HD-2D:** Kết cấu thép dầm cao, sàn lưới gang rực ánh cam của lò ép và tia lửa hàn, đối lập với phòng y tế xưởng sáng huỳnh quang xanh lạnh. Nhịp nền là tiếng máy dập công nghiệp đều đặn nặng nề nối thẳng từ đoạn kết `D04` của Arc I, chen tiếng còi chuyển ca và tiếng xì hơi thủy lực của khung trợ lực `[WB-0.1 MỞ RỘNG]`. Đấu trường cũ không phải đấu trường La Mã phô trương mà là một kho công nghiệp cải tạo mang biển *"Trình diễn Giới hạn Năng suất"*, sàn thép còn vết hàn vá và bảng điểm ca cũ.
-- **Hạ tầng sống còn & Luật vật lý:** Lò ép chính không được tắt nguội quá 4 tiếng — nếu nguội lò, toàn bộ 400 công nhân bị kích hoạt điều khoản khấu trừ phạt trễ sản lượng tự động nối thẳng sang `AURUM` và cắt phí bảo trì `VITA` trên phiếu lương. Gói tối ưu cảm xúc ca đêm vận hành bằng **băng thông `Seed` bề mặt** (làm dịu xung đau và cơn giận để công nhân tiếp tục đứng máy, không phải ghế `DREAM`) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`. Xưởng của Orin vận hành bằng điện tái chế và đồ cơ khí thuần tay, hoàn toàn miễn nhiễm lệnh khóa firmware từ xa.
-- **Vật thể kể chuyện (Environmental Props) & Biến đổi theo biến:**
-  - Chậu dầu rửa khớp tay giả, bộ cờ-lê dẹt và chiếc thẻ ca làm việc dập thép đã hủy mã mang những vết khía mũi đục của **Orin** (`02`); chiếc nẹp vai lệch trục của **Taro Vance** `[ĐỀ XUẤT]`; bảng ca làm có tên đại diện thợ trẻ **Dren Kolar** `[ĐỀ XUẤT]` sau khi đình công thất bại (`Beat 02`); vỏ mô-đun điều tiết cảm xúc còn ấm cạnh vết máu khô trên bả vai công nhân không hề chửi rủa; rào chống ồn đèn đỏ của `SENTINEL` tập kết ngoài cổng nhà máy dưới tối hậu thư `4/6` của Thane (`04`).
-  - *Biến đổi HD-2D theo `LABOR_AUTONOMY`:* Từ lưới chắn `SENTINEL`, tủ gói cảm xúc bị vét trống và khung trợ lực dính máu ngoài bãi phế liệu (*Thiếu*) → nút dừng khẩn cấp vật lý có khóa cơ và giờ nghỉ giữa kíp (*Đủ cục bộ*) → trạm bảo dưỡng khung trợ lực tự chủ sáng đèn ngay cổng Phân xưởng 4, hợp đồng mẫu tách tiền công khỏi khấu trừ y tế và tủ gói cảm xúc bị niêm phong chờ kiểm định (*Bền vững*).
-
-### 2.4. Địa điểm 4 — Khu 7 & Khu 9 `DOMUS` *(Arc III — Sinh tồn · ~4–6 tuần sau Arc II)*
-- **Các khu vực chính (`01`, `03`, `04`, `05`):** Khu căn hộ Cấp 1 Khu 7 (có **nhà của Nia Senn** và phòng học tạm) · Trạm bơm nước sạch của kỹ sư **Kai** · Sân bốc dỡ tuyết mù trước **Kho Lạnh số 7** (trận sinh tồn đếm ngược nhiệt độ với **Bram Tallow** `[ĐỀ XUẤT]`) · **Tầng hầm Người Không Tồn Tại** dưới lưới sắt sàn kho & Phòng máy bơm tầng hầm (`Beat 03` — nơi **Seraphine Dune** lần đầu hiện diện thực địa vào cuối Arc III) · **Trạm Chuyển tải Điện & Làm mát Ngầm `DOMUS` nối `MNEMOS`** · Quảng trường phân khu kiểu mẫu `DOMUS` (tiếp giáp Cấp 2) · Đường hành lang băng nối sang **Khu 9** (1.400 cư dân).
-- **Kiến trúc, Ánh sáng & Âm thanh HD-2D:** Khu 7 mang tông xanh thép và xám bê tông phủ tuyết mỏng; bên dưới lưới sắt sàn Kho Lạnh hắt lên ánh đèn pin vàng yếu ớt và làn hơi thở trắng của tầng hầm Người Không Tồn Tại. Âm thanh nổi bật là gió rít qua khe cửa thép, tiếng rên của máy phát nhiệt, tiếng máy bơm nước chạy đều đặn lạnh lẽo (âm thanh nền cho **khoảnh khắc vỡ im lặng** của Kael nếu 12 cư dân thiệt mạng) và sự im lặng rợn người khi cả trăm cư dân quảng trường kiểu mẫu tản đi cùng một nhịp chân `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Hạ tầng sống còn & Luật vật lý:** Khủng hoảng bùng nổ do **tác nhân kép** (bão lạnh ngoại sinh + sổ nhân khẩu đóng băng sẵn của **Mara Quell** + độ trễ nâng cấp an toàn từ `LABORA` trong 4–6 tuần tích tụ → kích nổ đồng hồ khẩn cấp 72 giờ cục bộ). Đường điện và ống làm mát tại **Trạm Chuyển tải Ngầm Khu 7** thuộc **Ban Hạ tầng Chung liên tập đoàn**: đây chính là nơi lưu **nhật ký chuyển tải điện & làm mát ngầm `DOMUS`** chứng minh 4 năm trước một nhánh tải làm mát khẩn cấp đã được trích riêng cho một phân vùng biệt lập tại `MNEMOS` kèm lệnh phong tỏa từ mã đơn vị `SENTINEL` — **Mảnh 1 Hồ sơ Voss** (chỉ mở sau trận Bram Tallow) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Vật thể kể chuyện (Environmental Props) & Biến đổi theo biến:**
-  - Tủ gỗ đựng tranh vẽ bị kẹt bản lề ẩm ở phòng học tạm Khu 7 (`01`, khi Nia đủ sức đến lớp). Nếu em không qua khỏi hoặc chưa thể đến lớp, dùng tủ hồ sơ và hộp bút sáp tại trạm xá [ĐỀ XUẤT 0.1]; khay 12 suất khẩu phần khô đặt thừa trên nắp máy bơm (`Beat 03`); **cuốn sổ chia phần viết tay bằng bút chì và chiếc ca đong tự khứa 4 vạch** của cư dân tầng hầm (soi gương trực tiếp chiếc ca thiếc của **Tessa Quell** `[ĐỀ XUẤT 1.2]` trong ngăn kéo Mara); bảng phân làn thẻ công nhân `LABORA` vs. dân thường gây xô xát; khoảnh khắc ba người lạ trên quảng trường cùng lặp vô thức *"Cắt đi một chút cho nhẹ lòng"* (dấu vết đồng vọng liên chủ thể đầu tiên qua băng thông `Seed`).
-  - *Biến đổi HD-2D theo `FOOD_BUFFER` (tuân thủ Downtime Calendar):* Trong 72 giờ bão lạnh là kho trống nửa kệ và hầm cài then kín (*Thiếu*) hay đường ống sưởi phụ của Kai dẫn hơi ấm xuống hầm (*Đủ cục bộ*); còn **giàn trồng thủy canh thủ công chạy đèn tái chế và xe đẩy rau tươi** (*Bền vững*) chỉ xuất hiện khi nhóm quay lại Khu 7 ở giai đoạn hậu kỳ nhiều tuần sau đó, không mọc đột ngột trong 72 giờ `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-
-### 2.5. Địa điểm 5 — Khu Thương mại & Trạm Thanh toán `AURUM` *(Arc IV — Đấu trí tài chính · ~2–3 tuần sau Arc III, tổng ~3–4 tháng)*
-- **Các khu vực chính (`02`, `03`, `05`):** Cửa hàng cung ứng thực phẩm của **Marcus** kiêm sân bốc hàng lắp **3 Trụ Thanh toán (*Clearing Terminals*)** (trận đấu trí cân bằng trụ với **Corvus Bell** `[ĐỀ XUẤT]`) & kho sau tiệm (`Beat 04`) · **Xưởng sửa máy lạnh nhỏ của Sora Lin** `[ĐỀ XUẤT]` · Khu chợ đêm & bãi trung chuyển xe lạnh · **Các buồng kín chợ đen `DREAM` tuồn lậu** ẩn sau dãy kho dịch vụ cao cấp · Tháp Giao dịch & Phòng Thanh toán Trung tâm `AURUM` (**Darius Dune**).
-- **Kiến trúc, Ánh sáng & Âm thanh HD-2D:** Đối lập trực diện giữa ánh vàng đồng lạnh lùng, mặt sàn đá bóng gương của Tháp `AURUM` và khu chợ thương mại Cấp 1 sáng đèn hổ phách hắt ra từ các Trụ Thanh toán. Âm thanh đặc trưng là tiếng máy quét mã hóa đơn tít nhịp gấp gáp, tiếng cửa cuốn sắt hạ nặng nề khi tài khoản bị đóng băng, và tiếng còi xe tải chở gạo dừng chờ ngoài cổng chợ đêm vì thiếu mã bảo lãnh `[WB-0.1 MỞ RỘNG]`.
-- **Hạ tầng sống còn & Luật vật lý:** Mọi chuyến hàng thực phẩm và nhập linh kiện đi qua cổng xác thực thanh khoản `AURUM` gắn với **Hạn mức Tồn tại** và bản vá **hàm phạt chéo `CAP-V2.4-CROSS`** (do chính **Seraphine** viết và ký nghiệm thu năm 23–24t, còn Darius khóa nút ân hạn thủ công và trích biên lãi sang Sổ cái Ẩn). Các điểm chợ đen bán *"trải nghiệm đồng bộ"* được xác định rõ là **buồng kín cục bộ dùng phần cứng `DREAM` tuồn lậu** có dây nối điện, hệ làm mát riêng và giới hạn cứng **20 phút** (bán cảm giác bình yên mượn từ một chủ thể khác — tuyệt đối không phải sóng không dây xuyên cách ly) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Vật thể kể chuyện (Environmental Props) & Biến đổi theo biến:**
-  - Tờ biên lai giấy nhiệt in dòng mã `CAP-V2.4-CROSS` đặt trên mặt bàn gỗ ố nước tại xưởng **Sora Lin** `[ĐỀ XUẤT]` (`02`); cuộn biên lai phai mực dưới bóng đèn kho sau và chiếc ghim cài áo đồng thau `AURUM` mài mờ mã chức danh mà Seraphine tháo cất vào túi (`Beat 04`); **cuốn sổ tính bìa xám bằng giấy thật** (vật chứng chuyển giao bắt buộc qua **Marcus** nếu Seraphine tử vong hoặc rời nhóm, kẹp **Mảnh 2 Hồ sơ Voss** gồm khoản phí niêm phong + ngày duyệt chi + mã đơn vị cũ của Kael và dòng quỹ đen **Lệnh 7**); thiết bị đầu cuối đối soát cầm tay của Seraphine (vật phẩm kế thừa kỹ năng chiến đấu nếu cô vắng mặt).
-  - *Biến đổi HD-2D theo `CLEARING_BRIDGE`:* Từ cửa cuốn kéo nửa, đèn đỏ nhấp nháy và bãi xe lạnh chết máy (*Thiếu*) → quyển sổ đối ứng đóng dấu mộc giữa ba chủ kho và Khu 7 đặt ngay cạnh máy quét AURUM (*Đủ cục bộ*) → mạng lưới sổ đối ứng hàng–công liên kết 4 mắt xích thực (`VITA` độc lập – xưởng `LABORA` – kho `DOMUS` – mạng tiểu thương `Marcus`) kèm tiếng chợ sáng mặc cả tự nhiên (*Bền vững*).
-
-### 2.6. Địa điểm 6 — Tổng hành dinh & Kho Bản cứng `SENTINEL` *(Arc V — Xét xử / Phán quyết)*
-- **Các khu vực chính (`Đêm 47`, `03`, `04`, `05`):** Cổng kiểm soát & Trạm gác nội khu · Hành lang phòng kính giữ nhân chứng (**Rin Ahn** đối diện mũi đánh của **Draxen Mael** `[ĐỀ XUẤT]` và cánh ứng cứu **Vela Korr** `[ĐỀ XUẤT]`) · **Sảnh Điều phối Trung tâm** (nơi từng diễn ra Cảnh 02 Đêm 47 và là chiến trường phiên tòa vũ trang với **Thane Arkwright**) · **Kho Lưu trữ Bản cứng ngoại tuyến `SENTINEL`** · Cầu thang thoát hiểm mưa lạnh phía sau kho (`Beat 05`, giao điểm Arc V → VI).
-- **Kiến trúc, Ánh sáng & Âm thanh HD-2D:** Thiết kế công năng quân sự sạch sẽ, không trang trí thừa; ánh sáng xanh lam lạnh từ bản đồ hạ tầng thành phố chiếu thẳng lên mặt bàn điều khiển bằng thép xước. Âm thanh là tiếng giày đinh vang hành lang hẹp, tiếng đóng chốt cửa kính áp suất và tiếng mưa gõ mái tôn ở cầu thang thoát hiểm sau kho — cố tình lặp lại ngữ cảnh thính giác của **Đêm 47** nhưng ở tư thế đảo ngược khi Kael không còn đứng sau màn hình điều khiển `[WB-0.1 MỞ RỘNG]`.
-- **Hạ tầng sống còn & Luật vật lý:** Trung tâm kiểm soát lệnh đình chỉ `Seed` diện rộng, chốt bảo vệ vật lý quanh Thành phố Trung tâm và hệ thống lưu trữ bản cứng ngoại tuyến (không thể xóa từ xa qua mạng). Đây là nơi duy nhất lưu **bản cứng gốc Hồ sơ Voss** phơi bày trọn vẹn **nhật ký mở/đóng tệp với độ trễ 14 phút (03:58 → 04:12 sáng)** cùng chữ ký bỏ dở điều tra năm 25 tuổi của Kael, và biên bản dòng tiền vượt quyền không qua `4/6` của **Lệnh 7** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Vật thể kể chuyện (Environmental Props) & Biến đổi theo biến:**
-  - Màn hình vận hành cũ lưu dòng `ĐÃ XÁC THỰC BỞI KAEL RYN — 47/47` và báo cáo viết tay của Kael tự nhận rủi ro y tế lúc 05:36; tấm kính hành lang bị nứt khi tổ Draxen đột kích; bìa nhựa chống thấm đựng **Hồ sơ Voss** nguyên bản cùng chìa khóa mật khẩu công bố Kael đẩy sang cho Lyra (`Beat 05`); hồ sơ chuyển tù nhân sang `MNEMOS` (chứng minh họ chỉ qua trị liệu làm phẳng cảm xúc chứ không tự động bị đưa vào `Matrix`).
-  - *Biến đổi HD-2D theo `SENTINEL_REFORM`:* Từ rào thép gai, loa giải tán và biển khiếu nại bị gỡ bỏ (*Thiếu*) → lối thoát y tế khẩn cấp sơn vạch xanh rõ ràng rút từ bài học tắc đường cứu thương Đêm 47 và bảng công khai mã số hiệu sĩ quan trực ca (*Đủ cục bộ*) → phòng tiếp nhận khiếu nại trực tiếp áp dụng quy chế hai chữ ký đối chứng dân sự + sĩ quan (*Bền vững*).
-
-### 2.7. Địa điểm 7 — Khu Phòng sạch `MNEMOS`, Trạm Lâm sàng `DREAM` & Buồng Bảo tồn Dr. Voss *(Arc VI — Tranh luận bản sắc)*
-- **Các khu vực chính (`01`, `03`, `04`, `05`):** Sảnh trị liệu công khai `MNEMOS` · Văn phòng riêng của **Ilyana Sorell** · Hành lang dàn làm mát & cửa thép cách ly vật lý (`Beat 06`) · **Trạm Lâm sàng `DREAM` Song tầng** (phòng ghế nối cáp vật lý + không gian nhận thức phiên đồng bộ 20 phút của **Solen Vane** `[ĐỀ XUẤT]`) · Phân vùng bảo tồn thần kinh mật của **`Consciousness Matrix`** (quy mô vài chục–vài trăm ca) · **Buồng kính hôn mê bảo tồn lâm sàng của Dr. Voss**.
-- **Kiến trúc, Ánh sáng & Âm thanh HD-2D:** Màn hình HD-2D trình diễn trực quan cấu trúc **song tầng không phép thuật**: một nửa khung cảnh là phòng máy thực tế lạnh màu lam với ống đồng thau bốc khói hơi lạnh, ghế nối cáp, đồng hồ đếm ngược **20:00**, đồng hồ **Nhiệt độ Dàn Làm mát** và cần gạt **Cách ly Vật lý** màu cam; nửa kia là không gian nhận thức ghép từ phòng làm việc cũ của gia đình Voss lơ lửng các móc thời gian bị cắt `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`. Âm thanh là tiếng tích-tắc đều của đồng hồ bấm giờ vạch đỏ 20 phút và tiếng rền trầm của hệ làm mát.
-- **Hạ tầng sống còn & Luật vật lý:** Tuân thủ tuyệt đối **3 giới hạn kỹ thuật cứng của `DREAM`**: trần **12 chủ thể / 20 phút** (trận Arc VI chạy 11–12 chủ thể tùy đội hình còn Seraphine hay không), phụ thuộc nguồn điện & làm mát tại chỗ (quá nhiệt khi Core đẩy xung xâm lấn qua cáp trục), và **cách ly vật lý tuyệt đối** (kéo cần gạt ngắt dây làm xung lệnh từ Core tắt lịm 100%) `[CANON ĐÃ KHÓA]`. **Cơ thể sinh học của Dr. Voss còn sống trong buồng hôn mê bảo tồn lâm sàng** — tách bạch hoàn toàn khỏi `Memory Archive` (dữ liệu chết không hồi sinh ai) và khẳng định "trở về" nghĩa là cắt liên kết tri thức để tỉnh lại trong thân xác suy yếu `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Vật thể kể chuyện (Environmental Props) & Biến đổi theo biến:**
-  - **Máy ghi âm băng từ cơ học cỡ lòng bàn tay của Dr. Voss** (bị xước nhẹ ở phút thứ bảy, hoàn toàn ngoại tuyến — đạo cụ biểu tượng xuyên suốt của Lyra ở `01`, `Beat 06` và trận Arc VI) đối xứng trực tiếp với **cuộn băng ghi âm vật lý của Nolan Sorell** `[ĐỀ XUẤT 1.2]` chưa từng nạp vào `Memory Archive` trong hộp chì chống nhiễu của Ilyana (`04`); chiếc đồng hồ bấm giờ cơ học vạch đỏ 20 phút trên tay Ilyana; **phụ lục giới hạn trang 4** bị tách và đổi dấu thời gian trễ 6 tiếng chứng minh Dr. Voss chỉ ký liên kết hạn chế.
-  - *Biến đổi HD-2D theo `DREAM_SAFEGUARD`:* Từ trạm nối thẳng cáp trục trung tâm không cầu dao tay và bệnh nhân bước ra với nụ cười phẳng lặng giống hệt nhau (*Thiếu*) → hộp khóa cơ màu cam ghi rõ `12 người / 20 phút` và đồng thuận giấy (*Đủ cục bộ*) → toàn bộ trạm lâm sàng lớn gắn khóa cách ly vật lý độc lập do đội **Solen Vane** và kỹ thuật viên dân sự đồng giám sát, kèm bảng phân biệt rạch ròi `Memory Archive` ≠ `Consciousness Matrix` ngay sảnh (`Bền vững`).
-
----
-
-## 3. Phân tầng Xã hội & Đời sống "Người Hưởng lợi Có Lý trí"
-
-Áp dụng nguyên tắc chống *Homogeneous Response* (`systemic-worldbuilding`) và chống *Evil Empire Syndrome* (`governance-systems`), xã hội UTOPIA không chia thành "quần chúng bị tẩy não" và "phe nổi dậy giác ngộ". Mỗi tầng lớp tồn tại với một **hợp đồng ngầm thực tế** giữa an sinh nhận được và quyền tự quyết phải đánh đổi `[WB-0.1 MỞ RỘNG]`.
-
-### 3.1. Bảng So sánh Đời sống 4 Tầng lớp Xã hội
-
-| Trục đời sống | Cấp 2 (Trung lưu / Chuyên gia) `[WB-0.1 MỞ RỘNG]` | Cấp 1 (Lao động Thuê bao) `[CANON ĐÃ KHÓA]` | Cấp 0 (Rìa Hệ thống / Đứt Hợp đồng) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` | Người Không Tồn Tại (Đình chỉ Hạt giống) `[CANON ĐÃ KHÓA]` |
-|---|---|---|---|---|
-| **Trạng thái `Seed` & Quyền truy cập** | `Seed` xanh dương/xanh lục bậc cao; mở cửa, thanh toán, tiếp cận y tế ưu tiên chỉ bằng một chạm; ít khi đụng ngưỡng kiểm tra an ninh. | `Seed` xanh tiêu chuẩn nhưng gắn chặt với **Hạn mức Tồn tại** và khấu trừ tự động; chậm một kỳ bảo trì hay mất ca làm là lập tức chuyển vàng/đỏ. | `Seed` bị hạn chế một phần dịch vụ (cấm vay mới, cắt gói bảo trì cao cấp, cấm vào khu Cấp 2); sống bằng lao động thời vụ hoặc sửa chữa thủ công. | **`Seed` chuyển đỏ (ngắt kết nối hành chính):** mất quyền mở cửa tự động, thanh toán chính ngạch, y tế và hộ khẩu — **nhưng vẫn còn nguyên cơ thể, trí nhớ và ý chí** (không bị tự động hòa tan vào `Matrix`). |
-| **Nhà ở & Năng lượng** | Căn hộ sáng nắng có lọc khí, sưởi ổn định quanh năm, học hành chuẩn hóa cho con cái. | Khoang ngủ thuê bao theo kỳ (`P01`) hoặc căn hộ chật ở Khu 7 / Khu 9; mất nguồn nóng khi khu quá tải hoặc trễ hạn mức. | Khu nhà trọ cũ rìa xưởng, khóa cơ học thay cảm biến; phụ thuộc thợ sửa tự do như xưởng của **Orin Kade**. | Tầng hầm Khu 7 dưới Kho Lạnh, kho kỹ thuật bỏ hoang; sống nhờ nguồn nhiệt/nước phụ và sổ chia phần tự ghi bằng bút chì. |
-| **Y tế & Cơ thể** | Gói cấy ghép `VITA` bảo trì trọn gói (nhiều người sống khỏe thêm 20–30 năm); tiếp cận trị liệu `DREAM` hợp chuẩn 12/20 phút. | Có thể ghép cơ quan/tay trợ lực `VITA–LABORA`, nhưng quyền sở hữu thiết bị và firmware thuộc tập đoàn — phải trả phí duy trì định kỳ để van/khớp không bị khóa. | Không đủ `Cred` tái khám nên dễ "biến mất khỏi bảng thống kê theo dõi" (`B01`); dễ bị đẩy sang chợ đen linh kiện không kiểm định. | Bị chặn ngay cửa trạm y tế tự động (như bi kịch 17 phút của **Mira Ahn**); phải dựa vào bác sĩ bảo lãnh cá nhân, bác sĩ độc lập hoặc trạm tự quản. |
-| **Lao động & Tín dụng** | Bác sĩ, kỹ sư hệ thống, kiểm toán viên, quản lý kho; tiếp cận tín dụng `AURUM` ổn định, ít thấy trực tiếp mặt dưới của công thức nợ. | Công nhân nâng cấp (`Lena`, `Kors Venn`), bảo vệ nội bộ (`Ysen Hale`, `Corvus Bell`), tiểu thương (`Marcus`, `Sora Lin`); lương bị trừ thẳng cho gói `VITA` và nợ `AURUM` trước khi chạm tay vào tiền. | Thợ tự do, lao động mang thương tật vĩnh viễn (`Taro Vance` nếu mất ca, công nhân bị thu hồi tay cơ khí), người giao hàng ngoài hợp đồng. | Không có mã hợp đồng lao động hợp pháp; trao đổi bằng sức lao động trực tiếp (vá ống nước giúp trạm `Kai`, bốc hàng, sửa khóa) hoặc sổ đối ứng giấy. |
-| **Thứ họ sợ mất nhất** | An ninh, tuổi thọ gia đình và chuẩn sống văn minh mà cha ông họ đổ máu hậu Chiến tranh Tài nguyên mới dựng được. | **Mất ca làm / rớt hạn mức / tắt lò ép** — vì chỉ cần đứt thu nhập 72 giờ là mất bảo trì y tế cho con hoặc mất tiệm kinh doanh. | Bị đội thu hồi cưỡng chế nốt công cụ mưu sinh cuối cùng hoặc bị kẹt giữa hai làn đạn của phe nổi dậy và `SENTINEL`. | Bị xóa sạch dấu vết tồn tại khỏi ký ức người sống (nỗi ám ảnh khiến Mira ghi tên 47 người) và bị lợi dụng làm công cụ chính trị cho các phe. |
-
-### 3.2. Vì sao "Người Hưởng lợi Có Lý trí" Bảo vệ UTOPIA?
-Trong suốt 7 Arc, người chơi liên tục gặp những công dân tỉnh táo, giàu trách nhiệm với gia đình, sẵn sàng đứng chắn trước nhóm Kael vì **UTOPIA thực sự cứu sống họ** `[CANON ĐÃ KHÓA]`:
-1. **Tại `VITA`:** Hàng triệu bệnh nhân đã sống thêm hơn 20 năm nhờ cấy ghép (như đại diện bệnh nhân ở `A04`), và những người cha như **Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]` tận mắt thấy con mình sống sót trên giường mổ bệnh viện này đồng thời từng chứng kiến máu đổ vì firmware bẻ khóa chưa kiểm định. Họ từ chối rời VITA không phải vì ngu muội, mà vì không ai được quyền lấy tính mạng người thân họ làm thí nghiệm tự phát.
-2. **Tại `LABORA`:** Công nhân nâng cấp toàn thân như **Lena** (làm 3 ca/ngày cho con học trường tốt), **Kors Venn** `[ĐỀ XUẤT]` (được khung trợ lực cứu khỏi tàn phế cột sống để nuôi hai con) và thậm chí **Taro Vance** `[ĐỀ XUẤT]` (nạn nhân cũ của Orin vẫn phải bám ca tăng cường của **Garrick Sol** để trả phí tái khám) có lý do sống còn để phản đối đình công cực đoan làm nguội lò ép.
-3. **Tại `DOMUS`:** Suốt hơn bốn thập kỷ, sổ định mức khắt khe của **Mara Quell** đã xóa sổ nạn đói theo mùa từng giết hàng triệu người hậu chiến (và giết chính em gái bà là **Tessa Quell** ở Năm -4). Với cư dân có sổ hộ khẩu, kỷ luật đóng kho là bảo hiểm duy nhất để con họ không bao giờ phải cào nồi tìm bột ngũ cốc.
-4. **Tại `AURUM`:** Những tiểu thương chân chính như **Marcus** thực sự khởi nghiệp và giữ được tiệm nhờ khoản vay `AURUM` được duyệt đúng hạn; ngay cả **Corvus Bell** `[ĐỀ XUẤT]` cũng chấp nhận làm người khóa cửa vì thỏa thuận ấy là thứ duy nhất giữ 18 hộ gia đình khu nhà vợ anh không bị tịch thu.
-5. **Tại `SENTINEL`:** Cư dân tầng Cấp 1–2 từng nghe cha mẹ kể về nạn cướp bóc và cắt điện bệnh viện thời hậu chiến hiểu rõ lý lẽ của **Thane Arkwright** — họ tin rằng thả lỏng trật tự sẽ khiến kẻ yếu bị cướp phá trước tiên.
-6. **Tại `MNEMOS`:** 500 bệnh nhân sang chấn nặng đứng ngoài hành lang bệnh viện được cứu khỏi tự sát nhờ những phiên trị liệu `DREAM` 20 phút hợp chuẩn mà **Ilyana Sorell** và **Solen Vane** `[ĐỀ XUẤT]` duy trì `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` — bằng chứng nhân bản mạnh nhất giải thích vì sao lời mời chấm dứt đau khổ ở Arc VI–VII có sức nặng thật sự.
-
----
-
-## 4. Bản đồ Phe phái & Tổ chức Dân sự (Đa thanh, Không đồng nhất)
-
-Nguyên tắc thiết kế cốt lõi (`governance-systems`): **không có phe phái nguyên khối**. Cả bên trong 6 tập đoàn lẫn bên ngoài hệ thống (Người Bị Xóa, tổ chức dân sự) đều tồn tại những đường đứt gãy lợi ích, chiến thuật và đạo đức không thể giản lược thành "thiện vs. ác".
-
-### 4.1. Phong trào Người Bị Xóa — Ba Dòng Chảy Bất đồng
-
-| Nhánh / Đại diện | Mục tiêu cốt lõi | Phương thức hành động | Dấu ấn xuyên suốt Arc I → VII `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` | Giới hạn & Điểm mù |
-|---|---|---|---|---|
-| **Phe Cấp Tiến — Rin Ahn** (`~22–24t [ĐỀ XUẤT]`, em trai **Mira Ahn** 19t mất Đêm 47) `[CANON ĐÃ KHÓA]` | Công khai toàn bộ sự thật, buộc những kẻ ký tên (kể cả Kael) đối diện trách nhiệm máu; bảo vệ quyền chứng kiến của nạn nhân. | Thu thập và phát tán bằng chứng công khai, gây sức ép làm chứng trực diện, tổ chức biểu tình và bảo vệ bảng 47 hồ sơ Đêm 47. | **Arc I (`B02`, `D04`):** Hỏi Kael tên Mira, đòi công bố hợp đồng ngay.<br>**Arc II:** Ép Kael làm chứng công khai Đêm 47, thúc Orin lãnh đạo nổi dậy.<br>**Arc III–IV:** Gửi cảnh báo dân sự về người của Edda bám sát kho Marcus.<br>**Arc V:** Tâm điểm phiên tòa sinh tử (xét 18 tổ hợp theo `SENTINEL_REFORM`, phán quyết Thane và `RIN_RECORD`; **không bao giờ tha thứ dễ dãi cho Kael**).<br>**Arc VII:** Nếu sống, đột nhập phản đối `6/6` ở **Ending II**; lập sổ lưu trữ giám sát ở hậu kỳ **Ending I & III**. | Đôi khi sẵn sàng công bố dữ liệu bất chấp cái giá tức thời với người lao động sợ mất thu nhập (như nhóm Lena) hoặc bệnh nhân chưa có phương án thay thế. |
-| **Phe Tiếp Quản — Edda Vorn** `[CANON ĐÃ KHÓA]` | **Không muốn giải tán độc quyền — muốn thay thế 6 tập đoàn bằng một hệ thống quản trị mới hiệu quả hơn do chính phe mình kiểm soát.** | Sao chép lén firmware, thu gom hợp đồng khấu trừ, mua chuộc/thâu tóm hạ tầng chuyển tiếp, dùng bằng chứng tội ác tập đoàn làm đòn mặc cả quyền lực. | **Arc I (`B06`, `C05`, `D04`):** Đánh cắp bản sao firmware VITA lập hệ bảo trì riêng (châm ngòi báo động trận Ysen), đòi quản lý toàn bộ khấu trừ dưới mạng riêng.<br>**Arc II:** Cài người vào tủ máy phụ thu gom bảng công và quỹ khấu trừ công nhân.<br>**Arc IV:** Nếu `CIVIL_MANDATE` *Thiếu*, đề nghị tài trợ/thâu tóm kênh `CLEARING_BRIDGE`.<br>**Arc V:** Tranh chấp trực diện với Rin — đòi giữ hồ sơ Đêm 47 để mặc cả ghế quản trị an ninh thay vì công khai.<br>**Arc VII:** Nếu `CIVIL_MANDATE` *Thiếu*, công khai xuất hiện tranh giành quyền quản trị hạ tầng hậu **Ending I**. | Hoàn toàn không tôn trọng chủ quyền đồng thuận của bệnh nhân hay công nhân; là lời cảnh báo sống rằng đánh đổ UTOPIA mà không xây năng lực tự quản dân sự sẽ chỉ đẻ ra một nhà độc quyền mới. |
-| **Đa số Thầm lặng của Người Không Tồn Tại** `[CANON ĐÃ KHÓA]` | Sinh tồn yên ổn: được băng bó vết thương, mở cửa phòng, có cháo nóng và giữ con cái sống qua mùa lạnh. | Trao đổi công lao động trực tiếp, sửa khóa/vá ống nước, lập sổ chia phần viết tay ở tầng hầm Khu 7, né tránh cả `SENTINEL` lẫn chiêu mộ phe phái. | Hiện diện từ người giao bệnh án bị thương ở `P02`, người già được Orin sửa khóa ở `P03`, cư dân tầng hầm Khu 7 ở Arc III, tới mạng lưới tự cứu trợ nếu `CIVIL_MANDATE` *Bền vững* ở Arc VII. | Không có tiếng nói tập trung nếu thiếu cầu nối dân sự; dễ bị cả tập đoàn lẫn phe Cấp Tiến/Tiếp Quản phát ngôn thay. |
-
-### 4.2. Các Tổ chức Dân sự Hợp pháp & Ranh giới Thẩm quyền (`CIVIL_MANDATE`)
-
-1. **Hội đồng Bệnh nhân `VITA` (`Arc I` — `B05`) `[CANON ĐÃ KHÓA]`:**
-   - *Cấu trúc đa thanh:* Gồm ít nhất 3 nhóm lập trường hợp lý (muốn tiếp tục dùng `VITA`, muốn chuyển ngay sang chuẩn độc lập, và nhóm thiết bị đời cũ sợ bị cả hai phương án bỏ rơi).
-   - *Thẩm quyền thực tế:* Phê duyệt quan sát thử nghiệm lâm sàng, yêu cầu kiểm toán công khai và cử người chứng kiến. **TUYỆT ĐỐI KHÔNG có quyền tự bãi nhiệm Dr. Selene Vey khỏi ghế Hội đồng UTOPIA** `[CANON ĐÃ KHÓA]`, cũng không được dùng phiếu tập thể để ép ca mổ riêng của **Nia Senn** (thuộc quyền bác sĩ, người giám hộ và sự tham gia phù hợp tuổi của em).
-2. **Các Khối Công nhân & Thợ `LABORA` (`Arc II` — `LABOR_AUTONOMY`) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-   - *Nhóm Bảo hộ Hợp đồng Lao động:* Dẫn đầu bởi **Kors Venn** `[ĐỀ XUẤT]` (Tổ trưởng Ca Ép 4) và công nhân nâng cấp **Lena** (cùng trục lo âu với bảo vệ cổng kho **Taro Vance** `[ĐỀ XUẤT]`), ưu tiên giữ nhiệt lò ép và bảo toàn thu nhập trước nguy cơ bị `AURUM` phạt tự động.
-   - *Nhóm Đình công Trẻ:* Đại diện bởi **Dren Kolar** `[ĐỀ XUẤT]` — nhiệt huyết nhưng thiếu bản lĩnh thương thuyết nên thất bại khi tiếp nhận vai trò điều phối từ Orin, dẫn tới ngắt khóa dây chuyền và chia rẽ thợ.
-   - *Mạng lưới Xưởng Tự quản ngoài biên chế:* Xoay quanh xưởng sửa của **Orin Kade**, làm hạt nhân bảo dưỡng khung trợ lực và điện–nước thủ công ở hậu kỳ khi `LABOR_AUTONOMY` đạt *Bền vững*.
-3. **Hội đồng Cư dân Khu 7 & Đội Dân phòng Tự quản Khu 9 (`Arc III` — `FOOD_BUFFER`) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-   - *Khu 7:* Kết hợp đội vận hành hạ tầng nước sạch của kỹ sư **Kai**, đại diện hộ dân có sổ và đại diện tầng hầm Người Không Tồn Tại (chứng minh khả năng tự chia khẩu phần minh bạch bằng cuốn sổ tay viết chì và chiếc ca khứa 4 vạch).
-   - *Khu 9:* Đội dân phòng tự quản của **Bram Tallow** `[ĐỀ XUẤT]` (bảo vệ 1.400 cư dân khu lân cận); từ đối thủ sinh tồn trước cửa Kho Lạnh số 7 có thể trở thành đối tác trao đổi nhu yếu phẩm Khu 7–Khu 9 khi `FOOD_BUFFER` ≥ *Đủ cục bộ*.
-4. **Liên minh Tiểu thương & Mạng Sổ Đối ứng (`Arc IV` — `CLEARING_BRIDGE`) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-   - Nòng cốt là cửa hàng **Marcus**, các chủ hộ bị thuật toán `CAP-V2.4-CROSS` chèn ép (như xưởng sửa máy lạnh nhỏ **Sora Lin** `[ĐỀ XUẤT]`) và 18 hộ tiểu thương khu nhà vợ **Corvus Bell** `[ĐỀ XUẤT]`.
-   - *Phạm vi thực tế đã chuẩn hóa:* Khi đạt *Bền vững*, `CLEARING_BRIDGE` là **liên minh sổ đối ứng hàng–công giữa 4 mắt xích thực (`VITA` độc lập – xưởng `LABORA` – kho `DOMUS` – mạng tiểu thương `Marcus`)** dùng biên nhận giấy kiểm chứng chéo đủ giữ sống vùng dân sự cốt lõi qua mốc 72 giờ — không phóng đại thành "thay thế lập tức toàn bộ thị trường tài chính".
-
-### 4.3. Hai Phe Nội bộ trong `SENTINEL` (`Arc V` — `SENTINEL_REFORM`) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`
-
-| Phe nội bộ | Gương mặt đại diện | Quan điểm & Cơ sở quyền lực | Vai trò trực tiếp ở Arc V & Arc VII |
-|---|---|---|---|
-| **Phe Cải cách** | **Vela Korr** `[ĐỀ XUẤT]` *(Phó Chỉ huy Kiểm tra Nội bộ)* | Tin trật tự chỉ đứng vững khi chịu giám sát công khai: đòi khôi phục ngoại lệ y tế thủ công (bài học Đêm 47), minh bạch hai chữ ký và chấm dứt chiến dịch vượt quyền kiểu Lệnh 7. Nằm trong cơ chế **Phó Chủ tịch dự khuyết ký quỹ mã xác thực** của `SENTINEL`. | Nếu `SENTINEL_REFORM` ≥ *Đủ cục bộ*, phá khóa cánh trái trợ chiến chặn tổ cực đoan cứu **Rin Ahn** ở Pha 2 Arc V; tiếp quản hợp thức ghế số 5 cho `6/6` nếu Thane giữ lời rồi rút lui/hy sinh; giữ trật tự bảo vệ bệnh viện và kho lương sau **Ending I**. |
-| **Phe Cực đoan** | **Draxen Mael** `[ĐỀ XUẤT]` *(Đội trưởng Tác chiến Đặc biệt)* | Tin việc phơi bày Đêm 47 và Lệnh 7 sẽ phá sập uy tín răn đe của `SENTINEL`; sẵn sàng vượt lệnh Thane để bịt miệng nhân chứng và thanh trừng người điều tra đơn độc (chính phe này thủ tiêu **Seraphine** nếu cô đơn độc lần theo dòng tiền mật Lệnh 7 khi cầu thanh toán, bản sao kiểm toán và kênh bảo vệ đều thiếu ở Đường 2 Arc IV). | Cắt quyền phòng kính đột nhập hành lang sát hại **Rin Ahn** ở Arc V (Rin tử vong nếu Kael giết Thane khi `SENTINEL_REFORM` = *Thiếu*); chiếm ghế số 5 khóa chặt khả năng đạt `6/6` Ending II nếu Thane bị giết thiếu cải cách; là boss cản cửa Buồng Lõi ở **Ending I** nếu Thane giữ lời/rút lui. |
-
-### 4.4. Bộ tứ Nhân vật Chính & Mạng lưới Đồng minh Ngoài Biên chế
-
-- **Bộ tứ Nhân vật Chính (Liên minh Thực dụng Hội tụ dần `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`):**
-  - **Kael Ryn** (29t, cựu điều tra viên `SENTINEL`, tội thật: 22t Đêm 47 / 25t bỏ dở Hồ sơ Voss / 27t Lệnh 7) & **Lyra Voss** (26t, cựu kỹ thuật viên `MNEMOS`): song hành từ `P04` Arc I (Kael khựng nửa giây khi nghe họ Voss; đối chất trực diện bản gốc độ trễ 14 phút tại ranh giới Arc V → VI; buộc duy trì hợp đồng sinh tồn để bước vào `MNEMOS` ở Arc VI kể cả khi rạn nứt không hàn gắn).
-  - **Orin Kade** (34t, cựu công nhân/đấu sĩ `LABORA`, mất tay trái lắp tay cơ khí ngoài mạng): khách đồng hành ngắn hạn ở Arc I (`P03`, `B03`, hỗ trợ môi trường `C04`), vào đội hình cố định từ **Arc II**.
-  - **Seraphine Dune** (29t, con gái Darius Dune, tác giả bản vá `CAP-V2.4-CROSS`): hỗ trợ từ xa qua mạng kiểm toán độc lập ở **Arc I (`D04`) và Arc II**, hiện diện thực địa lần đầu vào **cuối Arc III (Khu 7)**, chính thức vào đội chiến đấu từ **Arc IV** (có 7 nhánh kết cục sống/rời/chết nhân quả; bàn giao bắt buộc **cuốn sổ tính bìa xám** qua **Marcus** + kế thừa **thiết bị đối soát cầm tay** nếu vắng mặt ở Arc V–VII).
-- **Mạng lưới Đồng minh Ngoài Biên chế (Giữ ranh giới nghề nghiệp, không tung hô bộ tứ):**
-  - **Bác sĩ Aris Thorne** `[ĐỀ XUẤT 0.1]` *(VITA)*: Nguồn tin khởi phát tiềm năng cho tin nhắn nặc danh `P01`, bác sĩ mổ trực tiếp cho Nia; kiên quyết bảo vệ bằng chứng lâm sàng song song chống bản bẻ khóa ẩu.
-  - **Dr. Ivo Park**, bác sĩ độc lập, chỉ nhận thử nghiệm bảo trì khi có người giám sát và người tham gia được quyền rút lui (`B04`, đề xuất `0.1`).
-  - **Elin Senn**, người giám hộ của Nia, cho phép xem phần hồ sơ liên quan và cùng Thorne xác nhận phương án điều trị sau khi Nia được giải thích (`P04`, `D02`, đề xuất `0.1`).
-  - **Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]` *(VITA)*: Nếu được thuyết phục bằng chứng cứ gốc ở `C04`, đứng giữ an ninh hành lang hậu kỳ nhưng vẫn giữ lập trường phản đối mở chuẩn tràn lan.
-  - **Kỹ sư Kai** *(DOMUS Khu 7)* & **Chủ tiệm Marcus** *(AURUM)*: Hai trụ cột dân sự nối hạ tầng nước–lương thực–sổ đối ứng; Marcus đồng thời là đầu mối chuyển giao cuốn sổ giấy bìa xám của Seraphine nếu biến cố xảy ra ở Arc IV.
-  - **Solen Vane** `[ĐỀ XUẤT]` *(MNEMOS)*: Nếu được chứng minh phụ lục trang 4 của Dr. Voss bị sửa và thấy Core vượt quyền Ilyana, bàn giao **Mã Khóa Chống Nối Tầng `DREAM`** (`DREAM_SAFEGUARD` → *Bền vững*) và hỗ trợ kỹ thuật tách nguồn `Matrix` / trợ chiến tình huống ở Arc VII.
-
----
-
-## 5. Ma trận Quan hệ Phe phái & Các Điểm Vỡ Chắc chắn Nổ ra ở Arc VII
-
-### 5.1. Ma trận Hợp tác Thực dụng & Xung đột Giữa Các Phe
-
-| Phe phái | Hội đồng 6 Tập đoàn | Phe Cải cách `SENTINEL` (`Vela Korr`) | Phe Cực đoan `SENTINEL` (`Draxen Mael`) | Phe Cấp Tiến (`Rin Ahn`) | Phe Tiếp Quản (`Edda Vorn`) | Tổ chức Dân sự (`CIVIL_MANDATE`) | Bộ tứ Kael |
-|---|---|---|---|---|---|---|---|
-| **Hội đồng 6 Tập đoàn** | Liên minh lợi ích nhưng chia rẽ thế hệ & giằng co `4/6–6/6` | Chấp nhận có điều kiện như van giảm áp dư luận | Dùng khi cần trấn áp ngầm nhưng sợ mất kiểm soát | Đối địch trực diện | Khinh miệt là "kẻ đánh cắp công nghệ" | Chấp nhận giám sát giới hạn, khóa quyền bãi nhiệm CEO | Đối thủ tư tưởng; buộc thương lượng khi lộ nguy cơ Core |
-| **Phe Cải cách (`Vela`)** | Tuân thủ Hiến chương `6/6` nhưng phản đối quỹ đen Lệnh 7 | — | **Xung đột sống còn** (chặn đảo chính & bảo vệ nhân chứng) | Căng thẳng sâu sắc nhưng tôn trọng quyền sống của nhân chứng | Cảnh giác cao độ với âm mưu chiếm dữ liệu | Đối tác thực dụng xây quy chế hai chữ ký | Hợp tác có điều kiện khi Kael chứng minh bằng chứng thật |
-| **Phe Cực đoan (`Draxen`)** | Chỉ trung thành với trật tự cứng; sẵn sàng thanh trừng cả Thane nếu nhượng bộ | **Kẻ thù nội bộ trực diện** | — | **Truy sát / bịt miệng tuyệt đối** | Từng đụng độ nhưng có thể mặc cả ngầm nếu cùng muốn khống chế dân | Trấn áp bằng thiết quân luật | Kẻ thù không đội trời chung |
-| **Phe Cấp Tiến (`Rin`)** | Đòi vạch trần & phá vỡ độc quyền | Không tin đồng phục nhưng tạm dừng đối đầu để giữ nhân chứng | **Thù máu không thể hòa giải** | — | **Bất đồng nguyên tắc gay gắt** (công khai vs. chiếm làm đòn mặc cả) | Hợp tác cục bộ nhưng hay vượt ranh giới đòi hành động gấp | Hợp tác thực dụng về sự thật; **không bao giờ tha thứ cho Kael** |
-| **Phe Tiếp Quản (`Edda`)** | Muốn thay thế vị trí độc quyền của 6 tập đoàn | Tìm cách mua chuộc hoặc vòng qua kiểm toán | Né đối đầu trực diện khi chưa nắm hạ tầng | **Cạnh tranh trực diện quyền phát ngôn của Người Bị Xóa** | — | Tìm cách thâu tóm mạng lưới dân sự thành hệ thống riêng | Lợi dụng các lỗ hổng Kael mở ra ở Arc I, II, IV, V |
-| **Tổ chức Dân sự (`CIVIL_MANDATE`)** | Mặc cả quyền giám sát & đồng thuận từng bước | Phối hợp giữ trật tự hậu kỳ khi `SENTINEL_REFORM` vững | Sợ bị trấn áp và khóa khu phố | Chia sẻ nỗi bất công nhưng từ chối bị biến thành biểu ngữ | **Phản đối mạnh** vì sợ rơi vào nhà độc quyền mới | — | Đồng hành độc lập; sẵn sàng phản biện ngay cả chính Kael |
-
-### 5.2. Bốn Điểm Vỡ Chắc chắn Nổ ra ở Arc VII & Hậu kỳ (Không Có Kết Cục "Sạch Sẽ") `[WB-0.1 MỞ RỘNG]`
-
-1. **Điểm vỡ 1 — Cuộc chiến Khoảng trống Quyền lực hậu Ending I (*Edda Vorn vs. Dân sự & Rin Ahn*):**
-   - Ngay khi nhóm tháo mạng vật lý của `UTOPIA Core` (**Ending I**), 6 tập đoàn lập tức mất công cụ điều phối trung tâm. Toàn bộ mặt trận đối lập lập tức rạn vỡ từ bên trong: **Edda Vorn** (phe Tiếp Quản) tung các bản sao firmware và mạng lưới thu gom đã tích lũy từ Arc I–V để đứng ra *"tái lập trật tự quản trị hiệu quả"* — đụng độ trực diện với **Rin Ahn** (nếu có thể công khai hoạt động theo bảng A, mục 1.5 của hồ sơ `05`, lập sổ lưu trữ dân sự chặn mọi độc quyền mới), **Orin Kade** và mạng lưới tự quản (`CIVIL_MANDATE`, `LABOR_AUTONOMY`). Nếu `CIVIL_MANDATE` ở mức *Thiếu*, Edda chiếm ưu thế công khai tranh giành quyền kiểm soát hạ tầng dân sinh `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-2. **Điểm vỡ 2 — Xung đột Giai cấp Đảo ngược (*Người hưởng lợi có lý trí vs. Người tháo mạng ở Ending I*):**
-   - Tháo mạng vật lý không biến người dân Cấp 2 hay bệnh nhân tin `VITA` thành người ủng hộ Kael. Ngay cả khi 8 Biến Trường tồn đạt *Bền vững* (giúp ngăn nạn đói 72 giờ và giảm mạnh tử vong), nền văn minh vẫn **tụt lùi mức sống hàng thập kỷ**. Các bệnh nhân thiết bị đời cũ chọn ở lại `VITA`, cư dân mất chuẩn sống Cấp 2 — và cả gia đình **Nia Senn** nếu em còn sống sau `D02` và `MEDICAL_REDUNDANCY` ở mức *Thiếu* phải sống trong phác đồ khẩn cấp bấp bênh — trở thành bằng chứng sống chất vấn câu hỏi nhức nhối nhất của Arc VII: *"Ai cho anh quyền rút phích cắm của những người không đồng ý với anh?"*
-3. **Điểm vỡ 3 — Chia rẽ Đạo đức quanh Nguồn Điện cho `Consciousness Matrix` *(Pha 3 & Hậu Ending I)*:**
-   - Nếu ở Pha 3 Ending I nhóm đạt `DREAM_SAFEGUARD = Bền vững` và chọn **tách nguồn cục bộ duy trì độc lập `Consciousness Matrix`** (giữ sống vài chục–vài trăm ý thức có tư cách đạo đức, kể cả **Dr. Voss** nếu còn ở lại), một rạn nứt mới lập tức nảy sinh giữa cộng đồng hậu tháo mạng: nhiều khu dân cư như Khu 7–Khu 9 phải chắt chiu điện và làm mát qua mùa đông sẽ phản đối việc tiếp tục trích năng lượng quý giá nuôi các ý thức trong máy chủ. Ngược lại, nếu thiếu `DREAM_SAFEGUARD` và phải tắt vĩnh viễn `Matrix`, vết nhơ xóa sổ hàng chục–hàng trăm ý thức sống chia rẽ sâu sắc chính nội bộ bộ tứ (đặc biệt giữa Kael, Lyra và Solen Vane).
-4. **Điểm vỡ 4 — Phản kháng trước Chiếc ghế Giám sát *(Ending II)* & Sự Cô lập của Các Ốc đảo Cách ly *(Ending III)*:**
-   - Tại **Ending II (`6/6`)**, dù Kael đạt thỏa thuận theo *Hiệp ước Trật tự Cứng* (Hướng B) hay *Phụ lục Giám sát Chéo* (Hướng A), **Rin Ahn** (hoặc **Orin Kade** trong nhánh rạn nứt) lập tức phá vỡ liên minh, đột nhập Sảnh Biểu quyết chất vấn Kael đang lặp lại Đêm 47 ở quy mô toàn nền văn minh; về sau, chính các tổ chức dân sự (`CIVIL_MANDATE`, `LABOR_AUTONOMY`) trở thành lực cản cuối cùng trước khi Kael dần bị quyền lực giám sát tha hóa thành một Thane mới.
-   - Tại **Ending III (*Unreset Relay Cascade*)**, khi **Khóa Chống Nối Tầng** bị nhả và chiến dịch đồng bộ tự nguyện theo lượt lan dần trong nhiều tháng qua hàng nghìn trạm chưa rút dây, xã hội tách thành hai mảnh không thể đối thoại: số đông tự nguyện bước vào "thiên đường hết cô độc" và những cộng đồng tự tay gạt cầu dao cách ly vật lý (xưởng của Orin, các khu giữ khóa của `DREAM_SAFEGUARD`, sổ ghi tên của Rin) dần trở thành thiểu số cô lập giữa một thành phố vắng dần tiếng tranh cãi.
-
----
-
-## 6. Bảng Phân loại Nguồn Canon & Đối chiếu Khi Có 4 Tệp Gốc Khuyết
-
-| Nhóm nội dung trong Tập 3 | Phân loại nguồn | Ghi chú đối chiếu khi người dùng bổ sung 4 tệp gốc khuyết |
+| Tầng | Ai giữ cửa | Nhìn và nghe thấy gì |
 |---|---|---|
-| Phân tách Mira Ahn (19t, Đêm 47) / Rin Ahn (em trai, phe Cấp Tiến) / Nia Senn (12t, VITA) / Edda Vorn (phe Tiếp Quản); Ngắt kết nối hành chính ≠ Matrix; Hội đồng bệnh nhân không có quyền tự bãi nhiệm Selene; 3 giới hạn cứng `DREAM` (12 chủ thể/20 phút, điện–làm mát, cách ly vật lý); Địa điểm Trạm phân phối số 9 & Trạm y tế phụ số 4 (`Đêm 47`); Bố cục Bệnh viện `VITA` & Khoang ngủ Cấp 1 (`Arc I 0.1`). | **`[CANON ĐÃ KHÓA]`** | Chỉ đối chiếu lại thông số `12 chủ thể / 20 phút` với nguyên bản `Story 0.8` và lời thoại gốc `Đêm 47`. |
-| Độ tuổi chuẩn hóa (Kael 29t, Lyra 26t, Orin 34t, Seraphine 29t, Rin `~22–24t`, Ilyana `~84–86t`, Mara `~75–76t`/Năm -4, Darius `~78–80t`, Garrick `~65–67t`, Selene `~56–58t`, Thane `~60–62t`); Ban Hạ tầng Chung; Kiến trúc 2 băng thông `Seed` ≠ `DREAM` & *Unreset Relay Cascade*; Cơ thể Dr. Voss hôn mê bảo tồn & quy mô mật `Matrix`; Dàn cast mở rộng (`Ysen Hale`, `Aris Thorne`, `Taro Vance`, `Dren Kolar`, `Kors Venn`, `Bram Tallow`, `Sora Lin`, `Corvus Bell`, `Vela Korr`, `Draxen Mael`, `Solen Vane`); Mảnh 1 làm mát DOMUS, độ trễ 14 phút kho SENTINEL, cuốn sổ bìa xám Seraphine, máy ghi âm Dr. Voss, 8 Biến Trường tồn (`LABOR_AUTONOMY`), Downtime Calendar ~3–4 tháng Arc I→IV và tuyến Edda Arc IV/V/VII. | **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** | Đối chiếu tên NPC phụ/boss và phân tầng tuổi 4 CEO nếu nguyên bản `Character 1.1` / `1.2` đã chốt tên khác. |
-| Quy hoạch không gian 4 tầng đô thị & sơ đồ `flowchart TD`, đặc tả ánh sáng/âm thanh/environmental props cho 7 địa điểm HD-2D, bảng so sánh đời sống 4 tầng lớp Cấp 2/Cấp 1/Cấp 0/Người Không Tồn Tại, ma trận quan hệ 7 phe và 4 điểm vỡ hậu Arc VII. | **`[WB-0.1 MỞ RỘNG]`** | Mở rộng phục vụ trực tiếp Level Design HD-2D và Scene Outline Arc II–VII; có thể điều chỉnh linh hoạt ở vòng playtest mà không phá vỡ bất biến canon. |
+| **Trung tâm** | Cổng sinh trắc và `Seed` bậc cao. Ban Hạ tầng Chung giữ điện, làm mát và cáp trục. | Kính và đá sáng, không một vết ẩm. Hành lang rộng, luôn 21°C dù bên ngoài đang bão. Không có quảng cáo, chỉ có bảng trạng thái màu lam trầm. |
+| **Cấp 2** | Gần như không ai. Người ta tuân thủ vì mọi thứ chạy tốt. | Ban công có cây, đèn đường vàng ấm, cửa mở bằng một cái chạm. Quanh trạm `DREAM` đôi khi có một giai điệu chữa lành lệch đúng một phách. |
+| **Cấp 1** | Máy quét ở mọi góc. Bảo vệ của từng tập đoàn chỉ mang công cụ phi sát thương trong khuôn viên của mình. Vũ khí thật là việc của SENTINEL. | Quảng cáo rực rỡ bên trên, bê tông ẩm và dầu máy bên dưới. Tiếng bíp ở cổng không bao giờ dứt. Đèn xanh, vàng, đỏ gắn ngay trước cửa từng khoang ngủ và cửa tiệm. |
+| **Cấp 0 và tầng hầm** | Người ở đó tự giữ. Phe Cấp Tiến và phe Tiếp Quản cùng qua lại. | Đèn dây tóc chập chờn, đèn pin cầm tay, ống nước rỉ. Không có máy quét. Thay vào đó là ổ khóa cơ, sổ bút chì, con dấu gỗ và những thứ sửa được bằng cờ-lê. |
+
+Sóng `Seed` phủ từ Cấp 1 lên tới Trung tâm. Nó đủ để mở cửa, trả tiền và làm dịu tâm trạng, không đủ để đọc ký ức hay nối hai ý thức.
+
+*Nguồn. Khóa: Cấp 1, Cấp 0, sáu tập đoàn. Duyệt 1.2: Ban Hạ tầng Chung, quyền vũ lực, hai băng thông. Đề xuất 0.1: Cấp 2 và mọi chi tiết thị giác, âm thanh.*
+
+### 1.1. Bao nhiêu người
+
+Những con số này để giữ tỉ lệ khi dựng cảnh, không để đọc thành thoại.
+
+| Nhóm | Ước tính |
+|---|---:|
+| Trung tâm | 200 nghìn |
+| Cấp 2 | 3,5 triệu |
+| Cấp 1 | 9 triệu, khoảng ba triệu hộ |
+| Cấp 0 | 1 triệu |
+| Ngoài sổ | DOMUS công bố số không. Edda tin là khoảng 300 nghìn. |
+
+- **“Khu” là một đơn vị chia hàng, không phải một quận.** Mỗi khu có vài nghìn người ăn chung một kho lạnh. Khu 9 có 1.400 cư dân. Nhiều quận đánh số lại từ đầu, nên thành phố có không chỉ một Khu 7. Người ở đây nói “Khu 7 mình” là đủ hiểu.
+- **Tầng hầm Khu 7 có vài trăm người.** Đủ ít để cô phụ bếp nhớ mặt, đủ nhiều để làm vỡ một bảng kê.
+- **Mười hai người chết ở dãy ngoài Khu 9 không hiện lên bảng của thành phố.** Đó là lý do phải có ai đó đếm bằng tay.
+
+*Nguồn. Duyệt 1.2: 1.400 cư dân Khu 9. Đề xuất 0.1: tổng dân số, cách đánh số khu.*
+
+### 1.2. Bên ngoài
+
+Không có bức tường nào. Hết dãy tháp thủy canh cuối cùng là **vùng đệm**: ruộng bỏ hoang, đường ray còn dùng một chiều, vài trạm bơm có lính SENTINEL gác. Xa hơn là **các khu định cư**, vài chục nơi sống sót sau chiến tranh, ven biển hoặc quanh những mỏ cũ. Người thành phố gọi chung là Bên Ngoài, và phần lớn chưa từng gặp ai từ đó tới.
+
+- **Họ bán** khoáng hiếm cho mạch cấy ghép, hợp chất nền cho thuốc và hạt giống cây. Đây là “vật tư nhập khẩu” mà AURUM siết để ép VITA.
+- **Họ không nhận `Cred` của một người.** Họ chỉ nhận giấy bảo lãnh của AURUM, vì trong nhiều chục năm đó là lời hứa duy nhất chưa bị nuốt. Đây là một phần thật trong lý lẽ của Darius.
+- **Họ không cứu được ai ở quy mô lớn.** Khu lớn nhất cũng chỉ vài chục nghìn người. Nếu thành phố sập ở Ending I, không có đoàn xe nào từ ngoài tới.
+- **Ai cũng được phép rời đi.** Cổng không khóa. Chỉ có điều ra khỏi vùng phủ sóng thì không còn nơi nào bảo trì van tim, và thẻ khẩu phần hết hạn sau ba mươi ngày. Mỗi năm vẫn có vài trăm người đi. DOMUS xóa họ khỏi sổ bằng đúng thủ tục dành cho người chết.
+
+Bão lạnh ở Arc III đến từ phía này. Một người thợ già từng ở vùng đệm có thể nhận ra màu trời trước khi trạm khí tượng báo.
+
+*Nguồn. Duyệt 1.2: vùng đệm phía Bắc trong ký ức của Mara, vật tư nhập khẩu, bão lạnh từ ngoài thành phố. Đề xuất 0.1: toàn bộ phần còn lại.*
+
+---
+
+## 2. Bảy địa điểm của chiến dịch
+
+Mã cảnh theo ba đề cương [Arc I](../../02_Kich_ban_hien_co/UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md), [Arc II](../../02_Kich_ban_hien_co/UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md) và [Arc III](../../02_Kich_ban_hien_co/UTOPIA_Arc_III_DOMUS_Scene_Outline_0.1.md). Arc IV–VI chưa có đề cương, nên phần của chúng lấy từ [gói nhân vật 1.2](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) và sẽ được chỉnh khi viết cảnh. Khi đề cương và tập này khác nhau về bố trí một căn phòng, theo đề cương.
+
+### 2.1. Khoang ngủ Cấp 1 và Bệnh viện VITA · Arc I
+
+**Đi qua.** Khoang ngủ `P01` · hành lang hậu cần `P02` · lối công nghiệp `P03` · cổng bệnh viện `P04` · phòng Nia `A01` · khu trị liệu `DREAM` `A02` · phòng trực của Thorne `A03` · khu tiếp nhận `A04` · phòng họp y đức `A05` · kho dữ liệu `B01` · hành lang cấp cứu `B02` · kho phụ tùng `B03` · phòng thử nghiệm `B04` · phòng Hội đồng bệnh nhân `B05` · trung tâm liên lạc `B06` · sảnh mổ, tầng kỹ thuật và cầu kính `C01`–`C04` · trạm khóa cục bộ `C05` · trước phòng ghép và lối về `D01`–`D04`.
+
+**Không khí.** Khoang ngủ chật, máy quay đặt thấp, ánh sáng trắng xám. Tiếng máy từ chối Kael nhỏ hơn tiếng *tách* khi người hàng xóm mua gói cao hơn mở được cửa. Không có nhạc.
+
+Bệnh viện là một nơi đang cứu người thật, đừng dựng nó thành hang ổ. Phòng Nia đầy nắng, và mã thuê bao in mờ trên kính cắt ngang vệt nắng ấy. Hành lang `B02` trắng gắt, Kael đứng nửa người trong bóng khi không trả lời được Mira tên là gì. Trận với Ysen Hale trên cầu kính dùng chính nhịp máy tim làm nhạc nền, và nhịp ấy vỡ mỗi khi điện tụt.
+
+**Luật của chỗ này.** Dưới sàn `C02` có ba tuyến: điện dự phòng, làm mát, khóa truy cập. Máy tim của Nia dùng chung một phần lưới với trạm `DREAM`, nên phải chuyển tải xong mới được cách ly trạm. Ở trạm luôn thấy đồng hồ 20:00, tủ làm mát và công tắc ngắt dây.
+
+**Vật nên có trong khung hình.** Vết sẹo nhấp đỏ trên cổ tay Kael. Bức vẽ sân trường và đôi giày của Nia. Khay dụng cụ mổ bị khóa. Tờ hóa đơn trên tay Elin Senn. Ổ khóa Orin vừa thay ở `P03`. Ổ đĩa bị rút nóng, dấu vết của Edda ở `B06`. Tấm bảng nứt kính của Rin.
+
+**Đổi theo `MEDICAL_REDUNDANCY`.** *Thiếu:* tủ phụ tùng dán niêm phong đỏ, máy phát chớp tắt. *Đủ cục bộ:* kệ linh kiện có chữ ký của Orin và người hiệu chuẩn. *Bền vững:* một trạm bảo trì riêng sáng đèn cạnh cánh nam.
+
+### 2.2. Trạm phân phối số 9 và Trạm y tế phụ số 4 · Đêm 47, bảy năm trước
+
+**Đi qua.** Sân trước Trạm số 9 (20:43–21:15) · lối phía đông · trung tâm chỉ huy SENTINEL (21:08, rồi 05:36) · cổng Trạm y tế phụ số 4 (21:32) · bệnh viện khu nam (02:18). Theo [bản lưu cảnh Đêm 47](../../02_Kich_ban_hien_co/UTOPIA_Dem_47_Ban_luu_canh.md).
+
+**Không khí.** Mưa nặng hạt. Màn hình quảng cáo hứa một cuộc sống xứng đáng, ánh sáng của nó loang trên mặt nhựa ướt, nơi vài trăm người đứng giơ mã khiếu nại. Không có tiếng súng. Chỉ có tiếng loa giải tán rít lên khiến người ta tưởng là súng, tiếng xe không người lái trượt phanh chắn mất lối thoát, và sau đó là tiếng mưa trên mái kính phòng cấp cứu.
+
+**Luật của chỗ này.** Trạm chỉnh áp bên cạnh thật sự cấp điện dự phòng cho hai cơ sở y tế. Lý do của Thane là thật, và Kael đã đọc cảnh báo trước khi ký. Khi anh xin khôi phục quyền, lệnh bảo lãnh được duyệt ngay, nhưng một tuyến xe vẫn bị trạng thái phong tỏa cũ chặn lại mười bảy phút.
+
+**Vật nên có trong khung hình.** Bảng dữ liệu của Mira. Bốn mươi bảy cổ tay cùng chuyển đỏ. Dòng *Chưa hoàn tất* nhấp nháy ngoài cửa trạm y tế. Dòng *Trật tự được khôi phục* lúc gần sáng, cạnh mã `47-19`.
+
+### 2.3. Tổ hợp LABORA · Arc II
+
+**Đi qua.** Quầy giao ca `P01` · cầu thang khu trọ `P02` · cổng kho của Taro `P03` · nhà thay đồ `P04` · sàn ép `A01` · phòng y tế xưởng `A02` · bếp tập thể `A03` · kho xuất `A04` · văn phòng Garrick `A05` · cổng chính `B01` · bàn phát thanh `B02` · bàn xếp lịch `B03` · phòng giữ đồ `B04` · sân giao hàng `B05` · sàn gang và lò ép `C01`–`C04` · bàn giao ca `D01` · xưởng bảo trì `D02` · bảng ca `D03` · bến xuất `D04`. Đấu trường Năng suất cũ chỉ ghé trong việc phụ `L-S03`.
+
+**Không khí.** Dầm thép cao, sàn lưới gang hắt ánh cam của lò. Phòng y tế thì huỳnh quang xanh, sạch và im. Dưới tất cả là tiếng máy dập đều đặn nối thẳng từ cảnh cuối Arc I. Đấu trường cũ chỉ là một nhà kho cải tạo, vẫn còn bảng điểm ca cũ và những vết hàn vá trên sàn. Đừng dựng nó thành đấu trường La Mã.
+
+**Luật của chỗ này.** Lò ép không được nguội quá bốn tiếng. Nếu nguội, bốn trăm người của phân xưởng bị trừ lương tự động, và nhiều người trong số đó đang trả phí bảo trì VITA bằng chính lương ấy. Gói cảm xúc ca đêm chạy qua `Seed`, không cần ghế. Xưởng của Orin chạy bằng điện tái chế và đồ cơ khí, không khóa từ xa được.
+
+**Vật nên có trong khung hình.** Chậu dầu rửa khớp và bộ cờ-lê dẹt. Thẻ ca đã hủy có những vết khía của Orin. Chiếc nẹp vai lệch của Taro. Thẻ giấy nửa ca. Chiếc kẹp đỏ kẹp vào những dòng chưa ai nhận. Vỏ mô-đun cảm xúc còn ấm cạnh vệt máu khô, trên vai một người không hề thấy giận.
+
+**Đổi theo `LABOR_AUTONOMY`.** *Thiếu:* lưới chắn SENTINEL ngoài cổng, tủ gói cảm xúc bị vét sạch. *Đủ cục bộ:* nút dừng riêng cho từng khung, có giờ nghỉ giữa kíp. *Bền vững:* trạm bảo dưỡng do thợ quản, hợp đồng tách tiền công khỏi phí y tế, tủ gói cảm xúc dán niêm chờ kiểm định.
+
+### 2.4. Khu 7 và Khu 9 · Arc III
+
+**Đi qua.** Bếp Khu 7 `P01` · trạm bơm của Kai `P02` · phòng học tạm hoặc trạm xá `P03` · sân giặt trên nóc kho `P04` · đường nhận hàng `A01`, `A02` · tầng hầm dưới lưới sắt `A03`, `A04` · phòng điều phối của Mara `A05` · các tuyến cứu trợ và chiếc thang sang Khu 9 `B01`–`B04` · cửa kho `B05` · sân Kho Lạnh số 7 `C01`–`C04` · bếp dã chiến và phòng máy bơm `D01`–`D04` · quảng trường kiểu mẫu `D05` · tiệm Marcus `D06`.
+
+**Không khí.** Xanh thép, xám bê tông, tuyết mỏng. Người chơi đi qua cùng một tấm lưới sắt từ hai phía: trên là sân bốc hàng, dưới là giường ngủ của người ta. Gió rít qua khe cửa. Tiếng máy bơm chạy đều, và chính tiếng ấy còn lại một mình trong khoảnh khắc Kael ngồi im nếu mười hai người đã chết. Sáng hôm sau, quảng trường kiểu mẫu rất đẹp. Loa báo cắt bốn mươi phần trăm khẩu phần của riêng phân khu này, và cả trăm người tản đi cùng một nhịp chân. Ở ba góc sân, ba người không quen nhau lần lượt buột miệng đúng một câu: *“Cắt đi một chút cho nhẹ lòng.”*
+
+**Luật của chỗ này.** Kho tự chạy được 72 giờ. Khủng hoảng do nhiều thứ cộng lại: bão từ ngoài vào, sổ nhân khẩu đã đóng băng từ lâu, phụ tùng LABORA chậm mấy tuần. Trạm chuyển tải ngầm thuộc Ban Hạ tầng Chung giữ nhật ký một nhánh làm mát trích riêng sang MNEMOS bốn năm trước. Đó là Mảnh 1 của Hồ sơ Voss, mở ở `D04`.
+
+**Vật nên có trong khung hình.** Chiếc bát đẩy thêm từ gầm quầy. Dây vải buộc trên tay vịn. Tủ tranh kẹt bản lề, chỉ có Nia bên cạnh khi `NIA_STATUS` cho phép. Sổ bút chì và chiếc ca bốn vạch của dân tầng hầm, giống hệt chiếc ca trong ngăn bàn Mara. Mười hai suất khô trên nắp thùng, chỉ ở nhánh dãy ngoài không được cứu.
+
+**Đổi theo `FOOD_BUFFER`.** *Thiếu:* kệ trống một nửa, hầm cài then. *Đủ cục bộ:* ống sưởi phụ của Kai dẫn hơi ấm xuống hầm. *Bền vững:* giàn rau dưới đèn tái chế và xe đẩy rau tươi. Rau chỉ xanh khi nhóm quay lại sau nhiều tuần, không bao giờ trong 72 giờ bão.
+
+### 2.5. Khu chợ và tháp AURUM · Arc IV
+
+**Đi qua.** Tiệm Marcus và sân bốc hàng có ba trụ thanh toán, nơi đấu với Corvus Bell · kho sau tiệm · xưởng sửa máy lạnh của Sora Lin · chợ đêm và bãi xe lạnh · các buồng `DREAM` lậu sau dãy kho cao cấp · tháp giao dịch của Darius Dune.
+
+**Không khí.** Trên tháp là đá bóng và ánh đồng lạnh. Dưới chợ là đèn hổ phách, hơi súp, mái bạt ướt. Máy quét hóa đơn kêu dồn dập. Khi một tài khoản bị đóng băng, tiếng cửa cuốn hạ xuống nặng hơn mọi lời cảnh báo.
+
+**Luật của chỗ này.** Mọi chuyến hàng cần AURUM xác nhận mới rời bãi. Buồng `DREAM` lậu vẫn cần dây, điện, làm mát và chỉ chạy được hai mươi phút.
+
+**Vật nên có trong khung hình.** Biên lai giấy nhiệt đang phai trên mặt bàn ố nước của Sora Lin. Chiếc ghim AURUM Seraphine tháo ra cất vào túi. Cuốn sổ bìa xám, thứ sẽ tới tay Lyra và Kael qua Marcus nếu Seraphine không còn ở đó. Thiết bị đối soát cầm tay của cô.
+
+**Đổi theo `CLEARING_BRIDGE`.** *Thiếu:* cửa cuốn kéo nửa, xe lạnh chết máy. *Đủ cục bộ:* một cuốn sổ đóng dấu của ba chủ kho đặt cạnh máy quét. *Bền vững:* bốn con dấu của trạm y tế độc lập, xưởng LABORA, kho DOMUS và mạng Marcus, cùng tiếng mặc cả buổi sáng.
+
+### 2.6. Tổng hành dinh SENTINEL · Arc V
+
+**Đi qua.** Trạm gác · hành lang phòng kính giữ nhân chứng · sảnh điều phối, chính căn phòng Kael đã ký trong Đêm 47 · phòng Thane và chiếc két sau bàn · kho bản cứng · cầu thang thoát hiểm phía sau kho.
+
+**Không khí.** Sạch, thấp, không trang trí. Bản đồ hạ tầng hắt ánh lam lên mặt bàn thép xước. Giày đinh vang trong hành lang hẹp. Mưa gõ mái tôn, giống Đêm 47, chỉ khác là lần này Kael đứng ngoài mưa.
+
+**Luật của chỗ này.** Kho bản cứng không nối mạng nên không ai xóa được từ xa. Trong kho có nhật ký mở tệp với mười bốn phút của Kael (03:58 → 04:12) và biên bản dòng tiền Lệnh 7. Bản gốc Hồ sơ Voss thì không ở đó, nó nằm trong két của Thane. Lyra cần cả hai.
+
+**Vật nên có trong khung hình.** Dòng `ĐÃ XÁC THỰC BỞI KAEL RYN — 47/47` còn lưu trên màn hình cũ. Bản báo cáo Kael tự viết lúc 05:36. Tấm kính nứt khi tổ của Draxen đánh vào. Bìa nhựa đựng bản gốc, trang cuối ghi *3/4*. Hồ sơ chuyển tù nhân sang MNEMOS.
+
+**Đổi theo `SENTINEL_REFORM`.** *Thiếu:* thép gai, loa giải tán, biển khiếu nại bị gỡ. *Đủ cục bộ:* lối cấp cứu sơn vạch xanh, bảng ghi số hiệu người trực. *Bền vững:* phòng tiếp khiếu nại, nơi mỗi lệnh cần hai chữ ký, một của sĩ quan và một của dân sự.
+
+### 2.7. MNEMOS · Arc VI
+
+**Đi qua.** Sảnh trị liệu · văn phòng Ilyana · hành lang dàn làm mát và cửa thép cách ly · trạm `DREAM` của Solen Vane · phân vùng bảo tồn mật của `Consciousness Matrix` · buồng kính nơi Dr. Voss nằm.
+
+**Không khí.** Màn hình chia đôi. Một nửa là phòng máy lạnh màu lam, ống đồng bốc khói, đồng hồ 20:00 và đồng hồ nhiệt. Nửa kia là không gian trong phiên, ghép từ phòng làm việc cũ của gia đình Voss, có những khoảng thời gian bị cắt. Đồng hồ và dây cáp luôn ở trong tầm nhìn, để người chơi không bao giờ tưởng đây là phép thuật.
+
+**Luật của chỗ này.** Phiên có 11 hoặc 12 người, tùy Seraphine còn đi cùng không. Core đẩy xung qua cáp trục làm dàn làm mát quá nhiệt. Kéo cần gạt thì xung tắt hẳn. Dr. Voss vẫn thở trong buồng kính. “Trở về” nghĩa là cắt liên kết để tỉnh lại trong thân thể ấy, không phải hồi sinh.
+
+**Vật nên có trong khung hình.** Máy ghi âm của Dr. Voss, băng xước ở phút thứ bảy. Cuộn băng của Nolan trong hộp chì. Đồng hồ bấm giờ vạch đỏ trên tay Ilyana. Trang 4 với dấu thời gian lệch sáu tiếng.
+
+**Đổi theo `DREAM_SAFEGUARD`.** *Thiếu:* trạm nối thẳng cáp trục, người bước ra cười giống nhau. *Đủ cục bộ:* hộp khóa cam và giấy đồng thuận ở một số trạm. *Bền vững:* mọi trạm lớn có khóa riêng, do đội Solen và kỹ thuật viên dân sự cùng giữ.
+
+*Nguồn mục 2. Khóa: Đêm 47, giới hạn của `DREAM`, tình trạng Dr. Voss chỉ đồng thuận liên kết hạn chế. Duyệt 1.2: tên nhân vật, tám biến, các mảnh Hồ sơ Voss, sổ bìa xám. Đề xuất 0.1: bố cục, ánh sáng, âm thanh, đạo cụ và các trận.*
+
+---
+
+## 3. Ai sống thế nào
+
+| | Cấp 2 | Cấp 1 | Cấp 0 | Ngoài sổ |
+|---|---|---|---|---|
+| **`Seed`** | Xanh. Hiếm khi bị hỏi giấy tờ. | Xanh, nhưng một kỳ phí trễ là vàng. | Bị cắt bớt: không vay mới, không vào Cấp 2. | Đỏ. Vẫn còn cơ thể, trí nhớ và ý chí. |
+| **Chỗ ngủ** | Căn hộ có nắng, sưởi quanh năm. | Khoang thuê theo kỳ, hoặc căn hộ chật ở Khu 7, Khu 9. | Nhà trọ cũ quanh xưởng, khóa cơ. | Tầng hầm, kho kỹ thuật bỏ hoang. |
+| **Khi ốm** | Gói trọn đời. `DREAM` đúng chuẩn. | Ghép được, nhưng quả tim là của VITA cho tới khi hết trả góp. | Không đủ tiền tái khám nên biến khỏi thống kê. | Bác sĩ dám bảo lãnh, hoặc trạm tự quản. |
+| **Kiếm sống** | Bác sĩ, kỹ sư, kiểm toán viên. | Thợ nâng cấp, bảo vệ, tiểu thương. Lương bị trừ trước khi cầm. | Thợ tự do, người giao hàng ngoài hợp đồng. | Đổi công: vá ống, bốc hàng, sửa khóa. |
+| **Sợ nhất** | Mất thứ cha mẹ họ đã đổi bằng cả chiến tranh. | Mất một ca làm. Ba ngày không lương là đủ rớt hạn mức. | Mất cái dụng cụ cuối cùng. | Bị quên, và bị người khác nói thay. |
+
+### 3.1. Vì sao người ta bảo vệ UTOPIA
+
+Những người đứng chắn trước nhóm Kael không bị tẩy não. Họ đã tính, và phép tính của họ đúng với đời họ.
+
+- **Ở VITA**, có người sống thêm hơn hai mươi năm nhờ một quả tim ghép. Ysen Hale từng thấy con mình qua khỏi trong chính bệnh viện này, và cũng từng thấy người ta chết vì firmware bẻ khóa.
+- **Ở LABORA**, Lena làm ba ca một ngày cho con học trường tốt. Kors Venn đứng dậy được nhờ khung trợ lực. Taro Vance căm Orin, và vẫn phải xin tăng ca để trả tiền khám cái vai Orin đánh gãy.
+- **Ở DOMUS**, cuốn sổ khắt khe của Mara là lý do con họ chưa bao giờ phải cào đáy nồi.
+- **Ở AURUM**, Marcus mở được tiệm nhờ một khoản vay duyệt đúng hạn. Corvus Bell đi thu nợ để mười tám hộ bên nhà vợ không bị tịch thu.
+- **Dưới bóng SENTINEL**, người già ở Cấp 1 còn nhớ thời bệnh viện mất điện vì cướp.
+- **Ở MNEMOS**, năm trăm bệnh nhân của nhóm Solen Vane còn sống nhờ hai mươi phút ấy.
+
+*Nguồn. Khóa: thành tựu của sáu tập đoàn, địa vị Người Không Tồn Tại. Duyệt 1.2: các nhân vật và hoàn cảnh của họ. Đề xuất 0.1: bảng bốn cột.*
+
+---
+
+## 4. Các phe
+
+Không phe nào là một khối. Trong mỗi tập đoàn và trong chính những người bị xóa đều có người muốn những điều trái ngược.
+
+### 4.1. Người Bị Xóa
+
+**Phe Cấp Tiến, Rin Ahn, khoảng 22–24 tuổi.** Rin muốn mọi sự thật được công khai, kể cả tên Kael. Anh giữ tấm bảng 47 hồ sơ của chị, tổ chức biểu tình và làm chứng. Anh không bao giờ tha thứ cho Kael, và không cần ai xin hộ. Điểm mù của anh là đôi khi muốn công bố ngay, trước khi những người như Lena hay một bệnh nhân van cũ kịp có đường lui.
+- Arc I: hỏi tên chị ở `B02`, đòi công bố hợp đồng ở `D04`. Arc II: đòi Kael làm chứng, thúc Orin lên bục. Arc III–IV: báo tin về người của Edda, sớm hay muộn tùy Kael đã nhận trách nhiệm tới đâu. Arc V: nhân chứng, và có thể mất mạng. Arc VII, nếu còn sống: chất vấn lá phiếu ở Ending II, lập kho lưu trữ ở Ending I, giữ một trạm đã gạt cầu dao ở Ending III.
+
+**Phe Tiếp Quản, Edda Vorn.** Edda không muốn bỏ độc quyền. Edda muốn quản nó giỏi hơn. Người của phe này sao firmware, gom hợp đồng, mua lại quỹ và trả tiền đúng hẹn, nên nhiều người thật lòng thấy họ dễ chịu hơn Rin. Điểm mù là chưa bao giờ hỏi những người được quản có muốn không.
+- Arc I: sao firmware ở `B06`, làm bùng báo động trước trận Ysen. Arc II: trả hộ thợ một kỳ phí, đổi lấy chìa khóa quỹ ở `B04`. Arc IV: chào mua `CLEARING_BRIDGE` khi `CIVIL_MANDATE` *Thiếu*. Arc V: giành hồ sơ Đêm 47 với Rin để mặc cả một chiếc ghế. Arc VII: tranh quyền quản hạ tầng sau Ending I.
+
+**Số đông còn lại.** Họ muốn cháo nóng, cửa đóng được và con sống qua mùa lạnh. Họ sửa ống, ghi sổ, tránh cả SENTINEL lẫn người đi chiêu mộ. Người giao bệnh án ở `P02`, bà cụ có ổ khóa mới ở `P03`, cô phụ bếp ở Khu 7 đều thuộc nhóm này. Họ hay bị người khác phát ngôn thay, kể cả bởi nhóm Kael.
+
+### 4.2. Các tổ chức dân sự
+
+- **Hội đồng bệnh nhân VITA** có ít nhất ba lập trường: tin VITA, muốn chuyển chuẩn ngay, và dùng thiết bị cũ nên sợ cả hai. Họ được giám sát thử nghiệm, đòi kiểm toán và cử người chứng kiến. Họ không có quyền bãi nhiệm Selene, và không bỏ phiếu thay cho ca mổ của Nia.
+- **Thợ LABORA** chia ba. Nhóm giữ thu nhập có Kors và Lena. Nhóm đình công trẻ có Dren Kolar. Bên ngoài biên chế là các xưởng tự sửa quanh Orin.
+- **Khu 7 và Khu 9.** Nhà Nia ở Khu 7. Kai, các hộ có sổ và đại diện tầng hầm cùng giữ Khu 7. Bram Tallow giữ Khu 9. Hai bên là đối thủ trước cửa kho, và có thể thành người đổi hàng cho nhau khi `FOOD_BUFFER` từ *Đủ cục bộ*.
+- **Mạng tiểu thương** xoay quanh Marcus, có Sora Lin và mười tám hộ nhà vợ Corvus.
+
+### 4.3. Hai nửa của SENTINEL
+
+**Vela Korr**, Phó Chỉ huy Kiểm tra Nội bộ, tin rằng trật tự chỉ đứng được khi có người ngoài nhìn vào. Vela mang hồ sơ nội bộ tới phiên xử, và là Phó Chủ tịch dự khuyết đã đăng ký mã của ghế số 5.
+
+**Draxen Mael**, Đội trưởng Tác chiến Đặc biệt, tin rằng để lộ Đêm 47 thì không còn ai sợ SENTINEL nữa. Phe của Draxen thủ tiêu Seraphine nếu cô một mình lần theo tiền Lệnh 7, và nhắm vào Rin ở Arc V.
+
+Nếu Kael giết Thane khi `SENTINEL_REFORM` *Thiếu*, Draxen **chặn việc chuyển giao**. Draxen không có mã, nên không ngồi vào ghế được, chỉ khiến không ai khác ngồi được. Ghế số 5 bỏ trống, và Hội đồng không thể đủ sáu phiếu. Nếu Thane giữ lời hoặc rút lui, Draxen là người cản cửa Buồng Lõi ở Ending I.
+
+### 4.4. Nhóm Kael và những người ở quanh
+
+- **Kael Ryn** và **Lyra Voss** đi cùng nhau từ `P04` Arc I. **Orin Kade** là khách ở Arc I, vào nhóm từ Arc II. **Seraphine Dune** giúp từ xa ở Arc I–II, tới Khu 7 cuối Arc III, chiến đấu từ Arc IV.
+- **Aris Thorne** mổ cho Nia, và có thể là người gửi tin nhắn nặc danh ở `P01`. **Dr. Ivo Park** đánh giá phương án bảo trì và chỉ nhận thử khi người tham gia được quyền rút lui. **Elin Senn** quyết định cùng bác sĩ, sau khi Nia được giải thích.
+- **Ysen Hale**, nếu được thuyết phục bằng chứng cứ, giữ an toàn hành lang về sau, nhưng vẫn phản đối mở chuẩn tràn lan.
+- **Kai** giữ nước, **Marcus** giữ hàng và sổ. **Solen Vane** là đối thủ ở Arc VI. Nếu đã thấy trang 4 và thấy Core vượt mặt Ilyana, anh giao mã Khóa Chống Nối Tầng và có thể giúp ở Arc VII.
+
+Không ai trong số họ là người hâm mộ của nhóm. Họ giúp vì việc ấy cũng là việc của họ.
+
+*Nguồn. Khóa: Rin, Edda, thẩm quyền Hội đồng bệnh nhân, tên và vai trò 16 nhân vật mở rộng. Duyệt 1.2: diễn biến từng Arc, hai nửa SENTINEL. Đề xuất 0.1: Ivo Park và Elin Senn trong từng cảnh.*
+
+---
+
+## 5. Khi các phe gặp nhau
+
+### 5.1. Tra nhanh
+
+| Cặp | Chuyện giữa họ |
+|---|---|
+| Hội đồng – Vela | Hội đồng cần Vela như một cái van xả. Vela theo Hiến chương và phản đối quỹ đen. |
+| Hội đồng – Draxen | Dùng khi cần, sợ khi hết cần. |
+| Hội đồng – Edda | Khinh là kẻ trộm công nghệ. Edda chỉ muốn ngồi vào chỗ họ. |
+| Vela – Draxen | Một trong hai sẽ không còn ở SENTINEL. |
+| Vela – Rin | Rin không tin bộ đồng phục. Vela vẫn giữ mạng cho Rin. |
+| Draxen – Rin | Truy sát. |
+| Draxen – Edda | Từng đụng độ, vẫn có thể mặc cả ngầm. |
+| Rin – Edda | Công khai hồ sơ, hay giữ làm vốn mặc cả. Cũng là chuyện ai được nói thay Người Bị Xóa. |
+| Dân sự – Rin | Cùng nỗi đau, nhưng không muốn thành khẩu hiệu. |
+| Dân sự – Edda | Sợ một độc quyền mới. |
+| Dân sự – SENTINEL | Hợp tác được khi cải cách đứng vững, sợ hãi khi không. |
+| Kael – mọi người | Ai cũng dùng được anh trong chốc lát. Không ai nợ anh sự tha thứ. |
+
+### 5.2. Bốn vết nứt của Arc VII
+
+Mỗi kết thúc đều làm vỡ một điều gì đó giữa những người từng đứng cùng phía.
+
+1. **Ai quản sau khi tháo mạng.** Ở Ending I, sáu tập đoàn mất công cụ điều phối trong một đêm. Edda đã có sẵn firmware, danh sách và người. Nếu `CIVIL_MANDATE` *Thiếu*, Edda thắng, vì sáng hôm sau chỉ có người của Edda tới sửa máy.
+2. **“Ai cho anh quyền rút phích cắm của tôi?”** Người Cấp 2 và bệnh nhân van cũ không biết ơn. Mức sống lùi lại hàng chục năm dù chuẩn bị tốt đến đâu. Nếu Nia còn sống mà `MEDICAL_REDUNDANCY` *Thiếu*, nhà em cũng có quyền hỏi câu ấy.
+3. **Điện cho `Matrix`.** Giữ được vài trăm ý thức nghĩa là Khu 7 và Khu 9 phải bớt sưởi. Ở mức *Đủ cục bộ*, chính các ý thức bên trong chọn ai ở lại, nhưng người bên ngoài vẫn phải trả tiền điện. Nếu tắt hết, Lyra, Kael và Solen sẽ mang chuyện đó theo cách khác nhau.
+4. **Ghế giám sát và những ốc đảo.** Ở Ending II, Rin hoặc Orin hỏi Kael có thấy mình đang ký lại Đêm 47 không. Ở Ending III, những nơi đã gạt cầu dao vẫn nhớ, vẫn cãi nhau, và mỗi tháng vắng thêm vài người.
+
+*Nguồn. Khóa: ba kết thúc. Duyệt 1.2: vai trò các phe ở Arc VII, `DREAM_SAFEGUARD` ba mức. Đề xuất 0.1: bảng tra nhanh, lời diễn đạt bốn vết nứt.*
+
+---
+
+## 6. Khi có bốn bản gốc còn thiếu
+
+Đối chiếu tên các nhân vật mở rộng và tuổi bốn CEO với `Character 1.1` và `1.2`, thông số 12 người trong 20 phút với `Story 0.8`, và lời thoại Đêm 47 với kịch bản gốc. Danh sách bản gốc ở [PROJECT_PROGRESS](../../PROJECT_PROGRESS.md).

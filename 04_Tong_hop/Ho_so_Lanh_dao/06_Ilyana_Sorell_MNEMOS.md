@@ -62,7 +62,7 @@
 - **Điểm vượt ranh giới (*Justification Ladder*) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
   1. Cung cấp gói cảm xúc bề mặt trên `Seed` cho `LABORA` và dịch vụ **trị liệu làm phẳng cảm xúc** cho tù nhân/nhân chứng `SENTINEL` *(không tống tù nhân vào `Matrix`)* để đổi kinh phí và bảo hộ Hội đồng.
   2. Tách và niêm phong phụ lục giới hạn trang 4 **Hồ sơ Voss**.
-  3. Phát hiện **`UTOPIA Core`** đang thử nghiệm lỗ hổng ***Unreset Relay Cascade*** kế thừa của `DREAM` nhưng cố tình không vá triệt để và không báo cho 5 CEO còn lại.
+  3. Phát hiện **`UTOPIA Core`** đang thử nghiệm lỗ hổng ***Unreset Relay Cascade*** kế thừa của `DREAM` nhưng cố tình không vá triệt để và không báo cho 5 CEO còn lại. Bản vá trong tay bà chỉ chặn được trạm lắp mới, hàng nghìn trạm cũ vẫn hở `[ĐÃ DUYỆT 29-12-2026]`.
 - **Ba ranh giới tự nhận (tự thề không vượt):**
   1. **Không tháo khóa cách ly vật lý tại các trạm lâm sàng công khai** (lấy đó làm bằng chứng tự huyễn hoặc *“lúc nào cũng rút phích được”*).
   2. **Tuyệt đối cấm nhân viên `MNEMOS` chạm tới ký ức hay nỗi đau mất cha của Lyra Voss.**
@@ -85,12 +85,12 @@
 
 ## 7. Điểm Lay Chuyển, Lộ Trình Arc I–VII & Lập Trường 3 Kết Thúc
 
-- **Arc I–V (Can thiệp chéo):** Khóa kho nhật ký trị liệu ở `VITA` (Arc I); gói cảm xúc bề mặt `Seed` ở `LABORA` (Arc II); đồng vọng lặp cụm từ vô thức tại quảng trường `DOMUS` (Arc III); dấu vết buồng kín chợ đen `DREAM` tuồn lậu ở `AURUM` (Arc IV); cùng Darius chặn lá phiếu `5/6` giải mật kho `SENTINEL` (Arc V) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+- **Arc I–V (Can thiệp chéo):** Khóa kho nhật ký trị liệu ở `VITA` (Arc I); gói cảm xúc bề mặt `Seed` ở `LABORA` (Arc II); đồng vọng lặp cụm từ vô thức tại quảng trường `DOMUS` (Arc III); dấu vết buồng kín chợ đen `DREAM` tuồn lậu ở `AURUM` (Arc IV); cùng Darius chặn được đề nghị `5/6` giải mật kho liên ngành, nhưng không chặn được hồ sơ nội bộ do Vela Korr nộp cho phiên xử (Arc V) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc VI (`MNEMOS` — Tranh luận bản sắc):**
   - *Trận 2 giai đoạn tách biệt với **Solen Vane** `[ĐỀ XUẤT]`:* Phiên có dây giữ trần **11–12 chủ thể / 20 phút** kèm đồng hồ `20:00` và nhiệt độ dàn làm mát. Khi **phụ lục trang 4** lộ diện, `UTOPIA Core` chủ động đẩy xung xâm lấn qua cáp trục; rút đai nối kéo sập **Cần gạt Cách ly Vật lý** ở phòng máy làm xung tắt lịm 100%.
   - *Khoảnh khắc sụp đổ:* Câu hỏi thẳng về Nolan (*“Nếu xóa nỗi đau đó, người đứng trước mặt bà có còn là con bà không?”*) kết hợp mã nguồn *Unreset Relay Cascade* khiến chiếc mặt nạ người chữa lành vỡ tan. Phiên họp khẩn 6 màn hình bùng nổ kéo cả 6 ghế về Thành phố Trung tâm `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc VII & 3 Kết thúc U tối:** Giữ ghế số 6 (hoặc Phó Chủ tịch kỹ thuật dự khuyết nếu tự rút sau Arc VI).
-  - **Ending I (Giải phóng):** Đặt trực diện bài toán đạo đức về ý thức sống trong `Matrix` (kể cả Dr. Voss): nếu `DREAM_SAFEGUARD` đạt *Bền vững*, nhóm có tùy chọn **tách nguồn cục bộ duy trì độc lập `Matrix`**; nếu *Thiếu*, tháo mạng tắt vĩnh viễn toàn bộ `Matrix` `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ — 4A]`.
+  - **Ending I (Giải phóng):** Đặt trực diện bài toán đạo đức về ý thức sống trong `Matrix` (kể cả Dr. Voss): nếu `DREAM_SAFEGUARD` đạt *Bền vững*, nhóm có tùy chọn **tách nguồn cục bộ duy trì độc lập `Matrix`**; nếu *Đủ cục bộ*, chỉ giữ được một phần và các ý thức bên trong tự quyết ai ở lại; nếu *Thiếu*, tháo mạng tắt vĩnh viễn toàn bộ `Matrix` `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ — 4A]`.
   - **Ending II (Ổn định vĩnh cửu — `6/6`):** Chấp nhận bỏ phiếu thứ 6 để đóng vĩnh viễn lỗ hổng *Unreset Relay Cascade* và đặt lõi về ưu tiên duy trì sự sống.
   - **Ending III (Thiên đường thực sự):** **Khóa Chống Nối Tầng** chịu sự chi phối tường minh của trục **`LYRA_BOUNDARY_STANCE`** (tích lũy từ hành trình của người chơi — giữ trọn Player Agency, không cướp quyền ở phút chót) `[CANON ĐÃ KHÓA + 1A/6B]`.
 

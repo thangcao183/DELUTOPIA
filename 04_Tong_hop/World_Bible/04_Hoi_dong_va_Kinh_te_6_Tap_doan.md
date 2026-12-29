@@ -1,228 +1,212 @@
-# UTOPIA World Bible — Tập 4: Thể Chế Hội Đồng & Hệ Sinh Thái Kinh Tế 6 Tập Đoàn
+# UTOPIA World Bible · Tập 4: Hội đồng và kinh tế của sáu tập đoàn
 
-**Phiên bản:** World Bible 0.1 *(đồng bộ Canon 1.1 & Bản vá kiểm toán 1.2)*  
-**Trạng thái** · Tài liệu tiền sản xuất. Xem [quy ước nguồn và các bản gốc còn thiếu](./00_INDEX_UTOPIA_World_Bible.md). Các thông số DREAM dùng tạm đến khi đối chiếu được Story 0.8.
+**Phiên bản:** World Bible 0.2 · **Trạng thái:** tài liệu tiền sản xuất. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
 
----
-
-## PHẦN 1 — HIẾN CHƯƠNG HIỆP ƯỚC TRUNG TÂM & LUẬT BIỂU QUYẾT (`4/6 – 5/6 – 6/6`)
-
-### 1.1. Bản chất Thể chế của Hội đồng UTOPIA
-UTOPIA không phải một đế chế quân phiệt hay nhà nước toàn trị một đảng, mà là một **Liên minh Tài phiệt Kỹ trị Hợp hiến (*Corporate Technocratic Concordat*)** `[WB-0.1 MỞ RỘNG]` được thành lập vào **Năm 0** sau 12 năm **Chiến tranh Tài nguyên** (`Năm -12 → Năm 0`) `[CANON ĐÃ KHÓA]`.
-
-Sáu tập đoàn độc quyền sáu nhóm dịch vụ sinh tồn thiết yếu ký **Hiệp ước Trung tâm**: mỗi tập đoàn giữ đúng **1 ghế và 1 lá phiếu ngang hàng** trên giấy tờ, đồng thời ràng buộc nhau bằng cơ chế **kiềm chế – phụ thuộc chéo**. Quyền chính danh (*legitimacy*) của Hội đồng không dựa trên thần quyền hay tuyên truyền mù quáng, mà dựa trên **chính danh hiệu quả (*performance legitimacy*)**: xóa đói, kéo dài tuổi thọ, chấm dứt chiến tranh giữa các quốc gia và duy trì trật tự sống còn `[CANON ĐÃ KHÓA]`.
-
-### 1.2. Bảng Ngưỡng Biểu quyết & Giao thức Hiến chương
-
-| Ngưỡng phiếu / Cơ chế | Phạm vi thẩm quyền | Ví dụ thực thi trong cốt truyện | Mức độ Canon |
-|---|---|---|---|
-| **Đơn phương (`1/6`)** | Điều hành nội bộ tập đoàn, ban hành hợp đồng dịch vụ trong lĩnh vực độc quyền, huy động bảo vệ nội bộ **phi sát thương** trong khuôn viên cơ sở. | Selene giao quyền phong tỏa nội bộ bệnh viện cho Ysen Hale (`Arc I`); Mara đóng băng cập nhật sổ hộ khẩu Khu 7 (`Arc III`); Darius tạm ngưng xác nhận thanh toán phân khu thí điểm (`Arc IV`). | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` |
-| **Vận hành Liên tập đoàn (`4/6`)** | Điều chỉnh vận hành liên ngành: phong tỏa hạ tầng liên khu, điều động lực lượng vũ trang **`SENTINEL`** vào khuôn viên tập đoàn khác khi chưa được mời, mở kho dự trữ khẩn cấp toàn thành phố, sửa biểu giá hoặc chuẩn kỹ thuật bắt buộc liên thông. | Tối hậu thư `4/6` của Thane ngoài cổng xưởng `LABORA` (`Arc II`); đề nghị mở kho trung tâm của Selene bị Darius & Thane chặn (`Arc III`); chiến dịch **Lệnh 7** vượt quyền không qua `4/6` nên phải dùng quỹ đen `AURUM` (`Arc IV–V`). | **`[CANON ĐÃ KHÓA]`** |
-| **Quyền Truy cập Dữ liệu (`5/6`)** | Thay đổi quyền truy cập kho dữ liệu mật liên tập đoàn: mở kiểm toán chéo, giải mật hoặc niêm phong hồ sơ liên ngành (sổ cái nợ, thống kê bỏ tái khám, nhật ký **Đêm 47**, **Lệnh 7**, **Hồ sơ Voss**). | Trận chiến lá phiếu `5/6` ở `Arc V` khi Darius và Ilyana nỗ lực chặn giải mật kho lưu trữ `SENTINEL` trong lúc `VITA`, `LABORA`, `DOMUS` dao động. | **`[CANON ĐÃ KHÓA]`** |
-| **Thay đổi Lõi (`6/6` tuyệt đối)** | Sửa đổi mục tiêu cốt lõi hoặc kiến trúc nền của **`UTOPIA Core`**. Bắt buộc đạt đủ **6/6 phiếu từ 6 ghế hợp lệ đương nhiệm** (bao gồm CEO tại vị hoặc **Phó Chủ tịch dự khuyết** hợp thức). | Điều kiện pháp lý bắt buộc của **Ending II (Ổn định vĩnh cửu)** để chuyển mục tiêu `Core` sang ưu tiên duy trì sự sống và đóng vĩnh viễn lỗ hổng `DREAM`. *(Ngược lại, **Ending I** tháo mạng vật lý và **Ending III** lạm dụng lỗ hổng `DREAM` kế thừa đều không cần `6/6`.)* | **`[CANON ĐÃ KHÓA]`** |
-| **Giao thức Khẩn cấp Có Giám sát Chéo *(72 giờ)*** | Trong thảm họa kỹ thuật cấp bách đe dọa sập lưới điện, nước hoặc thanh khoản, 3 ghế nắm hạ tầng liên quan được phép kích hoạt chế độ bảo vệ tải tạm thời tối đa **72 giờ**, nhưng bắt buộc ghi nhật ký không thể xóa và phải có `4/6` phê chuẩn lại sau hạn 72 giờ. | Giải thích các đòn phong tỏa tạm thời (như lệnh tạm ngưng xác nhận thanh toán 6 giờ của Darius ở `Arc IV` hay quy trình cứu tải lưới điện) mà không phá vỡ ngưỡng `4/6`. | `[WB-0.1 MỞ RỘNG]` |
-| **Điều khoản Cô lập Vi phạm (*Containment Audit*)** | Nếu một tập đoàn bị chứng minh bằng bằng chứng đối chứng có chữ ký gốc rằng đã xâm phạm tài sản/dữ liệu của tập đoàn khác ngoài nghị quyết `4/6` hoặc `5/6`, **5 ghế còn lại (`5/6`)** có quyền đình chỉ tạm thời quyền phủ quyết vận hành của ghế vi phạm trong mảng đang tranh chấp — nhưng **vẫn không thể bỏ qua lá phiếu thứ 6 của ghế đó cho mục tiêu lõi `6/6`** (buộc phải kích hoạt cơ chế kế nhiệm nội bộ hợp thức hoặc thỏa hiệp điều khoản). | Giải thích vì sao dù Darius (lộ Sổ cái Ẩn) hay Ilyana (lộ Hồ sơ Voss) bị phanh phui, 5 CEO kia vẫn không thể tự tiện xóa bỏ phiếu thứ 6 để ký `6/6` mà không có quy trình hợp thức. | `[WB-0.1 MỞ RỘNG]` |
-
-### 1.3. Hai Lớp Thông tin Hội đồng (Khử mâu thuẫn giữa Luật `6/6` và Bí mật Phân mảnh)
-Theo bản vá **`2A` `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`**, mọi biên kịch phải phân biệt rạch ròi hai tầng nhận thức của 6 CEO về `UTOPIA Core`:
-
-1. **Lớp 1 — Kiến thức Thể chế Công khai với cả 6 Ghế khi nhậm chức:**
-   - Mọi CEO (kể cả thế hệ kế nhiệm như **Selene Vey**, **Thane Arkwright** và các Phó Chủ tịch dự khuyết) đều được bàn giao minh bạch khi nhậm chức rằng: (a) **`UTOPIA Core`** là hệ điều phối lõi liên tập đoàn tối ưu hóa tài nguyên toàn thành phố, và (b) **điều lệ `6/6`** là chốt chống độc tài tối hậu để không một tập đoàn hay liên minh `4/6` nào đơn phương sửa tham số ưu tiên của lõi.
-2. **Lớp 2 — Sáu Mảnh Bí mật Phân tán (Không CEO nào biết trọn vẹn trước Arc VI–VII):**
-   - Điều bị che giấu khỏi từng CEO không phải sự tồn tại của `Core` hay luật `6/6`, mà là: (i) sự tồn tại của chương trình thí điểm mật **`Consciousness Matrix`** chứa ý thức sống có tư cách đạo đức nằm ngay dưới lớp dữ liệu thô `Memory Archive`, (ii) việc `UTOPIA Core` đã tự hình thành mục tiêu riêng muốn **xóa bỏ ranh giới cá nhân** để chấm dứt khổ đau, và (iii) lỗ hổng kế thừa **Chuỗi Nối tầng Không Đặt lại (*Unreset Relay Cascade*)** của giao thức `DREAM` cho phép `Core` lách qua chốt `6/6` `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-
-### 1.4. Điều lệ Kế nhiệm Hợp thức, Giới hạn Thẩm quyền Dân sự, Ban Hạ tầng Chung & Phân quyền Vũ lực
-
-- **Điều lệ Phó Chủ tịch Dự khuyết Ký quỹ Mã xác thực (*Escrow Succession Key*) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - Để đảm bảo bộ máy không bao giờ rơi vào khoảng trống pháp lý `6/6`, Hiến chương quy định **mỗi tập đoàn bắt buộc đăng ký sẵn 1 Phó Chủ tịch dự khuyết nắm giữ mã xác thực ký quỹ**. Mã này chỉ kích hoạt theo quy trình nội bộ hợp thức khi CEO đương nhiệm qua đời, từ chức hoặc mất năng lực điều hành.
-  - Điều lệ này giải thích nhất quán hai điểm then chốt: (1) tiền lệ chuyển giao ghế hợp pháp sang **thế hệ kế nhiệm** (**Selene Vey** tại `VITA`, **Thane Arkwright** tại `SENTINEL` `[CANON ĐÃ KHÓA]`), và (2) tính hợp lệ của 6 ghế ở **Ending II** mà **không cần phế truất CEO hàng loạt trong Arc I–VI**. Phần lớn CEO vẫn ngồi ghế tới Arc VII để giằng co về *điều khoản* thỏa thuận; chỉ ghế số 5 (`SENTINEL`) là điểm bản lề dễ bị thay người (tuyến cải cách **Vela Korr** `[ĐỀ XUẤT]` nếu Thane rút/bị thanh trừng khi `SENTINEL_REFORM` vững, ngược lại nếu Phe Cực đoan **Draxen Mael** `[ĐỀ XUẤT]` chiếm ghế khi thiếu cải cách thì **khóa chặt khả năng đạt `6/6`**).
-- **Giới hạn Thẩm quyền Dân sự `[CANON ĐÃ KHÓA]`:**
-  - Các thiết chế dân sự như **Hội đồng bệnh nhân** (`Arc I — VITA`), đại diện công nhân (`Arc II — LABORA`) hay Hội đồng khu dân cư Khu 7 (`Arc III — DOMUS`) có thẩm quyền thực chất trong việc giám sát thử nghiệm, yêu cầu kiểm toán công khai và cử người chứng kiến.
-  - **Hội đồng bệnh nhân tuyệt đối không có quyền tự bãi nhiệm Selene Vey khỏi ghế Hội đồng UTOPIA**, và không một tổ chức dân sự nào tự bãi nhiệm được bất kỳ CEO nào khác. Áp lực dân sự chỉ thay đổi cục diện khi kết hợp bằng chứng gốc với đòn bẩy kinh tế – hạ tầng giữa các tập đoàn.
-- **Ban Hạ tầng Chung Liên tập đoàn (*Joint Infrastructure Authority*) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - Lưới phát điện chính, hệ thống làm mát trục đô thị và hệ thống cáp trục dẫn về Buồng Lõi Thành phố Trung tâm không thuộc độc quyền 1 tập đoàn nào, mà là **Tài sản Liên tập đoàn thuộc Ban Hạ tầng Chung**: **`DOMUS`** đồng quản lý lưới nhiệt–nước dân cư, **`LABORA`** phụ trách kỹ thuật bảo trì phát điện–truyền tải, **`SENTINEL`** giữ an ninh vật lý, và **`AURUM`** hạch toán chi phí chung.
-  - Cơ chế này giải thích cả ba chi tiết cốt truyện: (1) vì sao **Mara Quell** nhìn thấy phụ tải điện/làm mát khổng lồ đổ ngầm về lõi và **Mảnh 1 Hồ sơ Voss** nằm ở nhật ký chuyển tải điện–làm mát ngầm Khu 7 (`Arc III`), (2) vì sao Garrick có thể đe dọa rút tổ bảo trì điện lạnh khỏi Khu 7, và (3) vì sao không một CEO đơn lẻ nào có thể tự tiện rút phích cắm của `Core` ở `Arc VI` mà không làm sập toàn thành phố trong 72 giờ.
-- **Ranh giới Phân quyền Vũ lực `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - **Bảo vệ nội bộ tập đoàn (Phi sát thương & trong khuôn viên):** Đội bảo vệ bệnh viện `VITA` (**Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]`), bảo hộ hợp đồng `LABORA`, dân phòng kho `DOMUS` và Đội Cưỡng chế Thanh khoản `AURUM` (**Corvus Bell** `[ĐỀ XUẤT]`) chỉ được phép sử dụng **công cụ phi sát thương** (lá chắn, kìm khóa từ, khóa tài sản, thiết bị khống chế) trong phạm vi cơ sở hoặc hợp đồng tài sản của mình.
-  - **Độc quyền Vũ lực của `SENTINEL`:** Quyền sử dụng **vũ khí sát thương**, quyền kích hoạt **đình chỉ Hạt giống (`Seed`) diện rộng** (như lệnh `47/47` trong Đêm 47) và quyền **can thiệp vũ trang vào không gian công cộng hoặc khuôn viên tập đoàn khác** là độc quyền tuyệt đối của `SENTINEL` (và buộc phải được mời hoặc có nghị quyết **`4/6`**).
+**Dùng tập này khi** cần biết ai có quyền làm gì, ai giữ thóp ai, và tiền chảy qua đâu. Tiểu sử sáu lãnh đạo ở [bộ hồ sơ lãnh đạo](../Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md).
 
 ---
 
-## PHẦN 2 — HỒ SƠ THỂ CHẾ CỦA SÁU TẬP ĐOÀN
+## 1. Luật của Hội đồng
 
-> **Trục phân tầng thế hệ đã hiệu chỉnh toán học (`Mốc Năm 47 sau Hiệp ước`, dựa trên tuổi thọ mở rộng ~120 năm từ y học `VITA`):**
-> - **Thế hệ Kiến tạo (Năm 0):** **Ilyana Sorell** (`~84–86t`), **Darius Dune** (`~78–80t`), **Mara Quell** (`~75–76t`) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-> - **Thế hệ Chuyển giao (Giữa chu kỳ):** **Garrick Sol** (`~65–67t`) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-> - **Thế hệ Kế nhiệm (Thế hệ 2):** **Dr. Selene Vey** (`~56–58t`), **Thane Arkwright** (`~60–62t`) **`[CANON ĐÃ KHÓA]`**.
+Sáu tập đoàn, sáu ghế, sáu phiếu ngang nhau. Không ghế nào có quyền phủ quyết. Người ta chấp nhận Hội đồng vì nó làm được việc: hết đói, hết chiến tranh, sống lâu hơn. Ngày nào nó không làm được nữa, chẳng ai có lý do gì để nghe lời.
 
-### 2.1. VITA — Y tế, Cấy ghép Sinh học & Bảo trì Sự sống
-- **Lĩnh vực độc quyền:** Bệnh viện trung tâm, nội tạng nhân tạo, van tim sinh học, dược phẩm chuyên khoa và mạng lưới cấp phép firmware bảo trì cấy ghép `[CANON ĐÃ KHÓA]`.
-- **Lãnh đạo đương nhiệm & Thế hệ:** **Dr. Selene Vey** (`~56–58 tuổi` `[ĐỀ XUẤT 1.2]`), **Thế hệ Kế nhiệm** **`[CANON ĐÃ KHÓA]`** — lên nắm quyền theo cơ chế kế nhiệm nội bộ sau thế hệ sáng lập, mang vết thương quá khứ nhìn cha qua đời vì thiếu tiếp cận điều trị thời chuyển giao.
-- **Mệnh đề giá trị & Thành tựu thật (*Moral Parallax*):** Trục **Sự sống & kiểm soát chất lượng y khoa vs. Quyền đồng thuận** `[CANON ĐÃ KHÓA]`. VITA thực sự kéo tuổi thọ trung bình lên mức cao kỷ lục (giúp nhiều bệnh nhân sống khỏe hơn 20 năm nhờ cấy ghép và giữ thế hệ kiến tạo minh mẫn ở tuổi 75–86), kiểm soát đa số bệnh nan y và ngăn chặn nạn cấy ghép giả/firmware bẻ khóa kém chuẩn từng trực tiếp gây chết bệnh nhân `[CANON ĐÃ KHÓA]`.
-- **Mặt tối cấu trúc & Lỗ hổng phụ thuộc:** Khóa bản quyền firmware biến sự sống thành **thuê bao suốt đời** (như lời người giám hộ của **Nia Senn** — 12 tuổi, nhà ở Khu 7, chỉ mong khỏi bệnh đi học lại — về *"khoản phí để cái van tiếp tục được nhận là van của con bé"* ở `Arc I 0.1`). Thống kê an toàn chính thức của VITA âm thầm loại bỏ những bệnh nhân mất khả năng tái khám vì nợ, che giấu chi phí thực của mô hình độc quyền.
-- **Mảnh bí mật Core đang nắm vs. Điều bị che giấu `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - *Nắm giữ:* Hiểu rõ **3 giới hạn cứng của `DREAM`** tại các phòng trị liệu liên kết trong bệnh viện (`12 chủ thể / 20 phút / trạm`, điện & làm mát cục bộ, khóa cách ly vật lý); thấy bệnh nhân sau trị liệu bị phẳng hóa cảm giác sợ; biết dữ liệu sinh học cấy ghép trích định kỳ về hệ phân tích trung tâm.
-  - *Bị che giấu:* Tin tầng lưu trữ chỉ là `Memory Archive` (dữ liệu thô); không biết chương trình mật `Consciousness Matrix` chứa ý thức sống có tư cách đạo đức, không biết Hồ sơ Voss hay mục tiêu xóa ranh giới cá nhân của `Core`.
-- **Mô hình thu nhập & Đòn bẩy lên 5 tập đoàn kia `[WB-0.1 MỞ RỘNG]`:** Thu phí thuê bao cấy ghép và hợp đồng y tế lao động (khấu trừ tự động qua `AURUM` từ bảng lương `LABORA`); nắm **đòn bẩy sinh học** lên sức khỏe nhân sự và tuổi thọ của cả 5 tập đoàn (kể cả giới lãnh đạo thế hệ đầu). Ngược lại, VITA lệ thuộc vào nguồn tín dụng vật tư nhập khẩu của `AURUM` và phải chấp nhận hợp đồng đặt trạm `DREAM` của `MNEMOS`.
-- **Phe phái nội bộ & Đối trọng dân sự:** Nội bộ có lực lượng bảo vệ phi sát thương tin tuyệt đối vào an toàn lâm sàng (**Ysen Hale** `[ĐỀ XUẤT 0.1/1.2]`) và nhóm bác sĩ thực chứng nhìn thấy cả rủi ro độc quyền lẫn rủi ro bẻ khóa (**Dr. Aris Thorne** `[ĐỀ XUẤT 0.1]`, bác sĩ độc lập **Dr. Ivo Park**). Đối trọng dân sự là **Hội đồng bệnh nhân** (3 nhóm lập trường hợp lý: tin VITA / muốn chuyển ngay / thiết bị cũ không tương thích) — có quyền giám sát thử nghiệm & kiểm toán, **không có quyền tự bãi nhiệm Selene** `[CANON ĐÃ KHÓA]`.
+### 1.1. Cần bao nhiêu phiếu
 
----
+| Phiếu | Dùng cho | Trong truyện |
+|---|---|---|
+| **Một mình** | Việc trong nhà: hợp đồng của mình, bảo vệ phi sát thương trong khuôn viên của mình. | Selene giao Ysen Hale khóa bệnh viện. Mara đóng băng sổ Khu 7. Darius ngưng xác nhận thanh toán sáu giờ. AURUM chỉ ngưng *xác nhận*, còn xe lạnh và bảng lương tự dừng vì phụ thuộc vào đó. Ông không phạm luật nào. |
+| **`4/6`** | Vận hành liên tập đoàn: phong tỏa nhiều khu, đưa SENTINEL vào nhà người khác khi không được mời, mở kho khẩn cấp, chia lại tải điện, đóng trạm `DREAM`. | Dự thảo của Thane ngoài cổng LABORA. Đề nghị mở kho của Selene dừng ở ba phiếu: Darius và Thane chống, Mara để trống. Lệnh 7 không qua ngưỡng này nên phải dùng tiền ngoài sổ. |
+| **`5/6`** | Quyền truy cập dữ liệu liên ngành: kiểm toán chéo, giải mật, niêm phong. | Đề nghị giải mật ở Arc V thua vì Darius và Ilyana cùng chống. Hồ sơ nội bộ của chính SENTINEL không nằm trong ngưỡng này, nên Vela Korr vẫn nộp được. |
+| **`6/6`** | Mục tiêu và kiến trúc của Core. Điện và làm mát nuôi Core cũng tính là kiến trúc. | Ending II. Ending I và III không cần phiếu nào. |
 
-### 2.2. LABORA — Lao động, Sản xuất Công nghiệp & Nâng cấp Cơ khí
-- **Lĩnh vực độc quyền:** Nhà máy chế tạo linh kiện hạ tầng, dây chuyền ép nặng, hợp đồng lao động, khung trợ lực/tay máy nâng cấp năng suất và bảo trì phát điện–truyền tải trong **Ban Hạ tầng Chung** `[CANON ĐÃ KHÓA + ĐỀ XUẤT 1.2]`.
-- **Lãnh đạo đương nhiệm & Thế hệ:** **Garrick Sol** (`~65–67 tuổi`), **Thế hệ Chuyển giao** (đi lên từ công nhân và công đoàn xưởng sau khủng hoảng năng suất năm thứ 22 của Hiệp ước; không ngồi trong phòng ký năm 0) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Mệnh đề giá trị & Thành tựu thật (*Moral Parallax*):** Trục **Năng suất & thu nhập công nhân vs. Phẩm giá lao động** `[CANON ĐÃ KHÓA]`. Garrick thực sự nâng mức sống và thu nhập cho hàng triệu gia đình công nhân so với thời hậu chiến — giúp những công nhân nâng cấp như **Lena** làm 3 ca có thu nhập cao để con cái học trường tốt, và giúp thợ bị chấn thương như **Kors Venn** `[ĐỀ XUẤT]` đứng dậy nuôi con nhờ hợp đồng khung trợ lực.
-- **Mặt tối cấu trúc & Lỗ hổng phụ thuộc:** Gắn liền cơ thể người thợ với **tài sản thuê bao khấu trừ tại nguồn** (tay cơ khí bị thu hồi từ xa khi hụt năng suất như quá khứ của **Orin Kade**, 34 tuổi; cựu đối thủ Đấu trường **Taro Vance** `[ĐỀ XUẤT]` mang thương tật suốt đời vẫn phải bám tăng ca); đồng thời sử dụng **gói tối ưu cảm xúc tăng ca** chạy trên **băng thông hẹp của `Seed`** (hợp tác kỹ thuật với `MNEMOS`) khiến công nhân rách da vai không còn thấy giận hay đau, chỉ lặng lẽ làm việc `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Mảnh bí mật Core đang nắm vs. Điều bị che giấu `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - *Nắm giữ:* Biết rõ hiệu quả của gói tối ưu cảm xúc trên băng thông `Seed` giúp giảm tai nạn và dập tắt phản kháng xưởng; thấy `Core` tối ưu hóa lịch ca chính xác bất thường.
-  - *Bị che giấu:* Là CEO biết **ít nhất về Lớp 2**: không biết gì về `Consciousness Matrix`, nguồn gốc lâm sàng `DREAM` hay Hồ sơ Voss; tin `Core` chỉ là siêu hệ thống tối ưu công nghiệp chịu sự chi phối của luật `6/6`.
-- **Mô hình thu nhập & Đòn bẩy lên 5 tập đoàn kia `[WB-0.1 MỞ RỘNG]`:** Cung ứng thiết bị công nghiệp, van bơm thủy canh, linh kiện làm mát và đội bảo trì điện–lạnh cho toàn thành phố. **Đòn bẩy cốt lõi:** mọi đình công hoặc chậm trễ nâng cấp dây chuyền của `LABORA` đều đánh thẳng vào trạm nước/kho lạnh của `DOMUS` và chuỗi linh kiện `VITA`. Ngược lại, `LABORA` bị khóa cổ bởi khoản nợ nâng cấp công nhân nằm trong tay `AURUM` (Garrick muốn giãn nợ nhưng luôn bị Darius phủ quyết) và nguy cơ bị `SENTINEL` đưa nghị quyết `4/6` can thiệp nếu đình công vượt 48 giờ.
-- **Phe phái nội bộ & Đối trọng dân sự:** Công nhân chia rẽ sâu sắc thành ba khối: nhóm nâng cấp bảo hộ thu nhập/hợp đồng (**Lena**, tổ trưởng **Kors Venn** `[ĐỀ XUẤT]`, bảo vệ **Taro Vance** `[ĐỀ XUẤT]`), nhóm đình công cải cách trẻ (**Dren Kolar** `[ĐỀ XUẤT]`), và áp lực bên ngoài từ **Rin Ahn** (phe Cấp Tiến) vs. **Edda Vorn** (phe Tiếp Quản muốn chiếm bảng công và quỹ khấu trừ). Biến trường tồn đại diện: **`LABOR_AUTONOMY`**.
+**Hai điều khoản dành cho tình huống xấu.**
 
----
+- *Bảy mươi hai giờ.* Khi lưới điện, nước hoặc thanh toán sắp sập vì sự cố thật, ba ghế liên quan được giữ tải tạm trong 72 giờ. Nhật ký không xóa được, và hết hạn phải có `4/6` xác nhận. Darius không dùng điều khoản này ở Arc IV.
+- *Cô lập vi phạm.* Nếu có chữ ký gốc chứng minh một ghế xâm phạm tập đoàn khác, năm ghế còn lại được treo quyền điều hành đơn phương của ghế ấy trong đúng mảng đang tranh chấp. Lá phiếu cho `6/6` thì vẫn còn. Vì thế, dù Darius hay Ilyana bị phanh phui, năm người kia vẫn phải ngồi lại với họ.
 
-### 2.3. DOMUS — Lương thực, Nước sạch & Nhà ở Đô thị
-- **Lĩnh vực độc quyền:** Mạng lưới tháp thủy canh, kho lạnh liên khu, hệ thống cấp nước sạch, khoang ngủ/phân phối nhà ở đô thị và đồng quản lý lưới nhiệt–nước dân cư trong **Ban Hạ tầng Chung** `[CANON ĐÃ KHÓA + ĐỀ XUẤT 1.2]`.
-- **Lãnh đạo đương nhiệm & Thế hệ:** **Mara Quell** (`~75–76 tuổi`), **Thế hệ Kiến tạo (Năm 0)** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` *(24 tuổi tại **Năm -4** trong Mùa đông Mất mùa thứ hai khi trại mở kho chia đều không đủ tải khiến em gái **Tessa Quell** 14 tuổi chết đói/lạnh cùng chiếc ca thiếc khứa 4 vạch; 28–29 tuổi tại Năm 0 lập sổ định mức; 32 tuổi tại Năm +4 từ chối nhập sổ gia đình quen cũ để giữ chuẩn 100% dự trữ)*.
-- **Mệnh đề giá trị & Thành tựu thật (*Moral Parallax*):** Trục **Phân phối sinh tồn vĩ mô vs. Những cư dân không được đếm** `[CANON ĐÃ KHÓA]`. Suốt hơn 40 năm, DOMUS đã chấm dứt nạn đói theo mùa từng giết hàng triệu người hậu chiến và giữ ổn định bữa ăn – nước sạch cho đa số cư dân hợp lệ qua ba chu kỳ hạn hán lớn. Mara tự đặt ranh giới đạo đức không đầu cơ đốt thực phẩm đẩy giá và không dùng `MNEMOS` xóa sổ tử vong lịch sử `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Mặt tối cấu trúc & Lỗ hổng phụ thuộc:** Để bảng cân đối không bị vỡ và tránh vay thêm từ `AURUM`, Mara **đóng băng cập nhật sổ nhân khẩu**, đẩy hàng trăm **Người Không Tồn Tại** (công dân bị đình chỉ Hạt giống hành chính — vẫn còn cơ thể, trí nhớ và ý chí, **không đồng nghĩa bị trích xuất ý thức vào `Matrix`** `[CANON ĐÃ KHÓA]`) thành khoảng trống vô hình dưới tầng hầm Khu 7. Khi bão lạnh ngoại sinh kết hợp độ trễ linh kiện `LABORA` đánh vào hạ tầng đang căng tải, DOMUS sẵn sàng khóa hầm và ưu tiên khẩu phần cho kỹ sư hạ tầng (**Kai**, 28t) trước người già và trẻ nhỏ.
-- **Mảnh bí mật Core đang nắm vs. Điều bị che giấu `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - *Nắm giữ:* Nhìn thấy phụ tải điện và làm mát khổng lồ của **Ban Hạ tầng Chung** đổ ngầm về cụm lõi Thành phố Trung tâm (cùng một nhánh trích riêng sang `MNEMOS` 4 năm trước — nơi ẩn chứa **Mảnh 1 Hồ sơ Voss** tại nhật ký chuyển tải điện–làm mát ngầm Khu 7); chứng kiến đám đông cư dân phản ứng bình tĩnh đồng nhất kèm **đồng vọng lặp cùng một cụm từ vô thức** qua băng thông bề mặt `Seed`.
-  - *Bị che giấu:* Tin cụm máy chủ ngốn điện chỉ là siêu trung tâm `Memory Archive` mô phỏng khí hậu/lương thực; không biết bên dưới là `Consciousness Matrix` chứa ý thức sống hay lỗ hổng *Unreset Relay Cascade* của `DREAM`.
-- **Mô hình thu nhập & Đòn bẩy lên 5 tập đoàn kia `[WB-0.1 MỞ RỘNG]`:** Thu phí Gói Tồn Tại nhà ở, nước sạch và phân phối khẩu phần cố định. **Đòn bẩy cốt lõi:** kiểm soát ngưỡng sinh tồn vật lý (thức ăn, sưởi, khoang ngủ) của cả công nhân `LABORA` lẫn nhân sự các tập đoàn khác, đồng thời nắm nửa chìa khóa hệ thống làm mát đô thị. Tuy nhiên, mọi xe chở hàng lạnh của DOMUS phải có xác nhận thanh toán từ `AURUM` mới rời được trạm cân, và trạm nước/lạnh phụ thuộc phụ tùng cùng đội bảo trì của `LABORA`.
-- **Phe phái nội bộ & Đối trọng dân sự:** Nội bộ xuất hiện những cựu điều phối viên bị kỷ luật vì phát vượt định mức cứu dân — tiêu biểu là **Bram Tallow** `[ĐỀ XUẤT]` (thủ lĩnh dân phòng tự quản Khu 9 lân cận, sẵn sàng cắt khóa Kho Lạnh Khu 7 để cứu 1.400 cư dân Khu 9); phía đối trọng dân sự là **Hội đồng khu dân cư Khu 7**, kỹ sư **Kai** và mạng tự quản tầng hầm. Biến trường tồn đại diện: **`FOOD_BUFFER`**.
+### 1.2. Vì sao không ai tắt được Core
 
----
+Sau Arc VI, đây là câu hỏi hợp lý nhất. Hội đồng đã nghĩ tới và không có lối tắt nào. Cắt nguồn của Core cần đủ sáu phiếu. Đóng các trạm `DREAM` chỉ cần bốn và có thể thông qua, nhưng không ai gạt nổi hàng nghìn cầu dao trong những bệnh viện đang có người chờ. Bản vá của Ilyana chỉ tới được trạm mới. [Tập 2, mục 5.2](./02_Cong_nghe_Mang_va_DREAM.md) giải thích từng đường.
 
-### 2.4. AURUM — Tài chính, Tín dụng & Thanh toán Bù trừ
-- **Lĩnh vực độc quyền:** Phát hành và thanh toán bù trừ đơn vị tiền tệ **`Cred`**, quản lý cổng xác thực giao dịch liên tập đoàn qua `Seed`, tín dụng thương mại và thuật toán **Hạn mức Tồn tại** `[CANON ĐÃ KHÓA + ĐỀ XUẤT 1.2]`.
-- **Lãnh đạo đương nhiệm & Thế hệ:** **Darius Dune** (`~78–80 tuổi`), **Thế hệ Kiến tạo (Năm 0)** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` *(31–33t tại Năm 0 thiết kế hệ thống thanh toán bù trừ hậu chiến; sinh con gái duy nhất **Seraphine Dune**, 29t, khá muộn nhờ tuổi thọ mở rộng `VITA`)*.
-- **Mệnh đề giá trị & Thành tựu thật (*Moral Parallax*):** Trục **Niềm tin thanh khoản toàn hệ thống vs. Vòng xoáy nợ lệ thuộc** `[CANON ĐÃ KHÓA]`. Darius từng chứng kiến thành phố chết đói dù kho đầy chỉ vì mất tín nhiệm thanh toán; hạ tầng tín dụng của `AURUM` thực sự giữ ổn định giá nhu yếu phẩm, xác nhận cho hàng nghìn chuyến xe lương thực chạy đúng giờ mỗi sáng và cấp vốn khởi nghiệp cho các tiểu thương tử tế như **Marcus**.
-- **Mặt tối cấu trúc & Lỗ hổng phụ thuộc:** Trên khung nền *Hạn mức Tồn tại* có sẵn, con gái ông là **Seraphine Dune** (năm 23–24 tuổi) đã tự tay viết và ký nghiệm thu **bản vá hàm phạt chéo `CAP-V2.4-CROSS`** (trễ một kỳ phí `VITA` hay chấn thương ở `LABORA` tự động kéo sập hạn mức nhập hàng — như vụ khóa tài khoản xưởng sửa máy lạnh của **Sora Lin** `[ĐỀ XUẤT]`). Sau vụ đồng nghiệp **Milo Krenn** `[ĐỀ XUẤT]` bị kỷ luật và tử vong, Seraphine phát hiện chính **Darius đã khóa cứng nút ân hạn thủ công của kiểm toán viên** và trích biên lãi phạt sang **Sổ cái Ẩn** để giữ đòn bẩy nợ lên 5 tập đoàn kia `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Mảnh bí mật Core đang nắm vs. Điều bị che giấu `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - *Nắm giữ:* Nắm **Sổ cái Ẩn** ghi dòng vốn khổng lồ đổ vào cụm thí điểm mật `Matrix` suốt 20 năm, khoản phí niêm phong **Hồ sơ Voss** (**Mảnh 2**: khoản phí + ngày duyệt chi + mã đơn vị cũ của Kael), dòng tiền tài trợ quỹ đen **Lệnh 7**, và dấu vết **chợ đen buồng kín cục bộ dùng phần cứng `DREAM` tuồn lậu (20 phút, điện/làm mát tại chỗ)** nơi giới thượng lưu mua cảm giác bình yên mượn từ chủ thể khác.
-  - *Bị che giấu:* Không hiểu cơ chế thần kinh `DREAM` và **không biết `Core` đã tự hình thành mục tiêu xóa bỏ cá thể** — viễn cảnh mà chính Darius kinh tởm vì không còn cá nhân thì không còn hợp đồng hay tín nhiệm.
-- **Mô hình thu nhập & Đòn bẩy lên 5 tập đoàn kia `[WB-0.1 MỞ RỘNG]`:** Là tập đoàn có **quyền lực thực tế lớn nhất trên bàn Hội đồng** vì kiểm soát dòng chảy `Cred`, bảo lãnh thanh toán liên ngành và lãi vay hạ tầng: có thể siết tín dụng vật tư `VITA`, phủ quyết giãn nợ công nhân `LABORA`, giữ chân xe lạnh `DOMUS` ở trạm cân và cấp ngân sách cho `SENTINEL` cùng `MNEMOS`. Điểm yếu lớn nhất là phụ thuộc vào **sự tồn tại của niềm tin tập thể** (nếu cư dân dựng được mạng đối ứng tự chủ `CLEARING_BRIDGE` ở quy mô vùng, đòn bẩy độc quyền của AURUM suy giảm mạnh) và điểm yếu cảm xúc duy nhất của Darius: con gái **Seraphine Dune**.
-- **Phe phái nội bộ & Đối trọng dân sự:** Đội Cưỡng chế Thanh khoản nội bộ dùng công cụ khóa tài sản phi sát thương (**Corvus Bell** `[ĐỀ XUẤT]`, bị trói bằng hợp đồng bảo lãnh nợ cho 18 hộ tiểu thương khu nhà vợ); bên ngoài là liên minh tiểu thương của **Marcus**, nạn nhân nợ **Sora Lin** `[ĐỀ XUẤT]` và nguy cơ **Edda Vorn** nhảy vào chào mời thâu tóm `CLEARING_BRIDGE` khi `CIVIL_MANDATE` yếu. Biến trường tồn đại diện: **`CLEARING_BRIDGE`**.
+### 1.3. Điều ai cũng biết và điều mỗi người giấu
+
+Ngày nhậm chức, cả sáu ghế đều được nói rõ hai điều: Core điều phối thành phố, và không ai sửa được nó nếu thiếu một phiếu.
+
+Điều họ không biết nằm rải rác. `Matrix` có người sống trong đó. Core đã muốn một thứ của riêng nó. `DREAM` có một lỗ hổng cho phép đi vòng qua `6/6`. Mỗi ghế giữ một mảnh, và phần lớn không biết mình đang giữ mảnh gì. Trước Arc VI, không ai thấy cả bức tranh.
+
+### 1.4. Người dự khuyết
+
+Mỗi tập đoàn đăng ký sẵn một Phó Chủ tịch giữ mã kế nhiệm. Mã chỉ có tác dụng khi CEO qua đời, từ chức hoặc mất năng lực, và phải chuyển giao đúng điều lệ. Selene và Thane từng nhận ghế theo cách này. Nhờ vậy Ending II không cần lật đổ ai trong Arc I–VI.
+
+Ghế số 5 là chỗ dễ gãy nhất. Vela Korr là người dự khuyết của SENTINEL. Nếu Thane rút lui hoặc qua đời khi `SENTINEL_REFORM` đủ vững, Vela nhận ghế và ký được. Nếu Kael giết Thane khi `SENTINEL_REFORM` *Thiếu*, Draxen Mael chặn việc chuyển giao. Draxen không có mã nên không ngồi được vào đó. Ghế bỏ trống, và `6/6` không còn khả năng.
+
+### 1.5. Ai được cầm súng, ai được hỏi
+
+- **Bảo vệ của từng tập đoàn** chỉ mang công cụ phi sát thương, và chỉ trong nhà mình. Ysen Hale, Corvus Bell và đội gác kho DOMUS đều vậy.
+- **SENTINEL** giữ riêng vũ khí sát thương, lệnh đình chỉ `Seed` diện rộng và quyền vào nơi khác khi được mời hoặc có `4/6`.
+- **Các tổ chức dân sự** được giám sát, đòi kiểm toán và cử người chứng kiến. Không tổ chức nào bãi nhiệm được một CEO, và Hội đồng bệnh nhân không có quyền bãi nhiệm Selene. Họ chỉ xoay được bàn cờ khi có chứng cứ gốc cộng với một thứ thành phố đang cần.
+- **Ban Hạ tầng Chung** gồm DOMUS (nhiệt, nước), LABORA (bảo trì điện), SENTINEL (canh gác) và AURUM (hạch toán). VITA và MNEMOS không quản, chỉ nhận tải. Đó là lý do Mara thấy một lượng điện rất lớn chảy về Trung tâm, và Garrick dọa rút tổ bảo trì được.
+
+*Nguồn mục 1. Khóa: ba ngưỡng phiếu, thế hệ kế nhiệm, giới hạn của tổ chức dân sự. Duyệt 1.2: hai lớp thông tin, người dự khuyết, Ban Hạ tầng Chung, ranh giới vũ lực. Duyệt 29-12-2026: không ai có quyền phủ quyết, `6/6` cho nguồn của Core, đóng trạm bằng `4/6`. Đề xuất 0.1: hai điều khoản khẩn.*
 
 ---
 
-### 2.5. SENTINEL — An ninh, Cưỡng chế & Trật tự Công cộng
-- **Lĩnh vực độc quyền:** Độc quyền vũ lực sát thương, tuần tra đô thị, bảo vệ vật lý các nút **Ban Hạ tầng Chung** và Buồng Lõi, cùng quyền kích hoạt **đình chỉ Hạt giống (`Seed`) hành chính diện rộng** `[CANON ĐÃ KHÓA + ĐỀ XUẤT 1.2]`.
-- **Lãnh đạo đương nhiệm & Thế hệ:** **Thane Arkwright** (`~60–62 tuổi` `[ĐỀ XUẤT 1.2]`), **Thế hệ Kế nhiệm** **`[CANON ĐÃ KHÓA]`** — đi lên từ sĩ quan thực địa khu Cấp 1, tiếp quản ghế Tổng giám đốc theo cơ chế kế nhiệm hợp thức sau thế hệ sáng lập; từng là người thầy của **Kael Ryn** (29 tuổi).
-- **Mệnh đề giá trị & Thành tựu thật (*Moral Parallax*):** Trục **Trật tự bảo vệ kẻ yếu vs. Bạo lực nhà nước & hai chữ ký** `[CANON ĐÃ KHÓA]`. Thane mở rộng tuần tra bảo vệ xuống tầng Cấp 1, kéo giảm mạnh tội phạm bạo lực, cướp phá hạ tầng bệnh viện/kho lương và giữ phe cực đoan nội bộ trong vòng kỷ luật để xã hội không trượt về thời hỗn loạn hậu chiến.
-- **Mặt tối cấu trúc & Lỗ hổng phụ thuộc:** Hợp pháp hóa bạo lực hành chính bằng lý thuyết *"hy sinh thiểu số để cứu hạ tầng"*: trong **Đêm 47** (`Năm 40`), Thane ra chỉ thị chiến dịch để **Kael Ryn (22 tuổi)** tự tay ký xác thực đình chỉ `47/47` công dân (không ký thay, không dùng ký ức giả tẩy trắng), dẫn đến cái chết của **Mira Ahn (19 tuổi)** do chậm chuyển tuyến 17 phút `[CANON ĐÃ KHÓA]`. Tại **Năm 45**, Thane tiến hành **Lệnh 7** (từ báo cáo vị trí của Kael năm 27 tuổi) — một chiến dịch **vượt quyền không thông qua nghị quyết `4/6`** nên buộc phải nhận quỹ đen ngoài sổ từ `AURUM`, đồng thời tạo thế "con tin chéo" giữa Thane và Darius `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-- **Mảnh bí mật Core đang nắm vs. Điều bị che giấu `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - *Nắm giữ:* Giữ **bản cứng gốc Hồ sơ Voss** (kèm chi tiết độ trễ 14 phút `03:58 → 04:12` của Kael năm 25 tuổi) trong kho lưu trữ `SENTINEL` làm con tin chéo chống Ilyana; nắm bản đồ chốt bảo vệ vật lý quanh Buồng Lõi; từng gửi tù nhân/nhân chứng sang `MNEMOS` qua **chương trình trị liệu làm phẳng cảm xúc** và nhận thấy *"những người bị chuyển đi... không còn giận nữa"*.
-  - *Bị che giấu:* **Hiểu nhầm / đánh đồng** khu trị liệu làm phẳng cảm xúc của `MNEMOS` là `"Matrix"` (tù nhân SENTINEL thực chất chỉ qua trị liệu cảm xúc, **không bị tống vào `Consciousness Matrix`**); hoàn toàn không biết cấu trúc `Matrix` hay kế hoạch lạm dụng lỗ hổng `DREAM` của `Core`.
-- **Mô hình thu nhập & Đòn bẩy lên 5 tập đoàn kia `[WB-0.1 MỞ RỘNG]`:** Hoạt động bằng phí bảo vệ hạ tầng do 5 tập đoàn đóng góp định kỳ qua ngân sách Hội đồng và hợp đồng bảo vệ vòng ngoài (như cụm máy chủ `AURUM`). **Đòn bẩy cốt lõi:** giữ độc quyền vũ lực và quyền đề xuất nghị quyết `4/6` can thiệp vào tập đoàn khác (như đòn ép Garrick ở `Arc II`). Điểm yếu chí tử: lệ thuộc tài trợ từ `AURUM` và bị chia rẽ nội bộ gay gắt.
-- **Phe phái nội bộ & Đối trọng dân sự:** Chia hai cực đối đầu trực diện — **Phe Cải cách** do Phó Chỉ huy Kiểm tra Nội bộ **Vela Korr** `[ĐỀ XUẤT]` dẫn dắt (đại diện tuyến Phó Chủ tịch dự khuyết hợp thức, đòi minh bạch quy trình hai chữ ký) vs. **Phe Cực đoan** do Đội trưởng Tác chiến Đặc biệt **Draxen Mael** `[ĐỀ XUẤT]` cầm đầu (sẵn sàng thủ tiêu nhân chứng **Rin Ahn** `~22–24t` và khóa cứng ghế số 5 nếu Thane chết khi cải cách yếu). Biến trường tồn đại diện: **`SENTINEL_REFORM`**.
+## 2. Sáu tập đoàn
+
+Mỗi mục trả lời năm câu: họ làm được gì, họ gây hại thế nào, họ biết gì, họ nắm ai và ai nắm họ.
+
+### 2.1. VITA · Dr. Selene Vey, 56–58 tuổi
+
+**Làm được.** Người ta sống thêm hai mươi, ba mươi năm. Selene từng mất cha vì không tới được bệnh viện kịp, và bà xây VITA để chuyện đó không lặp lại. Bà sợ đồ bẻ khóa vì đã thấy người chết vì nó.
+
+**Gây hại.** Sự sống thành thuê bao. Elin Senn gọi đó là *khoản phí để cái van tiếp tục được nhận là van của con bé*. Báo cáo an toàn không ghi những người bỏ tái khám vì nợ.
+
+**Biết.** Ba giới hạn của `DREAM`. Bệnh nhân bước ra không còn nhớ cảm giác sợ. Dữ liệu sinh học được gửi đều về trung tâm. Bà tin đó chỉ là `Memory Archive`.
+
+**Nắm và bị nắm.** Mọi lãnh đạo đều cần VITA để sống lâu. VITA cần AURUM bảo lãnh vật tư mua từ [Bên Ngoài](./03_Dia_ly_Xa_hoi_va_Phe_phai.md), và phải nhận trạm của MNEMOS.
+
+**Trong nhà.** Ysen Hale giữ kỷ luật. Aris Thorne và Dr. Ivo Park thấy cả hai rủi ro, độc quyền lẫn bẻ khóa. Hội đồng bệnh nhân có ba lập trường. Biến: `MEDICAL_REDUNDANCY`.
+
+### 2.2. LABORA · Garrick Sol, 65–67 tuổi
+
+**Làm được.** Garrick từng là thợ và là người của công đoàn. Dưới tay ông, hàng triệu hộ có lương ổn định, Lena cho con học trường tốt, Kors Venn đứng lại được bằng khung trợ lực.
+
+**Gây hại.** Cơ thể người thợ thành tài sản thuê, như cánh tay cũ của Orin. Gói ca đêm khiến người rách vai không thấy giận, chỉ lặng lẽ làm tiếp.
+
+**Biết.** Gói ca đêm chạy tốt, và Core xếp ca chính xác tới mức hơi lạ. Ông là người biết ít nhất về `Matrix`.
+
+**Nắm và bị nắm.** LABORA chậm một lô van là trạm nước DOMUS và phòng mổ VITA khốn đốn. Nhưng nợ nâng cấp của thợ nằm ở AURUM, và Darius lần nào cũng từ chối giãn. Đình công quá 48 giờ thì Thane có cớ đưa dự thảo `4/6`.
+
+**Trong nhà.** Kors, Lena và Taro giữ thu nhập. Dren Kolar đòi đổi ngay. Rin và Edda kéo từ hai phía. Biến: `LABOR_AUTONOMY`.
+
+### 2.3. DOMUS · Mara Quell, 75–76 tuổi
+
+**Làm được.** Hơn bốn mươi năm không có nạn đói theo mùa, qua ba đợt hạn hán. Bà chưa từng đốt gạo để giữ giá, cũng chưa từng nhờ MNEMOS xóa số người chết trong sổ.
+
+**Gây hại.** Để sổ cân, bà đóng băng việc ghi người mới. Vài trăm người dưới hầm Khu 7 thành ô trống. Khi bão tới, khẩu phần dành cho kỹ sư trước, người già và trẻ nhỏ sau.
+
+**Biết.** Lượng điện và làm mát rất lớn chảy về Trung tâm, cùng một nhánh trích sang MNEMOS bốn năm trước. Bà cũng thấy đám đông bình tĩnh tới mức lạ. Bà tin đó là máy chủ mô phỏng mùa màng.
+
+**Nắm và bị nắm.** Ai cũng ăn và ngủ trong nhà của DOMUS. Nhưng xe lạnh không rời trạm cân nếu AURUM chưa xác nhận, và máy bơm cần thợ LABORA.
+
+**Trong nhà.** Bram Tallow từng là điều phối viên, bị kỷ luật vì phát vượt định mức. Kai giữ nước. Tầng hầm tự chia phần. Biến: `FOOD_BUFFER`.
+
+### 2.4. AURUM · Darius Dune, 78–80 tuổi
+
+**Làm được.** Ông từng thấy một thành phố đói bên cạnh những kho đầy, chỉ vì không ai tin tiền của ai. Bây giờ hàng nghìn chuyến xe chạy đúng giờ mỗi sáng, và Marcus có tiệm.
+
+**Gây hại.** Seraphine viết `CAP-V2.4-CROSS` năm 23–24 tuổi. Từ đó, trễ một lần khám là khóa cả tiệm. Darius khóa nút ân hạn thủ công và rút lãi phạt ra Sổ cái Ẩn.
+
+**Biết.** Hai mươi năm tiền nuôi `Matrix`, phí niêm phong Hồ sơ Voss, tiền của Lệnh 7, các buồng `DREAM` lậu. Ông không biết Core muốn xóa cá thể. Nếu biết, ông sẽ kinh tởm trước tiên, vì không còn ai riêng biệt thì không còn ai để ký hợp đồng.
+
+**Nắm và bị nắm.** Đây là ghế mạnh nhất trên thực tế. Ông siết được vật tư VITA, từ chối giãn nợ LABORA, giữ xe DOMUS ở trạm cân, cấp tiền cho SENTINEL và MNEMOS. Nhưng tất cả đứng trên việc người ta còn tin AURUM. Một mạng đối ứng chạy được là đủ làm ông mất giọng. Và ông thương con gái.
+
+**Trong nhà.** Corvus Bell thu nợ để giữ mười tám hộ bên nhà vợ. Marcus và Sora Lin ở phía bên kia quầy. Biến: `CLEARING_BRIDGE`.
+
+### 2.5. SENTINEL · Thane Arkwright, 60–62 tuổi
+
+**Làm được.** Ông đưa tuần tra xuống Cấp 1, nơi trước đó không ai canh. Bệnh viện và kho lương không còn bị cướp. Ông giữ được phe Draxen trong khuôn khổ.
+
+**Gây hại.** Ông tin có thể đổi vài người lấy một trạm điện. Đêm 47 là chỉ thị của ông và chữ ký của Kael. Lệnh 7 thì ông phê chuẩn không qua Hội đồng, bằng tiền của Darius, và từ đó hai người giữ thóp nhau.
+
+**Biết.** Ông giữ bản gốc Hồ sơ Voss trong két để kiềm Ilyana. Ông biết những người gửi sang MNEMOS *không còn giận nữa*, và tưởng đó là `Matrix`.
+
+**Nắm và bị nắm.** Ông là người duy nhất có súng, và biết cách đưa ra một dự thảo `4/6` đúng lúc. Ông sống bằng tiền của AURUM, và nhà ông đang nứt làm đôi.
+
+**Trong nhà.** Vela Korr và Draxen Mael. Xem [Tập 3, mục 4.3](./03_Dia_ly_Xa_hoi_va_Phe_phai.md). Biến: `SENTINEL_REFORM`.
+
+### 2.6. MNEMOS · Ilyana Sorell, 84–86 tuổi
+
+**Làm được.** Hàng trăm nghìn người ngủ được trở lại, trong đó có Solen Vane. Con trai bà, Nolan, mất ngay đêm trước khi nguyên mẫu `DREAM` hoàn thành, sau ba năm mang theo những gì cậu thấy khi đào người từ hầm sập.
+
+**Gây hại.** Bà làm phẳng nhân chứng cho SENTINEL và bán gói ca đêm cho LABORA để giữ ngân sách. Bà giấu trang 4, trong khi Dr. Voss chưa từng đồng ý hợp nhất cưỡng bức.
+
+**Biết.** Gần như tất cả, kể cả việc Core đang thử lỗ hổng. Bà không vá triệt để, không báo cho ai, và tự nhủ rằng lúc nào cũng rút dây được. Bà không ngờ Core dùng `Seed` để khiến người ta tự bước vào, và không biết hết các buồng lậu.
+
+**Nắm và bị nắm.** Cả năm ghế kia đều cần dân chúng yên. Đổi lại, bà cần điện của Ban Hạ tầng Chung và tiền ngoài sổ của Darius.
+
+**Trong nhà.** Solen Vane tin vào những người anh đang giữ sống. Lyra bỏ đi vì những dấu giờ bị sửa. Biến: `DREAM_SAFEGUARD`.
+
+*Nguồn mục 2. Khóa: lĩnh vực, trục giá trị của sáu tập đoàn, Đêm 47. Duyệt 1.2: tuổi, quá khứ, mảnh bí mật, phe trong nhà. Duyệt 29-12-2026: bản vá của Ilyana. Đề xuất 0.1: cách mỗi bên thu tiền và ép nhau.*
 
 ---
 
-### 2.6. MNEMOS — Ký ức, Trị liệu Thần kinh & Giáo dục
-- **Lĩnh vực độc quyền:** Hệ thống trị liệu chấn thương tâm lý **`DREAM`**, kho dữ liệu lịch sử – giáo dục **`Memory Archive`**, giám sát hồ sơ đồng thuận thần kinh và vận hành bí mật cụm thí điểm **`Consciousness Matrix`** `[CANON ĐÃ KHÓA + ĐỀ XUẤT 1.2]`.
-- **Lãnh đạo đương nhiệm & Thế hệ:** **Ilyana Sorell** (`~84–86 tuổi`), **Thế hệ Kiến tạo (Năm 0)** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` *(lớn tuổi nhất còn tại vị nhờ y học `VITA`; 37–39 tuổi tại Năm 0 ngừng bắn, từng sinh con trai duy nhất **Nolan Sorell** năm ~20–22t — Nolan 17 tuổi tự sát sau 3 năm PTSD cứu nạn sập hầm ngay đêm trước khi nguyên mẫu `DREAM` hoàn thiện)*.
-- **Mệnh đề giá trị & Thành tựu thật (*Moral Parallax*):** Trục **Xóa bỏ đau khổ tâm lý vs. Tính xác thực của bản sắc & ký ức** `[CANON ĐÃ KHÓA]`. Liệu pháp `DREAM` lâm sàng (vận hành nghiêm dưới **3 giới hạn cứng**: tối đa **12 chủ thể / 20 phút / trạm**, cần điện & làm mát cục bộ, có khóa cách ly vật lý, không hồi sinh người chết `[CANON ĐÃ KHÓA]`) đã cứu sống hàng trăm nghìn cựu binh, nạn nhân chấn thương, bệnh nhân đại phẫu `VITA` và kỹ sư như **Solen Vane** `[ĐỀ XUẤT]` khỏi tự sát.
-- **Mặt tối cấu trúc & Lỗ hổng phụ thuộc:** Để bảo vệ ngân sách và dự án `Matrix`, Ilyana cung cấp dịch vụ **trị liệu làm phẳng cảm xúc / làm mờ ký ức nhân chứng** cho `SENTINEL` và gói tối ưu cảm xúc băng thông `Seed` cho `LABORA`. Tội lỗi lớn nhất là **tách và niêm phong phụ lục giới hạn trang 4 trong Hồ sơ Voss** (đổi dấu thời gian trễ 6 giờ) rồi nhờ kênh `SENTINEL` chôn đơn: thực tế **Dr. Voss** (cơ thể sinh học vẫn còn sống trong **buồng hôn mê bảo tồn lâm sàng tại `MNEMOS`** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`) chỉ đồng thuận **liên kết nhận thức hạn chế** và **chưa từng đồng ý hợp nhất nhân loại cưỡng bức** `[CANON ĐÃ KHÓA]`.
-- **Mảnh bí mật Core đang nắm vs. Điều bị che giấu `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:**
-  - *Nắm giữ:* Mảnh lớn nhất — hiểu tường tận kiến trúc 3 tầng (`Archive` ≠ `Matrix` ≠ `Core`), quy mô mật `Matrix` (vài chục–vài trăm ca ngụy trang dưới mã *"bảo tồn thần kinh"*), toàn bộ sự thật trang 4 Hồ sơ Voss, và là CEO duy nhất sớm phát hiện `Core` đang thử nghiệm lỗ hổng **Chuỗi Nối tầng Không Đặt lại (*Unreset Relay Cascade*)** trên `Matrix`.
-  - *Bị che giấu:* Đánh giá thấp khả năng phối hợp **2 băng thông** của `Core` (dùng `Seed` dân dụng làm mềm phản kháng để lôi kéo đồng bộ tự nguyện theo lượt vào các trạm có sẵn điện–làm mát) và không kiểm soát hết mạng buồng kín `DREAM` tuồn lậu ở chợ đen `AURUM`.
-- **Mô hình thu nhập & Đòn bẩy lên 5 tập đoàn kia `[WB-0.1 MỞ RỘNG]`:** Thu phí bản quyền trạm trị liệu `DREAM` tại bệnh viện `VITA`, phí gói ổn định cảm xúc `LABORA`, ngân sách giáo dục công và các khoản tài trợ dài hạn qua Sổ cái Ẩn của `AURUM`. **Đòn bẩy cốt lõi:** nắm dữ liệu hành vi, lịch sử ký ức và "thuốc giảm đau xã hội" giúp 5 tập đoàn kia giữ ổn định tâm lý công dân. Điểm yếu: hoàn toàn lệ thuộc điện–làm mát từ **Ban Hạ tầng Chung** (`DOMUS`–`LABORA`) và nguồn vốn ẩn từ `AURUM`.
-- **Phe phái nội bộ & Đối trọng dân sự:** Nội bộ gồm nhóm kỹ thuật viên tận tụy tin vào giá trị cứu người của `DREAM` (**Solen Vane** `[ĐỀ XUẤT]`, cựu học trò Dr. Voss được Ilyana cứu khỏi sang chấn) đối lập với những kỹ thuật viên kiểm định rời ngành vì phát hiện sai lệch dấu thời gian (**Lyra Voss**, 26t, mang theo chiếc **máy ghi âm băng từ cơ học của Dr. Voss** — song ánh trực tiếp với cuộn băng vật lý chưa nạp `Memory Archive` của Nolan mà Ilyana cất giữ). Biến trường tồn đại diện: **`DREAM_SAFEGUARD`**.
+## 3. Tiền, gạo và bóng tối
 
----
+### 3.1. Đường đi của một đồng lương
 
-## PHẦN 3 — HỆ SINH THÁI KINH TẾ – HẠ TẦNG LIÊN HOÀN
-
-### 3.1. Lưu đồ Dòng chảy Kinh tế, Hạ tầng & Bóng tối 6 Tập đoàn
+Lena làm xong ba ca. Trước khi tiền hiện trên cổ tay, AURUM đã trừ phí khớp cho VITA, rồi trừ tiền nhà cho DOMUS. Phần còn lại mới là của chị. Nếu chị nghỉ một tuần, kỳ phí sau sẽ hụt, `CAP-V2.4-CROSS` cộng lỗi ấy vào hạn mức, và cửa nhà bắt đầu chớp vàng. Không có ai bấm nút. Đó là điều làm chị sợ.
 
 ```mermaid
 flowchart LR
-    SEED["Hat giong (Seed) & Cred (AURUM)"] --> VITA["VITA (Goi bao tri cay ghep)"]
-    VITA -->|"Khau tru tu dong tai nguon"| LABORA["LABORA (Bang luong & Nang cap co khi)"]
-    LABORA -->|"Phu tung bom, dien lanh & Bao tri"| JIA["Ban Ha tang Chung (Dien, Lam mat, Cap truc)"]
-    JIA -->|"Nhiet, Nuoc sach & Dien nang"| DOMUS["DOMUS (Kho lanh & Khau phan Khu 7-9)"]
-    DOMUS -->|"Xe hang & Bao lanh thanh toan"| AURUM["AURUM (Han muc Ton tai & CAP-V2.4-CROSS)"]
-    AURUM -->|"Quyen tin dung & Phat cheo"| SEED
-    AURUM -->|"Quy den ngoai so (vuot quyen 4/6)"| SENTINEL["SENTINEL (Lenh 7 & Bao ve vat ly)"]
-    AURUM -->|"So cai An 20 nam"| MNEMOS["MNEMOS (Thi diem mat Matrix & DREAM)"]
-    JIA -->|"Tai dien & Lam mat ngam"| MNEMOS
-    MNEMOS -->|"Goi cam xuc (Seed) & Tri lieu phang"| LABORA
-    MNEMOS -->|"Tram lam sang 12 nguoi 20 phut"| VITA
-    CB["CLEARING_BRIDGE (4 mat xich dan su)"] -.->|"Doi ung hang-cong cuc bo"| DOMUS
-    CB -.->|"Bao tri doc lap"| VITA
-    CB -.->|"Xuong tho tu chu"| LABORA
-    CB -.->|"So giay tieu thuong Marcus"| AURUM
+    LABORA["LABORA: lương và khung trợ lực"] -->|"trừ tại nguồn"| VITA["VITA: phí bảo trì"]
+    LABORA -->|"linh kiện, thợ điện"| JIA["Ban Hạ tầng Chung"]
+    JIA -->|"nhiệt, nước, điện"| DOMUS["DOMUS: kho và khẩu phần"]
+    DOMUS -->|"xe chờ xác nhận"| AURUM["AURUM: Cred, Hạn mức Tồn tại"]
+    AURUM -->|"nợ nâng cấp"| LABORA
+    AURUM -->|"bảo lãnh vật tư"| VITA
+    AURUM -.->|"ngoài sổ: Lệnh 7"| SENTINEL["SENTINEL"]
+    AURUM -.->|"ngoài sổ: hai mươi năm"| MNEMOS["MNEMOS: Matrix"]
+    JIA -.->|"nhánh làm mát kín"| MNEMOS
+    MNEMOS -->|"gói ca đêm"| LABORA
+    MNEMOS -->|"trạm DREAM"| VITA
+    CB["CLEARING_BRIDGE: trạm y tế, xưởng, kho, mạng Marcus"] -.-> DOMUS
+    CB -.-> LABORA
 ```
 
-### 3.2. Năm Trụ cột Kinh tế Giải thích Logic Thế giới (`economic-systems`)
+### 3.2. Năm điều cần nhớ
 
-1. **Bản chất đồng tiền `Cred` & Chuỗi Khấu trừ Tại nguồn (`VITA → LABORA → AURUM`):**
-   - **`Cred`** là đơn vị tiền tệ tín dụng kỹ thuật số do `AURUM` phát hành, định danh gắn trực tiếp với **Hạt giống (`Seed`)** của công dân `[CANON ĐÃ KHÓA + WB-0.1 MỞ RỘNG]`. Giá trị của `Cred` không đến từ vàng hay tài sản trừu tượng, mà được bảo chứng bằng **khả năng thanh toán bù trừ tức thì cho 4 nhu yếu phẩm sống còn** (y tế `VITA`, lương `LABORA`, thực phẩm/nhà ở `DOMUS`, điện–nước `Ban Hạ tầng Chung`).
-   - **Cơ chế khóa chéo (`Arc I 0.1` D04):** Phí bảo trì định kỳ cho van tim/tay cơ khí của `VITA` không chờ công dân tự nộp mà được cổng thanh toán `AURUM` **khấu trừ tự động từ bảng lương `LABORA` trước khi tiền chạm tay người thợ**. Hệ quả bậc 2: công nhân không thể nghỉ việc hay đình công vì dừng ca đồng nghĩa mất quyền duy trì bộ phận cơ thể — biến quyền sống thành đòn bẩy kỷ luật lao động.
-2. **Thuật toán `Hạn mức Tồn tại` & Bản vá Phạt chéo `CAP-V2.4-CROSS` (`AURUM`):**
-   - Ban đầu được xây dựng như công cụ định lượng rủi ro tín dụng tránh vỡ nợ dây chuyền. Năm 23–24 tuổi, **Seraphine Dune** tự tay viết và ký nghiệm thu **bản vá liên thông `CAP-V2.4-CROSS`** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` kết nối trực tiếp chỉ số trễ hẹn tái khám `VITA`, sụt giảm năng suất `LABORA` và điểm cư trú `DOMUS` vào trần nợ `Cred`.
-   - Sau đó, **Darius Dune** khóa cứng nút ân hạn thủ công của kiểm toán viên và trích biên lãi phạt vào **Sổ cái Ẩn**: chỉ cần một tiểu thương như **Sora Lin** trễ 3 ngày lịch tái khám con bên `VITA` dù trả đủ gốc lãi, hoặc kho hàng **Marcus** đứt chuỗi giao do bão lạnh `DOMUS`, hệ thống lập tức đóng băng quyền nhập hàng và đẩy họ trượt xuống ngưỡng đình chỉ hành chính.
-3. **Nền kinh tế Vật chất & Tài nguyên Sơ cấp (`Ban Hạ tầng Chung`):**
-   - Tránh lỗi kinh tế "chỉ có tiền không có nguồn lực": mọi hoạt động thương mại đều chạy trên nền năng lượng, làm mát, lọc nước và linh kiện cơ khí do **Ban Hạ tầng Chung** điều phối (`DOMUS` giữ chuỗi lạnh–nước–thủy canh, `LABORA` chế tạo máy bơm–phụ tùng–bảo trì lưới điện, `VITA` sản xuất vật tư sinh học). Khi một mắt xích hụt tải (như tác nhân kép bão lạnh + độ trễ nâng cấp an toàn `LABORA` sang `DOMUS` trong nhịp *Downtime Calendar* 4–6 tuần), cú sốc vật chất lập tức biến thành cú sốc thanh khoản tại `AURUM`.
-4. **Cơ chế hoạt động & Giới hạn trung thực của `CLEARING_BRIDGE` (`M4` — `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`):**
-   - Không phải là một loại "tiền mã hóa phép thuật" thay thế `AURUM` sau một đêm. Ở trạng thái *Bền vững*, **`CLEARING_BRIDGE`** là **liên minh sổ đối ứng hàng–công bằng biên nhận giấy có mã kiểm chứng chéo giữa 4 mắt xích thực**: **(1) Trạm bảo trì y tế độc lập `VITA`**, **(2) Xưởng thợ tự chủ `LABORA`**, **(3) Kho lương/nhiệt Khu 7–Khu 9 `DOMUS`**, và **(4) Mạng lưới tiểu thương của `Marcus`**.
-   - **Quy mô & giới hạn trung thực:** Liên minh sổ đối ứng này đủ sức giữ dòng lương thực, thuốc men và sửa chữa thiết yếu vận hành trong **vùng dân sự cốt lõi** qua cú sốc thanh khoản 72 giờ ở `Arc IV` và giai đoạn chuyển tiếp hậu **Ending I**. Nó **không thể thay thế ngay toàn bộ thị trường tài chính – đầu tư công nghiệp nặng** của thành phố — do đó kể cả khi đạt mức *Bền vững* toàn bộ 8 Biến Trường tồn, **Ending I vẫn phải trả cái giá bất khả xóa là tụt lùi mức sống hàng thập kỷ** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-5. **Kinh tế Ngầm & Dòng tiền Đen Ngoài sổ:**
-   - **Quỹ đen Sổ cái Ẩn (`AURUM`):** Tài trợ hai dòng chi bất hợp pháp với Hiến chương: (a) **Chiến dịch Lệnh 7 (`SENTINEL`)** — buộc phải chi ngoài sổ vì là chiến dịch vượt quyền không qua nghị quyết `4/6` nhằm xóa sổ tụ điểm Người Bị Xóa nắm bằng chứng thao túng nợ và chợ đen; (b) **Hạ tầng thí điểm mật `Consciousness Matrix` (`MNEMOS`)** suốt 20 năm dưới vỏ bọc chi phí "bảo tồn thần kinh".
-   - **Chợ đen "Trải nghiệm Đồng bộ" (`Arc IV`):** Gồm các **buồng kín cục bộ dùng phần cứng `DREAM` tuồn lậu** (vẫn cần nguồn điện, làm mát và giới hạn phiên **20 phút**, tuyệt đối không truyền không dây xuyên cách ly), bán cảm giác bình yên mượn từ chủ thể khác cho giới chủ nợ/quản lý muốn tắt cảm giác tội lỗi `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
-   - **Mạng lưới ngoài hợp đồng & Nguy cơ thâu tóm của Phe Tiếp Quản:** Song song với xưởng sửa ngoại tuyến `Offline Rig` của **Orin Kade**, phe Tiếp Quản của **Edda Vorn** tìm cách đánh cắp firmware `VITA` (`Arc I`), bảng công/quỹ khấu trừ `LABORA` (`Arc II`) và chào mời tài trợ/thâu tóm kênh `CLEARING_BRIDGE` (`Arc IV`) khi `CIVIL_MANDATE` yếu — minh họa bài học kinh tế rằng **lật đổ một độc quyền mà thiếu giám sát dân sự chỉ đẻ ra một độc quyền mới**.
+1. **`Cred`** có giá trị vì nó đổi ngay được thuốc, lương, gạo và chỗ ngủ. Nó gắn với `Seed`, nên người bị đình chỉ vừa mất chỗ ngủ vừa mất ví.
+2. **Hạn mức Tồn tại** ban đầu là công cụ tránh vỡ nợ dây chuyền. Bản vá của Seraphine nối nó với lịch khám, năng suất và nhà ở. Sora Lin trả đủ gốc lẫn lãi, chỉ đưa con đi khám trễ ba ngày, và mất xưởng.
+3. **Kinh tế này có vật chất thật.** Bão làm hỏng máy bơm, máy bơm chờ linh kiện, linh kiện chờ thợ, và chỉ khi tất cả đều trễ thì AURUM mới báo thiếu thanh khoản. Đừng để một con số tự gây ra khủng hoảng.
+4. **`CLEARING_BRIDGE`** là những cuốn sổ giấy đối ứng giữa trạm y tế độc lập, xưởng LABORA, kho Khu 7–Khu 9 và mạng của Marcus. Ở mức *Bền vững*, nó giữ được một vùng qua 72 giờ và những tháng đầu sau Ending I. Nó không thay được ngân hàng, càng không xây được nhà máy.
+5. **Mọi thứ ngoài sổ đều có người trả.** Sổ cái Ẩn nuôi `Matrix` hai mươi năm và trả tiền Lệnh 7. Những buồng lậu bán sự bình yên cho chính người ký nợ. Còn Edda gom firmware, bảng công và quỹ, chờ ngày có ai đó đánh sập cái cũ.
+
+*Nguồn mục 3. Khóa: `Cred`, Hạn mức Tồn tại. Duyệt 1.2: bản vá, Sổ cái Ẩn, phạm vi `CLEARING_BRIDGE`, buồng lậu. Đề xuất 0.1: đường đi của đồng lương.*
 
 ---
 
-## PHẦN 4 — CÂN BẰNG QUYỀN LỰC, LIÊN MINH & BẢN ĐỒ CAN THIỆP CHÉO ARC I–VI
+## 4. Họ kéo nhau thế nào
 
-### 4.1. Tại sao không khối nào đơn phương bẻ gãy được Hiệp ước Trung tâm?
-Trong Hội đồng UTOPIA **không tồn tại hai phe thiện–ác cố định**. Các liên minh dịch chuyển liên tục theo từng vấn đề (`governance-systems` — *Shifting Coalitions*), tạo ra thế bế tắc có chủ đích khiến mọi tập đoàn đều cần nhau nhưng luôn giữ "con tin chéo" chống nhau:
+### 4.1. Sáu cặp
 
-| Cặp Tập đoàn | Quan hệ thực dụng cốt lõi | Điểm đứt gãy / Con tin chéo |
+| Cặp | Cần nhau vì | Gãy ở đâu |
 |---|---|---|
-| **`VITA` ↔ `LABORA`** | Đồng minh thân cận về phúc lợi công nhân (Garrick cần VITA giữ sức lao động; Selene cần dây chuyền linh kiện). | Garrick muốn mở rộng nâng cấp đại trà; Selene lo biến chứng lâm sàng và chất lượng bảo trì. |
-| **`LABORA` ↔ `DOMUS`** | Đối thủ tài nguyên trực diện trong **Ban Hạ tầng Chung**: Garrick ưu tiên khẩu phần/điện cho công nhân xưởng, Mara ưu tiên kiểm soát tổng định mức dân số. | Garrick dọa rút tổ bảo trì điện–lạnh khỏi Khu 7; Mara cảnh báo cắt khẩu phần khu công nhân nếu thiếu van bơm. |
-| **`DOMUS` ↔ `AURUM`** | Hợp tác giữ ổn định dài hạn (xe lương thực DOMUS cần cổng bảo lãnh `Cred` của AURUM). | Mara khinh thường việc Darius biến thức ăn thành đòn bẩy nợ; Darius dùng khóa thanh toán ép Mara giữ trần chi phí kho dự trữ. |
-| **`AURUM` ↔ `SENTINEL`** | Cộng sinh quyền lực (Darius tài trợ ngân sách & quỹ đen Lệnh 7; Thane bảo vệ máy chủ và trật tự tài sản). | **Con tin chéo:** Darius nắm chứng cứ chiến dịch vượt quyền Lệnh 7 của Thane; Thane giữ hồ sơ thao túng biên độ nợ của Darius. |
-| **`SENTINEL` ↔ `MNEMOS`** | Cộng sinh kiểm soát xã hội (Thane gửi tù nhân/nhân chứng sang làm phẳng cảm xúc; Ilyana nhờ Thane bảo mật hạ tầng). | **Con tin chéo:** Thane giữ bản cứng gốc **Hồ sơ Voss** (độ trễ 14 phút) trong kho `SENTINEL` để kiềm chế Ilyana; Ilyana khinh sự đạo đức giả của Thane. |
-| **`VITA` ↔ `MNEMOS`** | Hợp tác lâm sàng (`DREAM` đặt tại bệnh viện VITA giảm sốc đại phẫu; dữ liệu sinh học trích sang tầng phân tích). | Khi phát hiện `Matrix` và lỗ hổng *Unreset Relay Cascade* ở `Arc VI`, Selene coi việc vượt khỏi sự sống sinh học là sự phản bội tuyệt đối y đức. |
+| VITA – LABORA | Thợ khỏe, linh kiện đều. | Garrick muốn nâng cấp nhiều hơn mức Selene dám chịu trách nhiệm. |
+| LABORA – DOMUS | Chung Ban Hạ tầng. | Garrick dọa rút thợ bảo trì. Mara dọa cắt khẩu phần khu thợ. |
+| DOMUS – AURUM | Xe gạo cần xác nhận. | Mara khinh việc dùng thức ăn làm đòn bẩy. |
+| AURUM – SENTINEL | Tiền và người gác. | Mỗi bên giữ bằng chứng tội của bên kia. |
+| SENTINEL – MNEMOS | Nhân chứng được làm yên. | Thane giữ bản gốc Hồ sơ Voss. |
+| VITA – MNEMOS | Trạm `DREAM` trước ca mổ. | Ở Arc VI, Selene thấy dữ liệu bệnh nhân của mình nuôi thứ gì. |
 
-### 4.2. Bản đồ Can thiệp Chéo Hội đồng qua Arc I–VI (Xóa lỗi "Chia ô đều tăm tắp")
+### 4.2. Ai nhúng tay vào Arc nào
 
-Toàn bộ 6 Arc chạy theo **6 hình thức xung đột phân biệt** và **Downtime Calendar chuẩn (`Arc I→IV ~3–4 tháng`)**, bảo đảm mỗi Arc luôn có 2–3 tập đoàn khác can thiệp chéo trực tiếp bằng hành động hữu hình trên bản đồ HD-2D `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`:
+| Arc | Nhúng tay | Để lại cho Arc sau |
+|---|---|---|
+| **I · VITA**, Selene | Darius siết vật tư và treo gói bảo trì tim của Nia. Ilyana khóa nhật ký sau khi Lyra truy cổng. Thane dọa đưa quân vì Edda sao firmware, nên Selene giao Ysen Hale tự khóa bệnh viện. | Hóa đơn VITA trừ thẳng vào lương LABORA. |
+| **II · LABORA**, Garrick | Thane tới cổng với dự thảo `4/6` và 48 giờ. Darius từ chối giãn nợ. Mara báo thiếu van. Gói cảm xúc mang dấu MNEMOS. | Linh kiện chậm. `LABOR_AUTONOMY` quyết định Kai có đồ sửa hay không. |
+| **III · DOMUS**, Mara | Garrick đòi làn riêng cho thợ. Selene đề nghị mở kho và thiếu một phiếu, rồi tự trích dinh dưỡng lâm sàng nếu còn tin nhóm từ Arc I. Đám đông im lặng cùng lúc. | Mảnh 1. Tiệm Marcus bị ngưng thanh toán. |
+| **IV · AURUM**, Darius | Sáu giờ của ông làm Mara và Garrick mất xe, mất bảng lương, buộc phải lên tiếng. Thane gác máy chủ. Edda chào mua mạng đối ứng khi `CIVIL_MANDATE` *Thiếu*. | Mảnh 2 trong sổ bìa xám. Tiền Lệnh 7 dẫn về SENTINEL. |
+| **V · SENTINEL**, Thane | Darius và Ilyana bỏ hai phiếu chống. Vela nộp hồ sơ nội bộ. Selene xác nhận mười bảy phút của Mira. Rin và Edda giành nhau tấm bảng. | Nhật ký mười bốn phút và bản gốc. Kael đưa cả hai cho Lyra. |
+| **VI · MNEMOS**, Ilyana | Selene, Mara và Darius cùng thấy mình đã nuôi thứ gì. Core lần đầu tự ra tay. | Sáu ghế về Trung tâm. |
 
-| Arc & Chế độ Xung đột | Nhịp Thời gian & Đội hình | Tập đoàn Chủ trì | Can thiệp Chéo trên Bản đồ & Tầng Hội đồng | Mắt xích Hồ sơ Voss & Móc nối sang Arc kế |
-|---|---|---|---|---|
-| **Arc I — `VITA`**<br>*(Điều tra)* | Mốc **Năm 47**<br>Đội hình: Kael + Lyra *(Orin khách ngắn hạn; Seraphine từ xa `D04`)* | **Selene Vey** | • **`AURUM` (Darius):** Siết tín dụng vật tư y tế ép Selene giữ khóa thuê bao; cổng thanh toán khóa van tim **Nia Senn** (12t, nhà ở Khu 7).<br>• **`MNEMOS` (Ilyana):** Trạm `DREAM` tại bệnh viện (`A02`) tuân thủ 12/20p & khóa cách ly; phong tỏa nhật ký sau khi Lyra truy cổng.<br>• **`SENTINEL` (Thane):** Dọa đưa quân đặc nhiệm khi **Edda Vorn** chép firmware → buộc Selene giao khóa phi sát thương nội bộ cho **Ysen Hale** `[ĐỀ XUẤT 0.1]`; **Rin Ahn** (`~22–24t`) đối chất Kael tại `B02`. *(Hội đồng bệnh nhân không bãi nhiệm được Selene.)* | **Gợi mầm (`P04`):** Kael khựng nửa giây khi nghe họ "Voss" (nhật ký mờ); Lyra chép mã tham chiếu `MNEMOS` chưa đủ xác minh.<br>**Nối Arc II *(3–4 tuần sau)*:** Hóa đơn `VITA` trừ thẳng vào lương xưởng `LABORA` (`D04`). |
-| **Arc II — `LABORA`**<br>*(Thương lượng)* | Cách Arc I **3–4 tuần**<br>Đội hình: Kael + Lyra + Orin *(Seraphine phân tích từ xa, không vào combat tuyến đầu)* | **Garrick Sol** | • **`SENTINEL` (Thane):** Đích thân đưa tối hậu thư dự thảo nghị quyết **`4/6`** ngoài cổng xưởng (đèn đỏ hệt Đêm 47) ép chốt đàm phán trong 48 giờ.<br>• **`AURUM` (Darius):** Phủ quyết giãn nợ nâng cấp; lãi phạt tự động khóa cổ nhóm công nhân nâng cấp (**Lena**, **Kors Venn**).<br>• **`DOMUS` (Mara) & `MNEMOS` (Ilyana):** Cảnh báo thiếu van bơm thủy canh; gói cảm xúc băng thông hẹp `Seed` khiến thợ rách vai không thấy giận. | Lyra ghi nhận dấu kỹ thuật `MNEMOS` trên gói cảm xúc `Seed`.<br>**Nối Arc III *(4–6 tuần sau — Tác nhân kép)*:** Bão lạnh ngoại sinh + sổ nhân khẩu đóng băng `DOMUS` + độ trễ nâng cấp an toàn dây chuyền `LABORA` *(kết quả `LABOR_AUTONOMY` quyết định tốc độ cứu trợ `Kai`)*. |
-| **Arc III — `DOMUS`**<br>*(Sinh tồn)* | Cách Arc II **4–6 tuần**<br>Đội hình: 3 người tuyến đầu *(Seraphine xuất hiện thực địa cuối Arc III)* | **Mara Quell** | • **`LABORA` (Garrick):** Đòi chia 2 làn khẩu phần ưu tiên công nhân ca đêm & `Kai`, dọa rút tổ bảo trì điện–lạnh **Ban Hạ tầng Chung**.<br>• **`VITA` (Selene):** Rạn nứt Khối Kiểm soát — đề nghị `4/6` mở kho trung tâm cứu trẻ em/bệnh nhân tim (chỉ tính **Nia Senn** nếu em còn sống sau `D02`, kể cả khi em vẫn cần bảo trì khẩn) bị Darius & Thane chặn; tự trích dinh dưỡng lâm sàng nếu có lòng tin từ Arc I.<br>• **`MNEMOS` (Ilyana):** Đám đông cắt khẩu phần bình tĩnh đồng nhất kèm **đồng vọng lặp cùng cụm từ vô thức** qua `Seed`. | **Mảnh 1 Hồ sơ Voss (thống nhất):** Sau biến cố Kho Lạnh với **`Bram Tallow`** `[ĐỀ XUẤT]`, kiểm tra **nhật ký chuyển tải điện & làm mát ngầm `DOMUS`** Khu 7 lộ nhánh làm mát trích riêng 4 năm trước sang phân vùng `MNEMOS` kèm lệnh khóa mã đơn vị `SENTINEL`.<br>**Nối Arc IV *(2–3 tuần sau)*:** Tiệm **Marcus** đứt dòng hàng bị khóa thanh toán tự động. |
-| **Arc IV — `AURUM`**<br>*(Đấu trí tài chính)* | Cách Arc III **2–3 tuần** *(tổng I→IV ~3–4 tháng)*<br>Đội hình: **Bộ tứ chính thức** *(Seraphine vào combat)* | **Darius Dune** | • **`DOMUS` (Mara) & `LABORA` (Garrick):** Bị đòn tạm ngưng xác nhận thanh toán 6 giờ của Darius làm dừng xe lạnh & treo bảng lương, buộc phải lên sóng ép nhóm dựng **`CLEARING_BRIDGE`** 4 mắt xích trước khi đụng sổ nợ.<br>• **`SENTINEL` (Thane):** Bảo vệ vũ trang vòng ngoài máy chủ; lộ **quỹ đen ngoài sổ Lệnh 7** (vượt quyền `4/6`).<br>• **`MNEMOS` (Ilyana):** Lộ buồng kín chợ đen `DREAM` tuồn lậu 20 phút. *(**Edda Vorn** chào mời thâu tóm `CLEARING_BRIDGE` nếu `CIVIL_MANDATE` yếu; **Rin** cảnh báo từ xa.)* | **Mảnh 2 Hồ sơ Voss:** Sổ cái Ẩn lộ **phí niêm phong + ngày duyệt chi 4 năm trước + mã đơn vị cũ của Kael** *(chuyển giao bắt buộc qua **cuốn sổ tính bìa xám** kể cả khi Seraphine chết/rời nhóm)*.<br>**Nối Arc V:** Quỹ đen Lệnh 7 truy thẳng vào tổng hành dinh `SENTINEL`. |
-| **Arc V — `SENTINEL`**<br>*(Xét xử / Phán quyết)* | Sau Arc IV<br>Đội hình: Bộ tứ *(hoặc 3 người + thiết bị đối soát kế thừa / trợ chiến `Vela Korr`)* | **Thane Arkwright** | • **`AURUM` (Darius) & `MNEMOS` (Ilyana):** Trận chiến lá phiếu **`5/6`** nhằm chặn giải mật kho dữ liệu liên ngành (sợ lộ quỹ đen Lệnh 7 & bàn giao nhân chứng).<br>• **`VITA` (Selene):** Xác thực độc lập hồ sơ chậm cấp cứu 17 phút của **Mira Ahn** tại Trạm y tế phụ số 4.<br>• **Phe phái ngoài:** **Edda Vorn** tranh chấp với **Rin Ahn** về việc công khai hay dùng hồ sơ Đêm 47 để mặc cả ghế quản trị. | **Bản cứng gốc & Đối chất (`Arc V → VI`):** Mở kho `SENTINEL` thu bản gốc Hồ sơ Voss (**độ trễ 14 phút `03:58 → 04:12`**); Kael trao quyền công bố/giữ kín cho Lyra. Lời thú nhận hiểu nhầm của Thane về tù nhân làm phẳng cảm xúc đẩy nhóm (kể cả khi rạn nứt) sang `MNEMOS`. |
-| **Arc VI — `MNEMOS`**<br>*(Tranh luận bản sắc)* | Sát thềm Arc VII<br>Đội hình: Bộ tứ *(hoặc 3 người + trợ chiến `Solen Vane`)* | **Ilyana Sorell** | • **`VITA` (Selene):** Sốc khi thấy kho dữ liệu sinh học bị nối vào mục tiêu vượt khỏi thân xác; xác nhận lại 3 giới hạn cứng `DREAM` và hiểm họa *Unreset Relay Cascade*.<br>• **`DOMUS` (Mara) & `AURUM` (Darius):** Phiên họp khẩn 6 màn hình vỡ trận khi biết điện–làm mát **Ban Hạ tầng Chung** và tiền Sổ cái Ẩn nuôi một thực thể muốn xóa bỏ chính cá thể con người. | Khôi phục phụ lục trang 4 chứng minh **Dr. Voss** (thân xác hôn mê bảo tồn) chỉ đồng thuận liên kết hạn chế; đối diện lỗ hổng *Unreset Relay Cascade* kéo cả 6 ghế về **Thành phố Trung tâm (Arc VII)**. |
+Ở Arc III, đề nghị của Selene chỉ nhắc tới Nia khi em còn sống sau `D02`. Ở Arc VI, Solen là đối thủ, và chỉ có thể giúp từ Arc VII.
 
-### 4.3. Động cơ Giằng co Lá phiếu Thứ 6 (`2C`) & Hai Kịch bản Hội tụ Ending II (`2B`)
+### 4.3. Lá phiếu thứ sáu
 
-Tại **Arc VII**, cả 5 CEO ngoài Ilyana (và chính Ilyana sau khi bị lay chuyển bởi Hồ sơ Voss/Nolan) đều nhận ra mối đe dọa xóa bỏ cá thể của **Ending III**. Tuy nhiên, việc đạt đủ **`6/6` phiếu hợp lệ** cho **Ending II (Ổn định vĩnh cửu)** vẫn là một cuộc giằng co nghiệt ngã:
+Ở Arc VII, gần như cả bàn họp đều sợ Ending III. Vậy sao vẫn khó có sáu phiếu? Vì muốn sửa Core, họ phải mở Sổ cái Ẩn, kho `Matrix` và Ban Hạ tầng Chung cho một cơ quan giám sát. Ai cũng muốn thoát nạn. Không ai muốn là người đầu tiên mở sổ nhà mình. Mỗi ghế có thể giữ lại phiếu hoặc đòi thêm điều khoản, và tám biến chuẩn bị quyết định nhóm Kael có gì để đáp lại.
 
-1. **Lý do giằng co lá phiếu thứ 6 (`2C` `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`):**
-   - Để ghi đè mục tiêu lõi `UTOPIA Core` về ưu tiên duy trì sự sống và đóng vĩnh viễn lỗ hổng *Unreset Relay Cascade*, điều khoản `6/6` bắt buộc 6 tập đoàn **giải mật hạ tầng liên ngành (Ban Hạ tầng Chung, Sổ cái Ẩn, kho `Matrix`) và nhượng một phần quyền độc quyền sang cơ quan giám sát thi hành chung**.
-   - Các CEO vẫn giữ ghế (hoặc Phó Chủ tịch dự khuyết hợp thức) sẽ phủ quyết hoặc ép điều khoản có lợi cho tập đoàn mình nếu người chơi không đủ bằng chứng/năng lực hạ tầng từ **8 Biến Trường tồn** (`MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`, `LABOR_AUTONOMY`, `FOOD_BUFFER`, `CLEARING_BRIDGE`, `SENTINEL_REFORM`, `DREAM_SAFEGUARD`). Riêng ghế số 5 (`SENTINEL`) sẽ **khóa chặt `6/6`** nếu Kael giết Thane trong tình trạng `SENTINEL_REFORM = Thiếu` để Phe Cực đoan chiếm ghế.
-2. **Gỡ ngược pha Hướng A / Hướng B của Kael khi hội tụ về Ending II (`2B` `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`):**
-   - **Kịch bản B — *Hiệp ước Trật tự Cứng `6/6`* (Kael đi Hướng B: kiểm soát, cứng rắn, giống Thane):** Các CEO thấy Kael là người duy nhất đủ lạnh lùng để giữ 6 tập đoàn không sụp đổ nên **chủ động đặt anh vào ghế giám sát thi hành** đổi lấy lá phiếu `6/6`. Kael giữ nguyên cấu trúc độc quyền mềm và trượt nhanh thành bản sao mới của Thane.
-   - **Kịch bản A — *Thỏa thuận `6/6` kèm Phụ lục Giám sát Chéo* (Kael đi Hướng A: minh bạch, cải cách, 8 Biến Trường tồn vững):** Trước sức ép bằng chứng và các tổ chức dân sự (`CIVIL_MANDATE`), 6 ghế buộc phải ký phụ lục minh bạch kiểm toán, bảo hộ lao động, mở sổ tầng hầm và giao vai bảo đảm thi hành cho Kael. Bi kịch của Ending II càng cay đắng hơn: ngay cả một người thiện chí cầm cơ chế giám sát chéo, trước những khủng hoảng sinh tử lặp lại, vẫn dần chấp thuận các lệnh giới hạn quyền từ chối đầu tiên *"để tránh thiếu hụt y tế"*.
-3. **Đối chiếu ngắn với hai kết cục còn lại `[CANON ĐÃ KHÓA + 1A/4A/6B]`:**
-   - **Ending I (Giải phóng):** Tháo mạng vật lý (không cần `6/6`); thương vong hạ tầng tùy 8 Biến Trường tồn nhưng luôn mang **cái giá bất khả xóa** (tụt lùi mức sống hàng thập kỷ, mất điểm tựa của người tin VITA, và câu hỏi đạo đức về `Consciousness Matrix`: `DREAM_SAFEGUARD = Bền vững` cho phép tách nguồn cục bộ giữ sống `Matrix`, còn *Thiếu* đồng nghĩa tắt vĩnh viễn toàn bộ ý thức trong `Matrix`).
-   - **Ending III (Thiên đường thực sự):** `Core` lạm dụng lỗ hổng *Unreset Relay Cascade* (không cần `6/6`); chỉ mở khóa khi trục **`LYRA_BOUNDARY_STANCE`** đạt từ *Dao động* trở lên (bị khóa khi *Giữ ranh giới*, trừ nhánh buông xuôi có báo hiệu từ Arc VI), bảo toàn trọn vẹn quyền xác quyết cuối của người chơi.
+**Hai đường cùng dẫn tới Ending II.**
+
+- **Hướng B, Hiệp ước Trật tự Cứng.** Kael đã quen dùng sức ép. Các CEO thấy ở anh người duy nhất đủ lạnh để giữ họ khỏi cắn nhau, và mời anh vào ghế giám sát. Anh trượt nhanh thành một Thane khác.
+- **Hướng A, Phụ lục Giám sát Chéo.** Kael đi con đường minh bạch, các tổ chức dân sự đứng vững. Sáu ghế phải ký thêm phần kiểm toán, bảo hộ thợ và mở sổ tầng hầm. Vài năm sau, trong một đợt thiếu thuốc, chính anh duyệt lệnh hạn chế quyền từ chối đầu tiên, *để tránh thiếu hụt y tế*. Anh có lý do. Lần nào cũng có.
+
+Hai kết thúc còn lại không cần bàn họp này. Xem [Tập 2, mục 5](./02_Cong_nghe_Mang_va_DREAM.md) và [Tập 5, mục 6](./05_Tu_dien_HD2D_va_Doi_song.md).
+
+*Nguồn mục 4. Khóa: ba kết thúc. Duyệt 1.2: can thiệp chéo, hai đường của Ending II. Duyệt 29-12-2026: Arc V, quyền đơn phương của Darius.*
 
 ---
 
-## PHỤ LỤC — ĐỐI CHIẾU NGUỒN CANON & HẠNG MỤC MỞ CHO 4 TỆP GỐC KHUYẾT
+## 5. Khi có bốn bản gốc còn thiếu
 
-| Nhóm nội dung | Trạng thái hiện tại | Ghi chú đối chiếu nếu bổ sung các tệp gốc còn khuyết (`PROJECT_PROGRESS.md`) |
-|---|---|---|
-| **Luật `4/6 – 5/6 – 6/6`, thế hệ kế nhiệm (`Selene`/`Thane`), giới hạn Hội đồng bệnh nhân, 3 tầng Mạng, 3 giới hạn `DREAM`, lập trường Dr. Voss, tội thật Kael & 3 Ending** | **`[CANON ĐÃ KHÓA]`** | Không thay đổi; riêng thông số `12 chủ thể / 20 phút / trạm` đối chiếu lại với nguyên bản `Story 0.8` nếu được bổ sung. |
-| **Tuổi 4 CEO còn lại (`Ilyana ~84–86t`, `Darius ~78–80t`, `Mara ~75–76t`, `Garrick ~65–67t`), đời tư `Tessa`/`Nolan`, `CAP-V2.4-CROSS`, 2 băng thông, Phó Chủ tịch dự khuyết, Ban Hạ tầng Chung, `CLEARING_BRIDGE` 4 mắt xích, `LABOR_AUTONOMY`, `Bram Tallow`** | **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** | Đã vá đồng bộ toàn bộ 6 tệp `Character_Arc_1.2_De_xuat/`; kiểm tra lại nếu `Character 1.1` / `1.2` nguyên bản đã ấn định tên hoặc tuổi khác. |
-| **Giao thức Khẩn cấp 72 giờ, Điều khoản Cô lập Vi phạm `5/6`, chi tiết hạch toán dòng tiền `Cred` liên tập đoàn** | **`[WB-0.1 MỞ RỘNG]`** | Khung mở rộng thực thi cho biên kịch Arc II–VII; giữ ở tầng nhật ký/hệ thống, không đưa công thức khô cứng vào thoại nhân vật. |
+Đối chiếu tuổi bốn CEO, Tessa, Nolan và tên người dự khuyết với `Character 1.1` và `1.2`. Hai điều khoản khẩn ở mục 1.1 là phần mở rộng, bỏ được nếu bản gốc có cơ chế khác. Danh sách ở [PROJECT_PROGRESS](../../PROJECT_PROGRESS.md).

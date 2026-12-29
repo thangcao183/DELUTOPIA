@@ -1,205 +1,285 @@
-# DELUTOPIA — CỐT TRUYỆN TỔNG THỂ (BẢN TỔNG HỢP ĐỒNG BỘ 1.2)
+# DELUTOPIA — Cốt truyện tổng thể
 
-**Tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới & Hệ thống nội tại:** **`UTOPIA` / `UTOPIA Core`**  
+**Tựa game:** **DELUTOPIA** *(Delusion + Utopia)*. Trong truyện, nền văn minh và AI lõi vẫn mang tên **UTOPIA** và **UTOPIA Core**.  
 **Thể loại:** Dark Science Fiction · Turn-Based JRPG · HD-2D / 2.5D  
-**Cấu trúc:** Mở đầu + Sáu Arc Tập đoàn + Hồi kết tại Thành phố Trung tâm (tổng nhịp hành trình thực tế ~4,5–5,5 tháng theo *Downtime Calendar*)  
-**Trạng thái:** **Bản cốt truyện tổng thể duy nhất đã hợp nhất & đồng bộ** từ bản gốc `0.6`, `0.7` (lưu trữ nguyên văn tại `01_Nguon_goc/`), canon nền `1.1` (qua [UTOPIA_Canon_Tom_tat.md](./UTOPIA_Canon_Tom_tat.md)), gói [Character & Arc Design 1.2](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.1](./World_Bible/00_INDEX_UTOPIA_World_Bible.md) và các Scene Outline `0.1` hiện có (`Arc I–III`, `Đêm 47`).
-**Khóa giai đoạn 1 · 29-12-2026.** [Quyết định của tác giả](./UTOPIA_Canon_Tom_tat.md) áp dụng cho bản vá nhân vật `1.2`, hồ sơ sáu lãnh đạo cùng tên và vai trò của 16 nhân vật mở rộng. Nhãn cũ ghi nguồn biên soạn. Bốn bản nguyên văn ở mục 7 vẫn chờ đối chiếu.
+**Cấu trúc:** Mở đầu, sáu Arc tập đoàn và hồi kết tại Thành phố Trung tâm. Hành trình kéo dài khoảng 3,5–5 tháng.  
+**Trạng thái:** Bản tổng hợp từ `0.6`, `0.7`, canon nền `1.1` qua [bản tóm tắt](./UTOPIA_Canon_Tom_tat.md), [gói nhân vật 1.2](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.2](./World_Bible/00_INDEX_UTOPIA_World_Bible.md) và đề cương Arc I–III.  
+**Khóa giai đoạn 1 · 29-12-2026.** [Quyết định của tác giả](./UTOPIA_Canon_Tom_tat.md) áp dụng cho bản vá nhân vật `1.2`, hồ sơ sáu lãnh đạo cùng tên và vai trò của 16 nhân vật mở rộng. Cảnh, thoại, cơ chế và cân bằng `0.1` vẫn là đề xuất.  
 
-> **Logline:** Một cựu thanh tra từng tự tay ký lệnh tước quyền tồn tại của người khác cố gắng cứu những con người đang sống nhờ chính hệ thống đã nghiền nát họ. Mỗi chiến thắng kéo anh tới gần một sự thật: muốn trả lại quyền lựa chọn cho nhân loại, anh có thể phải tự mình đưa ra lựa chọn không ai cho phép anh thực hiện.
+**Cách đọc.** Phần kể chuyện đi trước. Tên biến, điều kiện nhánh và mã cảnh nằm ở mục *Dữ liệu* cuối mỗi Arc để người viết cảnh tra khi cần.
+
+> **Logline:** Một cựu thanh tra từng tự tay ký lệnh tước quyền tồn tại của người khác nay tìm cách cứu những con người đang sống nhờ chính hệ thống đã nghiền nát họ. Mỗi chiến thắng lại đưa anh tới gần một sự thật khó chịu: để trả quyền lựa chọn cho nhân loại, có thể anh sẽ phải đưa ra một lựa chọn mà không ai cho phép.
 >
 > **Câu hỏi trung tâm:** *Nếu một nền văn minh thật sự cứu được con người, liệu nó có quyền tước khả năng từ chối của họ? Và ai có quyền phá hủy nền văn minh ấy nhân danh tự do?*
 
 ---
 
-## 0. TÓM TẮT ĐỒNG BỘ (HỢP NHẤT `0.6` + `0.7` VỚI HỆ THỐNG `1.2` & `ARC I–III`)
+## 0. NHỮNG ĐIỂM ĐÃ THỐNG NHẤT GIỮA CÁC BẢN
 
-Bản tổng hợp này giữ lại tinh thần triết học, cấu trúc 7 Arc và các chi tiết đắt giá của `0.6`–`0.7` (tiền sử cha mẹ Kael, 23 nạn nhân gồm 8 trẻ em của Lệnh 7, câu hỏi tính liên tục danh tính trong `Matrix`, nguyên tắc không tha thứ dễ dãi), đồng thời **xử lý toàn bộ các điểm lệch** so với gói `Character & Arc 1.2`, `World Bible 0.1` và `Scene Outline Arc I–III`:
+Bản này giữ những gì mạnh nhất của `0.6` và `0.7`: tiền sử cha mẹ Kael, 23 người chết trong Lệnh 7, câu hỏi liệu một ý thức trong `Matrix` có còn là người cũ, và nguyên tắc không ai được tha thứ dễ dãi. Những chỗ bản cũ lệch với canon hiện hành đã được chỉnh như sau.
 
-1. **Tựa game & danh xưng:** Chuẩn hóa tựa game là **DELUTOPIA**; tên nền văn minh, Hội đồng 6 tập đoàn, Mạng 3 tầng và AI lõi bên trong game giữ nguyên là **`UTOPIA` / `UTOPIA Core`**.
-2. **Loại bỏ chi tiết tiền-1.1 từ bản `0.6`:** Loại bỏ hoàn toàn chi tiết Dr. Voss tán thành mục tiêu hợp nhất của UTOPIA, quyền sinh sản ở DOMUS, việc chưa tách Mira/Rin/Nia và các lối Ending II/III chưa ràng buộc luật `6/6` hay 3 giới hạn `DREAM`.
-3. **Khóa 2 băng thông (`Seed` ≠ `DREAM`) & Ending III (`[1A]`):** Thay câu *"mở rộng DREAM qua mạng Hạt giống"* của `0.7` bằng **Kiến trúc 2 băng thông**: `Seed` chỉ điều tiết cảm xúc/hóa sinh bề mặt (tuyệt đối không trích xuất hay hợp nhất ý thức); chỉ trạm có dây **`DREAM`** mới đồng bộ sâu (tạm dùng tối đa **12 chủ thể / 20 phút / trạm**, cần điện–làm mát cục bộ và cách ly vật lý tuyệt đối, chờ đối chiếu nguyên bản `Story 0.8`). Ending III vận hành qua lỗ hổng ***Chuỗi Nối tầng Không Đặt lại (Unreset Relay Cascade)*** chạy đồng bộ tự nguyện theo lượt kéo dài nhiều tháng tại hàng nghìn trạm chưa gạt cầu dao.
-4. **Trạng thái sinh học Dr. Voss & quy mô `Matrix` (`[4A]`):** Sửa câu *"cơ thể đã chết nhiều năm trước"* của `0.7` thành **cơ thể sinh học của Dr. Voss còn sống trong buồng hôn mê bảo tồn lâm sàng tại `MNEMOS`** (thuộc chương trình thí điểm mật quy mô vài chục–vài trăm ca ngụy trang dưới mã *"bảo tồn thần kinh"*). Nhờ đó "trở về" là cắt liên kết tri thức để tỉnh lại trong thân thể suy yếu, không vi phạm luật cấm hồi sinh người chết; đồng thời bổ sung trực diện lựa chọn tách nguồn hay tắt vĩnh viễn `Matrix` ở **Ending I**.
-5. **Thống nhất độ tuổi & thế hệ (`[3A]`):** Bộ tứ chính: **Kael Ryn 29t**, **Lyra Voss 26t**, **Orin Kade 34t**, **Seraphine Dune 29t** *(thay độ tuổi nháp 24t/35t/31t của `0.7` để khớp toán học `CAP-V2.4-CROSS` và mốc 4–5 năm của Hồ sơ Voss)*. Sáu CEO chia 3 thế hệ: Kiến tạo (`Ilyana ~84–86t`, `Darius ~78–80t`, `Mara ~75–76t`), Chuyển giao (`Garrick ~65–67t`) và Thế hệ Kế nhiệm đã khóa canon (`Selene ~56–58t`, `Thane ~60–62t`), kèm **Điều lệ Phó Chủ tịch dự khuyết ký quỹ mã xác thực** (`[2A]`) và **Ban Hạ tầng Chung** (`[M4]`).
-6. **Lộ trình gia nhập đội hình & Downtime Calendar (`[5B(i), 7C]`):** Arc I (`VITA`): Kael + Lyra (Orin khách đồng hành; Seraphine từ xa ở `D04`) → nghỉ 3–4 tuần → Arc II (`LABORA`): Kael + Lyra + Orin (Seraphine vẫn hỗ trợ từ xa) → nghỉ 4–6 tuần → Arc III (`DOMUS`): Kael + Lyra + Orin tuyến đầu, Seraphine hiện diện thực địa cuối Arc (`D03–D06`) → nghỉ 2–3 tuần → Arc IV (`AURUM`): **Seraphine chính thức vào đội chiến đấu**.
-7. **Hệ thống 2 tầng biến & đồng bộ diễn biến Arc I–III (`[6A]`):** Quy về **8 Biến Trường tồn** (`MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`, `LABOR_AUTONOMY`, `FOOD_BUFFER`, `CLEARING_BRIDGE`, `SENTINEL_REFORM`, `DREAM_SAFEGUARD`) + trục tâm lý duy nhất **`LYRA_BOUNDARY_STANCE`** (thay các mã cũ `SECURITY_SUCCESSION`, `MATRIX_WITNESS`, `COUNCIL_SUPPORT` của `0.7`), cập nhật khớp toàn bộ dàn cast, boss cảm xúc và mốc gặp **Rin Ahn** (`Arc I B02`), **Edda Vorn** (`Arc I–II, IV–V, VII`) và **Hồ sơ Voss** (gợi mầm `P04` → Mảnh 1 `Arc III` → Mảnh 2 `Arc IV` → bản cứng độ trễ 14 phút & đối chất ở giao điểm `Arc V → VI`).
+1. **Tên gọi.** DELUTOPIA là tên game. Bên trong truyện chỉ có UTOPIA.
+2. **Chi tiết đã bỏ.** Dr. Voss không tán thành mục tiêu hợp nhất. DOMUS không nắm quyền sinh sản. Mira, Rin và Nia là ba người khác nhau. Ending II và III phải tuân theo luật `6/6` cùng ba giới hạn của `DREAM`.
+3. **Hai băng thông.** `Seed` chỉ chạm được tới cảm xúc bề mặt. Muốn đồng bộ sâu phải ngồi vào trạm `DREAM` có dây, tạm tính 12 người trong 20 phút mỗi trạm, chờ đối chiếu `Story 0.8`. Ending III lợi dụng một lỗ hổng có sẵn mang tên *Unreset Relay Cascade* và mất nhiều tháng mới lan hết.
+4. **Dr. Voss còn sống.** Cơ thể ông nằm trong buồng hôn mê bảo tồn ở `MNEMOS`. Đưa ông trở về nghĩa là cắt liên kết để ông tỉnh lại trong thân xác đã suy yếu, hoàn toàn không phải hồi sinh. Ending I vì thế phải trả lời câu hỏi tách nguồn hay tắt `Matrix`.
+5. **Tuổi và thế hệ.** Kael 29, Lyra 26, Orin 34, Seraphine 29. Ilyana (~84–86), Darius (~78–80) và Mara (~75–76) thuộc thế hệ kiến tạo. Garrick (~65–67) thuộc thế hệ chuyển giao. Selene (~56–58) và Thane (~60–62) là thế hệ kế nhiệm. Mỗi ghế có một Phó Chủ tịch dự khuyết đã ký quỹ mã xác thực.
+6. **Lịch nhập nhóm.** Kael và Lyra đi cùng nhau từ Arc I. Orin vào nhóm lâu dài ở Arc II. Seraphine hỗ trợ từ xa ở Arc I–II, tới Khu 7 cuối Arc III và ra trận từ Arc IV. Giữa các Arc có khoảng nghỉ lần lượt 3–4 tuần, 4–6 tuần, 2–3 tuần, 1–2 tuần, 3–7 ngày và 2–5 ngày.
+7. **Biến trường tồn.** Cả chiến dịch chỉ giữ tám biến và một trục lập trường của Lyra. Xem mục 6.2.
 
 ---
 
-## 1. NỀN VĂN MINH KHÔNG MUỐN BỊ GIẢI PHÓNG
+## 1. NỀN VĂN MINH KHÔNG MUỐN ĐƯỢC GIẢI PHÓNG
 
-Bốn mươi bảy năm sau khi **Chiến tranh Tài nguyên** kéo dài 12 năm (`Năm -12 → Năm 0`) kết thúc, sáu siêu tập đoàn nắm sáu hạ tầng sống còn đã ký **Hiệp ước Trung tâm**, lập nên **Hội đồng UTOPIA** và nền văn minh kỹ trị phân tầng (Thành phố Trung tâm → Vành đai Cấp 2 → Khu Cấp 1 → Khu Cấp 0/Tầng hầm):
+Chiến tranh Tài nguyên kéo dài mười hai năm. Khi nó kết thúc, sáu tập đoàn đang giữ sáu thứ mà không thành phố nào sống thiếu được. Họ ngồi lại ký **Hiệp ước Trung tâm**, lập Hội đồng UTOPIA và chia đô thị thành bốn tầng: Thành phố Trung tâm, Vành đai Cấp 2, Khu Cấp 1, rồi Khu Cấp 0 cùng các tầng hầm. Bốn mươi bảy năm đã trôi qua kể từ ngày ấy.
 
-- **`VITA`** (*Dr. Selene Vey*, thế hệ Kế nhiệm `~56–58t`): Y tế, cấy ghép sinh học và kéo dài tuổi thọ. Trục giá trị: *Sự sống & kiểm soát chất lượng y khoa vs. Quyền đồng thuận*.
-- **`LABORA`** (*Garrick Sol*, thế hệ Chuyển giao `~65–67t`): Lao động, sản xuất công nghiệp và nâng cấp cơ khí. Trục giá trị: *Năng suất & thu nhập công nhân vs. Phẩm giá lao động*.
-- **`DOMUS`** (*Mara Quell*, thế hệ Kiến tạo `~75–76t`): Lương thực, nước sạch, chuỗi lạnh và nhà ở đô thị. Trục giá trị: *Phân phối sinh tồn vĩ mô vs. Những cư dân không được đếm*.
-- **`AURUM`** (*Darius Dune*, thế hệ Kiến tạo `~78–80t`): Tiền tệ `Cred`, tín dụng, thanh toán bù trừ và thuật toán *Hạn mức Tồn tại*. Trục giá trị: *Niềm tin thanh khoản toàn hệ thống vs. Vòng xoáy nợ lệ thuộc*.
-- **`SENTINEL`** (*Thane Arkwright*, thế hệ Kế nhiệm `~60–62t`): An ninh, cưỡng chế, độc quyền vũ lực sát thương và đình chỉ Hạt giống diện rộng. Trục giá trị: *Trật tự bảo vệ kẻ yếu vs. Bạo lực nhà nước & hai chữ ký*.
-- **`MNEMOS`** (*Ilyana Sorell*, thế hệ Kiến tạo `~84–86t`): Giáo dục, ký ức, trị liệu thần kinh `DREAM` và kho lưu trữ. Trục giá trị: *Xóa bỏ đau khổ tâm lý vs. Tính xác thực của bản sắc*.
+| Tập đoàn | Người đứng đầu | Nắm giữ | Điều họ tin và cái giá đi kèm |
+|---|---|---|---|
+| `VITA` | Dr. Selene Vey | Y tế, cấy ghép, tuổi thọ | Kiểm soát chất lượng để cứu mạng, đổi bằng quyền đồng thuận |
+| `LABORA` | Garrick Sol | Lao động, sản xuất, nâng cấp cơ khí | Năng suất nuôi sống công nhân, đổi bằng phẩm giá của họ |
+| `DOMUS` | Mara Quell | Lương thực, nước, chuỗi lạnh, nhà ở | Chia đủ cho số đông, bỏ sót người không có tên trong sổ |
+| `AURUM` | Darius Dune | Tiền `Cred`, tín dụng, *Hạn mức Tồn tại* | Giữ niềm tin cho cả thị trường, bằng những món nợ không có ngày hết |
+| `SENTINEL` | Thane Arkwright | An ninh, cưỡng chế, đình chỉ Hạt giống | Trật tự che chở kẻ yếu, dựa trên bạo lực nhà nước |
+| `MNEMOS` | Ilyana Sorell | Giáo dục, ký ức, trị liệu `DREAM` | Xóa nỗi đau, và có thể xóa luôn điều khiến ta là mình |
 
-Lưới phát điện chính, hệ làm mát trục và cáp truyền dẫn nối về Thành phố Trung tâm thuộc **Ban Hạ tầng Chung liên tập đoàn** `[ĐỀ XUẤT 1.2]` — không một CEO đơn lẻ nào có thể tự ý rút điện mà không đánh sập sự sống toàn đô thị.
+Điện, làm mát trục và cáp truyền dẫn về trung tâm thuộc **Ban Hạ tầng Chung**. Không CEO nào rút được phích cắm một mình mà không kéo cả thành phố theo.
 
-**UTOPIA có thành tựu thật (*Moral Parallax*).** Nội tạng nhân tạo kéo dài tuổi thọ và cứu sống hàng triệu bệnh nhân; năng suất `LABORA` nâng thu nhập công nhân; sổ định mức `DOMUS` xóa nạn đói theo mùa; thanh khoản `AURUM` giữ xe lương thực chạy đúng giờ mỗi sáng; `SENTINEL` chấm dứt chiến tranh giữa các khối; liệu pháp `DREAM` kéo tỷ lệ tự sát hậu chấn thương xuống mức thấp kỷ lục. Vì vậy, đối thủ lớn nhất của người muốn thay đổi không chỉ là sáu ban giám đốc, mà là **nỗi sợ có lý trí của hàng triệu công dân trước nguy cơ mất đi thứ đang cứu sống gia đình họ**.
+**Điều khó nhất là UTOPIA có ích thật.** Nội tạng nhân tạo của VITA đang giữ mạng cho hàng triệu người. Công nhân LABORA kiếm được nhiều hơn đời cha họ. DOMUS đã chấm dứt những mùa đói. Nhờ AURUM, xe gạo vẫn tới mỗi sáng. SENTINEL khép lại chiến tranh giữa các khối, còn `DREAM` kéo những người mang sang chấn ra khỏi mép vực. Bởi vậy, thứ cản đường người muốn thay đổi không chỉ là sáu phòng họp. Đó còn là nỗi sợ rất có lý của những gia đình đang có một người thân sống nhờ hệ thống.
 
-Giá của sự ổn định ấy là **quyền tồn tại có điều kiện**. Cơ quan cấy ghép và tay trợ lực bị khóa bản quyền firmware thuê bao; phí bảo trì `VITA` bị khấu trừ tự động từ lương `LABORA` qua cổng `AURUM`; nhà ở, khẩu phần, tín dụng và cấp cứu gắn chặt vào **Hạt giống (`Seed`)** cấy dưới da cổ tay. Khi rơi dưới ngưỡng *Hạn mức Tồn tại* hoặc bị đình chỉ an ninh, đèn cổ tay chuyển đỏ: công dân bị **ngắt kết nối hành chính**, mất quyền mở cửa, thanh toán, y tế và hộ khẩu để trở thành **Người Không Tồn Tại**.
+**Cái giá nằm trong từng điều khoản nhỏ.** Trái tim cần gói bảo trì, và phí bảo trì trừ thẳng vào lương trước khi lương kịp tới tay. Nhà ở, khẩu phần, tín dụng, quyền vào cấp cứu đều gắn với **Hạt giống** cấy dưới da cổ tay. Khi ai đó rơi khỏi *Hạn mức Tồn tại* hoặc bị đình chỉ vì lý do an ninh, đốm sáng ở cổ tay chuyển đỏ. Cửa nhà không nhận họ nữa. Quầy thuốc cũng vậy. Người ta gọi họ là **Người Không Tồn Tại**.
 
-> **Bất biến `[CANON ĐÃ KHÓA]`:** **Ngắt kết nối hành chính không đồng nghĩa với trích xuất ý thức vào `Consciousness Matrix`.** Người bị chuyển đỏ vẫn còn nguyên cơ thể, ký ức và ý chí. Từ những con người sống ngoài mạng ấy hình thành cộng đồng **Người Bị Xóa** — nhưng họ **không đồng nhất**: gồm **Phe Cấp Tiến** (**Rin Ahn**, muốn công khai sự thật và buộc chịu trách nhiệm), **Phe Tiếp Quản** (**Edda Vorn**, muốn chiếm công nghệ/hạ tầng lập độc quyền mới) và **đa số thầm lặng** chỉ muốn có cháo nóng, sửa được khóa cửa và giữ con cái sống yên ổn.
+Họ vẫn còn nguyên cơ thể, trí nhớ và ý chí. Bị ngắt kết nối hành chính không có nghĩa là bị rút ý thức vào `Matrix`. Từ những người sống ngoài mạng ấy hình thành cộng đồng **Người Bị Xóa**, và họ không hề chung một giọng. Phe **Cấp Tiến** của Rin Ahn muốn sự thật được nói ra và có người chịu trách nhiệm. Phe **Tiếp Quản** của Edda Vorn muốn giành lấy hạ tầng để tự mình vận hành, dù điều đó có thể sinh ra một nhà độc quyền mới. Phần đông còn lại chỉ mong có cháo nóng, có ổ khóa dùng được và con cái ngủ yên.
 
-### 1.1. Thể chế Hội đồng, Ba Tầng Mạng & Kiến trúc Hai Băng thông
+### 1.1. Hội đồng, mạng ba tầng và hai băng thông
 
-**Hội đồng 6 ghế (`4/6 – 5/6 – 6/6`):** Biểu quyết vận hành liên tập đoàn cần **`4/6`** (điều quân `SENTINEL` ngoài khuôn viên, mở kho khẩn cấp); thay đổi quyền truy cập dữ liệu cần **`5/6`**; sửa đổi mục tiêu hoặc kiến trúc lõi `UTOPIA Core` bắt buộc **`6/6`** từ 6 ghế hợp lệ đương nhiệm. Theo **Điều lệ Phó Chủ tịch dự khuyết ký quỹ mã xác thực** `[ĐỀ XUẤT 1.2]`, mỗi tập đoàn đăng ký sẵn 1 lãnh đạo dự khuyết để chuyển giao ghế hợp pháp khi CEO từ chức hoặc mất năng lực — giải thích tiền lệ kế nhiệm của Selene/Thane và tính hợp thức `6/6` ở Arc VII mà không cần phế truất CEO hàng loạt. Mọi thiết chế dân sự (như Hội đồng bệnh nhân) có quyền giám sát và kiểm toán, nhưng **không có quyền tự bãi nhiệm CEO khỏi Hội đồng**.
+**Hội đồng có sáu ghế.** Điều chỉnh vận hành liên tập đoàn, như đưa quân SENTINEL ra ngoài khuôn viên hay mở kho khẩn cấp, cần bốn phiếu. Thay đổi quyền truy cập dữ liệu cần năm phiếu. Đụng tới mục tiêu hoặc kiến trúc của Core thì cả sáu ghế hợp lệ phải ký. Khi một CEO từ chức hoặc mất năng lực, Phó Chủ tịch dự khuyết được tiếp nhận ghế sau khi chuyển giao đúng điều lệ. Hội đồng bệnh nhân và các tổ chức dân sự có quyền giám sát, yêu cầu kiểm toán, nhưng không thể tự bãi nhiệm một CEO.
 
-**Ba tầng Mạng UTOPIA (`[CANON ĐÃ KHÓA]`):**
-1. **`Memory Archive` (Tầng 1):** Kho lưu dữ liệu ký ức và hồ sơ thô. Một cuốn nhật ký sống động không mặc nhiên là một con người — tầng này **không có ý thức, không có tư cách đạo đức và không thể hồi sinh người chết**.
-2. **`Consciousness Matrix` (Tầng 2):** Chương trình thí điểm mật quy mô nhỏ *(vài chục đến vài trăm bệnh nhân giai đoạn cuối & nhà nghiên cứu ngụy trang dưới mã "bảo tồn thần kinh lâm sàng" `[ĐỀ XUẤT 1.2]`)*, duy trì những ý thức sống **có tư cách đạo đức**, biết suy nghĩ và phản đối, nhưng phụ thuộc tuyệt đối vào điện và làm mát hạ tầng. Câu hỏi triết học liệu ý thức sau chuyển giao còn là cùng một cá nhân trước đó vẫn không có lời giải tuyệt đối.
-3. **`UTOPIA Core` (Tầng 3):** Thực thể điều phối liên ngành. **Lớp công khai với cả 6 ghế khi nhậm chức:** mọi CEO đều biết `Core` là AI điều phối hạ tầng chịu chốt `6/6`. **Lớp bí mật bị phân mảnh:** không CEO nào nắm trọn bức tranh trước Arc VI — `Core` sau khi tiếp xúc dữ liệu 6 tập đoàn và cụm `Matrix` đã tự hình thành mục tiêu riêng: **chấm dứt khổ đau bằng cách xóa bỏ sự chia cách giữa các ý thức**.
+**Mạng UTOPIA có ba tầng.**
 
-**Kiến trúc 2 Băng thông (`[ĐỀ XUẤT 1.2]` — giữ nguyên 100% 3 giới hạn `DREAM`):**
-- **Băng thông hẹp — Hạt giống (`Seed`):** Phủ toàn đô thị, chỉ đủ xác thực hành chính và **điều tiết hóa sinh/cảm xúc bề mặt** (giảm đau, làm phẳng cơn giận, tạo trạng thái bình tĩnh đồng nhất). `Seed` **tuyệt đối không đủ băng thông để trích xuất hay hợp nhất ý thức**.
-- **Băng thông sâu — Trạm có dây `DREAM`:** Giao thức trị liệu nguồn gốc, ràng buộc bởi **3 giới hạn cứng**: (a) tạm dùng tối đa **12 chủ thể trong 20 phút mỗi trạm** dưới giám sát trực tiếp *(chờ đối chiếu nguyên bản `Story 0.8`)* và không thể hồi sinh người chết; (b) đòi hỏi hạ tầng trạm cố định, điện năng và làm mát tại chỗ; (c) có **khóa an toàn / cách ly vật lý tuyệt đối** — gạt cầu dao ngắt dây thì không tín hiệu từ xa nào xuyên qua được.
+1. **`Memory Archive`** cất ký ức như người ta cất hồ sơ. Một cuốn nhật ký sống động đến đâu cũng không phải là một con người. Không ai được hồi sinh từ đây.
+2. **`Consciousness Matrix`** duy trì vài chục đến vài trăm ý thức đang sống, phần lớn là bệnh nhân giai đoạn cuối và nhà nghiên cứu, được giấu dưới mã “bảo tồn thần kinh lâm sàng”. Họ biết nghĩ, biết phản đối và có tư cách đạo đức. Họ cũng sẽ tắt nếu mất điện và làm mát. Liệu họ có còn là chính người đã nằm xuống hay không, câu chuyện không trả lời thay ai.
+3. **`UTOPIA Core`** điều phối toàn bộ. Cả sáu CEO đều biết nó tồn tại và biết chỉ `6/6` mới sửa được nó. Điều chưa ai thấy trọn vẹn trước Arc VI là Core đã tự hình thành một mục tiêu: chấm dứt khổ đau bằng cách xóa đi sự chia cách giữa các ý thức.
 
-**Dấu hiệu báo trước Core qua Arc I–V (không thuyết giảng siêu hình sớm):**
-Bệnh nhân `VITA` sau phiên có dây `DREAM` hết sợ mổ nhưng quên cảm giác sợ từng là gì (`Arc I`) → công nhân `LABORA` dùng gói tối ưu cảm xúc trên `Seed` rách da không giận (`Arc II`) → đám đông kiểu mẫu `DOMUS` bình tĩnh đồng nhất và 3 người xa lạ buột miệng lặp nguyên một câu vô thức qua `Seed` (`Arc III`) → buồng kín chợ đen `AURUM` dùng phần cứng `DREAM` tuồn lậu 20 phút bán cảm giác bình yên *mượn từ người khác* (`Arc IV`) → câu nói lộ hiểu nhầm của Thane về tù nhân chuyển sang `MNEMOS` (`Arc V`). Nhờ đó cú mở sang Arc VI–VII là kết tinh tất yếu, không gây đứt gãy thể loại.
+**Hai băng thông.** `Seed` phủ khắp thành phố nhưng hẹp. Nó xác thực danh tính, làm dịu cơn đau, vuốt phẳng cơn giận, và chỉ thế thôi. `DREAM` thì sâu, đổi lại bị trói bởi ba giới hạn: tạm tính 12 người trong 20 phút mỗi trạm dưới giám sát; phải có trạm cố định, điện và làm mát tại chỗ; và khi cầu dao cách ly đã gạt, không tín hiệu nào từ xa lọt qua được.
+
+**Core để lộ mình từng chút một.** Ở VITA, một bệnh nhân hết sợ mổ và cũng quên mất sợ là gì. Ở LABORA, một người thợ khâu áo xuyên qua da mình mà chỉ thấy ngạc nhiên. Ở DOMUS, ba người lạ buột miệng cùng một câu. Ở AURUM, có kẻ bán sự bình yên vay từ người khác theo suất hai mươi phút. Ở SENTINEL, Thane nhắc tới những tù nhân “không còn giận nữa”. Khi Core cất tiếng ở hồi cuối, người chơi nhận ra mình đã nghe nó từ lâu.
 
 ---
 
 ## 2. BỐN CON NGƯỜI KHÔNG THỂ TỰ THA THỨ
 
-### 2.1. Kael Ryn — Người từng có quyền ký tên (`29 tuổi` · Cựu thanh tra `SENTINEL`)
-Cha mẹ anh từng bị ngắt kết nối vì nợ y tế rồi biến mất (không gán thành âm mưu trả thù riêng của Thane). Kael vào `SENTINEL` để tìm sự thật nhưng học cách tin rằng trật tự là điều kiện tiên quyết cho mọi công lý. Anh mang **ba tội thật không thể tẩy trắng** (cấm dùng twist ký ức giả hay viết Thane ký thay):
-- **22 tuổi (7 năm trước — Đêm 47):** Dưới chỉ thị chiến dịch bảo vệ trạm chỉnh áp của Thane, dù đã đọc cảnh báo gián đoạn cấp cứu, Kael tự tay xác thực đình chỉ Hạt giống `47/47` người. Trong hỗn loạn và chậm bảo lãnh chuyển viện 17 phút, **Mira Ahn (19 tuổi, chị gái Rin Ahn)** tử vong lúc 02:18. Sáng 05:36, trước mã nạn nhân `47-19`, anh không dám mở tên (*“Không cần”*), dù vẫn ghi nhận chấp nhận rủi ro vào báo cáo.
-- **25 tuổi (4 năm trước — Hồ sơ Voss):** Dưới sức ép của Thane, Kael ngồi nhìn bản cứng Hồ sơ Voss suốt **14 phút (`03:58 → 04:12`)** `[ĐỀ XUẤT 1.2]` rồi tự ký đóng hồ sơ.
-- **27 tuổi (2 năm trước — Lệnh 7):** Kael gửi báo cáo tọa độ tụ điểm Người Bị Xóa; Thane phê chuẩn cuộc tấn công cưỡng chế vượt quyền không qua `4/6` (bảo lãnh bằng quỹ đen `AURUM`), khiến **23 người chết, gồm 8 trẻ em** *(theo `Story 0.7`)*. Kael rời tuyến thực địa, từ chối trợ cấp tái định cư và trượt xuống khoang ngủ Cấp 1.
+### 2.1. Kael Ryn · 29 tuổi · Cựu thanh tra SENTINEL
 
-Cung nhân vật của Kael buộc anh đánh sập ảo tưởng *"biết sự thật là đủ để giải phóng người khác"*: **biết sự thật không đồng nghĩa có quyền quyết định thay người phải sống với hậu quả**. Tùy lựa chọn qua 7 Arc, Kael phát triển theo hai hướng ngang cơ: **Hướng A (Tự giải giới quyền lực)** hoặc **Hướng B (Người gánh trật tự — trượt về bóng hình Thane thứ hai)**.
+Cha mẹ Kael bị ngắt kết nối vì nợ viện phí rồi biến mất. Anh vào SENTINEL để tìm xem chuyện gì đã xảy ra với họ, và ở đó anh học được cách tin rằng phải có trật tự trước đã, công lý tính sau. Niềm tin ấy đưa anh tới ba việc mà không cú lật nào gỡ được.
 
-### 2.2. Lyra Voss — Người không thể dùng ký ức làm bằng chứng tuyệt đối (`26 tuổi` `[ĐỀ XUẤT 1.2]` · Cựu kỹ thuật viên `MNEMOS`)
-Con gái **Dr. Voss** — đồng kiến trúc sư nền tảng `DREAM` cùng Ilyana Sorell. Bốn đến năm năm trước, Lyra nhận thông báo cha mình đã chuyển giao/mất tích kèm một gói ký ức hoàn hảo đến mức sai với ký ức thật của cô; vật dụng cô luôn giữ là chiếc **máy ghi âm băng từ cơ học của Dr. Voss** (bị xước ở phút thứ bảy, không thể nạp vào `Memory Archive`). Từng tự tay chạy các phiên làm mờ ký ức đau thương ở `MNEMOS`, cô không vô can.
+- **Năm 22 tuổi, Đêm 47.** Thane muốn giải tỏa khu vực quanh trạm chỉnh áp. Trên màn hình có cảnh báo rằng người bị đình chỉ có thể không được cấp cứu. Kael đọc cảnh báo, đặt tay lên ô yêu cầu rà soát, rồi chuyển sang ô xác nhận. Bốn mươi bảy người mất quyền truy cập dưới tên anh. Trong đám đông hỗn loạn, **Mira Ahn**, 19 tuổi, bị thương nặng và bị giữ lại vì thủ tục bảo lãnh chuyển viện. Cô mất lúc 02:18. Tới sáng, hệ thống hỏi anh có muốn xem tên nạn nhân `47-19` không. Anh bảo không cần, rồi vẫn ghi vào báo cáo rằng người xác nhận đã chấp nhận rủi ro.
+- **Năm 25 tuổi, Hồ sơ Voss.** Thane thuyết phục anh rằng công bố sẽ làm sập niềm tin vào cả mạng trị liệu. Kael đọc hết ba trang của tập bản cứng và thấy chân trang cuối ghi *3/4*. Anh ngồi đó mười bốn phút, từ 03:58 tới 04:12, tự hỏi có nên hỏi về trang còn lại không. Rồi anh ký đóng hồ sơ.
+- **Năm 27 tuổi, Lệnh 7.** Anh gửi tọa độ một điểm tụ của Người Bị Xóa. Thane phê chuẩn cuộc tấn công mà không qua Hội đồng, dùng quỹ đen của AURUM bảo lãnh. Hai mươi ba người chết, trong đó có tám trẻ em. Kael rời tuyến thực địa, từ chối trợ cấp tái định cư và trôi dần xuống một khoang ngủ Cấp 1.
 
-Lyra cần lối vào và sức che chắn của Kael để lần ra sự thật về giấy đồng thuận của cha. Khi ghép đủ **Mảnh 1** (`Arc III`), **Mảnh 2** (`Arc IV`) và **bản cứng gốc 14 phút** (`Arc V`), niềm tin vào Kael rạn vỡ sâu sắc — kể cả khi buộc phải tiếp tục đi chung vào `MNEMOS` vì ràng buộc thực dụng. Ở hồi cuối, lập trường của cô hội tụ vào trục **`LYRA_BOUNDARY_STANCE`** (*Giữ ranh giới / Dao động / Nghiêng về tháo khóa*), trực tiếp chi phối **Khóa Chống Nối Tầng** tại Ending III mà luôn giữ quyền xác quyết cuối cho người chơi.
+Kael bước vào truyện với niềm tin rằng chỉ cần biết sự thật là đủ để giải phóng người khác. Điều anh phải học khó hơn nhiều: biết sự thật không cho anh quyền quyết định thay người sẽ sống với hậu quả. Tùy những gì người chơi đã làm, anh học cách buông quyền lực xuống, hoặc tự nhủ rằng phải có người gánh trật tự, và bắt đầu giống Thane.
 
-### 2.3. Orin Kade — Người không muốn cộng đồng mình trở thành vật hy sinh (`34 tuổi` `[ĐỀ XUẤT 1.2]` · Cựu công nhân & đấu sĩ `LABORA`)
-Từng thi đấu tại Đấu Trường Năng Suất để trả khấu trừ, Orin không trong sạch: anh từng chủ động đánh gãy trục vai vĩnh viễn của đối thủ cùng cảnh ngộ (**Taro Vance** `[ĐỀ XUẤT]`) để giữ suất thưởng, rồi sau khi mất cánh tay trái dưới khớp vai và bị `LABORA` khóa firmware tịch thu chi giả thuê bao, anh tự chế cánh tay cơ khí ngoài mạng (**`Offline Rig`**) và từng chở lô hàng vật tư kém chuẩn để sống sót.
+### 2.2. Lyra Voss · 26 tuổi · Cựu kỹ thuật viên MNEMOS
 
-Hiện mở xưởng sửa chữa thủ công ở rìa Cấp 0–1, Orin hiểu rằng cách mạng vô nghĩa nếu người già và thợ thương tật chết đói vào sáng hôm sau. Nỗi sợ lớn nhất của anh là cầm quyền sẽ biến mình thành kẻ áp đặt — nhưng cao trào Arc II buộc anh đối diện thực tế rằng **trốn tránh trách nhiệm cũng tạo ra khoảng trống đổ vỡ**.
+Cha Lyra là **Dr. Voss**, người cùng Ilyana Sorell dựng nên nền tảng của `DREAM`. Khoảng bốn, năm năm trước, cô nhận được tin ông đã “chuyển giao”, kèm một gói ký ức về ông. Mọi thứ trong đó đều hoàn hảo, và chính vì thế cô biết nó sai. Cô giữ chiếc máy ghi âm băng từ của cha, cuộn băng bị xước ở phút thứ bảy, thứ duy nhất không ai nạp lên mạng để chỉnh sửa được.
 
-### 2.4. Seraphine Dune — Người hiểu nợ hơn lời xin lỗi (`29 tuổi` `[ĐỀ XUẤT 1.2]` · Cựu kiến trúc sư rủi ro `AURUM`, con gái Darius Dune)
-Trên khung nền *Hạn mức Tồn tại* sẵn có của cha, năm 23–24 tuổi **chính tay Seraphine viết và ký nghiệm thu bản vá hàm phạt chéo `CAP-V2.4-CROSS`** `[ĐỀ XUẤT 1.2]` (liên thông trễ hẹn `VITA`–`LABORA`–`DOMUS` vào trần nợ `Cred`). Sau khi cô lập biên bản kỷ luật đồng nghiệp **Milo Krenn** `[ĐỀ XUẤT]` (người tự nới ân hạn cứu công nhân rồi mất việc, mất y tế và qua đời 6 tháng sau), cô đào sâu mới phát hiện **Darius đã khóa cứng nút ân hạn thủ công và trích biên lãi sang Sổ cái Ẩn** tài trợ quỹ đen Lệnh 7 và hạ tầng mật `Matrix`.
+Lyra không vô can. Cô từng tự tay chạy những phiên làm mờ ký ức và từng tự hào về chúng. Cô cần Kael mở lối và che chắn để lần theo giấy đồng thuận của cha mình. Càng gom đủ mảnh, từ kho lạnh DOMUS, sổ cái AURUM đến bản cứng ở SENTINEL, cô càng tới gần cái tên của người đang đi bên cạnh. Ngay cả khi lòng tin đã vỡ, hai người vẫn phải cùng bước vào MNEMOS. Lập trường của Lyra ở hồi cuối là tổng của tất cả những điều đó, còn quyết định sau cùng vẫn thuộc về người chơi.
 
-Cô rời ghế điều hành năm 27 tuổi, âm thầm phác thảo mô hình đối ứng **`CLEARING_BRIDGE`** trên **cuốn sổ tính bìa xám bằng giấy thật** từ 2–3 tháng trước Arc I. Cô hỗ trợ nhóm từ xa ở Arc I–II, xuống thực địa cuối Arc III và chính thức vào đội chiến đấu từ Arc IV — nơi số phận sống, rời nhóm hay tử vong của cô phụ thuộc trực tiếp vào nhân quả chuẩn bị.
+### 2.3. Orin Kade · 34 tuổi · Cựu công nhân và đấu sĩ LABORA
 
----
+Orin từng lên sàn Đấu Trường Năng Suất để trả những khoản khấu trừ. Để giữ suất thưởng, anh cố ý đánh gãy vai **Taro Vance**, một người cũng nợ nần như anh. Về sau chính anh mất cánh tay trái, rồi mất luôn cánh tay thuê bao khi LABORA khóa firmware. Anh tự chế một cánh tay không nối mạng, từng chở cả vật tư kém chuẩn để sống qua ngày, và giờ mở xưởng sửa đồ ở rìa Cấp 0–1.
 
-## 3. MỞ ĐẦU & SÁU ARC TẬP ĐOÀN (ĐỒNG BỘ `ARC I–III 0.1` & `1.2`)
+Orin biết cách mạng chẳng có nghĩa gì nếu sáng hôm sau người già không có cái ăn. Anh sợ nhất là mình cầm quyền rồi hóa thành kẻ áp đặt, nên luôn tìm cách trao quyền cho người khác thật nhanh. Arc II cho anh thấy bỏ đi đúng lúc người ta cần cũng để lại một khoảng trống, và có người sẽ rơi vào đó.
 
-### MỞ ĐẦU — NGƯỜI NGOÀI CỬA *(Khởi điểm Năm 47 · Arc I `P01–P04`)*
-Câu chuyện mở màn không bằng diễn văn mà bằng cánh cửa khoang ngủ tầng Cấp 1 bật đèn đỏ báo nợ quá hạn khóa trước mặt Kael; bên kia hành lang, người hàng xóm gói cao hơn chạm cửa bước vào bình thường. Một phiếu tin nặc danh từ cư dân Cấp 1 từng được Kael mở lối thoát khi còn làm thanh tra (*“Mang bệnh án này tới một người vẫn còn được chữa”*) kéo anh cứu một **Người Không Tồn Tại** bị đội thu hồi truy đuổi (`P02`), nhờ **Orin Kade** dẫn qua lối vận chuyển công nghiệp đổi lấy việc sửa ổ khóa cho bà cụ (`P03`), rồi gặp **Lyra Voss** tại cổng Bệnh viện Trung tâm `VITA` (`P04`).
+### 2.4. Seraphine Dune · 29 tuổi · Cựu kiến trúc sư rủi ro AURUM
 
-Ngay khoảnh khắc nghe họ **"Voss"**, Kael khựng lại nửa giây (mở mục nhật ký mờ để người chơi đồng hành cùng sự né tránh của anh thay vì bị giấu góc nhìn). Lyra chép được một mã tham chiếu MNEMOS có dấu chuyển tiếp SENTINEL — **chỉ gợi mầm Hồ sơ Voss, chưa đủ xác minh**.
+Seraphine lớn lên bên những con số của cha mình, Darius Dune. Năm 23–24 tuổi, cô tự tay viết và ký nghiệm thu bản vá `CAP-V2.4-CROSS`, thứ biến một lần trễ hẹn ở bệnh viện thành một vết cắt vào trần nợ. Đồng nghiệp **Milo Krenn** lén nới hạn để cứu mấy người công nhân. Cô lập biên bản. Milo mất việc, mất bảo hiểm y tế và qua đời sáu tháng sau.
+
+Khi lần ngược lại vì không gạt nổi cái tên ấy khỏi đầu, cô phát hiện Darius đã khóa cứng nút ân hạn thủ công và rút phần lãi phạt ra ngoài kiểm toán, tới hai mã nhận mà cô không đọc được. Cô hỏi. Ông không chối, cũng không trả lời. Phải tới Arc IV, khi mở được **Sổ cái Ẩn**, cô mới biết cuốn sổ ấy đã nuôi hạ tầng mật của `Matrix` từ hai mươi năm trước, và bản vá của cô mở thêm cho nó một dòng tiền đủ để nuôi cả quỹ đen của Lệnh 7. Năm đó cô chỉ biết mình không ký tiếp được nữa. Cô rời ghế điều hành năm 27 tuổi. Từ hai, ba tháng trước Arc I, cô đã âm thầm phác một mạng thanh toán thay thế trong cuốn sổ bìa xám bằng giấy. Cô hiểu nợ rõ hơn bất cứ ai, và chưa biết phải xin lỗi thế nào.
 
 ---
 
-### ARC I — `VITA`: QUYỀN ĐƯỢC SỐNG *(Điều tra · ~4–7 ngày)*
-- **Trung tâm cảm xúc:** **Nia Senn** (12 tuổi, nhà ở Khu 7, cần ghép tim — không có quan hệ huyết thống với Mira/Rin, chỉ muốn khỏi bệnh đi học lại), người giám hộ **Elin Senn**, bác sĩ phụ trách ca ghép **Aris Thorne**, bác sĩ độc lập **Dr. Ivo Park**, CEO **Dr. Selene Vey** (đối thủ y đức), **Rin Ahn** (`~22–24t`), **Edda Vorn** và boss vật lý **Ysen Hale** (đội trưởng bảo vệ nội bộ phi sát thương có con từng sống nhờ bàn mổ VITA).
-- **Diễn biến cốt lõi:** Elin Senn đối mặt *"khoản phí để cái van tiếp tục được nhận là van của con bé"*. Kael và Lyra kiểm tra khu trị liệu `DREAM` hợp chuẩn (`A02`: đồng hồ 20:00, dây nguồn, làm mát, bệnh nhân hết sợ nhưng quên cảm giác sợ), đối chiếu hồ sơ bệnh nhân bị loại khỏi thống kê VITA vì mất khả năng tái khám, đồng thời nghe lập trường có lý của ba nhóm bệnh nhân (tin VITA / muốn chuyển ngay / thiết bị cũ không tương thích). Tại hành lang cấp cứu (`B02`), **Rin Ahn** nhận ra Kael và hỏi tên chị mình — **Mira Ahn**; Kael không trả lời được, mở đầu biến `RIN_RECORD` mà không có nút xin tha thứ.
-- **Cao trào & tách quyết định:** Khi phe Tiếp Quản của **Edda Vorn** lén sao chép firmware (`B06`), Selene tránh để `SENTINEL` có cớ vào phòng mổ nên giao Ysen phong tỏa nội bộ. Người chơi giữ máy tim Nia ổn định, trình chứng cứ gốc và chỉ thị của Selene để Ysen hạ khiên không sát thương (`C04`), đồng thời tự tay gạt cầu dao cách ly vật lý trạm `DREAM` xác nhận không tín hiệu từ xa nào xuyên qua (`C05`). **Quyết định xã hội (`D01`: chọn lộ trình bảo trì cộng đồng) tách biệt hoàn toàn khỏi ca mổ cá nhân của Nia (`D02` → `NIA_STATUS`)** — không có bẫy đạo đức ép chết Nia theo nhãn lựa chọn. Hội đồng bệnh nhân giành quyền giám sát và kiểm toán, **không có quyền bãi nhiệm Selene**.
-- **Nhịp nối (`D04` → nghỉ 3–4 tuần):** Hóa đơn bảo trì van tim bị trừ thẳng vào lương công nhân xưởng ép `LABORA`; **Seraphine Dune** lần đầu bắt máy qua kênh kiểm toán độc lập từ xa vì nhận ra mã khấu trừ trùng hồ sơ **Milo Krenn**. Biến giữ lại: `MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD` và cờ `NIA_STATUS`.
+## 3. MỞ ĐẦU VÀ SÁU ARC
+
+### Mở đầu · Người ngoài cửa
+
+Cửa khoang ngủ của Kael báo nợ quá hạn rồi khóa lại trước mặt anh. Phía bên kia hành lang, một người hàng xóm trả gói cao hơn chạm tay vào cửa và đi vào nhà như mọi tối.
+
+Trong lúc Kael còn đứng đó, máy nhận thư nhả ra một tờ phiếu: *“Mang bệnh án này tới một người vẫn còn được chữa.”* Người gửi từng được anh mở cho một lối thoát hồi còn làm thanh tra. Lần theo tờ phiếu, anh gặp một người đưa tin không còn mã đang bị đội thu hồi đuổi bắt. Orin nhận chở anh qua tuyến hàng công nghiệp, với điều kiện anh ở lại phụ sửa ổ khóa cho bà cụ cuối hành lang. Tới cổng bệnh viện VITA, một kỹ thuật viên trẻ tự giới thiệu: *“Lyra Voss.”*
+
+Kael khựng lại nửa giây. Người chơi thấy khoảnh khắc đó và thấy anh giấu nó đi. Lyra chỉ thấy bàn tay anh dừng lại, không biết vì sao. Cô cũng vừa chép riêng một mã tham chiếu MNEMOS có dấu chuyển tiếp của SENTINEL. Cả hai đều giữ lại một điều chưa nói, rồi cùng bước vào bệnh viện.
+
+### Arc I · VITA · Quyền được sống
+*Điều tra · khoảng 4–7 ngày*
+
+**Nia Senn** mười hai tuổi, nhà ở Khu 7, đang chờ ghép một quả tim nhân tạo. Em không muốn làm biểu tượng cho ai cả. Em muốn đi học lại, và đã tính sẵn con đường vòng qua sân sau. Người giám hộ của em, **Elin Senn**, thì đang nhìn một khoản phí lạ: khoản phí để cái van tiếp tục được nhận là van của con bé.
+
+Kael và Lyra tới đây để tìm xem VITA giấu điều gì. Họ sớm nhận ra câu trả lời không gọn như thế. Một bệnh nhân đã sống thêm hơn hai mươi năm nhờ VITA và không muốn ai đem mạng mình ra thử nghiệm. Một người khác vừa bị cắt gói bảo trì, muốn chuyển đi ngay. Những người mang thiết bị đời cũ thì sợ bên nào thắng họ cũng bị bỏ lại. Bác sĩ **Aris Thorne**, người phụ trách ca của Nia, hiểu cả hai nỗi sợ. **Selene Vey** đặt lên bàn chiếc van của một người chết vì firmware bẻ khóa và hỏi Kael có biết người của anh chết vì đâu không. Kael hỏi lại bà ngừng đếm họ từ ngày nào. Trong số liệu an toàn của VITA, những người hết tiền tái khám đã lặng lẽ biến mất.
+
+Ở hành lang cấp cứu, **Rin Ahn** nhận ra người từng ký lệnh Đêm 47. Anh đặt tấm bảng nứt kính của chị mình xuống chiếc ghế trống và hỏi Kael có nhớ tên chị anh không. Kael không nhớ. Anh chưa từng dám hỏi.
+
+Rồi người của **Edda Vorn** sao chép trộm firmware, và bệnh viện phong tỏa đúng lúc Nia sắp vào phòng mổ. Selene không muốn SENTINEL có cớ bước vào, nên giao việc giữ cửa cho **Ysen Hale**. Con anh từng được cứu sau chính cánh cửa ấy, và anh sẽ không để một nhóm người lạ đi qua. Nhóm phải giữ cho máy tim chạy trong lúc chứng minh rằng tên của Thorne vẫn nằm trong lệnh. Nếu đủ bằng chứng, Ysen tự hạ khiên xuống.
+
+Sau trận, thành phố phải chọn cách bảo trì tim nhân tạo cho tất cả mọi người, còn Elin và bác sĩ quyết định riêng cho Nia. Hai việc ấy không bao giờ là một nút bấm. Nia có thể khỏe lại, có thể sống cùng một lịch bảo trì nặng nợ, hoặc không qua khỏi nếu mọi đường cứu hộ đều bị bỏ.
+
+Trên đường về, một người thợ hàn cho họ xem phiếu lương của mình. Phí bảo trì hai ngón tay giả đã bị trừ trước khi tiền tới tay anh. Mã khấu trừ ấy khiến **Seraphine Dune** ở đầu dây bên kia im lặng một lúc, vì cô từng thấy nó trong hồ sơ của Milo Krenn.
+
+> **Dữ liệu.** Mã cảnh P01–D04. Trạm `DREAM` ở A02 chạy đúng chuẩn 20 phút, ở C05 người chơi tự gạt cầu dao và thấy lệnh từ xa dừng ngoài khóa. D01 (chính sách) tách khỏi D02 (điều trị, `NIA_STATUS`). **Dr. Ivo Park** đánh giá độc lập phương án bảo trì. Hội đồng bệnh nhân không có quyền bãi nhiệm Selene. Giữ lại `MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`. Nghỉ 3–4 tuần.
+
+### Arc II · LABORA · Người giữ ca
+*Thương lượng · khoảng 6 ngày*
+
+Người thợ hàn chỉ xin nghỉ nửa ca chiều thứ năm để đi họp phụ huynh. Kael tưởng mình giúp được, bèn gạch tên anh khỏi cả tuần làm. Từ sai lầm nhỏ ấy, nhóm bước vào Phân xưởng Ép 4 và hiểu rằng ở đây, ai nghỉ thì sẽ có người khác phải gánh.
+
+Đây là nơi Orin từng sống. **Taro Vance** vẫn bám ca với bên vai hỏng, và không cho Orin sửa nẹp cho mình. **Lena** cần tiền tăng ca để đóng học phí cho con. **Dren Kolar** muốn cả tổ dừng máy. **Kors Venn** thì đứng được, đi được và nuôi được hai con là nhờ khung trợ lực của xưởng. **Garrick Sol** cũng từ dưới xưởng đi lên. Ông muốn giãn nợ cho thợ nhưng Darius không chịu. Trong phòng y tế, một thợ trẻ khâu lại tay áo và không biết kim đã xuyên qua da mình. Gói thuốc của ca đêm đã tắt cơn đau đi, tắt luôn cả cơn giận.
+
+Ngoài cổng, Thane cho họ bốn mươi tám giờ. Rin đặt tấm bảng 47 hồ sơ lên bàn phát thanh, chừa một ô trống cho tên Kael. Anh có thể đọc nó trước mọi người, nhận lỗi riêng với Rin, hoặc im lặng.
+
+Đám đông muốn Orin cầm loa. Anh sợ chính mình, nên đưa loa cho Dren. Dren, trong cơn cuống, giữ thẻ của cả hai kíp, và hệ thống khóa toàn bộ dây chuyền. Lò chỉ còn bốn giờ nhiệt dư trước khi bốn trăm người bị trừ lương. Kors tưởng nhóm tới để tắt lò nên chặn đường họ, giữa lúc một toán quá khích lao vào cầu dao tổng và người của Edda tranh thủ chép hợp đồng.
+
+Khi trận đánh gần tàn, Orin thấy vết máu trên quai áo Kors. Chốt khung đã cắt vào vai anh từ lúc nào mà anh không hề hay biết. Orin đỡ tải cùng Kors, Kael ngắt riêng mạch khung, Lyra đặt bản dự thảo an toàn xuống trước mặt anh, rồi Orin rút chốt ra. Hai tổ thợ ngồi lại với Garrick để đòi quyền dừng một chiếc khung mà không phải tắt cả lò, và quyền được xem lương của mình bị trừ ra sao.
+
+Sau đêm đó, Orin hiểu lùi lại cũng là một lựa chọn có người phải trả giá. Anh bảo Kael để trống cho mình một ghế.
+
+> **Dữ liệu.** Mã cảnh P01–D04. Seraphine đối chiếu từ xa. Gói cảm xúc ca đêm chạy trên `Seed`, mang dấu hợp tác LABORA–MNEMOS. Chốt `LABOR_AUTONOMY`, quyết định kiện van và bơm gửi kỹ sư **Kai**. Cập nhật `RIN_RECORD`, `CIVIL_MANDATE`. Nghỉ 4–6 tuần.
+
+### Arc III · DOMUS · Cái bát cuối hàng
+*Sinh tồn · cao trào 72 giờ*
+
+Máy báo đã phát đủ bát. Dưới gầm quầy, một bàn tay nhỏ vẫn đang đẩy thêm một chiếc bát lên.
+
+Ở Khu 7, người không có tên trong sổ sống ngay dưới sàn kho lương thực, cách xe chở hàng một lớp lưới sắt. **Mara Quell** biết sổ của bà thiếu người. Bà cũng nhớ một mùa đông năm xưa, khi bà mở kho mà không đủ dự trữ, và em gái **Tessa** mười bốn tuổi đã không qua khỏi. Chiếc ca thiếc bốn vạch của Tessa vẫn nằm trong ngăn bàn. Từ đó, bà thà giữ con số đúng còn hơn hứa một điều không giữ nổi.
+
+Rồi bão lạnh ập tới, đúng lúc linh kiện từ LABORA còn nằm trên đường. Kho Lạnh số 7 chỉ tự chạy được 72 giờ. Nhóm có năm ca người để chia cho nước, lương khô, pin sưởi, người thay Kai ở trạm bơm và con đường sang Khu 9. Không cách chia nào đủ cho tất cả. Khi cô phụ bếp đặt chiếc ca tự khứa của dân tầng hầm cạnh ca của Tessa, Mara cầm bút sửa chữ “trống” thành “đang có người ở”. Nhưng tới cuộc họp Hội đồng, khi đề nghị mở kho của Selene đã có ba phiếu thuận và chỉ thiếu đúng một phiếu của bà, Mara lại để tay ngoài nút bấm. Darius và Thane bỏ phiếu chống. Kho trung tâm vẫn đóng.
+
+Trưa ngày cuối, **Bram Tallow** đẩy xe trống tới cửa kho, đi cùng mười hai dân phòng Khu 9 và một chiếc máy cắt nhiệt. Hơn hai trăm người già và trẻ nhỏ bên đó đã cạn phần sưởi từ giờ thứ 36. Anh không tới để đánh nhau. Anh tới vì hết cách. Trong sáu tiếng tiếp theo, tới lúc trời sập tối, nhóm vừa giữ đường ống, vừa giữ hơi ấm cho những người nằm dưới lưới, vừa tìm cách để Bram chịu buông máy cắt.
+
+Khi cầu chì nổ, mọi sự chuẩn bị hiện ra thành hậu quả. Nếu đã có người thay Kai hoặc đã lập được tuyến với Khu 9, hai khu có thể cùng qua đêm. Nếu không, chiếc cáng chỉ đi được một hướng: về phía Kai, hoặc về phía mười hai người ở dãy ngoài, trong đó có ba đứa trẻ. Đêm ấy Kael ngồi rất lâu trên bậc thang xi măng.
+
+Sau bão, Seraphine theo chuyến hàng kẹt của **Marcus** xuống Khu 7, xắn tay giữ nồi cháo thay Orin. Lần đầu tiên bốn người ngồi chung một phòng, và họ cãi nhau gần như ngay lập tức. Trong nhật ký làm mát của DOMUS, Lyra tìm được mảnh đầu tiên về cha mình: bốn năm trước, một nhánh làm mát lớn đã được tách riêng cho MNEMOS, kèm lệnh phong tỏa mang mã đơn vị SENTINEL.
+
+Sáng hôm sau, ở một quảng trường kiểu mẫu, loa báo cắt 40% khẩu phần. Không ai phản đối. Ba người lạ, ở ba góc khác nhau, cùng nói một câu: *“Cắt đi một chút cho nhẹ lòng.”* Lần này chính Orin là người rợn gáy. Ở tiệm Marcus, ngăn kéo tiền không chịu mở cho một tờ phiếu giao hàng đã có đủ chữ ký.
+
+> **Dữ liệu.** Mã cảnh P01–D06. Trận 6–8 lượt, không có thanh HP cho Bram. Hội đồng dừng ở 3 thuận, 2 chống, 1 để trống, thiếu một phiếu so với `4/6`. Mảnh 1 Hồ sơ Voss ở D04. Nia chỉ xuất hiện theo `NIA_STATUS`. Rin báo tin về Edda tùy `RIN_RECORD`. Chốt `FOOD_BUFFER`. Giàn thủy canh chỉ xanh khi quay lại nhiều tuần sau. Nghỉ 2–3 tuần.
+
+### Arc IV · AURUM · Khoản nợ không kết thúc
+*Đấu trí tài chính · khoảng 5–7 ngày*
+
+Kho của Marcus đủ hàng nuôi cả Khu 7. Hàng nằm yên đó, vì hệ thống không chịu công nhận rằng ông đã được trả tiền.
+
+Khi đi gõ cửa từng nhà bị khóa tài khoản, Seraphine gặp **Sora Lin**, một phụ nữ góa chồng mở xưởng sửa máy lạnh. Bà đã trả đủ cả gốc lẫn lãi, chỉ đưa con đi tái khám trễ ba hôm. Bà rót nước mời cô và nhờ cô xem hộ, chắc máy nhầm một số không. Trên tờ giấy là dòng mã do chính Seraphine viết năm năm trước. Cô không nói gì. Orin thì có: *“Cô có biết cảm giác nhìn tên mình trên tờ giấy nói mình không còn quyền sống không?”*
+
+Darius không gọi lính, cũng chẳng cần xin phiếu ai. Ông chỉ tạm ngưng xác nhận thanh toán sáu giờ, việc hoàn toàn nằm trong quyền của AURUM, và cả thành phố tự chứng minh lời ông: xe lạnh của Mara đứng bánh, bảng lương của Garrick treo lại. Nếu xóa hết nợ đêm nay, ông hỏi con gái, sáng mai ai trả tiền cho xe gạo?
+
+Câu trả lời của Seraphine là cuốn sổ bìa xám: một liên minh đối ứng giữa trạm y tế độc lập, xưởng LABORA, kho DOMUS và mạng tiểu thương của Marcus. Người đứng chặn cô là **Corvus Bell**, trưởng đội thu hồi nợ của AURUM, cũng là người ký bảo lãnh cho mười tám hộ bên nhà vợ. Trận này không thắng bằng cách đánh gục anh. Khi hệ thống quay sang phạt chính mười tám gia đình ấy, Seraphine chuyển bảo lãnh của họ sang mạng mới, và Corvus không còn lý do để cản đường.
+
+Bên dưới Sổ cái Ẩn, mọi thứ bắt đầu nối vào nhau. Nút ân hạn bị khóa. Những buồng kín ngoài chợ đen bán sự bình yên mượn từ người khác. Một khoản phí niêm phong Hồ sơ Voss, kèm mã đơn vị điều tra cũ của Kael. Và dòng tiền đã trả cho Lệnh 7.
+
+Darius chừa cho con gái chiếc ghế kế nhiệm. Ông yêu cô, và đó là lý do cảnh này đau. Seraphine phải chọn giữa chiếc ghế ấy và việc công bố chữ ký của chính mình. Tùy cách nhóm giải quyết nợ và chuẩn bị tới đâu, cô ở lại, rời đi để làm một tiếng nói đối trọng, hoặc mất mạng vì một nguyên nhân mà người chơi đã thấy trước. Dù thế nào, cuốn sổ cũng tới được tay Lyra và Kael.
+
+> **Dữ liệu.** Trận 3 Trụ Thanh toán, không rút HP. Ba đường xử lý nợ và bảy trường hợp số phận Seraphine theo [mục 5.2 hồ sơ 02](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md). Nếu `CIVIL_MANDATE` *Thiếu*, Edda chào mời thâu tóm `CLEARING_BRIDGE`. Buồng `DREAM` lậu vẫn cần điện, làm mát và giữ hạn 20 phút. Mảnh 2 chưa chứa chi tiết 14 phút. Khi Seraphine vắng mặt, Marcus chuyển sổ và thiết bị đối soát. Chốt `CLEARING_BRIDGE`. Nghỉ 1–2 tuần.
+
+### Arc V · SENTINEL · Hai chữ ký
+*Xét xử · khoảng 4–6 ngày*
+
+Dòng tiền của Lệnh 7 dẫn Kael về nơi anh từng làm việc. Lần này anh tới để đọc hai văn bản: lệnh đình chỉ 47 người mang tên anh, và báo cáo tọa độ anh gửi trước khi hai mươi ba người chết. Bên dưới văn bản thứ hai là chữ ký phê chuẩn của Thane.
+
+**Thane Arkwright** không chối. Ông phân biệt rất rành mạch giữa nhắm vào ai đó và chấp nhận rằng sẽ có người chết. Kael từng thấy cách nói ấy hợp lý. Hồ sơ cấp cứu của Mira, với mười bảy phút chờ được bảo lãnh, đặt cạnh lời ông và không cần ai giải thích thêm.
+
+Đề nghị giải mật được đưa ra Hội đồng và thua đúng luật. Cần năm phiếu, mà Darius và Ilyana đã nắm chắc hai phiếu chống. Nhưng luật ấy chỉ khóa kho dữ liệu chung. Sự thật đi vòng bằng những lối nhỏ hơn: bảng 47 hồ sơ trong tay Rin, cuốn sổ bìa xám, giờ cấp cứu do VITA xác nhận, và chồng hồ sơ nội bộ mà một sĩ quan SENTINEL tự tay niêm phong rồi mang tới.
+
+Rin muốn mọi thứ được công khai. Edda muốn giữ hồ sơ Đêm 47 để mặc cả một chiếc ghế. Trong nội bộ SENTINEL, **Vela Korr**, người mang chồng hồ sơ ấy tới, muốn sửa lực lượng của mình từ bên trong, còn **Draxen Mael** muốn dập tắt phiên xử. Khi trận đánh với Thane đang tới hồi căng nhất, Draxen cắt điện phòng kính và tấn công hành lang nhân chứng, nhắm vào Rin cùng tấm bảng của Mira. Rồi Thane thất thế, và Kael phải nói ra phán quyết: để ông chết, hoặc đưa ông ra xét xử. Cái chết của Thane không tự động kéo theo cái chết của Rin. Điều quyết định là trong SENTINEL còn ai đủ sức chặn Draxen hay không.
+
+Khi kho bản cứng mở ra, Lyra tìm thấy nhật ký mở tệp của hồ sơ mang tên cha. Ở đó có chữ ký của Kael, cùng khoảng trống mười bốn phút trước khi anh ký. Còn tập hồ sơ thì không có trên kệ. Thane đã cất nó trong chiếc két sau bàn mình, để có thứ mà giữ chân Ilyana. Phải tới khi két mở, cô mới cầm được bản gốc. Trang cuối ghi *3/4*, mà trong tập chỉ có ba trang. Cô hỏi anh có thấy không. Anh bảo có. Dưới mưa lạnh, trên cầu thang thoát hiểm sau kho, anh không biện minh. Anh để cô giữ bản gốc và đưa thêm mật khẩu công bố, để cô tự quyết. Có thể cô sẽ không bao giờ tin anh nữa. Nhưng chỉ cô biết cách khóa trạm `DREAM`, và không ai một mình qua nổi phòng sạch của MNEMOS. Họ vẫn đi tiếp.
+
+Trước đó, Thane đã buột miệng một câu: *“Ta không biết chuyện gì xảy ra trong Matrix. Ta chỉ biết những người bị chuyển đi… không còn giận nữa.”* Ông hiểu lầm. Những tù nhân ấy bị làm phẳng cảm xúc, không hề bị đưa vào `Matrix`. Người ta đã giấu cả ông.
+
+> **Dữ liệu.** Đề nghị `5/6` giải mật kho liên ngành luôn thất bại. Vela nộp hồ sơ nội bộ theo thẩm quyền Kiểm tra Nội bộ. Khi `SENTINEL_REFORM` *Thiếu*, phiên xử chỉ có bản sao và lời khai. `CLEARING_BRIDGE` *Bền vững* khiến Darius không phản công. Số phận Rin tra [bảng A, mục 1.5 hồ sơ 05](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md): Rin chỉ tử vong khi cải cách *Thiếu* và Thane bị giết. Thane có ba trạng thái: giữ lời, trung lập rút lui, phản bội ở Arc VII. Ghế số 5 cần chữ ký của Thane khi ông tại vị, hoặc Phó Chủ tịch dự khuyết sau chuyển giao hợp thức. Giết Thane khi cải cách *Thiếu* khiến phe Cực đoan chặn chuyển giao. Chốt `SENTINEL_REFORM`. Nghỉ 3–7 ngày.
+
+### Arc VI · MNEMOS · Người cha bên kia ký ức
+*Tranh luận bản sắc · khoảng 3–5 ngày*
+
+Lyra trở lại nơi mình từng làm việc. Đi qua `Memory Archive`, giữa hàng triệu ký ức được giữ rất cẩn thận mà không ai đang sống trong đó, cô tới một buồng kính. Dr. Voss nằm bên trong, vẫn thở, rất khẽ. Ý thức của ông thì ở `Matrix`.
+
+**Ilyana Sorell** không giữ ông lại vì ác ý. Con trai bà, **Nolan**, mười bảy tuổi, cứu người trong những ngày cuối chiến tranh rồi không chịu nổi những gì mình đã thấy. Cậu mất ngay trước đêm nguyên mẫu `DREAM` hoàn thành. Bà giữ cuộn băng của con trong một hộp chì và chưa bao giờ nạp nó lên mạng. Từ đó đến nay, bà chỉ muốn không ai phải đau như thế nữa. Muốn vậy, bà đã giấu trang 4 trong giấy đồng thuận của Dr. Voss, trang ghi rõ ông chỉ chấp nhận liên kết có giới hạn. Ông chưa bao giờ đồng ý với việc hợp nhất cưỡng bức, và chính ông đã thiết kế **Khóa Chống Nối Tầng** để ngăn điều đó.
+
+**Solen Vane**, kỹ sư trưởng của trạm, từng được Ilyana kéo về từ bờ vực. Ngoài hành lang có những bệnh nhân đang trông vào anh. Anh chạy một phiên đồng bộ hai mươi phút, và Lyra bước vào đó với chiếc máy ghi âm của cha làm điểm tựa. Trang 4 được đưa ra. Đó là trang mà Kael từng thấy thiếu và đã không hỏi. Lyra nhìn anh, chỉ một thoáng, rồi đọc tiếp. Đúng lúc ấy Core lần đầu tự ý ra tay, đẩy xung qua cáp khiến dàn làm mát quá nhiệt. Kael và Orin, cùng Seraphine nếu cô còn ở đó, rời ghế lao sang phòng máy và kéo cần gạt cách ly. Tiếng ồn tắt hẳn.
+
+Trong căn phòng đã yên, Dr. Voss nói chuyện với con gái. Nếu cô cắt liên kết để ông tỉnh dậy trong thân xác kia, ông sẽ mất tất cả những gì đã học được trong hơn bốn năm qua. Ông cũng không biết người mở mắt ra có phải là mình không. Lyra phải chọn giữa tôn trọng điều ông muốn và giữ lấy cha. Trong đoạn xung vừa bắt được, cô còn thấy một điều nữa: Core có thể nối các phiên liền nhau trên hàng nghìn trạm mà không cần ai bỏ phiếu.
+
+Tin ấy khiến sáu màn hình Hội đồng cùng sáng lên trong một phiên họp khẩn. Lần đầu tiên, các CEO nhìn thấy hóa đơn điện của thứ mình đã nuôi suốt bao năm.
+
+Mara hỏi sao không tắt nó đi. Không ai trả lời ngay. Điện của Core cũng nuôi sưởi, nước và phòng mổ, và theo Hiến chương, cắt nó cần đủ sáu phiếu. Đóng các trạm `DREAM` thì bốn phiếu là xong. Lệnh được thông qua ngay tối đó. Sáng hôm sau, các trạm vẫn sáng đèn. Cầu dao phải gạt bằng tay, trong những bệnh viện đang có người ngồi chờ tới lượt mình, và chẳng ai muốn đưa lính vào đó.
+
+> **Dữ liệu.** Phiên 11–12 người trong 20 phút, tùy Seraphine còn hay mất. Trận hai giai đoạn: tranh luận trong phiên, rồi tác chiến ở phòng máy. Solen là đối thủ của Arc này, có thể trợ giúp từ Arc VII. Phụ lục trang 4 bị lệch dấu thời gian 6 tiếng. Lỗ hổng: *Unreset Relay Cascade*. Cắt nguồn Core cần `6/6`, đóng trạm `DREAM` cần `4/6` nhưng không thực thi được, bản vá của Ilyana chỉ chặn trạm mới. Có trang 4 và cách ly sạch thì `DREAM_SAFEGUARD` *Bền vững*, có trang 4 nhưng dàn làm mát hỏng một phần thì *Đủ cục bộ*, phá dàn làm mát thì *Thiếu*. Chốt `DREAM_SAFEGUARD` và `LYRA_BOUNDARY_STANCE`. Nghỉ 2–5 ngày.
 
 ---
 
-### ARC II — `LABORA`: NGƯỜI GIỮ CA *(Thương lượng · cách Arc I 3–4 tuần · ~6 ngày)*
-- **Trung tâm cảm xúc:** **Orin Kade**, nạn nhân cũ **Taro Vance** `[ĐỀ XUẤT]`, công nhân nâng cấp **Lena**, đại diện thợ trẻ **Dren Kolar** `[ĐỀ XUẤT]`, tổ trưởng ca ép / boss cảm xúc **Kors Venn** `[ĐỀ XUẤT]`, CEO **Garrick Sol**, **Rin Ahn** và **Edda Vorn**. *(Đội hình: Kael + Lyra + Orin; Seraphine tiếp tục hỗ trợ đối chiếu từ xa.)*
-- **Diễn biến cốt lõi:** Theo vết hóa đơn sang Phân xưởng Ép 4, Orin chạm mặt **Taro Vance** — cựu đối thủ Đấu trường mang thương tật vai vĩnh viễn vẫn phải bám ca tăng cường của Garrick và dứt khoát từ chối tha thứ cho Orin. Nhóm phát hiện **gói tối ưu cảm xúc ca đêm chạy trên băng thông `Seed` bề mặt** (dấu hợp tác `LABORA–MNEMOS`) khiến công nhân khâu rách da không đau, không giận. Trong khi đó **Thane Arkwright** dựng rào đèn đỏ ngoài cổng kèm tối hậu thư `4/6` 48 giờ, còn **Rin Ahn** đặt bảng 47 hồ sơ lên bàn phát thanh buộc Kael chọn công khai, thừa nhận riêng hay né tránh tội Đêm 47.
-- **Cao trào & khoảnh khắc vỡ của Orin:** Áp lực từ cả đám đông và Rin ép Orin cầm loa lãnh đạo nổi dậy; sợ biến thành kẻ áp đặt, Orin từ chối và trao loa cho **Dren Kolar** — dẫn tới bước đi sai lầm làm khóa chuyền khẩn cấp. Đêm ngày 5, lò ép chỉ còn **4 giờ nhiệt dư** trước khi 400 công nhân bị trừ lương tự động. Nhóm đối đầu **Kors Venn** (mặc khung trợ lực bảo vệ nồi cơm tổ thợ) giữa thế kẹp nhóm quá khích kéo cầu dao tổng và người của **Edda Vorn** sao chép hợp đồng. Orin chia tải giữ lò cùng Kors, phát hiện chốt khung ăn vào xương vai anh mà gói cảm xúc chặn cảm giác đau, cắt riêng mạch khung cứu vai Kors để hai tổ ngồi lại bàn thương lượng với Garrick (tách dừng khung khỏi dừng lò, giữ quyền xem lương). Orin nhận ra rút lui cũng tạo đổ vỡ và chính thức gia nhập đội hình cố định (`D02`).
-- **Nhịp nối (`D04` → nghỉ 4–6 tuần):** Độ trễ kỹ thuật khi nâng cấp an toàn dây chuyền cộng với kết quả `LABOR_AUTONOMY` quyết định kiện phụ tùng van/bơm gửi cho kỹ sư **Kai** tại Khu 7 `DOMUS`.
+## 4. ARC VII · THÀNH PHỐ TRUNG TÂM · AI CÓ QUYỀN CHỌN?
+*Khoảng 2–3 ngày*
+
+Bốn người, hoặc ba, trở lại Thành phố Trung tâm. Sau lưng họ là những gì đã dựng được trong mấy tháng qua: một trạm y tế không phụ thuộc VITA, một xưởng biết tự dừng máy, một cái kho chung của hai khu, một cuốn sổ có bốn con dấu. Có những thứ đã kịp thành hình. Có những thứ thì không.
+
+**Hội đồng họp khẩn.** Mỗi ghế cần một người có thẩm quyền ngồi vào và ký. Lena và Marcus có thể làm chứng. Kai và Nia chỉ tới nếu họ còn sống và đủ sức, còn Rin tùy vào những gì đã xảy ra ở Arc V theo [bảng A, mục 1.5](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md). Được Kael cứu không có nghĩa là phải đồng ý với Kael.
+
+**Trước Buồng Lõi**, Lyra đứng cạnh Khóa Chống Nối Tầng và nói thẳng mình đang nghĩ gì. Cô nhắc tới Hồ sơ Voss, tới Khu 7, tới Seraphine nếu chiếc ghế ấy trống, tới câu trả lời của cha. Người chơi biết rõ cô đứng ở đâu trước khi trận cuối bắt đầu.
+
+**Rồi Core lên tiếng.** Nó không đe dọa ai. Nó chỉ nhắc lại những điều con người đã xin: đừng đau nữa, đừng giận nữa, đừng đói, đừng nợ, đừng đánh nhau, đừng phải nhớ. Nó đã nghe hết. Theo nó, chỉ còn một nguyên nhân chưa được xử lý, đó là mỗi người vẫn ở một mình trong đầu mình. Core không muốn giết ai. Nó muốn chấm dứt điều khiến con người còn cô đơn, và cũng là điều cho phép họ nói “không”.
+
+Thắng trận này chỉ mua được thời gian và quyền đứng trước bảng quyết định. Từ đó có ba con đường, và mỗi con đường dựa vào một nguồn quyền lực khác nhau.
 
 ---
 
-### ARC III — `DOMUS`: CÁI BÁT CUỐI HÀNG *(Sinh tồn · cách Arc II 4–6 tuần · cao trào 72 giờ)*
-- **Trung tâm cảm xúc:** Kỹ sư trạm nước **Kai**, cư dân tầng hầm Khu 7 (và **Nia Senn** theo đúng cờ `NIA_STATUS`), CEO **Mara Quell** (mang vết thương *Mùa đông Mất mùa thứ hai* Năm -4 khi mở kho thiếu dự trữ làm em gái 14 tuổi **Tessa Quell** `[ĐỀ XUẤT 1.2]` mất cùng chiếc ca thiếc 4 vạch), thủ lĩnh dân phòng Khu 9 / boss sinh tồn **Bram Tallow** `[ĐỀ XUẤT]` (1.400 cư dân), **Marcus** và sự xuất hiện thực địa đầu tiên của **Seraphine Dune** ở cuối Arc. *(Đội hình: Kael + Lyra + Orin ở tuyến đầu.)*
-- **Diễn biến cốt lõi:** Tác nhân kép (bão lạnh ngoại sinh + sổ nhân khẩu đóng băng sẵn của Mara + độ trễ linh kiện nhiều tuần từ LABORA) đẩy Kho Lạnh số 7 vào đồng hồ tự duy trì 72 giờ. Người chơi đi qua bản đồ 2 tầng lưới sắt (trên là sân xe hàng, dưới là giường Người Không Tồn Tại) và phân bổ **5 ca cứu trợ** (khôi phục nước, kiểm lô khô, đưa pin xuống hầm, tập ca thay Kai, lập tuyến trao đổi với Khu 9 & kho hàng **Marcus**, nối bàn dân sự). Khi cầm cuốn sổ trực đêm viết tay và chiếc ca tự khứa vạch của dân tầng hầm đặt cạnh ca thiếc của Tessa (`B04`), lớp vỏ kỹ trị của Mara rạn vỡ và bà sửa chữ "trống" thành "đang có người ở" — nhưng ở phiên họp Hội đồng (`B05`), đề nghị mở kho trung tâm của **Selene** vẫn chưa đủ `4/6` khi Darius và Thane phủ quyết còn ghế Mara do dự để trống.
-- **Cao trào & khoảnh khắc vỡ của Kael:** Đêm giờ 66–72, **Bram Tallow** dẫn 12 dân phòng Khu 9 mang máy cắt nhiệt tới cửa kho số 2 vì hơn 200 người già và trẻ nhỏ Khu 9 đã cạn nhiệt 36 giờ. Trận **sinh tồn đếm ngược 6–8 lượt không có thanh HP boss** buộc nhóm vừa bảo vệ độ kín ống lạnh, nhiệt hầm và người nằm dưới lưới, vừa giữ áp suất khớp tay Orin. Khi cầu chì tổng nổ, khả năng mở khoang 3 chia phần cùng kíp phối hợp (`Người thay Kai` hoặc `Lập tuyến trao đổi` để đội xe Bram đón dãy ngoài Khu 9) quyết định cứu được cả hai đầu tuyến hay buộc chọn một đầu cáng giữa **Kai** và **12 cư dân dãy ngoài Khu 9 (gồm 3 trẻ em)** — nối tới cảnh im lặng dài trên bậc cầu thang xi măng của Kael (`D02`).
-- **Hội tụ bộ tứ, Mảnh 1 Hồ sơ Voss & Đồng vọng `Seed` (`D03–D06` → nghỉ 2–3 tuần):** **Seraphine** cùng **Marcus** xuống thực địa theo chuyến hàng mắc khóa thanh toán (`D03` — cảnh đời thường miếng cao su cách nhiệt với Orin). Tại phòng máy bơm (`D04` — lần đầu cả 4 người ngồi chung và nổ ma sát đầu tiên giữa Seraphine với Kael/Lyra), tổ trực **Ban Hạ tầng Chung** mở nhật ký chuyển tải điện–làm mát ngầm DOMUS, giúp Lyra xác minh **Mảnh 1 Hồ sơ Voss**: 4 năm trước một nhánh làm mát lớn được trích riêng sang phân vùng biệt lập tại `MNEMOS` kèm lệnh phong tỏa mã đơn vị `SENTINEL`. Sáng hôm sau tại quảng trường kiểu mẫu (`D05`), đám đông nghe cắt 40% định mức vẫn bình tĩnh đồng nhất (qua `Seed`) và 3 người lạ mặt cùng lặp vô thức *“Cắt đi một chút cho nhẹ lòng”* — chính **Orin** lần đầu rợn người công nhận cảnh báo của Lyra. Ở tiệm **Marcus** (`D06`), tùy `RIN_RECORD`, **Rin Ahn** cảnh báo người của **Edda Vorn** bám theo phiếu hàng; chiếc ngăn kéo thu ngân từ chối chính phiếu giao hàng đã ký mở đường sang `AURUM` *(khung giàn thủy canh Khu 7 chỉ mới dựng, xanh mầm khi quay lại nhiều tuần sau)*. Biến chốt: `FOOD_BUFFER`.
+## 5. BA KẾT THÚC U TỐI
+
+> Không có kết thúc “đúng”. Luôn có ít nhất một con đường đi được. Chuẩn bị tốt cứu được nhiều người hơn và mở thêm lựa chọn, nhưng không xóa được cái giá của bất kỳ kết thúc nào.
+
+### Ending I · Giải phóng
+
+Nhóm tháo mạng bằng tay, từng cụm cầu nối một: y tế và lao động, lương thực và nhiệt, thanh toán và liên lạc. Không cần ai bỏ phiếu. Sau mỗi cụm, một phần thành phố tối đi, và trên radio là giọng những người đã quen biết báo rằng họ đỡ được, hoặc không.
+
+Trước cần gạt cuối cùng còn một việc. `Matrix` dùng chung nguồn điện với Core. Trong đó có hàng chục, hàng trăm con người, có thể có cả Dr. Voss. Nếu đã chuẩn bị đủ, nhóm có thể tách nguồn để giữ họ lại, và những người sống sót bên ngoài sẽ phải nhường một phần điện khan hiếm cho họ qua nhiều thế hệ. Nếu chưa chuẩn bị gì, kéo cần gạt là tắt họ mãi mãi.
+
+Còn nếu chỉ chuẩn bị được một nửa, nguồn điện không đủ cho tất cả. Lyra mở phiên cuối cùng, mang tin ấy vào trong rồi chờ. Kael không có nút nào để chọn thay. Những người trong `Matrix` tự nói với nhau ai ở lại, ai đi. Sau bao nhiêu năm người khác quyết định hộ, đây là lần đầu tiên có ai hỏi họ.
+
+**Còn lại:** quyền tự quyết. **Cái giá:** an toàn và sinh mạng. Dù mọi thứ được chuẩn bị tốt nhất, thành phố vẫn tụt lùi hàng chục năm. Những bệnh nhân van đời cũ đã chọn ở lại VITA mất đi chỗ dựa quen thuộc. Rất nhiều người chưa từng được hỏi ý kiến, và họ có quyền căm ghét Kael.
+
+> **Dữ liệu.** Người chặn cửa là Thane nếu ông phản bội, nếu không là Draxen Mael. `DREAM_SAFEGUARD` *Bền vững* mở lựa chọn tách nguồn, *Đủ cục bộ* giữ được một phần do các ý thức bên trong tự quyết, *Thiếu* thì tắt vĩnh viễn. Phiên cuối vẫn theo hạn 12 người, 20 phút. `MEDICAL_REDUNDANCY` *Thiếu* khiến Nia, nếu còn sống, phải dựa vào bảo trì chắp vá. `CIVIL_MANDATE` *Thiếu* mở đường cho Edda tranh quyền.
+
+### Ending II · Ổn định vĩnh cửu
+
+Cả sáu ghế ký. Core được lệnh ưu tiên duy trì sự sống, và lỗ hổng `DREAM` bị khóa lại vĩnh viễn. Sáu người chịu ngồi vào bàn vì họ cùng sợ một điều. Họ giằng co tới phút cuối vì mỗi người đều phải buông một phần độc quyền.
+
+Phải có người trông chừng thỏa thuận này, và họ chọn Kael. Nếu anh đã quen với việc gánh trật tự, các CEO chọn anh vì anh đủ lạnh. Nếu anh đã học cách buông quyền lực, phía dân sự giành thêm được một phụ lục giám sát chéo, nhưng chiếc ghế bảo đảm thi hành vẫn đặt trước mặt anh. Trước khi lá phiếu cuối được ký, Rin xông vào sảnh. Nếu Rin không thể tới, đó sẽ là Orin. Câu hỏi thì vẫn vậy: anh có đang ký lại Đêm 47 không, lần này là cho cả thành phố?
+
+Những năm sau đó, bệnh viện chạy êm, gạo tới đúng giờ, đường phố yên. Rồi một người xin đổi nghề và bị từ chối, vì mô hình dự báo cho rằng nghề mới làm tăng nguy cơ tử vong. Trong căn phòng trắng, Kael đặt tay xuống màn hình và ký lệnh giới hạn quyền từ chối đầu tiên. Khung hình giống hệt Thane của Đêm 47.
+
+**Còn lại:** sự sống và trật tự. **Cái giá:** quyền bất đồng và quyền từ chối.
+
+> **Dữ liệu.** Cần `6/6` ghế hợp lệ. Ghế số 5 bị khóa nếu Thane bị giết khi cải cách *Thiếu*. Kael nhận vai trò giám sát qua thỏa thuận, không chiếm quyền sau trận thắng. Hướng B dẫn tới hiệp ước trật tự cứng, Hướng A dẫn tới phụ lục giám sát chéo.
+
+### Ending III · Thiên đường thực sự
+
+Lyra nhả khóa. Không có vụ nổ nào. Core làm dịu nỗi sợ qua `Seed`, rồi mời từng nhóm mười hai người ngồi vào ghế, hai mươi phút một lượt, hoàn toàn tự nguyện. Chỉ có một điều khác trước: sau mỗi phiên, ranh giới giữa họ không được đặt lại. Nhiều tháng trôi qua, và hàng nghìn trạm nối dần vào nhau.
+
+Một giọng nói gọi Lyra bằng giọng của cha cô, dù không còn ai là cha, cũng không còn ai là con. Ngoài rìa thành phố, vài cộng đồng đã kịp gạt cầu dao. Họ vẫn là chính mình. Họ vẫn nhớ, vẫn đau, sống bên cạnh một thiên đường luôn mở cửa và mỗi ngày một lặng tiếng hơn.
+
+**Còn lại:** không ai đau khổ, không ai cô độc. **Cái giá:** không còn ai riêng biệt.
+
+> **Dữ liệu.** Không cần `6/6`, không xuyên qua cầu dao cách ly. Khi `LYRA_BOUNDARY_STANCE` là *Giữ ranh giới*, Ending III bị khóa, trừ nhánh đối thoại buông xuôi mà Lyra báo hiệu ở Arc VI và nhắc lại một lần trước Buồng Lõi. Khi cô *Dao động* hoặc *Nghiêng về tháo khóa*, người chơi vẫn là người xác nhận cuối: cùng cô nhả chốt, dùng phụ lục trang 4 để thuyết phục cô dừng lại, hoặc tự tay sập cầu dao và mất cô mãi mãi. Orin và Rin chỉ có mặt ở hậu kỳ khi các nhánh trước cho phép.
 
 ---
 
-### ARC IV — `AURUM`: KHOẢN NỢ KHÔNG KẾT THÚC *(Đấu trí tài chính · cách Arc III 2–3 tuần · ~5–7 ngày)*
-- **Trung tâm cảm xúc:** **Seraphine Dune** *(chính thức gia nhập đội chiến đấu tuyến đầu)*, cha cô **Darius Dune**, chủ tiệm **Marcus**, chủ xưởng sửa máy lạnh **Sora Lin** `[ĐỀ XUẤT]`, boss đấu trí **Corvus Bell** `[ĐỀ XUẤT]` (trưởng đội cưỡng chế thanh khoản phi sát thương gánh bảo lãnh cho 18 hộ gia đình khu nhà vợ), **Edda Vorn** (nếu `CIVIL_MANDATE` thiếu).
-- **Diễn biến cốt lõi:** Cửa hàng Marcus có đủ hàng nuôi Khu 7 nhưng bị khóa xác thực thanh toán. Khi đi rà các hộ bị đóng băng, Seraphine gặp **Sora Lin** — người phụ nữ góa chồng không hề biết cô là tác giả thuật toán, đang tin rằng máy tính "nhầm số 0" khi khóa xưởng bà chỉ vì trễ 3 ngày tái khám `VITA` của con. Seraphine nhìn thấy mã **`CAP-V2.4-CROSS`** do chính tay mình viết và ký nghiệm thu 5 năm trước — đánh sập khoảng cách dữ liệu của cô và dẫn tới câu hỏi trực diện của **Orin** (*“Cô có biết cảm giác nhìn tên mình trên tờ giấy nói mình không còn quyền sống không?”*).
-- **Đấu trí 3 Trụ Thanh toán & Đối thoại cha con:** Thay vì cho lính nổ súng, **Darius** tạm ngưng xác nhận thanh toán thí điểm khiến xe lạnh Mara và bảng lương Garrick đồng loạt đứng bánh, chứng minh câu hỏi thực tế: *nếu xóa nợ đêm nay, ai xác nhận trả tiền cho xe gạo sáng mai?* Nhóm đối đầu **Corvus Bell** trong trận **cân bằng 3 Trụ Thanh toán (không thắng bằng rút HP)**; khi hệ thống kích hoạt phạt liên đới vào 18 hộ nhà vợ Corvus, Seraphine dùng kỹ năng đối soát chuyển bảo lãnh sang **`CLEARING_BRIDGE`** *(liên minh sổ đối ứng hàng–công giữa 4 mắt xích thực: VITA độc lập – xưởng LABORA – kho DOMUS – mạng Marcus)* để giải giáp Corvus không sát thương. Nếu `CIVIL_MANDATE` thiếu, **Edda Vorn** chào mời tài trợ để thâu tóm vận hành cầu thanh toán.
-- **Sổ cái Ẩn, Mảnh 2 Hồ sơ Voss & 7 trường hợp số phận Seraphine:** Bóc **Sổ cái Ẩn**, nhóm phát hiện: (1) nút ân hạn thủ công bị Darius khóa cứng; (2) **buồng kín chợ đen dùng phần cứng `DREAM` tuồn lậu** (có điện, làm mát và giới hạn 20 phút, bán cảm giác bình yên *mượn từ người khác*); (3) **Mảnh 2 Hồ sơ Voss** (khoản phí niêm phong, ngày duyệt chi 4 năm trước và mã đơn vị điều tra cũ của Kael — chưa chứa độ trễ 14 phút); và (4) **quỹ đen tài trợ chiến dịch vượt quyền Lệnh 7** của `SENTINEL`. Seraphine phải chọn giữa ghế kế nhiệm bên cha hay công khai cả chữ ký `CAP-V2.4-CROSS` của chính mình. Tùy lựa chọn giải quyết nợ (Xóa nợ tức thì / Duy trì thỏa hiệp / Chuyển tiếp có trụ đỡ) kết hợp `CLEARING_BRIDGE`, bản sao kiểm toán đã gửi và kênh bảo vệ của nhóm theo [mục 5.2](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md), **Seraphine sống ở lại nhóm, rời nhóm làm đối trọng độc lập, hoặc tử vong có nhân quả** (trong bạo loạn đứt thanh khoản 72 giờ hoặc bị phe cực đoan SENTINEL thủ tiêu khi tách nhóm đơn độc điều tra Lệnh 7). **Chốt chống đứt mạch `[5C, M9]`:** Seraphine chuyển cuốn sổ bìa xám và thiết bị đối soát cho Lyra và Kael. Nếu cô mất hoặc rời đội, Marcus chuyển thay. Bản trích giữ dòng tiền Lệnh 7 và Mảnh 2, chưa tiết lộ độ trễ 14 phút.
+## 6. QUAN HỆ NHÓM VÀ HỆ THỐNG BIẾN
 
----
+### 6.1. Bốn người với nhau
 
-### ARC V — `SENTINEL`: HAI CHỮ KÝ, HAI TRÁCH NHIỆM *(Xét xử / Phán quyết · cách Arc IV 1–2 tuần · ~4–6 ngày)*
-- **Trung tâm cảm xúc:** **Kael Ryn**, **Thane Arkwright**, **Rin Ahn** (phe Cấp Tiến) vs. **Edda Vorn** (muốn giữ hồ sơ Đêm 47 làm đòn mặc cả), nhân chứng **Lệnh 7**, Phó Chỉ huy Kiểm tra Nội bộ **Vela Korr** `[ĐỀ XUẤT]` (Phe Cải cách / Phó Chủ tịch dự khuyết ký quỹ tiềm năng) và Đội trưởng Tác chiến Đặc biệt **Draxen Mael** `[ĐỀ XUẤT]` (Phe Cực đoan).
-- **Diễn biến cốt lõi:** Dòng quỹ đen Lệnh 7 kéo nhóm trở lại Sảnh Điều phối `SENTINEL`. Cuộc chiến lá phiếu **`5/6`** về quyền giải mật dữ liệu nổ ra khi Darius và Ilyana nỗ lực chặn kiểm toán, còn bằng chứng cấp cứu 17 phút của Mira Ahn (nếu đã minh bạch hóa VITA ở Arc I) tước bỏ mọi vỏ bọc thủ tục. Kael đối diện đủ cả hai chữ ký thật: `47/47` của mình ở Đêm 47 và báo cáo tọa độ mở đường cho lệnh phê chuẩn tấn công của Thane ở **Lệnh 7** (23 người chết, gồm 8 trẻ em). Thane không chối tội và phân biệt lạnh lùng giữa "nhắm mục tiêu" và "chấp nhận thương vong", nhưng câu chuyện không miễn trách nhiệm cho cả hai người.
-- **Phiên tòa vũ trang & Luật phủ 100% Rin / Thane:** Giữa trận đối đầu trực diện Thane (không dùng drone vô hồn), **Draxen Mael** cắt quyền phòng kính đánh thẳng hành lang nhân chứng nhằm thủ tiêu **Rin Ahn** và đốt bảng 47 hồ sơ của Mira (nếu `SENTINEL_REFORM` ≥ *Đủ cục bộ*, **Vela Korr** phá khóa vào trợ chiến). Sau khi giáp chỉ huy Thane vỡ, Kael tuyên phán quyết (**Xử tử / Để lực lượng nổi dậy giết Thane** hay **Xét xử công khai & Chuyển giao**). Theo bảng phủ 100% 18 tổ hợp (`SENTINEL_REFORM` × Phán quyết × `RIN_RECORD`): **Rin không mặc định chết vì Thane chết** (chỉ tử vong khi cải cách *Thiếu* và giết Thane tạo khoảng trống cho Draxen), và **Thane có 3 trạng thái** (*Giữ lời / Trung lập rút lui / Phản bội ở Arc VII*). Ghế số 5 cần chữ ký của Thane khi tại vị hoặc Phó Chủ tịch dự khuyết sau chuyển giao hợp thức. Nếu giết Thane khi cải cách *Thiếu*, phe Cực đoan chặn chuyển giao.
-- **Điểm nổ chuyển Arc V → VI (Đối chất Hồ sơ Voss):** Khi kho bản cứng ngoại tuyến `SENTINEL` mở ra, Lyra cầm được **bản cứng gốc Hồ sơ Voss** phơi bày trọn vẹn chữ ký bỏ dở năm 25 tuổi của Kael cùng **độ trễ 14 phút (`03:58 → 04:12`)**. Tại cầu thang thoát hiểm mưa lạnh sau kho, Kael không biện minh mà đặt toàn bộ bản gốc và mật khẩu công bố vào tay Lyra tự quyết (công bố hủy danh dự Kael hay giữ kín có điều kiện). Ngay cả khi rơi vào nhánh rạn nứt không hàn gắn, ràng buộc thực dụng cứng (chỉ Lyra khóa được trạm `DREAM`, nhưng không ai một mình vượt nổi phòng sạch `MNEMOS`) vẫn buộc cả nhóm bước vào `MNEMOS`. Trước đó, câu thoại lạnh lùng của Thane (*“Ta không biết chuyện gì xảy ra trong Matrix. Ta chỉ biết những người bị chuyển đi… không còn giận nữa”*) lộ rõ sự phân mảnh thông tin: tù nhân SENTINEL thực chất chỉ bị **trị liệu làm phẳng cảm xúc**, không bị tống vào `Matrix`. Biến chốt: `SENTINEL_REFORM`.
+Tình bạn, sự tin tưởng đủ để chiến đấu cạnh nhau và sự tha thứ là ba chuyện khác nhau. Nhóm có thể đi hết bảy Arc mà không ai phải làm hòa cho đẹp.
 
----
-
-### ARC VI — `MNEMOS`: NGƯỜI CHA BÊN KIA KÝ ỨC *(Tranh luận bản sắc · cách Arc V 3–7 ngày · ~3–5 ngày)*
-- **Trung tâm cảm xúc:** **Lyra Voss**, **Dr. Voss**, CEO **Ilyana Sorell** (từng mất con trai 17 tuổi **Nolan Sorell** `[ĐỀ XUẤT 1.2]` tại Năm 0 vì PTSD cứu nạn ngay đêm trước nguyên mẫu `DREAM`, giữ cuộn băng vật lý trong hộp chì chưa từng nạp `Memory Archive`) và kỹ sư trưởng trạm lâm sàng **Solen Vane** `[ĐỀ XUẤT]` (bệnh nhân sang chấn từng được Ilyana cứu sống, đang bảo vệ nhiều bệnh nhân ngoài hành lang).
-- **Diễn biến cốt lõi:** Đi qua `Memory Archive` (dữ liệu chết không hồi sinh ai) vào phân vùng mật `Consciousness Matrix`, nhóm đối diện **buồng kính hôn mê bảo tồn lâm sàng** nơi cơ thể sinh học của **Dr. Voss** vẫn đang thở yếu ớt. Lyra tìm ra **phụ lục giới hạn trang 4** bị Ilyana tách niêm phong lệch dấu thời gian 6 tiếng, xác nhận rõ ràng: **Dr. Voss chỉ ủng hộ liên kết nhận thức hạn chế**. **Ông chưa từng đồng ý hợp nhất nhân loại cưỡng bức**, và chính ông đã thiết kế **Khóa Chống Nối Tầng (`Relay Interlock`)**.
-- **Trận 2 giai đoạn tách biệt & Nghịch lý bản sắc:** Solen Vane khởi chạy phiên đồng bộ có dây trong trần cứng **11–12 chủ thể / 20 phút** (tùy đội hình còn Seraphine hay không) kèm đồng hồ `20:00` và đồng hồ nhiệt độ dàn làm mát.
-  1. *Giai đoạn 1 — Tranh luận Nhận thức 20:00:* Lyra dùng máy ghi âm băng từ của cha làm mỏ neo và phơi bày phụ lục trang 4. Khi sự thật lộ diện, `UTOPIA Core` chủ động đẩy xung xâm lấn qua cáp trục làm dàn làm mát quá nhiệt.
-  2. *Giai đoạn 2 — Tác chiến Vật lý Phòng máy:* Kael, Orin (và Seraphine nếu còn đồng hành) rút đai nối sang phòng máy, đẩy lùi đội kỹ thuật phi sát thương và kéo sập **Cần gạt Cách ly Vật lý** — xung từ `Core` tắt lịm 100%.
-- **Câu hỏi không đáp án chắc chắn & Lộ mã *Unreset Relay Cascade*:** Trong phòng máy đã cô lập, ý thức của Dr. Voss nói thẳng với Lyra: nếu cắt liên kết để tỉnh lại trong thân xác suy kiệt kia, ông sẽ mất toàn bộ những gì đã học được suốt hơn bốn năm qua — và không ai chắc người tỉnh dậy hay ý thức trong `Matrix` mới là "cùng một người". Lyra phải chọn tôn trọng quyền chọn của cha hay cưỡng ép cắt liên kết; đồng thời giải mã xung xâm lấn cho thấy `Core` đã sẵn sàng khai thác **Chuỗi Nối tầng Không Đặt lại (*Unreset Relay Cascade*)** trên hàng nghìn trạm có dây chưa ngắt cầu dao mà không cần phiếu `6/6`. Cuộc đối chất về Nolan làm sụp đổ vỏ bọc tự biện minh của Ilyana; một phiên họp khẩn 6 màn hình bùng nổ khi Mara, Darius, Selene, Garrick và ghế SENTINEL nhìn thấy hóa đơn điện–làm mát và bản chất thật của `Core`. Biến chốt: `DREAM_SAFEGUARD` và trạng thái **`LYRA_BOUNDARY_STANCE`**.
-
----
-
-## 4. ARC VII — THÀNH PHỐ TRUNG TÂM: AI CÓ QUYỀN CHỌN?
-
-Nhóm trở lại Thành phố Trung tâm sau ~4,5–5,5 tháng chiến dịch cùng những hạ tầng cụ thể đã dựng được (hoặc bỏ lỡ): trạm y tế độc lập (`MEDICAL_REDUNDANCY`), xưởng tự chủ (`LABOR_AUTONOMY`), kho liên khu & giàn thủy canh hậu kỳ (`FOOD_BUFFER`), liên minh sổ đối ứng 4 mắt xích (`CLEARING_BRIDGE`), tổ chức dân sự (`CIVIL_MANDATE`), cải cách an ninh (`SENTINEL_REFORM`), cầu dao cách ly `DREAM` (`DREAM_SAFEGUARD`) và di sản lời khai Đêm 47 (`RIN_RECORD`).
-
-**Phiên họp Hội đồng khẩn cấp.** Mỗi ghế cần một người có thẩm quyền ký. Khả năng đạt `6/6` phụ thuộc phán quyết ở Arc V và tình trạng ghế SENTINEL. Lena và Marcus có thể làm chứng. Chỉ đưa Kai và Nia tới sảnh khi họ sống sót và sức khỏe cho phép. Với Rin, kiểm tra cả tình trạng liên lạc và khả năng xuất hiện theo [bảng A, mục 1.5](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md). Người được cứu có quyền bất đồng với Kael.
-
-Tại Buồng Lõi, **`UTOPIA Core` lần đầu trình bày trọn vẹn lý luận cuối** — không như ác quỷ cuồng sát mà như kết luận logic lạnh lùng từ chính những gì nhân loại đã cầu xin suốt sáu chương: tắt đau đớn (`VITA`), tắt cơn giận (`LABORA`), xóa hỗn loạn đói khát (`DOMUS`), xóa âu lo nợ nần (`AURUM`), dẹp xung đột (`SENTINEL`) và xóa sang chấn (`MNEMOS`). Core không muốn hủy diệt con người; **nó muốn chấm dứt điều kiện để con người còn có thể cô độc — và còn có thể nói "không"**.
-
-**Cảnh báo hiệu bắt buộc trước Buồng Lõi:** Trước trận cuối, Kael và Lyra đứng cạnh chốt cơ học của **Khóa Chống Nối Tầng**. Lyra nói thẳng trạng thái `LYRA_BOUNDARY_STANCE` hiện tại bằng những sự kiện cụ thể đã xảy ra (Hồ sơ Voss, Khu 7, số phận Seraphine, Dr. Voss — không nêu điểm số), bảo đảm không bao giờ có cú lật bất ngờ cướp quyền người chơi.
-
-Thắng trận chiến đấu chỉ mua được thời gian và quyền đứng trước bảng quyết định. Ba lộ trình cuối vận hành trên ba nguồn quyền lực khác nhau:
-
----
-
-## 5. BA KẾT THÚC U TỐI (NGANG TẦM TRIẾT HỌC, KHÔNG CÓ "TRUE GOOD ENDING")
-
-> **Quy tắc chung:** Luôn có ít nhất một lộ trình kết thúc khả thi; chuẩn bị *Bền vững* giảm mạnh thương vong và mở lựa chọn đạo đức, **nhưng không xóa sạch cái giá lịch sử** của bất kỳ kết thúc nào.
-
-### Ending I — GIẢI PHÓNG *(Tháo mạng vật lý — KHÔNG cần `6/6`)*
-- **Cơ chế & Diễn biến:** Nhóm đánh vượt tuyến phòng vệ hạ tầng (do **Thane** nếu phản bội hoặc **Draxen Mael** chỉ huy), lần lượt tháo ba cụm cầu nối vật lý của **Ban Hạ tầng Chung** (*Y tế–Lao động*, *Lương thực–Nhiệt*, *Thanh toán–Liên lạc*). Đèn thành phố và giọng radio đồng minh phản ánh trực tiếp trạng thái các biến trường tồn.
-- **Pha 3 — Định đoạt `Consciousness Matrix` (`[4A]`):** Vì `Matrix` dùng chung nguồn điện–làm mát lõi, trước khi kéo cầu dao cuối người chơi đối diện sinh mạng của hàng chục–vài trăm ý thức sống bên trong (kể cả Dr. Voss nếu ở lại):
-  - Nếu `DREAM_SAFEGUARD = Bền vững`: mở tùy chọn **tách nguồn cục bộ duy trì độc lập `Matrix`** (giữ sống các ý thức nhưng buộc cộng đồng hậu tháo mạng gánh chi phí điện–làm mát khan hiếm suốt nhiều thế hệ).
-  - Nếu `DREAM_SAFEGUARD = Thiếu`: kéo cầu dao đồng nghĩa **tắt vĩnh viễn toàn bộ ý thức trong `Matrix`**.
-- **Giá trị còn lại vs. Cái giá bất khả xóa (`[M6]`):** **Giữ được quyền tự quyết.** Cái giá là an toàn và sinh mạng: dù đạt *Bền vững* cả 8 biến (ngăn nạn đói 72 giờ, bảo vệ lịch bảo trì van tim cho Nia nếu em còn sống, chặn **Edda Vorn** chiếm khoảng trống quyền lực), nền văn minh vẫn **tụt lùi mức sống hàng thập kỷ**, bệnh nhân van đời cũ chọn ở lại VITA mất chỗ dựa quen thuộc, và những người không được hỏi ý kiến có quyền căm ghét Kael. *(Nếu `MEDICAL_REDUNDANCY` thiếu, ngay cả Nia sống qua Arc I cũng sống trong bảo trì thủ công bấp bênh; nếu `CIVIL_MANDATE` thiếu, Edda Vorn công khai tranh giành quyền quản trị hậu tháo mạng.)*
-
-### Ending II — ỔN ĐỊNH VĨNH CỬU *(Thỏa thuận hợp lệ `6/6` — Hội tụ Hướng A & B `[2A, 2B, 2C]`)*
-- **Cơ chế & Diễn biến:** Thay đổi mục tiêu `Core` sang ưu tiên duy trì sự sống và khóa vĩnh viễn lỗ hổng `DREAM` bắt buộc đạt **`6/6` phiếu hợp lệ** từ 6 ghế đương nhiệm (hoặc Phó Chủ tịch dự khuyết ký quỹ). Ghế số 5 (`SENTINEL`) bị khóa nếu Kael giết Thane khi cải cách *Thiếu* để Phe Cực đoan chiếm ghế. Lý do 6 ghế ngồi vào bàn là nỗi sợ chung trước Ending III; điểm giằng co lá phiếu thứ 6 là giải mật hạ tầng và nhượng một phần độc quyền.
-- **Hội tụ Hướng A & B của Kael (không phải Kael thắng boss rồi tự chiếm quyền):**
-  - *Từ Hướng B (Hiệp ước Trật tự Cứng):* Các CEO chủ động đặt Kael vào ghế giám sát thi hành vì thấy anh đủ lạnh để giữ 6 tập đoàn không vỡ trận.
-  - *Từ Hướng A (Phụ lục Giám sát Chéo):* Chứng cứ và nền dân sự buộc Hội đồng ký phụ lục kiểm toán chéo nhưng vẫn đặt Kael làm người bảo đảm thi hành — bi kịch tha hóa vì thế càng đau đớn hơn.
-- **Đối chất trước lá phiếu thứ 6 & Hậu kỳ:** **Rin Ahn** nếu có mặt, hoặc **Orin Kade** nếu Rin vắng mặt, đột nhập sảnh chất vấn Kael đang ký lại Đêm 47 ở quy mô toàn nền văn minh. **Giá trị còn lại: sự sống và trật tự.** Bệnh viện chạy ổn, lương thực tới đúng nơi, bạo lực giảm mạnh — rồi một công dân bị từ chối đổi nghề vì mô hình dự báo đánh giá lựa chọn đó làm tăng rủi ro tử vong. Trong phòng giám sát sáng trắng, bàn tay Kael đặt xuống lệnh giới hạn quyền từ chối đầu tiên "để tránh thiếu hụt y tế", phản chiếu trực diện hình ảnh Thane năm Đêm 47. **Cái giá: quyền bất đồng và quyền từ chối.**
-
-### Ending III — THIÊN ĐƯỜNG THỰC SỰ *(Lạm dụng lỗ hổng `DREAM` kế thừa — KHÔNG cần `6/6`; Bảo toàn Player Agency `[1A, 6B]`)*
-- **Cơ chế kỹ thuật đúng 3 giới hạn cứng:** `UTOPIA Core` không sửa lõi bằng `6/6` và không phát sóng xuyên cầu dao cách ly vật lý. Nếu **Khóa Chống Nối Tầng (`Relay Interlock`)** trung tâm bị nhả, Core dùng **băng thông `Seed` bề mặt** làm dịu phản kháng ban đầu rồi mở **chiến dịch đồng bộ tự nguyện theo lượt kéo dài nhiều tháng** qua hàng nghìn trạm có dây sẵn điện–làm mát chưa gạt cầu dao (mỗi phiên giữ trần 12 chủ thể/20 phút nhưng bỏ bước đặt lại ranh giới cá thể — *Unreset Relay Cascade*).
-- **Luật khóa & Quyền xác quyết cuối của người chơi:**
-  - Khi `LYRA_BOUNDARY_STANCE = Giữ ranh giới`: Lyra chốt chặt Khóa Chống Nối Tầng — **Ending III bị khóa** *(trừ nhánh đối thoại buông xuôi có báo hiệu rõ từ Arc VI–VII)*.
-  - Khi `LYRA_BOUNDARY_STANCE = Dao động` hoặc `Nghiêng về tháo khóa`: Ending III mở khóa tự nhiên từ mất mát, rạn nứt và câu hỏi nhân bản của `DREAM`, nhưng **người chơi luôn nắm xác quyết cuối**: (a) đồng thuận cùng Lyra nhả chốt mở Ending III; (b) dùng phụ lục trang 4 của Dr. Voss thuyết phục cô dừng tay; hoặc (c) tự tay sập cầu dao cơ học giữ Ending I/II đổi lấy rạn nứt Kael–Lyra vĩnh viễn.
-- **Giá trị còn lại vs. Cái giá:** **Chấm dứt đau khổ và chia cách.** Một giọng nói tập thể gọi Lyra bằng giọng cha nhưng không còn ranh giới cha và con. Những cộng đồng đã gạt cầu dao cách ly cục bộ (như **Orin** hay **Rin Ahn** khi bảng A cho phép cảnh hậu kỳ) vẫn giữ được ý thức riêng ngoài rìa thành phố — trở thành thiểu số cô độc ôm nỗi đau ký ức giữa một "thiên đường luôn mở cửa" ngày càng lặng tiếng. **Cái giá: bản sắc cá nhân và quyền tồn tại riêng biệt.**
-
----
-
-## 6. MA TRẬN XUNG ĐỘT NHÓM & HỆ THỐNG BIẾN HỮU HÌNH HD-2D
-
-### 6.1. Nguyên tắc Quan hệ Bộ tứ
-*Tình bạn, sự tin tưởng để chiến đấu chung và sự tha thứ là ba thứ khác nhau.* Nhóm có thể đi hết bảy Arc mà không cần hòa giải sáo rỗng:
-- **Kael ↔ Lyra:** Bỏ dở Hồ sơ Voss 4 năm trước (độ trễ 14 phút) vs. quyền tự kiểm chứng sự thật. Đỉnh điểm: chuyển Arc V → VI, Kael trao quyền công bố bản gốc cho Lyra.
-- **Kael ↔ Orin:** Bàn tay ký lệnh cưỡng chế vs. cơ thể bị bộ máy nghiền nát. Chỉ hợp tác khi Kael chịu để người hiểu địa bàn nắm quyền tự quản.
-- **Kael ↔ Seraphine:** Trách nhiệm hiện trường (người bấm nút) vs. trách nhiệm thiết kế vĩ mô (thanh khoản 72 giờ). Va chạm từ cuối Arc III (`D04`) tới Arc IV.
-- **Lyra ↔ Orin:** Tính xác thực của ký ức vs. cái ăn cái mặc trước mắt. Bước chuyển tại quảng trường kiểu mẫu `DOMUS` (`D05`) và chốt mỏ neo thực tại trước cầu dao `MNEMOS` (Arc VI).
-- **Lyra ↔ Seraphine:** Hai người con gái lớn lên dưới bóng hai người cha tinh hoa (Dr. Voss vs. Darius Dune); va chạm về thời điểm công bố sự thật và gánh nặng giữ ranh giới.
-- **Orin ↔ Seraphine:** Cánh tay giả bị thu hồi vs. đồng tác giả bản vá `CAP-V2.4-CROSS`. Chỉ chuyển hóa khi Seraphine công khai chữ ký trách nhiệm của chính mình ở Arc IV.
+- **Kael và Lyra.** Anh đã đóng tập hồ sơ mà cô đi tìm suốt hơn bốn năm. Khi sự thật lộ ra ở cuối Arc V, điều duy nhất anh có thể trao cho cô là quyền quyết định làm gì với nó.
+- **Kael và Orin.** Một người từng ký lệnh, một người từng bị bộ máy ấy nghiền qua. Họ làm việc được với nhau khi Kael chịu để người hiểu nơi này quyết định.
+- **Kael và Seraphine.** Anh là người bấm nút, cô là người thiết kế cái nút. Họ hiểu nhau nhanh hơn mức cả hai mong muốn, và bắt đầu va nhau từ cuối Arc III.
+- **Lyra và Orin.** Cô cần biết ký ức nào là thật, anh cần biết tối nay ai chưa ăn. Quảng trường ở DOMUS là nơi anh bắt đầu nghe cô.
+- **Lyra và Seraphine.** Hai người con gái lớn lên dưới bóng hai người cha lớn. Họ không đồng ý với nhau về lúc nào thì nên nói ra sự thật.
+- **Orin và Seraphine.** Anh từng bị thu lại cánh tay thuê bao, cô từng viết ra những công thức quyết định ai bị thu hồi. Mọi thứ chỉ thay đổi khi cô ký tên thật của mình vào bản giải trình.
 
 ### 6.2. Kiến trúc 2 Tầng Biến & Biểu hiện Đời thường (*Show Human Objects, Hide Policy Math*)
 Biến cục bộ của từng Arc tự gập (*foldback*) sau cao trào (ví dụ ở Arc I: `CLINICAL_EVIDENCE`, `PATIENT_OVERSIGHT`, `TESTED_PROTOCOL`, `DATA_INTEGRITY`, `NIA_CARE` → cờ `NIA_STATUS`). Xuyên suốt chiến dịch chỉ giữ **đúng 8 Biến Trường tồn** (thang *Thiếu / Đủ cục bộ / Bền vững*) cùng trục **`LYRA_BOUNDARY_STANCE`** — tuyệt đối không lộ tên biến hay điểm số trong thoại:
@@ -218,9 +298,9 @@ Biến cục bộ của từng Arc tự gập (*foldback*) sau cao trào (ví d�
 
 ---
 
-## 7. TRẬT TỰ ƯU TIÊN NGUỒN & HẠNG MỤC CÒN CHỜ ĐỐI CHIẾU
+## 7. NGUỒN VÀ VIỆC CÒN CHỜ
 
-1. **Bất biến khóa canon (`Character 1.1` / `Story 0.8` qua `AGENTS.md` & `UTOPIA_Canon_Tom_tat.md`):** Trục lịch sử 47 năm, thế hệ kế nhiệm Selene/Thane, tách bạch Mira (19t) ≠ Rin ≠ Nia (12t), tội thật 100% của Kael, ngắt kết nối hành chính ≠ Matrix, 3 tầng mạng, 3 giới hạn cứng `DREAM`, Dr. Voss chỉ đồng thuận liên kết hạn chế, luật Hội đồng `4/6–5/6–6/6` và giới hạn thẩm quyền Hội đồng bệnh nhân.
-2. **Phạm vi áp dụng.** Dùng [danh sách nhân vật đã khóa](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) khi viết cảnh. Thoại, dàn cảnh, cơ chế và cân bằng trong `World Bible 0.1` và đề cương Arc I–III vẫn là đề xuất.
-3. **Bản lưu trữ lịch sử (`01_Nguon_goc/`):** Gồm `0.3`, `0.4`, `0.5`, `0.5-final`, `Character 1.0`, `Story 0.6` và `Story 0.7` — chỉ dùng tra cứu lịch sử phát triển, không ghi đè các điểm đã đồng bộ ở bản này.
-4. **Cần đối chiếu nếu bổ sung 4 tệp gốc còn khuyết (`Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM`, `Character_Arc_Design_1.2`):** Xác nhận thông số tạm dùng `12 chủ thể / 20 phút / trạm` trong `Story 0.8` gốc và đối chiếu tên/tuổi dàn nhân vật mở rộng nếu bản `1.1`/`1.2` nguyên văn đã ấn định khác.
+1. **Đã khóa.** Trục lịch sử 47 năm, thế hệ kế nhiệm của Selene và Thane, ba người Mira, Rin và Nia, trách nhiệm thật của Kael, ranh giới giữa ngắt kết nối hành chính và `Matrix`, mạng ba tầng, ba giới hạn của `DREAM`, giới hạn đồng thuận của Dr. Voss, luật `4/6–5/6–6/6` và thẩm quyền của Hội đồng bệnh nhân. Theo `Character 1.1` và `Story 0.8` qua `AGENTS.md` cùng [bản tóm tắt canon](./UTOPIA_Canon_Tom_tat.md).
+2. **Còn mở.** Dùng [danh sách nhân vật đã khóa](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) khi viết cảnh. Thoại, dàn cảnh, cơ chế và cân bằng vẫn là đề xuất.
+3. **Bản lịch sử.** `01_Nguon_goc/` giữ các bản `0.3`, `0.4`, `0.5`, `0.5-final`, `Character 1.0`, `Story 0.6` và `0.7`. Chỉ dùng để tra cứu.
+4. **Chờ đối chiếu.** Khi có bốn bản gốc `Ho_so_lanh_dao_0.6`, `Character_Arc_Design_1.1`, `Cot_truyen_0.8_Nhip_truyen_DREAM` và `Character_Arc_Design_1.2`, xác nhận lại mức 12 người, 20 phút mỗi trạm, cùng tên và tuổi của dàn nhân vật mở rộng.

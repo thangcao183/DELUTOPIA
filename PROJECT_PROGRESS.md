@@ -3,7 +3,7 @@
 > **Tên tựa game:** **DELUTOPIA** *(Delusion + Utopia)* · **Thế giới nội tại:** **`UTOPIA` / `UTOPIA Core`**  
 > **Thể loại:** Dark Science Fiction · Turn-Based JRPG (HD-2D / 2.5D)  
 > **Giai đoạn hiện tại** · Tiền sản xuất tự sự, giai đoạn 3 · Đã có đề cương 3/7 Arc.
-> **Cập nhật lần cuối:** `29-12-2026` · **Mốc Git gần nhất:** `4c816f3` (`main`)
+> **Cập nhật lần cuối:** `29-12-2026` · **Mốc Git gần nhất:** `67aadd8` (`main`)
 > **Hậu kiểm canon (`python3 tools/check_utopia.py`):** `25 tệp, 0 ERROR, 0 WARNING`
 
 ---
@@ -14,7 +14,7 @@
 |---|---:|---|---|
 | **0. Quy chuẩn, lưu trữ & công cụ kiểm định** | `100%` | Hoàn tất | `AGENTS.md`, `CLAUDE.md`, 18 Agent Skills, `tools/check_utopia.py`, kho lưu trữ lịch sử `01_Nguon_goc/` (chỉ đọc). |
 | **1. Canon nền, Kiểm toán & Hồ sơ nhân vật 1.2** | `100%` | **Đã khóa ngày 29-12-2026** | Tác giả duyệt các bản vá nhân vật, hồ sơ 6 lãnh đạo và tên cùng vai trò của 16 nhân vật mở rộng. Đối chiếu 4 bản gốc khi có theo mục 4. |
-| **2. UTOPIA World Bible (`0.1`)** | `100%` | Hoàn tất bản tiền sản xuất | Đủ 5 tập chuyên đề + mục lục tra cứu sản xuất (`00_INDEX`). |
+| **2. UTOPIA World Bible (`0.2`)** | `100%` | Hoàn tất bản tiền sản xuất | Đã viết lại 5 tập và mục lục ngày 29-12-2026. Các phần mở rộng mới vẫn là đề xuất `0.1`. |
 | **3. Scene Outline 7 Arc (`0.1` [ĐỀ XUẤT])** | `43%` *(3/7 Arc)* | Đang triển khai | Xong Arc I (`VITA`), Arc II (`LABORA`), Arc III (`DOMUS`); còn Arc IV–VII. |
 | **4. Kịch bản cảnh chi tiết (Scene Script)** | `~5%` | Chưa triển khai đại trà | Hiện có bản lưu 8 cảnh hồi tưởng `Đêm 47`; chưa viết thoại chi tiết cho Arc I–VII. |
 | **5. GDD, Đặc tả hệ thống & Hội thoại (Ink/Yarn/JSON)** | `0%` | Chưa bắt đầu | Thực hiện sau khi chốt khung Scene Outline và vòng thử trên giấy (paper playtest). |
@@ -31,7 +31,7 @@
 |---|---|---|
 | Quy chuẩn tự sự, bất biến canon & chọn skill | [AGENTS.md](./AGENTS.md) · [CLAUDE.md](./CLAUDE.md) | Đang áp dụng |
 | Bản ghi nhớ tra cứu canon | [UTOPIA_Canon_Tom_tat.md](./04_Tong_hop/UTOPIA_Canon_Tom_tat.md) | Đang áp dụng |
-| Cốt truyện tổng thể hợp nhất (đồng bộ `0.6`, `0.7`, `1.2` & Arc I–III) | [DELUTOPIA_Cot_truyen_Tong_the.md](./04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md) | Hoàn tất bản tổng hợp duy nhất |
+| Cốt truyện tổng thể hợp nhất (đồng bộ `0.6`, `0.7`, `1.2` & Arc I–III) | [DELUTOPIA_Cot_truyen_Tong_the.md](./04_Tong_hop/DELUTOPIA_Cot_truyen_Tong_the.md) | Hoàn tất bản tổng hợp duy nhất. Đã viết lại lời kể ngày 29-12-2026, dữ liệu kỹ thuật dồn về cuối mỗi Arc |
 | Hồ sơ 6 Lãnh đạo Hội đồng UTOPIA (mục lục + 6 tệp rời, đã duyệt `[ĐỀ XUẤT MỞ RỘNG]`) | [00_INDEX_Ho_so_Lanh_dao.md](./04_Tong_hop/Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md) | Đã khóa 6 hồ sơ. Chờ đối chiếu bản gốc `Ho_so_lanh_dao_0.6` khi có. |
 | Lưu trữ bản thảo lịch sử (`0.3`–`1.0`, gồm `0.6` & `0.7`) | `01_Nguon_goc/` | Lưu trữ *(read-only)* |
 | Công cụ kiểm định canon tự động (Python 3) | [tools/check_utopia.py](./tools/check_utopia.py) · [tools/README.md](./tools/README.md) | Hoạt động (`0 ERROR / 0 WARNING`) |
@@ -44,6 +44,7 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 | Hạng mục | Tệp | Trạng thái |
 |---|---|---|
 | Tổng kiểm toán cốt truyện `1.2` & lưu trữ báo cáo cũ | [UTOPIA_Kiem_toan_Cot_truyen_1.2.md](./03_Phan_tich_danh_gia/UTOPIA_Kiem_toan_Cot_truyen_1.2.md) · `03_Phan_tich_danh_gia/Luu_tru_truoc_1.2.zip` | Hoàn tất kiểm toán |
+| Sáu quyết định cốt truyện, tám câu hỏi nhỏ và hai quyết định World Bible | [UTOPIA_Quyet_dinh_can_chot_29-12-2026.md](./03_Phan_tich_danh_gia/UTOPIA_Quyet_dinh_can_chot_29-12-2026.md) | Đã duyệt và áp dụng tất cả |
 | Quyết định giai đoạn 1 và danh sách nhân vật | [00_TONG_HOP_Character_Arc_1.2_De_xuat.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) | Đã khóa trong phạm vi trên |
 | Hồ sơ Kael Ryn & Lyra Voss | [01_Ho_so_Kael_Lyra.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/01_Ho_so_Kael_Lyra.md) | Đã vá & đồng bộ Khu 9 |
 | Hồ sơ Orin Kade & Seraphine Dune | [02_Ho_so_Orin_Seraphine.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md) | Đã tách điều kiện bảo vệ ở Đường 2 và kiểm tra việc chuyển sổ sang Arc V |
@@ -51,16 +52,16 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 | Đào sâu Mara Quell, Ilyana Sorell & Hội đồng | [04_Dao_sau_Mara_Ilyana_va_Hoi_dong.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/04_Dao_sau_Mara_Ilyana_va_Hoi_dong.md) | Đã vá đồng bộ |
 | Ma trận Boss cảm xúc 7 Arc & Biến 2 tầng HD-2D | [05_Boss_Cam_xuc_va_Bieu_hien_Bien.md](./02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md) | Đã rà 18 tổ hợp của Rin, 3 trạng thái của Thane và quyền ký ghế số 5 |
 
-### 2.3. UTOPIA World Bible (`0.1`)
+### 2.3. UTOPIA World Bible (`0.2`)
 
 | Tập | Nội dung | Tệp | Trạng thái |
 |---|---|---|---|
-| Mục lục | Hướng dẫn tra cứu theo vai trò sản xuất | [00_INDEX_UTOPIA_World_Bible.md](./04_Tong_hop/World_Bible/00_INDEX_UTOPIA_World_Bible.md) | Hoàn tất `0.1` |
-| Tập 1 | Lịch sử, niên biểu Năm -12 → 47 & Downtime Calendar | [01_Lich_su_va_Dong_thoi_gian.md](./04_Tong_hop/World_Bible/01_Lich_su_va_Dong_thoi_gian.md) | Hoàn tất `0.1` |
-| Tập 2 | Công nghệ, Hạt giống, Mạng 3 tầng & `DREAM` | [02_Cong_nghe_Mang_va_DREAM.md](./04_Tong_hop/World_Bible/02_Cong_nghe_Mang_va_DREAM.md) | Hoàn tất `0.1` |
-| Tập 3 | Địa lý 4 tầng, 7 địa điểm HD-2D & Bản đồ phe phái | [03_Dia_ly_Xa_hoi_va_Phe_phai.md](./04_Tong_hop/World_Bible/03_Dia_ly_Xa_hoi_va_Phe_phai.md) | Hoàn tất `0.1` |
-| Tập 4 | Thể chế Hội đồng (`4/6–5/6–6/6`) & Kinh tế 6 tập đoàn | [04_Hoi_dong_va_Kinh_te_6_Tap_doan.md](./04_Tong_hop/World_Bible/04_Hoi_dong_va_Kinh_te_6_Tap_doan.md) | Hoàn tất `0.1` |
-| Tập 5 | Từ điển thuật ngữ, đạo cụ, triệu chứng Core & HD-2D | [05_Tu_dien_HD2D_va_Doi_song.md](./04_Tong_hop/World_Bible/05_Tu_dien_HD2D_va_Doi_song.md) | Hoàn tất `0.1` |
+| Mục lục | Hướng dẫn tra cứu theo vai trò sản xuất | [00_INDEX_UTOPIA_World_Bible.md](./04_Tong_hop/World_Bible/00_INDEX_UTOPIA_World_Bible.md) | Hoàn tất `0.2` |
+| Tập 1 | Lịch sử, niên biểu Năm -12 → 47 & Downtime Calendar | [01_Lich_su_va_Dong_thoi_gian.md](./04_Tong_hop/World_Bible/01_Lich_su_va_Dong_thoi_gian.md) | Hoàn tất `0.2` |
+| Tập 2 | Công nghệ, Hạt giống, Mạng 3 tầng & `DREAM` | [02_Cong_nghe_Mang_va_DREAM.md](./04_Tong_hop/World_Bible/02_Cong_nghe_Mang_va_DREAM.md) | Hoàn tất `0.2` |
+| Tập 3 | Địa lý 4 tầng, 7 địa điểm HD-2D & Bản đồ phe phái | [03_Dia_ly_Xa_hoi_va_Phe_phai.md](./04_Tong_hop/World_Bible/03_Dia_ly_Xa_hoi_va_Phe_phai.md) | Hoàn tất `0.2` |
+| Tập 4 | Thể chế Hội đồng (`4/6–5/6–6/6`) & Kinh tế 6 tập đoàn | [04_Hoi_dong_va_Kinh_te_6_Tap_doan.md](./04_Tong_hop/World_Bible/04_Hoi_dong_va_Kinh_te_6_Tap_doan.md) | Hoàn tất `0.2` |
+| Tập 5 | Từ điển thuật ngữ, đạo cụ, triệu chứng Core & HD-2D | [05_Tu_dien_HD2D_va_Doi_song.md](./04_Tong_hop/World_Bible/05_Tu_dien_HD2D_va_Doi_song.md) | Hoàn tất `0.2` |
 
 ### 2.4. Bộ Hồ Sơ 6 Lãnh Đạo Hội Đồng UTOPIA (`04_Tong_hop/Ho_so_Lanh_dao/`)
 
@@ -100,7 +101,11 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 2. **Phần triển khai còn mở sau khi khóa giai đoạn 1**
    - Cảnh, thoại mẫu, số lượt, cơ chế chiến đấu và cân bằng `0.1` vẫn là đề xuất. Đối chiếu [bản ghi nhớ canon](./04_Tong_hop/UTOPIA_Canon_Tom_tat.md) trước khi sửa.
    - Khi thử Arc IV, kiểm tra riêng bản sao đã gửi và sổ thu hồi sau biến cố. Khi thử Arc VII, kiểm tra Rin có thể đến sảnh hay không và người nào có quyền ký ghế SENTINEL.
-3. **Thử nghiệm trên giấy (Paper Playtest) trước khi viết thoại chi tiết:**
+3. **Để mở tới khi viết cảnh**
+   - Arc V: ai mở két của Thane khi ông chết hoặc không chịu hợp tác.
+   - Arc VII: xử lý những ý thức trong `Matrix` không kịp trả lời ở phiên cuối.
+   - World Bible `0.2`: tác giả đọc và chọn giữ hay bỏ các đề xuất mới gồm dân số, Bên Ngoài, tuổi cấy `Seed` 14, người bị đình chỉ hết được làm dịu cảm xúc và mục đời sống một ngày.
+4. **Thử nghiệm trên giấy (Paper Playtest) trước khi viết thoại chi tiết:**
    - Arc II (`LABORA`): chạy thẻ giấy `P04 → B03 → C03 → D01`.
    - Arc III (`DOMUS`): chạy sơ đồ 2 tầng lưới sắt, ngân sách 5 thẻ ca và 6–8 lượt trận sân kho (`B01 → C01–C04`).
 
@@ -108,6 +113,7 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 
 ## 5. Kế Hoạch Ưu Tiên Tiếp Theo
 
+- [x] **Bước 0 — Chốt sáu phương án và tám chi tiết nhỏ** ngày 29-12-2026 và áp dụng vào bản thảo.
 - [ ] **Bước 1 — Rà soát sâu Arc II (`LABORA`):** Kiểm tra nhịp thương lượng, cân bằng trận Kors Venn và khớp nối `Arc I → Arc II → Arc III` tương tự vòng rà soát Arc III.
 - [ ] **Bước 2 — Lập Scene Outline `0.1` cho Arc IV (`AURUM`):** Trọng tâm Seraphine vào đội combat, tiệm Marcus, `Sora Lin`, trận 3 Trụ Thanh toán với `Corvus Bell`, biến `CLEARING_BRIDGE`, Mảnh 2 Hồ sơ Voss và ma trận 7 trường hợp số phận Seraphine.
 - [ ] **Bước 3 — Lập Scene Outline `0.1` cho Arc V (`SENTINEL`) & Arc VI (`MNEMOS`):** Khớp 18 tổ hợp Rin / 3 trạng thái Thane, bản cứng Hồ sơ Voss (độ trễ 14 phút), đối chất Kael–Lyra và trận 2 giai đoạn với `Solen Vane` + Dr. Voss.
@@ -130,3 +136,7 @@ Ngày 29-12-2026, tác giả duyệt các bản vá nhân vật 1.2, sáu hồ s
 | `29-12-2026` | `e53722c` | Áp dụng toàn bộ `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]` cho 4 CEO (`Selene`/`Garrick`/`Darius`/`Thane`) và tách thành bộ 7 tệp rời `04_Tong_hop/Ho_so_Lanh_dao/` (`00_INDEX` + `01`–`06`, thay bản gộp tạm; không thay thế bản gốc khuyết `Ho_so_lanh_dao_0.6`); hậu kiểm `python3 tools/check_utopia.py` đạt `25 tệp, 0 ERROR, 0 WARNING`. |
 | `29-12-2026` | Dọn `README_BAT_DAU.md` | Xóa tệp `README_BAT_DAU.md` theo yêu cầu người dùng và dọn toàn bộ liên kết/tham chiếu trỏ sang `PROJECT_PROGRESS.md` trên `AGENTS.md`, `PROJECT_PROGRESS.md`, `04_Tong_hop/` và `02_Kich_ban_hien_co/`. |
 | `29-12-2026` | Hoàn tất giai đoạn 1 | Khóa bản vá nhân vật `1.2`, 6 hồ sơ lãnh đạo và 16 tên cùng vai trò theo xác nhận của tác giả. Đồng bộ `AGENTS.md`, `Character_Arc_1.2_De_xuat/`, Arc I và `04_Tong_hop/`. Rà các nhánh Seraphine, Rin và Thane. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Bốn bản gốc chờ đối chiếu khi có. |
+| `29-12-2026` | Sửa mâu thuẫn và văn phong | Sửa các chỗ lệch nguồn về trận Kors, phiếu mở kho Arc III, giờ cạn nhiệt Khu 9, vai trò Solen Vane, thoại Seraphine và tổng lịch chiến dịch (nay ~3,5–5 tháng). Viết lại lời kể của `DELUTOPIA_Cot_truyen_Tong_the.md` và đề cương Arc I–III, giữ nguyên bảng, luật chơi và điều kiện nhánh. Soạn `UTOPIA_Quyet_dinh_can_chot_29-12-2026.md`. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
+| `29-12-2026` | Chốt sáu quyết định cốt truyện | Tác giả duyệt 1A, 2B, 3A, 4A, 5A, 6A. Đồng bộ canon tóm tắt, cốt truyện tổng thể, đề cương Arc II–III, gói nhân vật `1.2`, hồ sơ lãnh đạo và World Bible. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
+| `29-12-2026` | Chốt tám chi tiết nhỏ | Tác giả duyệt cả tám đề xuất ở mục 7 của tệp quyết định. Đồng bộ canon tóm tắt, cốt truyện tổng thể, Arc I, gói nhân vật `1.2`, hồ sơ Garrick, Darius, Thane và World Bible. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |
+| `29-12-2026` | World Bible `0.2` | Tác giả duyệt gói sửa World Bible. Viết lại 5 tập và mục lục, đổi cách ghi nguồn, sửa quyền phủ quyết, ghế của Draxen, nguồn điện của Core và lúc Seraphine biết Lệnh 7. Bổ sung dân số, Bên Ngoài và đời sống dưới nhãn đề xuất. Đồng bộ hồ sơ lãnh đạo, gói nhân vật `1.2`, canon tóm tắt, cốt truyện tổng thể và tệp quyết định. `python3 tools/check_utopia.py` đạt 25 tệp, 0 lỗi, 0 cảnh báo. Chưa commit. |

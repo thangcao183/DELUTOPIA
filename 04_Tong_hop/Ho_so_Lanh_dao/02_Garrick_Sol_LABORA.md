@@ -22,7 +22,7 @@
 | **Biến Trường tồn liên quan** | `LABOR_AUTONOMY` *(thay cho tên mã cũ có dấu gạch chéo)* | `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]` |
 
 **Quỹ đạo lên nắm quyền `[ĐỀ XUẤT 1.2]` + `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`:**  
-Sửa lỗi bản lịch sử `1.0` từng tự mâu thuẫn khi ghi Garrick "đã nghỉ hưu" trong khi vẫn cầm quyền ở Arc II–VII. Garrick đi lên từ công nhân máy dập và đại diện công đoàn xưởng, được đưa vào tầng quản lý sau **khủng hoảng năng suất Năm +22** (lúc ~40–42 tuổi). Chính danh của ông đến từ bàn tay chai dầu máy và khả năng thương lượng giữ lò ép không tắt nguội.
+Sửa lỗi bản lịch sử `1.0` từng tự mâu thuẫn khi ghi Garrick "đã nghỉ hưu" trong khi vẫn cầm quyền ở Arc II–VII. Garrick đi lên từ công nhân máy dập và đại diện công đoàn xưởng, được đưa vào ban quản lý sau **khủng hoảng năng suất Năm +22** (lúc ~40–42 tuổi), rồi vài năm sau mới ngồi ghế Tổng giám đốc. Chính danh của ông đến từ bàn tay chai dầu máy và khả năng thương lượng giữ lò ép không tắt nguội.
 
 ---
 
@@ -31,7 +31,7 @@ Sửa lỗi bản lịch sử `1.0` từng tự mâu thuẫn khi ghi Garrick "đ
 > **“Cái xưởng này tắt lò một đêm thì cả trăm cuốn sổ lý tưởng cũng chẳng trả nổi tiền học tháng sau cho con thợ hàn.”** `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`
 
 **Vết thương đời tư — Cuộc đình công nguội lò `Năm +22` `[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`:**  
-Mùa đông `Năm +22`, một cuộc đình công tự phát kéo dài chín ngày làm đông cứng lò ép chính tại phân khu xưởng nơi Garrick làm tổ trưởng. `AURUM` lập tức khóa tín dụng bảng lương toàn phân khu; **hơn sáu trăm gia đình công nhân** bị cắt trợ cấp nhà ở ngay trong mùa lạnh. Gia đình người thầy đứng máy cùng tổ với ông bị đẩy thẳng xuống tầng nợ Cấp 0 và không bao giờ quay lại xưởng được nữa. Khi bước lên ghế chuyển giao của `LABORA`, Garrick mang theo lời thề duy nhất: **lò ép không bao giờ được tắt nguội lần nữa, và người đứng máy phải mang về nhà nhiều tiền hơn thời cha ông ta.**
+Mùa đông `Năm +22`, một cuộc đình công tự phát kéo dài chín ngày làm đông cứng lò ép chính tại phân khu xưởng nơi Garrick làm tổ trưởng. `AURUM` lập tức khóa tín dụng bảng lương toàn phân khu; **hơn sáu trăm gia đình công nhân** bị cắt trợ cấp nhà ở ngay trong mùa lạnh. Gia đình người thầy đứng máy cùng tổ với ông bị đẩy thẳng xuống tầng nợ Cấp 0 và không bao giờ quay lại xưởng được nữa. Ông vào ban quản lý sau mùa đông ấy. Vài năm sau, khi bước lên ghế chuyển giao của `LABORA`, Garrick mang theo lời thề duy nhất: **lò ép không bao giờ được tắt nguội lần nữa, và người đứng máy phải mang về nhà nhiều tiền hơn thời cha ông ta.**
 
 ---
 
@@ -59,7 +59,7 @@ Mùa đông `Năm +22`, một cuộc đình công tự phát kéo dài chín ng�
 
 - **Điểm vượt ranh giới:** Gắn thân thể người lao động vào điều khoản phạt trễ sản lượng tự động; cho phép nâng định mức ngầm kích hoạt phạt tổ thợ; phát hành gói làm phẳng cảm xúc qua `Seed` để dập phản kháng mà không truy hỏi rủi ro thần kinh dài hạn từ `MNEMOS`.
 - **Ba ranh giới tự nhận (tự thề không vượt):**
-  1. **Không bao giờ thôi vận động giãn nợ nâng cấp công nhân trước `AURUM`** (dù nhiều lần bị Darius phủ quyết) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
+  1. **Không bao giờ thôi vận động giãn nợ nâng cấp công nhân trước `AURUM`** (dù nhiều lần bị Darius từ chối) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
   2. **Không tự mời `SENTINEL` vũ trang vào sàn xưởng** khi còn thương lượng được — ghét cay tối hậu thư `4/6` 48 giờ của Thane dựng đèn đỏ ngoài cổng `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
   3. **Không xóa hoặc làm giả danh sách thương tích lao động** kể cả khi đàm phán đổ vỡ (`Arc II D01`) `[ĐỀ XUẤT 0.1]`.
 
@@ -71,7 +71,7 @@ Mùa đông `Năm +22`, một cuộc đình công tự phát kéo dài chín ng�
 |---|---|
 | **Dr. Selene Vey (`VITA`)** | Đồng minh gần gũi về phúc lợi công nhân (Garrick cần `VITA` chữa thợ; Selene cần linh kiện). Ma sát khi Garrick đòi mở rộng nâng cấp nhanh hơn ngưỡng kiểm soát lâm sàng. |
 | **Mara Quell (`DOMUS`)** | Đối thủ tài nguyên trực diện trong **Ban Hạ tầng Chung**: đòi ưu tiên khẩu phần/điện cho công nhân ca đêm & kỹ sư **Kai**, dọa rút tổ bảo trì điện–lạnh khỏi Khu 7 ở Arc III. |
-| **Darius Dune (`AURUM`)** | Chủ nợ nắm cổ họng `LABORA` — phủ quyết mọi đề nghị giãn nợ nâng cấp; cú treo bảng lương 6 giờ ở Arc IV làm tê liệt ca đêm của Garrick. |
+| **Darius Dune (`AURUM`)** | Chủ nợ nắm cổ họng `LABORA` — từ chối mọi đề nghị giãn nợ nâng cấp; cú treo bảng lương 6 giờ ở Arc IV làm tê liệt ca đêm của Garrick. |
 | **Thane Arkwright (`SENTINEL`)** | Quan hệ đề phòng gay gắt — ghét việc Thane dựng rào đèn đỏ hệt Đêm 47 ngoài cổng xưởng với dự thảo `4/6` ép đàm phán trong 48 giờ. |
 | **Ilyana Sorell (`MNEMOS`)** | Hợp tác kỹ thuật thực dụng (gói cảm xúc bề mặt `Seed` giúp giảm tai nạn & đình công), không biết gì về hậu trường `Matrix` hay `DREAM` của bà. |
 | **Dàn đối trọng Arc II** | **Orin Kade** (nhận ra dáng đứng cũ của Orin ở `A05`); **Lena** (công nhân nâng cấp làm 3 ca nuôi con học trường tốt); **Kors Venn** `[ĐỀ XUẤT]` (tổ trưởng ca ép, boss cảm xúc Arc II); **Taro Vance** `[ĐỀ XUẤT]` (cựu đấu sĩ nạn nhân của Orin, giữ tách biệt với boss); **Dren Kolar** `[ĐỀ XUẤT]` (thợ trẻ nhận bàn giao đình công rồi trượt lỗi); **Rin Ahn** (`~22–24t`, phe Cấp Tiến buộc Kael công khai Đêm 47 tại bàn phát thanh `B02`); **Edda Vorn** (phe Tiếp Quản rình bảng công & quỹ khấu trừ ở `B04`) *(lưu ý đội hình: Seraphine chỉ hỗ trợ phân tích hợp đồng từ xa ở Arc II, chưa đứng trong đội chiến đấu)*. |
@@ -82,7 +82,7 @@ Mùa đông `Năm +22`, một cuộc đình công tự phát kéo dài chín ng�
 
 - **Arc II (`LABORA` — Thương lượng):**
   - *A05:* Kéo ghế thép sát kính nhìn xuống sàn ép, đặt hai tập bảng lương trước/sau khung trợ lực trước mặt **Lena** và **Orin**.
-  - *B03 → C03 → D01:* Khi Lena để trống ô tiền học, **Orin** tự cắt mạch khung trợ lực cứu vai **Kors Venn** mà không đánh sập lò, và hai tổ đặt bảng ca đôi tự gánh giờ nghỉ có trả công lên bàn — Garrick chấp nhận **tách dừng khung khỏi dừng lò và giữ quyền xem lương minh bạch** (`LABOR_AUTONOMY`). Nếu đàm phán vỡ và phải gọi `SENTINEL`, kịch bản buộc cho thấy **nghị quyết `4/6` hợp lệ** trước khi lưới chắn tiến qua cổng `[ĐỀ XUẤT 0.1]`.
+  - *B03 → C03 → D01:* Khi Lena để trống ô tiền học, **Kael** ngắt riêng mạch khung trợ lực, **Orin** rút chốt khỏi vai **Kors Venn**. Lò vẫn giữ nhiệt. Hai tổ đặt bảng ca đôi tự gánh giờ nghỉ có trả công lên bàn — Garrick chấp nhận **tách dừng khung khỏi dừng lò và giữ quyền xem lương minh bạch** (`LABOR_AUTONOMY`). Nếu đàm phán vỡ và phải gọi `SENTINEL`, kịch bản buộc cho thấy **nghị quyết `4/6` hợp lệ** trước khi lưới chắn tiến qua cổng `[ĐỀ XUẤT 0.1]`.
 - **Arc III (`DOMUS` — Tác nhân kép `[M2]`):** Cảnh báo thiếu van bơm thủy canh từ Arc II và độ trễ nâng cấp an toàn dây chuyền (tích tụ trong 4–6 tuần) cộng hưởng với bão lạnh ngoại sinh và sổ đóng băng `DOMUS` kích nổ khủng hoảng Khu 7. Garrick tranh chấp chia 2 làn khẩu phần với Mara và dọa rút tổ bảo trì điện–lạnh **Ban Hạ tầng Chung** `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc IV (`AURUM`):** Bị cú *"tạm ngưng xác nhận thanh toán 6 giờ"* của Darius làm treo bảng lương ca đêm, buộc lên sóng ép nhóm Seraphine dựng **`CLEARING_BRIDGE`** 4 mắt xích trước khi đụng sổ nợ `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc VII & 3 Kết thúc U tối:** Giữ ghế số 2 (hoặc Phó Chủ tịch vận hành dự khuyết theo điều lệ nội bộ).

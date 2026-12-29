@@ -33,24 +33,24 @@
 
 ### P01 — Chừa cho tôi một chỗ · Quầy giao ca
 
-Tiếng máy dập ở cuối Arc I nối sang tiếng bấm thẻ. Vẫn người thợ có cánh tay giả hỏng ấy. Anh nhờ Kael giữ chỗ trong hàng rồi chạy qua cửa kính bên cạnh. Con anh đang đợi để được buộc lại dây giày.
+Tiếng máy dập ở cuối Arc I nối sang tiếng bấm thẻ. Vẫn là người thợ có hai ngón tay giả bị kẹt hôm nọ. Anh đang đứng trong hàng chờ vào ca, mắt cứ liếc qua cửa kính bên cạnh, nơi con anh đợi bố buộc lại dây giày. Thấy Kael, anh nhờ giữ chỗ hộ rồi chạy đi ngay, không kịp nghe trả lời.
 
 **Chơi.** Giữ chỗ bằng cách cầm hộ thẻ giấy, hoặc hỏi người sau xem có thể đổi lượt. Máy chỉ nhận bàn tay của chính người thợ. Nếu hàng đi qua, anh vẫn vào được ở lượt kế nhưng mất phần ăn nóng. Khi trở lại, anh dùng răng kéo găng qua hai ngón tay kẹt.
 
 > **Kael** — Anh bảo muốn xin nghỉ mà.  
 > **Người thợ** — Tôi xin nghỉ chiều thứ năm. Anh gạch tên tôi cả tuần rồi.
 
-Người chơi tự tẩy nét chì trên bảng nháp. Vệt lõm còn nguyên. Kael ghi tên mình vào ô người liên hệ. Mục tiêu đầu tiên hiện lên *Tìm người thay nửa ca thứ năm*.
+Đó là nét gạch của chính Kael. Anh đã tưởng mình đang giúp. Người chơi tự tay tẩy nét chì trên bảng nháp, nhưng vệt lõm vẫn còn trên giấy. Lần này Kael hỏi trước, rồi ghi tên mình vào ô người liên hệ. Mục tiêu đầu tiên hiện lên: *Tìm người thay nửa ca thứ năm*.
 
 ### P02 — Ba con ốc trước giờ ca đêm · Cầu thang khu trọ · Đời thường
 
-Orin thay chốt cửa cho một bà cụ. Bà thử mở từ bên trong rồi bắt anh ra ngoài thử lại. Người chơi chọn khớp mới Kael mang tới hoặc giữ khớp cũ. Orin xoay khớp mới để lộ hàng chân tiếp điểm nối mạng và trả lại. Nếu người chơi đã chọn đồ cũ, anh nhờ Kael đỡ tấm ốp tay trái.
+Orin đã hẹn quay lại thay hẳn cái chốt cho bà cụ, và anh giữ lời. Bà thử mở từ bên trong, gật đầu, rồi bắt anh ra ngoài thử lại lần nữa. Người chơi chọn khớp mới Kael mang tới hoặc giữ khớp cũ. Nếu là khớp mới, Orin xoay nó dưới đèn, để lộ hàng chân tiếp điểm nối mạng, rồi đưa trả Kael mà không trách gì. Nếu người chơi đã chọn đồ cũ, anh nhờ Kael đỡ tấm ốp tay trái.
 
-**Khoảnh khắc.** Siết hai con ốc thì dễ. Con thứ ba rơi lọt khe bậc. Bà cụ dùng nam châm trên cửa tủ lấy hộ. Khi Orin đọc mã ca trên tờ giấy, anh nhận ra dấu của Phân xưởng Ép 4. Anh đồng ý dẫn đường tới cổng kho.
+**Khoảnh khắc.** Hai con ốc đầu siết xong rất nhanh. Con thứ ba rơi lọt khe bậc thang, và cả hai người đàn ông cùng quỳ xuống tìm cho tới khi bà cụ lấy nam châm trên cửa tủ ra hút nó lên. Lúc ấy Kael mới chìa tờ giấy ca của người thợ. Orin đã nhận ra dấu Phân xưởng Ép 4 từ hôm ở quầy thanh toán. Anh chỉ lật tìm giờ mở cổng kho. “Cổng bên này đóng sớm hơn cổng chính.” Nói rồi anh cất cờ-lê, đi trước.
 
 ### P03 — Cốc trà bên phải · Cổng kho
 
-Taro Vance xoay cốc trà qua bên trái bằng cổ tay gần như bất động. Orin đưa tay về phía nẹp vai lệch. Taro kéo ghế lùi một chút.
+Người giữ cổng kho là Taro Vance. Cổ tay anh gần như không cử động được, nên anh dùng cả cẳng tay để xoay cốc trà từ bên phải sang bên trái. Orin nhìn chiếc nẹp vai lệch và đưa tay ra theo thói quen của người thợ. Bên vai ấy hỏng vì Orin. Taro kéo ghế lùi lại một chút.
 
 > **Taro** — Cậu sửa xong thì mai cậu đi. Hôm nó kẹt lại, tôi gọi ai?  
 > **Orin** — Tôi để địa chỉ.  
@@ -60,19 +60,19 @@ Taro Vance xoay cốc trà qua bên trái bằng cổ tay gần như bất độ
 
 ### P04 — Bảng ca có hai mặt · Nhà thay đồ
 
-Lena chỉ mặt trước bảng. Lương tăng ca trả học phí cho con. Dren Kolar lật mặt sau. Người nghỉ vì đau vai bị trừ sản lượng vào cả tổ. Kors đẩy qua một chiếc móc áo còn trống của người thợ P01.
+Trong nhà thay đồ, ai cũng muốn Kael nhìn vào phần bảng của mình. Lena chỉ mặt trước, nơi lương tăng ca đang trả học phí cho con cô. Dren Kolar lật mặt sau, nơi một người nghỉ vì đau vai kéo theo cả tổ bị trừ sản lượng. Cả hai đều nói đúng. Kors không tham gia. Anh chỉ đẩy qua một chiếc móc áo còn trống, móc của người thợ ở P01.
 
 **Chơi.** Thử đặt thẻ thay ca trên bản nháp cho chiều thứ năm. Chuyển người giữa hai tổ làm vị trí bên máy ép thiếu thợ có chứng nhận. Lena gạt thẻ ra. Dren đề nghị dừng cả tổ. Người chơi nhận hai việc có thể làm theo thứ tự bất kỳ ở A01–A02. Bảng giữ cả hai yêu cầu trên màn hình.
 
 ### A01 — Một khuôn đủ hai tay · Sàn ép
 
-Kors cho thử một lượt ghép khuôn nguội. Một người giữ chốt, một người căn dấu. Orin làm nhanh một mình nhưng không thể kiểm tra mặt khuất. Đổi vị trí để Lena giữ chốt, người chơi thấy vết nứt. Phế phẩm giảm khi thợ được đổi tay.
+Kors không tin người ngoài hiểu được việc ở đây qua một tấm bảng, nên bắt họ làm thử. Một lượt ghép khuôn nguội, một người giữ chốt, một người căn dấu. Orin làm một mình rất nhanh, tay anh vẫn nhớ việc, nhưng có một mặt khuất mà anh không thể tự kiểm tra. Khi Lena vào giữ chốt, người chơi thấy vết nứt nằm đúng ở đó. Phế phẩm giảm khi thợ được đổi tay.
 
 **Đầu ra.** Lena cho mượn bảng phân công cũ nếu người chơi hỏi trước khi sao. Nếu cô giữ bản gốc, Lyra vẽ lại sơ đồ không tên, Lena xác nhận tại chỗ. Cả hai đường mở cách bố trí kíp thay ở B03. Kors chỉ nút dừng riêng của khung trợ lực và cần tổng ở hai đầu sàn.
 
 ### A02 — Ca đêm không đau · Phòng y tế
 
-Một thợ trẻ ngồi khâu lại tay áo. Máu thấm ra ngoài đường chỉ mới. Khi được hỏi anh có muốn nghỉ không, anh kéo áo sát mắt, ngạc nhiên vì vết kim đã xuyên qua cả da.
+Một thợ trẻ ngồi trong phòng y tế, chăm chú khâu lại tay áo rách. Máu thấm ra theo đường chỉ mới. Lyra hỏi anh có muốn nghỉ một lát không. Anh kéo ống tay lại sát mắt rồi mới thấy mũi kim đã đi xuyên qua da mình. Anh không kêu. Anh chỉ ngạc nhiên.
 
 **Chơi.** Lyra xin phép xem vỏ gói điều tiết. Nếu người thợ không muốn để lại tên, so dấu lô trên thùng rỗng với nhãn công khai ở quầy. Gói mang dấu hợp tác LABORA–MNEMOS, tác động hóa sinh bề mặt qua Seed. Người chơi có thể mời y tá tới hoặc đưa anh vào phòng kín. Cả hai đều đưa anh ra khỏi ca nguy hiểm.
 
@@ -80,19 +80,19 @@ Một thợ trẻ ngồi khâu lại tay áo. Máu thấm ra ngoài đường ch
 
 ### A03 — Chiều thứ năm · Bếp tập thể · Đời thường
 
-Lena lấy ba hộp cơm từ một ngăn giữ ấm. Hộp nào cũng có tên cô. Lyra tưởng hai hộp kia để mang về. Lena dùng đầu đũa gõ vào ba giờ ăn khác nhau in trên nắp.
+Giờ ăn, Lena lấy ba hộp cơm từ ngăn giữ ấm, hộp nào cũng ghi tên cô. Lyra tưởng hai hộp kia để mang về cho con. Lena không giải thích, chỉ dùng đầu đũa gõ lên nắp từng hộp, nơi in ba giờ ăn khác nhau. Cả ba bữa trong ngày cô đều ăn ở đây.
 
 **Chơi.** Đổi một món trong hộp với Lena hoặc ngồi khâu quai túi cho người thợ. Qua cửa bếp, Kael thấy con anh tập buộc giày trên chân ghế. Thứ năm là buổi họp phụ huynh. Nếu Kael làm anh mất phần ăn ở P01, anh lấy bánh từ túi mình, không nhận hộp cơm của Lena. Không thưởng điểm quan hệ.
 
 ### A04 — Mẻ hàng mang dấu cũ · Kho xuất
 
-Một thùng van gửi cho kỹ sư Kai ở Khu 7 bị đóng dấu chậm dù tem giờ sớm hơn chuyến trước. Người chơi xếp hai phiếu theo giờ dập nổi rồi áp chúng dưới đèn. Định mức mới có hiệu lực giữa ca.
+Thùng van gửi cho kỹ sư Kai ở Khu 7 bị đóng dấu giao chậm. Lạ ở chỗ tem giờ của nó lại sớm hơn chuyến trước, chuyến không bị phạt. Người chơi xếp hai phiếu theo giờ dập nổi rồi áp chúng dưới đèn. Thợ không làm chậm đi. Ai đó đã đổi định mức ngay giữa ca.
 
 **Chơi.** Gửi Seraphine hai dòng đã che thông tin người lao động để đối chiếu từ xa. Nếu chọn chờ người giữ phiếu ký, bản đối chiếu sẽ đến qua liên lạc trong trận. Nếu từ chối chuyển dữ liệu, nhờ hai tổ cùng xác nhận bản giấy tại B03. Cả ba đường giữ được quyền phản bác mức phạt. Không mở kho dữ liệu mật liên tập đoàn.
 
 ### A05 — Chiếc ghế quay ra sàn · Văn phòng Garrick
 
-Garrick kéo ghế ra sát cửa kính để nhìn thợ đổi khuôn. Ông nhận ra dáng đứng cũ của Orin. Darius vừa bác đề nghị giãn nợ nâng cấp. Garrick cho xem hai bảng lương trước và sau khi có khung trợ lực. Lena nhận ra nét chữ của mình ở cả hai.
+Garrick Sol không ngồi sau bàn. Ông kéo ghế ra sát cửa kính, nơi nhìn được thợ đổi khuôn, và nhận ra dáng đứng của Orin trước khi ai kịp giới thiệu. Ông vừa bị Darius bác đề nghị giãn nợ nâng cấp cho thợ, nên chẳng còn hứng nói vòng vo. Ông đặt ra hai bảng lương, trước và sau khi có khung trợ lực. Con số sau cao hơn thật. Lena nhận ra nét chữ của mình ở cả hai.
 
 > **Garrick** — Tôi ký giảm một ca thì được. Cô ký vào ô nào để trường con cô chịu thu ít đi?  
 > **Lena** — Ông cứ để cái ô đấy trống. Đến chiều thứ năm tôi trả lời.
@@ -101,19 +101,19 @@ Garrick kéo ghế ra sát cửa kính để nhìn thợ đổi khuôn. Ông nh�
 
 ### B01 — Lưới đèn đỏ · Cổng chính, ngày 4, 06:00
 
-Thane đặt tối hậu thư 48 giờ. Trên tường là dự thảo điều động SENTINEL theo ngưỡng 4/6. Lực lượng còn ở ngoài. Đồng hồ dân sự chỉ nhảy khi chuyển cảnh có báo trước. Lúc kiểm tra thẻ lối ra, Kael nhận ra âm báo từng vang trong Đêm 47.
+Sáng ngày thứ tư, Thane cho xưởng bốn mươi tám giờ. Quân SENTINEL vẫn đứng ngoài cổng, vì muốn vào thì Hội đồng phải đủ 4/6 phiếu, và bản dự thảo điều động đã được dán sẵn lên tường cho mọi người cùng đọc. Đồng hồ dân sự chỉ nhảy khi chuyển cảnh có báo trước. Lúc quẹt thẻ ở lối ra, Kael nghe một tiếng báo ngắn và đứng khựng lại. Anh từng nghe đúng âm ấy, rất nhiều lần liền nhau, trong Đêm 47.
 
 **Chơi.** Nếu `RIN_RECORD` thiếu, phe Cấp Tiến chặn đường thẳng. Đi qua lối giao cơm để tới cùng cuộc gặp. Nếu đã thừa nhận riêng, Rin đưa đường vào. Nếu đã công khai, Rin chừa bàn chứng nhân và yêu cầu Kael đọc lại chính lời mình.
 
 ### B02 — Đọc tên người ký · Bàn phát thanh
 
-Rin đặt bảng 47 hồ sơ của Mira úp mặt xuống. Anh chừa một ô trống cạnh micro.
+Rin đã tới trước. Anh úp bảng 47 hồ sơ của Mira xuống bàn phát thanh, chừa một ô trống ngay cạnh micro, rồi đứng chờ.
 
 > **Rin** — Chỗ đó cho tên anh. Chị tôi viết đủ tên chị rồi.
 
 **Chơi.** Kael có thể đọc công khai việc mình ký 47/47 dù đã đọc cảnh báo cấp cứu, nhận trách nhiệm trước Rin trong phòng trực, hoặc từ chối trả lời. Không công bố dữ liệu riêng của 47 người. Lời khai công khai được lưu ở bàn dân sự. Một lời né tránh về sau không xóa chứng cứ đã công bố.
 
-**Dư âm.** Rin vẫn không tha thứ. Nếu Kael công khai, Rin gỡ tấm biển chắn lối để nhân chứng vào. Nếu không, Lyra dẫn người làm chứng qua cửa kho. Quyền ngừng máy của thợ vẫn nằm trên bàn.
+**Dư âm.** Kael nói gì thì Rin cũng không tha thứ. Nhưng nếu Kael công khai, chính Rin gỡ tấm biển chắn lối để nhân chứng đi vào. Nếu không, Lyra phải dẫn người làm chứng vòng qua cửa kho. Dù thế nào, trên bàn vẫn còn nguyên việc của thợ: quyền được ngừng máy.
 
 ### B03 — Ai nhận nửa ca? · Bàn xếp lịch
 
@@ -127,17 +127,17 @@ Rin đặt bảng 47 hồ sơ của Mira úp mặt xuống. Anh chừa một ô 
 
 ### B04 — Chìa khóa quỹ · Phòng giữ đồ
 
-Edda Vorn đem tới một phong bì có đủ tiền giữ khớp tay người thợ P01 thêm một kỳ. Để trả tiếp cho cả tổ, phe Tiếp Quản muốn giữ bảng công và quyền phân tiền. Một số thợ muốn nhận ngay.
+Edda Vorn đặt thẳng phong bì lên bàn. Tiền bên trong đủ để người thợ ở P01 giữ hai ngón tay thêm một kỳ, và lần này không kèm điều kiện gì. Nhưng nếu muốn được trả tiếp cho cả tổ, phe Tiếp Quản phải được giữ bảng công và quyền phân tiền. Vài người thợ nhìn phong bì và muốn nhận ngay. Chẳng ai trách được họ.
 
 **Chơi.** Cho phép chi hộ một kỳ có biên nhận, giao Edda quản lý khoản khấu trừ, hoặc để thợ giữ tiền và tự gánh khoảng thiếu. Cho xem trước ai giữ chìa khóa và ai có thể rút lại ủy quyền. Khi đã có bàn dân sự từ VITA, mời người trực sổ chứng kiến. Nếu chưa có, Lena và một thợ đình công có thể lập sổ đôi tại đây. Giao quyền chi không bao gồm quyền chép hồ sơ cá nhân.
 
 ### B05 — Bục gỗ · Sân giao hàng, ngày 5, 22:00
 
-Dren đưa Orin chiếc loa. Rin muốn một người đủ uy tín đứng đầu cuộc chiếm xưởng. Kael có thể thúc Orin nhận, hỏi anh có đủ người thay ca chưa hoặc lùi lại. Orin từ chối cầm đầu trong cả ba cách. Anh giao loa cho Dren.
+Đêm ngày thứ năm, sân giao hàng kín người. Họ cần ai đó đứng lên bục, và mọi ánh mắt đều dồn về Orin. Rin cũng muốn vậy. Dren chìa loa ra. Kael có thể thúc anh nhận, hỏi anh đã đủ người thay ca chưa, hoặc lùi lại. Cách nào Orin cũng từ chối. Anh sợ những gì mình có thể làm khi cả đám đông nghe theo mình. Anh ấn chiếc loa trở lại tay Dren.
 
 **Hành động có hậu quả.** Người chơi chọn ở lại cùng Dren đánh dấu lối sơ tán hoặc theo Orin bố trí người đỡ khung. Sơ tán trước giúp Kael gọi tổ thợ canh cần ở C03. Đỡ khung trước giúp Orin có người giữ tải để phục hồi nhiệt ngay từ C02. Việc còn lại cần một lượt ứng cứu ở C01. Dren nghe tin lệnh trừ lương sắp chạy. Anh ra lệnh giữ thẻ cả hai kíp để buộc ban quản lý ngồi lại. Hệ thống ghi nhận thiếu tổ trực và khóa chuyền khẩn cấp. Một xe hàng dừng giữa cửa. Người hai bên cùng mất giờ công.
 
-Đèn tắt. Cờ-lê trong tay trái Orin kêu răng rắc. Anh đã đưa Dren chiếc loa và giữ trong túi mình sơ đồ mở khóa.
+Đèn tắt. Trong bóng tối, chiếc cờ-lê ở tay trái Orin kêu răng rắc. Anh đã đưa Dren chiếc loa, mà quên đưa sơ đồ mở khóa. Nó vẫn nằm trong túi anh.
 
 ### C01 — Đèn còn đỏ trong lò · Sàn gang, 22:10
 
@@ -147,7 +147,7 @@ Dren đưa Orin chiếc loa. Rin muốn một người đủ uy tín đứng đ�
 
 ### C02 — Giữ nhiệt · Kors Venn, pha 1
 
-Kors cùng hai thợ kỹ thuật đẩy nhóm khỏi van bằng lưới chặn và kích thủy lực. Khung trợ lực giúp anh đi lại và nuôi hai con. Anh tưởng Orin tới tắt lò.
+Kors chỉ thấy một điều: Orin, người đã bỏ xưởng ra đi, đang tiến về phía van lò giữa đêm mất điện. Nhờ chiếc khung trợ lực mà anh đi lại được, nhờ cái lò này mà anh nuôi hai con. Anh và hai thợ kỹ thuật dựng lưới chặn, dùng kích thủy lực đẩy nhóm ra khỏi van. Anh tin họ tới để tắt lò.
 
 **Theo lượt.** Kael mở đường cho thợ rời sàn. Lyra đọc nhịp áp suất. Orin có thể dùng Khóa Trục Cơ Học để giữ tải. Khi Kors giơ gậy ngang, ô sàn sắp bị quét hiện dưới bóng lưới. Né sang ô van sẽ bỏ người đỡ tải một mình. Đứng chắn cho anh ta khiến Kors đổi hướng đánh ở lượt sau.
 
@@ -155,7 +155,7 @@ Kors cùng hai thợ kỹ thuật đẩy nhóm khỏi van bằng lưới chặn 
 
 ### C03 — Hai bàn tay trên một cần gạt · Pha 2
 
-Một nhóm quá khích kéo về cầu dao tổng. Rin cố ngăn họ. Cùng lúc, người của Edda tranh thủ sao chép toàn bộ hợp đồng ngoài phạm vi cho phép. Móc cầu trục trượt trên đầu Kors.
+Trận đánh vừa chững lại thì mọi thứ vỡ ra cùng lúc. Một nhóm quá khích kéo về phía cầu dao tổng, Rin chạy theo cố ngăn. Lợi dụng lúc lộn xộn, người của Edda sao chép toàn bộ hợp đồng, vượt xa phần được phép. Và ngay trên đầu Kors, móc cầu trục bắt đầu trượt.
 
 **Theo lượt.** Trong hai vòng, mỗi người có một hành động mỗi vòng. Người chơi thấy cả ba nguy cơ trước khi chọn.
 
@@ -163,33 +163,35 @@ Một nhóm quá khích kéo về cầu dao tổng. Rin cố ngăn họ. Cùng l
 |---|---|---|
 | Móc trượt ở cuối vòng đầu | Orin dùng Chắn Khung Thép cùng Kors | Lò xuống một mức, Kors phải giữ tải một mình |
 | Cần tổng bị kéo cuối vòng đầu | Kael chặn lối hoặc gọi tổ đã tập sơ tán | Chuyền xuống một mức. Chưa tắt lò nếu còn nhiệt |
-| Sao chép xong cuối vòng hai | Lyra cách ly tủ hợp đồng tại chỗ | Edda có bản sao. Chặn chi quỹ về sau không thu hồi được dữ liệu |
+| Sao chép xong cuối vòng hai | Lyra cách ly tủ hợp đồng tại chỗ | Edda có bản sao và mang nó tới D01. Vẫn thương lượng được với Kors. Chặn chi quỹ về sau không thu hồi được dữ liệu |
 | Chứng minh định mức đổi giữa ca | Lyra phát bản đã chuẩn bị, mở liên lạc với Seraphine, hoặc Kael đưa hai phiếu cho hai tổ xác nhận | Kors chưa tin bản dự thảo. C04 cho một lần đối chiếu cuối |
 
 **Chi tiết.** Nếu người chơi đã giao quyền chi, Edda giữ biên nhận hợp lệ dù Lyra ngăn sao chép. Nếu hai việc bị bỏ lỡ, đồng hồ vẫn chạy tới pha cuối. Không tự chuyển sang cảnh thắng.
 
 ### C04 — Vết đỏ trên quai áo · Pha 3
 
-Kors bảo Orin thôi kéo áo anh. Tay Orin chìa ra một con ốc nhỏ ướt máu. Kors thử nhấc vai. Khung lại nâng cánh tay lên dù anh đã dừng. Dưới ánh lò, màu máu chỉ hiện rõ khi Lyra đưa đèn khám tới.
+Kors bảo Orin thôi kéo áo anh. Orin chìa tay ra. Trong lòng bàn tay là một con ốc nhỏ, ướt. Dưới ánh lò đỏ, thứ gì cũng đỏ, nên phải tới khi Lyra đưa đèn khám lại gần họ mới thấy đó là máu. Kors thử buông vai xuống. Chiếc khung vẫn tiếp tục nâng cánh tay anh lên.
 
 > **Orin** — Anh thả tay ra thử xem.  
 > **Kors** — Tôi thả rồi.
 
 **Lựa chọn.** Người chơi có thể cắt riêng mạch khung bằng cầu dao tay, giữ nhiệt rồi đặt dự thảo trước Kors. Nếu mất điều kiện thương lượng, vẫn có thể cứu vai anh bằng cách khống chế khung. Đánh vỡ nguồn khung làm mất bộ giữ tải chung, lò nguội trong lúc chờ đội thay. Cảnh báo hiện trước khi xác nhận. Xem luật lượt ở mục 3.
 
-**Kết cảnh.** Nếu được chia tải, Kors nhờ Lena cầm đèn và cho Orin rút chốt. Anh trả lại cờ-lê bằng cách đặt nó xuống sàn giữa hai người. Nếu bị cưỡng chế, anh dùng bàn tay còn cử động được để ghi đủ tên thợ bị trừ tiền. Ở cả hai đường, Dren phải trả thẻ cho từng người.
+**Kết cảnh.** Nếu được chia tải, Kors nhờ Lena cầm đèn rồi ngồi yên cho Orin rút chốt. Xong việc, anh nhặt chiếc cờ-lê, đặt nó xuống sàn, đúng khoảng giữa hai người. Nếu bị cưỡng chế, anh dùng bàn tay còn cử động được ghi ra giấy tên từng người thợ sẽ bị trừ tiền vì đêm nay, không thiếu ai. Ở cả hai đường, Dren phải đi trả thẻ cho từng người một.
 
 ### D01 — Chạy thử một lần · Bàn giao ca, trước 06:00
 
-**Lượt thương lượng thứ hai.** Garrick yêu cầu chạy bảng ca mới ngay trước mặt hai tổ. Đưa tấm thẻ P01 ra khỏi bảng trong nửa ca. Nếu máy còn đủ người và người thay được trả công, Lena ký. Khi một thợ thử dừng riêng khung mà lò vẫn chạy, Dren ký. Kors chỉ ký nhận việc anh đã chứng kiến. Orin nhận ca bảo trì đầu tiên, không ký thay ai.
+**Lượt thương lượng thứ hai.** Garrick đã nghe đủ lời hứa trong đời. Ông muốn thấy bảng ca mới chạy thật, ngay trước mặt hai tổ. Người chơi rút tấm thẻ P01 ra khỏi bảng trong nửa ca. Nếu máy còn đủ người và người thay được trả công, Lena ký. Khi một thợ thử dừng riêng khung mà lò vẫn chạy, Dren ký. Kors chỉ ký nhận đúng những gì anh đã tận mắt chứng kiến. Orin nhận ca bảo trì đầu tiên, không ký thay ai.
 
 **Chốt phạm vi.** Trước khi ký, mời hai tổ đặt sổ đôi lên bàn. Nếu Edda đang giữ quyền chi, công nhân tự chọn thu hồi để lập quỹ chung hoặc giữ thỏa thuận và chỉ thử tại xưởng. Người chơi trình phương án thử ở Xưởng 4 hoặc lập trạm bảo trì chung có hai bên giữ sổ. Từng đại diện xác nhận phần của mình. Nếu điều kiện thiếu, bàn hiển thị ai chưa ký và lý do, cho phép thu hẹp phạm vi. Garrick có quyền sửa lịch, cách LABORA trả lương và cách kiểm tra thiết bị. Ông không thể xóa nợ AURUM.
+
+**Khi Edda có bản sao.** Edda biết từng người nợ bao nhiêu và tới bàn trước khi ai kịp ký. Vài thợ nợ nặng được mời riêng, với lời hứa trả hộ đúng con số của mình. Người chơi phải để hai tổ gặp lại từng người ấy rồi mới ký được thỏa ước chung. Thử tại Xưởng 4 thì không cần bước này. Nếu Edda chào thâu tóm cầu thanh toán ở Arc IV, lời chào có sẵn tên và khoản nợ của từng thợ.
 
 **Khi đàm phán vỡ.** Garrick chỉ nhận danh sách thương tích. Nếu phải gọi SENTINEL vào, cho thấy nghị quyết đã đủ 4/6 ghế hợp lệ trước khi lưới chắn tiến qua cổng. Nếu đạt thỏa ước, Thane thu dự thảo. Không dùng thời hạn 48 giờ như một lá phiếu.
 
 ### D02 — Khớp tay lạnh dầu · Xưởng bảo trì, sau ca · Đời thường
 
-Ánh đèn vàng xoay chậm. Lyra chỉnh máy thu ở góc phòng. Orin chà cổ tay giả đến khi lớp sơn xước lộ nền kim loại trắng. Trên bảng vẫn còn tên Dren. Máy dập xưởng bên vẫn chạy.
+Xưởng bảo trì sau ca chỉ còn một ngọn đèn vàng xoay chậm. Lyra ngồi trong góc chỉnh máy thu. Orin chà cổ tay giả, chà mãi, tới khi lớp sơn xước lộ ra nền kim loại trắng. Trên bảng vẫn còn tên Dren, và chưa ai xóa. Bên kia vách, máy dập vẫn chạy.
 
 **Chơi.** Kael đặt cuộn băng sạch xuống hoặc giữ đèn cho Orin. Nếu đã ép anh nhận loa, Orin đẩy đèn về tay Kael, để anh phải ngồi lại. Kael nhận mang bản khai và phiếu giao van sang DOMUS. Người chơi tự tay cuộn tờ giấy vừa đủ lọt ống đựng.
 
@@ -198,11 +200,11 @@ Kors bảo Orin thôi kéo áo anh. Tay Orin chìa ra một con ốc nhỏ ướ
 > **Kael** — Cho ai?  
 > **Orin** — Anh định mang cái van sang đấy rồi vặn bằng răng à?
 
-Orin gia nhập lâu dài. Nếu lò đã tắt, anh mang cả danh sách nợ lương. Lựa chọn trước đó đổi thứ anh phải gánh khi đi cùng nhóm.
+Đó là cách Orin nói rằng anh sẽ đi cùng. Từ đây anh gia nhập lâu dài. Nếu lò đã tắt, trong túi anh có thêm danh sách những người bị nợ lương. Lựa chọn trước đó không quyết định anh đi hay ở, chỉ quyết định anh phải mang theo gì.
 
 ### D03 — Một nét chì · Bảng ca, chiều thứ năm
 
-Trở lại đúng góc máy P01. Người thợ sờ vào mép thẻ. Nếu lò được giữ và đã có người thay, anh cúi buộc dây giày cho con rồi phát hiện đứa bé đã tự buộc xong. Hai người ra cửa. Nếu lò được giữ nhưng chưa có người thay, người cha ngồi sau kính tập cho con thắt nút qua hai bên vách. Nếu cả xưởng bị phạt, anh tháo dây khỏi chiếc giày bảo hộ để thay cho dây giày đứt của con rồi quay lại xếp hàng tăng ca.
+Chiều thứ năm. Vẫn góc máy ấy, vẫn người thợ ấy, tay sờ vào mép tấm thẻ của mình. Nếu lò được giữ và đã có người thay, anh cúi xuống buộc giày cho con thì thấy nó đã tự buộc xong từ lúc nào, và hai bố con đi ra cửa. Nếu lò được giữ nhưng chưa có người thay, anh ngồi sau tấm kính, tập cho con thắt nút qua hai bên vách. Nếu cả xưởng bị phạt, anh tháo dây khỏi chiếc giày bảo hộ của mình, luồn vào chiếc giày đứt dây của con, rồi quay lại xếp hàng tăng ca.
 
 **Chơi.** Dùng cục tẩy ở P01. Người thợ tự quyết định có gạch tên mình khỏi lịch hay không. Kael có thể xóa tên mình khỏi ô người liên hệ nếu tổ đã tự nhận việc, hoặc để lại tên và trả bút cho người trực sổ.
 
@@ -210,15 +212,15 @@ Trở lại đúng góc máy P01. Người thợ sờ vào mép thẻ. Nếu lò
 
 Lật tem giờ qua từng chuyến giao. Khi trạm tự chủ hoạt động, Orin đóng cả van lẫn bơm. Nếu chỉ thử tại xưởng, kiện đầu có van và giấy hẹn gửi bơm. Khi xưởng bị phong tỏa, Kai nhận một vỏ hộp cùng bản vẽ để thử tận dụng đồ cũ. Cho người chơi nhấc kiện bằng cùng một thao tác, thay độ trễ và tiếng va bên trong.
 
-**Móc sang DOMUS.** Dù chọn gì, chỉnh dây chuyền an toàn hoặc khắc phục sau phong tỏa đều cần nhiều tuần. Kai báo nước yếu. Mara vẫn phân phối theo sổ dân cư đã đóng băng. Bão lạnh đến từ ngoài thành phố. Trước cửa kho Khu 7, một người đang đếm bát ăn bằng cách gõ thìa vào miệng bát. Tiếng gõ vẫn tiếp tục sau khi máy đã báo đủ người.
+**Móc sang DOMUS.** Dù kết cục ra sao, xưởng cũng cần nhiều tuần để chỉnh lại dây chuyền cho an toàn hoặc gượng dậy sau phong tỏa. Trong những tuần đó, Kai báo nước yếu dần. Mara vẫn chia lương thực theo cuốn sổ dân cư đã đóng băng. Rồi bão lạnh kéo đến từ ngoài thành phố. Trước cửa kho Khu 7, có người đang đếm bát bằng cách gõ thìa vào miệng từng chiếc. Máy đã báo đủ người. Tiếng gõ vẫn chưa dừng.
 
 ## 3. Luật thử cho trận Kors [ĐỀ XUẤT 0.1]
 
 - **Lượt và giờ.** C02 có hai vòng, C03 có hai vòng, C04 tối đa hai vòng. Mỗi vòng đại diện khoảng 30 phút xử lý cả xưởng, kể cả thời gian thợ di chuyển ngoài khung hình. Trận bắt đầu 22:30. Sau sáu vòng là 01:30. Nửa giờ cuối dành cho tổ vận hành tiếp quản. Cổng thương lượng đóng lúc 06:00. Không tính giờ đọc hội thoại.
 - **Nhiệt lò.** Khởi đầu *Ổn định*. Mỗi lần bỏ tải hoặc hỏng máy tụt một bậc qua *Quá tải* tới *Nguy cơ tắt lò*. Orin có thể dùng một lượt giữ nhiệt để phục hồi một bậc khi có người cùng giữ tải. Chạm mức cuối vẫn cho sửa. Phá nguồn đã xác nhận hoặc hết giờ mà chưa bàn giao khiến lò nguội quá hạn. Cho xem khoản trừ trên 400 phiếu. Không trừ ngay lúc đèn tắt ở B05.
-- **Chia tải.** Ở C04, cần lò *Ổn định*, tủ đã cách ly trước khi sao chép xong, bản đối chiếu đã được trình, có người giữ tải cùng Kors và dự thảo an toàn. Nếu bỏ lỡ chia tải, Orin có thể trở lại vị trí trong vòng đầu C04. Kael cắt riêng mạch khung sau khi tải đã được đỡ. Lyra trình dự thảo. Orin rút chốt. Không cần đánh cạn sinh lực Kors.
+- **Chia tải.** Ở C04, cần lò *Ổn định*, bản đối chiếu đã được trình, có người giữ tải cùng Kors và dự thảo an toàn. Nếu bỏ lỡ chia tải, Orin có thể trở lại vị trí trong vòng đầu C04. Kael cắt riêng mạch khung sau khi tải đã được đỡ. Lyra trình dự thảo. Orin rút chốt. Không cần đánh cạn sinh lực Kors. Việc Edda có sao được hợp đồng hay không không ảnh hưởng tới C04.
 - **Cưỡng chế.** Cảnh báo hậu quả trước khi phá nguồn. Nếu người chơi vẫn ưu tiên bảo vệ người và chờ tổ cứu hộ, không bắt buộc đánh Kors. Cứu hộ muộn giữ được người nhưng không kịp cứu lò. Việc phá nguồn và mất hạn dẫn đến cùng mức thu nhập, khác lời chứng của Kors ở D01.
-- **Thử đường thắng tối thiểu.** C03 vòng đầu cho Orin đỡ móc, Kael canh cần, Lyra cách ly. Vòng hai cho Kael xác nhận phiếu giấy hoặc Lyra phát đối chiếu. Vào C04 khi lò ổn định, Kael ngắt khung, Lyra đặt giấy, Orin rút chốt. Nếu chưa có chữ ký hai tổ, vẫn còn đường thử cục bộ tại D01.
+- **Thử đường thắng tối thiểu.** C03 vòng đầu cho Orin đỡ móc, Kael canh cần, Lyra cách ly tủ để tránh rắc rối ở D01. Vòng hai cho Kael xác nhận phiếu giấy hoặc Lyra phát đối chiếu. Vào C04 khi lò ổn định, Kael ngắt khung, Lyra đặt giấy, Orin rút chốt. Nếu chưa có chữ ký hai tổ, vẫn còn đường thử cục bộ tại D01.
 
 ## 4. Hậu quả và điều kiện chuyển Arc
 
@@ -257,6 +259,6 @@ Lật tem giờ qua từng chuyến giao. Khi trạm tự chủ hoạt động, 
 3. **Kael né tránh, thợ ký chung.** Thợ có thể tự tổ chức, Rin vẫn phản đối và chưa gửi cảnh báo sớm nếu hồ sơ còn thiếu.
 4. **Đã giao Edda quyền chi.** Vẫn ngăn sao chép trái phép tại C03. Muốn ký quỹ tự quản ở D01, người ủy quyền phải thu hồi quyền chi trước khi ký. Không thay họ rút ủy quyền.
 5. **Nia không qua khỏi, ít vật tư.** Dùng hóa đơn đã che tên của người thợ P01 và lịch thay thế A04. Cả ba kết quả ở D01 còn khả dụng.
-6. **Bỏ lỡ một lượt giữ tải.** Nếu lò đang ổn định trước C03, bỏ lỡ móc ở vòng đầu khiến lò quá tải. Vòng hai, Orin trở lại đỡ móc, Kael trình phiếu và Lyra cách ly tủ nếu chưa làm. Vòng đầu C04, Orin giữ nhiệt rồi Kael ngắt mạch khung. Vòng cuối, Lyra đặt dự thảo và Orin rút chốt. Nếu số thao tác bắt buộc của Orin vượt số vòng còn lại, đánh dấu ngay các việc chưa làm và cho chọn cứu hộ.
+6. **Bỏ lỡ một lượt giữ tải.** Nếu lò đang ổn định trước C03, bỏ lỡ móc ở vòng đầu khiến lò quá tải. Vòng hai, Orin trở lại đỡ móc, Kael trình phiếu và Lyra cách ly tủ nếu muốn giữ hợp đồng. Vòng đầu C04, Orin giữ nhiệt rồi Kael ngắt mạch khung. Vòng cuối, Lyra đặt dự thảo và Orin rút chốt. Nếu số thao tác bắt buộc của Orin vượt số vòng còn lại, đánh dấu ngay các việc chưa làm và cho chọn cứu hộ.
 
 **Điểm cần thử đầu tiên** · Dùng thẻ giấy chạy P04 → B03 → C03 → D01. Nếu người chơi không chỉ được ai phải làm thêm để người thợ nghỉ chiều thứ năm, sửa bảng ca trước khi thêm lời giải thích của Garrick.
