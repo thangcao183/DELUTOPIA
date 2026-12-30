@@ -187,7 +187,7 @@ Em không xóa. Chị vào đi, em chờ ngay ngoài này.
 
 *Ở góc dưới màn hình của Kael, một thông báo nhỏ màu trắng hiện lên từ tuyến liên thông y tế: một trường hợp chấn thương nặng thuộc danh sách `47/47` đang kẹt thủ tục chuyển viện từ Trạm y tế phụ số 4.*
 
-*Kael bấm mở nhật ký di chuyển. Khoảng cách tới Bệnh viện khu nam là mười bảy phút xe chạy.*
+*Kael bấm mở nhật ký di chuyển. Quãng đường thẳng tới Bệnh viện khu nam bình thường chỉ mất vài phút xe chạy.*
 
 **KAEL**  
 Một người trong danh sách đang nguy kịch. Cần mở lại xác thực ngay để chuyển viện.
@@ -195,7 +195,7 @@ Một người trong danh sách đang nguy kịch. Cần mở lại xác thực 
 **THANE** *(nhìn bảng thông số một giây, gật gọn)*  
 Cấp xác nhận khẩn cấp. Dùng ngân sách SENTINEL bảo lãnh thẳng cho ca này.
 
-*Kael nhập lệnh giải tỏa. Đèn trạng thái chuyển xanh — nhưng ở góc màn hình bản đồ tuyến đường, một cổng kiểm soát tự động trên trục chuyển viện vẫn giữ trạng thái khóa cũ từ lệnh phong tỏa lúc 21:15. Chiếc xe cấp cứu phải chờ định tuyến lại.*
+*Kael nhập lệnh giải tỏa. Đèn trạng thái chuyển xanh — nhưng ở góc màn hình bản đồ tuyến đường, một cổng kiểm soát tự động trên trục chuyển viện vẫn giữ trạng thái khóa cũ từ lệnh phong tỏa lúc 21:15. Chiếc xe cấp cứu bị chặn phải dừng chờ và định tuyến đi vòng — hệ thống báo **phát sinh thêm đúng mười bảy phút trễ**.*
 
 *Kael nhìn đồng hồ góc màn hình, rồi nhìn lên dòng chữ `TRẬT TỰ ĐƯỢC KHÔI PHỤC` vẫn sáng đều trên đầu mình.*
 

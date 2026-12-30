@@ -17,31 +17,29 @@ Tài liệu tham chiếu chuyên sâu cho skill `delutopia-prose-style`. Đồng
 
 ## 2. Bản Đồ Phối Trộn Theo 7 Arc & Hồi Tưởng
 
-| Chặng | Tỷ lệ trụ cột chính → phụ | Đạo cụ & Âm thanh neo cảm xúc | Nhịp câu đặc trưng |
+| Chặng | Ví dụ cho một cảnh (chính + phụ) | Đạo cụ & Âm thanh neo cảm xúc | Nhịp câu đặc trưng |
 |---|---|---|---|
-| **Hồi tưởng `Đêm 47`** | **Kafka (60%) + Blade Runner (40%)** | Màn hình báo *“Trật tự được khôi phục”*, đồng hồ `21:08` → `21:46` → `02:18` → `05:36`, bảng nứt kính 47 tên. | Câu cụt, cắt lạnh theo từng mốc giờ; không bình luận đạo đức. |
-| **Arc I — `VITA`** *(Điều tra)* | **Kafka (45%) + Blade Runner (35%) + Poe (20%)** | Túi niêm phong hai van tim (1 khía vs. 2 khía), nhịp máy tim Nia, bức vẽ sân trường dán cạnh mã thuê bao, cầu dao cam `C05`. | Sắc, sạch kiểu phòng trực; đối chiếu dữ kiện cụ thể (*Elin Senn*, *Dr. Ivo Park*, *Aris Thorne*, *Selene*). |
-| **Arc II — `LABORA`** *(Thương lượng)* | **Philip K. Dick (40%) + Blade Runner (40%) + Kafka (20%)** | Ba con ốc cổ tay `Offline Rig`, tiếng máy dập nặng, gói cảm xúc `Seed` ca đêm, hai tập bảng lương trước–sau khung trợ lực. | Câu nặng, bám ca kíp – tiền học – tay nghề; không ai nói chữ "tự do". |
-| **Arc III — `DOMUS`** *(Sinh tồn)* | **Poe (45%) + Blade Runner (35%) + Kafka (20%)** | Chiếc ca thiếc 4 vạch của Tessa, ca tự khứa dưới hầm, tiếng máy bơm nước Khu 7, gió tuyết qua lưới sắt hai tầng. | Dồn nén theo đồng hồ lạnh, rồi buông im lặng dài không nhạc nền sau biến cố. |
-| **Arc IV — `AURUM`** *(Đấu trí tài chính)* | **Kafka (45%) + Blade Runner (35%) + Philip K. Dick (20%)** | Biên lai giấy nhiệt phai mực (`CAP-V2.4-CROSS`), sổ bìa xám viết chì kim, dấu mộc gỗ 4 bên, đồng tiền giấy ép kính của Darius. | Gọn, sắc, im lặng 1–3 nhịp trước khi hỏi thẳng vào người trả giá sáng hôm sau. |
-| **Arc V — `SENTINEL`** *(Xét xử / Phán quyết)* | **Kafka (50%) + Blade Runner (50%)** | Két cơ học chứa bản cứng Hồ sơ Voss (độ trễ 14 phút `03:58 → 04:12`), đồng hồ thép đếm giây, ánh đèn xanh phòng chỉ huy. | Cấu trúc hai vế trách nhiệm (*tôi–cậu*, *chỉ thị–chữ ký*); không cầu xin, không tẩy trắng. |
-| **Arc VI — `MNEMOS`** *(Tranh luận bản sắc)* | **Philip K. Dick (50%) + Poe (35%) + Blade Runner (15%)** | Máy ghi âm Dr. Voss (xước phút thứ 7) ↔ cuộn băng Nolan trong hộp chì, đồng hồ bấm giờ vạch đỏ 20 phút, dàn làm mát quá nhiệt. | Êm, lạnh, lặng lẽ xé rách ranh giới giữa dữ liệu chết (`Archive`) và ý thức sống (`Matrix`). |
-| **Arc VII — `Thành phố Trung tâm`** | **Blade Runner (40%) + Philip K. Dick (35%) + Poe (25%)** | Khóa Chống Nối Tầng, 6 màn hình Hội đồng, giọng nói êm đến đáng sợ của `UTOPIA Core` ghép từ những điều nhân loại từng xin. | Tiết chế tuyệt đối; không kết thúc có hậu giả tạo, để hậu kỳ nói bằng hình ảnh đời thường. |
+| **Hồi tưởng `Đêm 47`** | Dostoevsky + Levi (tách đoạn) | Màn hình báo *“Trật tự được khôi phục”*, đồng hồ `21:08` → `21:46` → `02:18` → `05:36`, bảng nứt kính 47 tên. | Câu cụt, cắt lạnh theo từng mốc giờ; không bình luận đạo đức. |
+| **Arc I — `VITA`** *(Điều tra)* | le Carré + Kafka | Túi niêm phong hai van tim (1 khía vs. 2 khía), nhịp máy tim Nia, bức vẽ sân trường dán cạnh mã thuê bao, cầu dao cam `C05`. | Sắc, sạch kiểu phòng trực; đối chiếu dữ kiện cụ thể (*Elin Senn*, *Dr. Ivo Park*, *Aris Thorne*, *Selene*). |
+| **Arc II — `LABORA`** *(Thương lượng)* | Platonov + Miéville | Ba con ốc cổ tay `Offline Rig`, tiếng máy dập nặng, gói cảm xúc `Seed` ca đêm, hai tập bảng lương trước–sau khung trợ lực. | Câu nặng, bám ca kíp – tiền học – tay nghề; không ai nói chữ "tự do". |
+| **Arc III — `DOMUS`** *(Sinh tồn)* | Poe + Ballard | Chiếc ca thiếc 4 vạch của Tessa, ca tự khứa dưới hầm, tiếng máy bơm nước Khu 7, gió tuyết qua lưới sắt hai tầng. | Dồn nén theo đồng hồ lạnh, rồi buông im lặng dài không nhạc nền sau biến cố. |
+| **Arc IV — `AURUM`** *(Đấu trí tài chính)* | Kafka + Perec | Biên lai giấy nhiệt phai mực (`CAP-V2.4-CROSS`), sổ bìa xám viết chì kim, dấu mộc gỗ 4 bên, đồng tiền giấy ép kính của Darius. | Gọn, sắc, im lặng 1–3 nhịp trước khi hỏi thẳng vào người trả giá sáng hôm sau. |
+| **Arc V — `SENTINEL`** *(Xét xử / Phán quyết)* | le Carré + Kafka | Két cơ học chứa bản cứng Hồ sơ Voss (độ trễ 14 phút `03:58 → 04:12`), đồng hồ thép đếm giây, ánh đèn xanh phòng chỉ huy. | Cấu trúc hai vế trách nhiệm (*tôi–cậu*, *chỉ thị–chữ ký*); không cầu xin, không tẩy trắng. |
+| **Arc VI — `MNEMOS`** *(Tranh luận bản sắc)* | Atwood + Le Guin | Máy ghi âm Dr. Voss (xước phút thứ 7) ↔ cuộn băng Nolan trong hộp chì, đồng hồ bấm giờ vạch đỏ 20 phút, dàn làm mát quá nhiệt. | Êm, lạnh, lặng lẽ xé rách ranh giới giữa dữ liệu chết (`Archive`) và ý thức sống (`Matrix`). |
+| **Arc VII — `Thành phố Trung tâm`** | Le Guin + Dostoevsky | Khóa Chống Nối Tầng, 6 màn hình Hội đồng, giọng nói êm đến đáng sợ của `UTOPIA Core` ghép từ những điều nhân loại từng xin. | Tiết chế tuyệt đối; không kết thúc có hậu giả tạo, để hậu kỳ nói bằng hình ảnh đời thường. |
 
 ---
 
-## 3. Bản Đồ Giọng Văn Cho Nhân Vật Chính & Lãnh Đạo
+## 3. Giọng nhân vật
 
-- **Kael Ryn (`Blade Runner + Kafka`):** Câu ngắn, bám lối thoát, cầu dao, tên người viết bằng bút chì; không biện minh tội cũ.
-- **Lyra Voss (`Philip K. Dick + Poe`):** Chú ý vết lệch nhỏ trên bản ghi (dấu giờ, vết xước phút thứ 7); nghi ngờ mọi thứ quá tròn trịa.
-- **Orin Kade (`Philip K. Dick bình dân + Blade Runner`):** Nói bằng đồ vật sửa được bằng tay, tiền công, bữa ăn sáng hôm sau; gõ hai ngón kim loại khi nghe lời hứa suông.
-- **Seraphine Dune (`Kafka + Blade Runner`):** Sắc, lạnh bề mặt, khựng đúng một nhịp `"..."` khi chạm lương tâm rồi đòi mã hợp đồng / sổ gốc.
-- **Selene Vey (`Kafka lâm sàng`):** Lật mặt sau vật chứng; hỏi bằng ca tử vong thật.
-- **Garrick Sol (`Philip K. Dick công nghiệp`):** Thô, thẳng kiểu đốc công xưởng cũ; hỏi vào ô tiền học và nhiệt độ lò.
-- **Mara Quell (`Poe tiết chế + Kafka`):** Đo đời người bằng trọng lượng gạo và vạch khứa trên ca thiếc; lạnh để tự khóa vết thương Tessa.
-- **Darius Dune (`Kafka tài chính + Blade Runner`):** Nhã nhặn đến lạnh gáy; gõ bút im lặng ba giây chờ đối phương tự điền cái giá 72 giờ.
-- **Thane Arkwright (`Blade Runner + Kafka`):** Đứng thẳng, hai vế trách nhiệm rõ ràng; không né tội, không xin tha.
-- **Ilyana Sorell (`Poe + Philip K. Dick`):** Dịu dàng, dùng từ vựng y khoa để tránh chữ *"xóa"* và *"ép"*; chỉ vỡ khi dừng bấm đồng hồ 20 phút.
+Xem [bảng giọng riêng](nhip-va-giong-rieng.md) cho bộ tứ, Rin, Nia và Core. Với sáu lãnh đạo, giữ cách họ chọn bằng chứng và né câu hỏi ngay cả khi đổi giọng kể.
+
+- **Selene Vey:** Lật mặt sau vật chứng; hỏi bằng ca tử vong thật.
+- **Garrick Sol:** Thô, thẳng kiểu đốc công xưởng cũ; hỏi vào ô tiền học và nhiệt độ lò.
+- **Mara Quell:** Đo đời người bằng trọng lượng gạo và vạch khứa trên ca thiếc; lạnh để tự khóa vết thương Tessa.
+- **Darius Dune:** Nhã nhặn đến lạnh gáy; gõ bút im lặng ba giây chờ đối phương tự điền cái giá 72 giờ.
+- **Thane Arkwright:** Đứng thẳng, hai vế trách nhiệm rõ ràng; không né tội, không xin tha.
+- **Ilyana Sorell:** Dịu dàng, dùng từ vựng y khoa để tránh chữ *"xóa"* và *"ép"*; chỉ vỡ khi dừng bấm đồng hồ 20 phút.
 
 ---
 
@@ -73,11 +71,13 @@ Tài liệu tham chiếu chuyên sâu cho skill `delutopia-prose-style`. Đồng
 
 ---
 
-## 5. Checklist Biên Tập 6 Bước Trước Khi Chốt Bản Thảo
+## 5. Kiểm tra trước khi chốt bản thảo
+
+Chỉ áp dụng câu hỏi về giọng đã chọn cho cảnh theo [quy tắc vận hành](../SKILL.md). Giữ nguyên đoạn nghỉ của chương.
 
 1. **Cắt bài giảng:** Có câu thoại nào nhắc *“tự do”*, *“công lý”*, *“nhân quyền”* thay vì một vật thể hay khoản phí cụ thể không? Nếu có, viết lại qua đồ vật.
 2. **Kiểm tra thì bị động hệ thống:** Thông báo loa, màn hình, biên lai của UTOPIA có đủ lịch sự và lạnh lẽo kiểu Kafka không?
-3. **Kiểm tra mỏ neo giác quan:** Mỗi cảnh nặng cảm xúc đã có đúng **1 âm thanh hoặc 1 đồ vật lặp lại** (Poe) chưa?
+3. **Kiểm tra mỏ neo giác quan:** Cảnh căng thẳng dùng Poe đã có đúng **1 âm thanh hoặc 1 đồ vật lặp lại** (Poe) chưa?
 4. **Kiểm tra khoảng lặng:** Đã thay trạng từ chỉ cảm xúc (*“đầy hối hận”*, *“đau đớn nói”*) bằng hành động tay và khoảng dừng (Blade Runner) chưa?
 5. **Kiểm tra phép thử che tên:** Che tên người nói trong đoạn thoại — còn nhận ra tầng lớp (*Trên cao / Cấp 1 / Dưới hầm / Bên Ngoài*) và từng nhân vật không?
 6. **Kiểm tra canon tự động:** Chạy `python3 tools/check_utopia.py` từ thư mục gốc — bảo đảm `0 ERROR, 0 WARNING`, không lọt tên biến/điểm số vào thoại, không phá 3 giới hạn `DREAM` hay 2 băng thông.

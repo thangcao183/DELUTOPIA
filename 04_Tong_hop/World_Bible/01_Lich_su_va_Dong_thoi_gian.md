@@ -117,7 +117,7 @@ Cột cuối ghi nguồn: **K** đã khóa, **D** duyệt 1.2, **X** đề xuấ
 
 Lúc 21:08, Thane ra chỉ thị bảo vệ trạm chỉnh áp cạnh Trạm phân phối số 9. Kael, 22 tuổi, đã đọc cảnh báo rằng người bị ngắt có thể không được cấp cứu. Anh để tay trên nút *Yêu cầu rà soát*, rồi chuyển sang *Xác nhận*. Thane không ký thay anh. Bốn mươi bảy `Seed` chuyển đỏ.
 
-Mira Ahn, 19 tuổi, bị thương khi quay lại đỡ một phụ nữ lớn tuổi. Xe chuyển viện bị trạng thái phong tỏa cũ chặn mười bảy phút. Cô mất lúc 02:18. Em trai cô, Rin, giữ tấm bảng có 47 hồ sơ. Lúc 05:36, hệ thống hỏi Kael có muốn xem tên của mã `47-19` không. Anh đáp: *“Không cần.”* Rồi anh viết vào báo cáo rằng mình đã biết rủi ro, và ký.
+Mira Ahn, 19 tuổi, bị thương khi quay lại đỡ một phụ nữ lớn tuổi. Dù quãng đường thẳng tới Bệnh viện khu nam chỉ mất vài phút, cổng kiểm soát tự động giữ trạng thái phong tỏa cũ buộc xe chuyển viện dừng chờ và định tuyến vòng, **phát sinh thêm mười bảy phút trễ**. Cô mất lúc 02:18. Em trai cô, Rin, giữ tấm bảng có 47 hồ sơ. Lúc 05:36, hệ thống hỏi Kael có muốn xem tên của mã `47-19` không. Anh đáp: *“Không cần.”* Rồi anh viết vào báo cáo rằng mình đã biết rủi ro, và ký.
 
 Không phải cả bốn mươi bảy người đều chết. Không ai trong số họ bị đưa vào `Matrix`.
 
@@ -148,7 +148,7 @@ Từ `P01` tới cao trào Arc VII là khoảng 3,5–5 tháng, cộng dồn đ�
 | *Nghỉ* | **4–6 tuần** | Linh kiện LABORA chậm dần, kho DOMUS hụt dần. | Kiểm `NIA_STATUS` trước cảnh lớp học. |
 | **Arc III · DOMUS** | 3–5 ngày | 72 giờ bão, Kho Lạnh số 7, Bram Tallow, Mảnh 1. Seraphine tới Khu 7 ở cuối Arc. | `FOOD_BUFFER`. Giàn rau chỉ mới gieo. |
 | *Nghỉ* | **2–3 tuần** | Tiệm Marcus bị ngưng thanh toán. | Tổng từ Arc I tới đây khoảng 3–4 tháng. |
-| **Arc IV · AURUM** | 5–7 ngày | Sora Lin, Corvus Bell, sáu giờ của Darius, Sổ cái Ẩn, buồng `DREAM` lậu, Mảnh 2. Seraphine chiến đấu cùng nhóm. | `CLEARING_BRIDGE`, số phận Seraphine, sổ bìa xám |
+| **Arc IV · AURUM** | **9 ngày** *(gồm 72 giờ hậu quả thanh khoản ở Hồi D)* | Sora Lin, Corvus Bell, sáu giờ của Darius, Sổ cái Ẩn, buồng `DREAM` lậu, Mảnh 2. Seraphine chiến đấu cùng nhóm. | `CLEARING_BRIDGE`, số phận Seraphine, sổ bìa xám |
 | *Nghỉ* | **1–2 tuần** | Mạng đối ứng chạy thử. Rau Khu 7 bắt đầu xanh. | Thiết bị đối soát, nếu Seraphine vắng. |
 | **Arc V · SENTINEL** | 4–6 ngày | Phiên xử hai chữ ký. Vela và Draxen. Nhật ký mười bốn phút và bản gốc trong két. Kael đưa hồ sơ cho Lyra. | `SENTINEL_REFORM`, số phận Rin và Thane |
 | *Nghỉ* | **3–7 ngày** | Không ai nói nhiều. | Hồ sơ được công bố hay giữ kín. |
