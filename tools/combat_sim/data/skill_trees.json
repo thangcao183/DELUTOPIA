@@ -1,0 +1,88 @@
+{
+  "version": "0.1.1",
+  "tier_rules": {
+    "1": {"sp_cost": 1, "min_level": 1, "min_branch_sp": 0},
+    "2": {"sp_cost": 3, "min_level": 8, "min_branch_sp": 2},
+    "3": {"sp_cost": 4, "min_level": 18, "min_branch_sp": 8},
+    "4": {"sp_cost": 7, "min_level": 28, "min_branch_sp": 16}
+  },
+  "side_track_rules": {
+    "1": {"sp_cost": 1, "min_level": 26, "min_track_sp": 0},
+    "2": {"sp_cost": 2, "min_level": 26, "min_track_sp": 1},
+    "3": {"sp_cost": 3, "min_level": 28, "min_track_sp": 3}
+  },
+  "nodes": {
+    "kael": {
+      "kael_a1_active": {"branch": "A", "tier": 1, "name": "Thế Phản Công", "supported": true, "effect": "unlock_skill:counter_stance"},
+      "kael_a1_passive": {"branch": "A", "tier": 1, "name": "Đọc Nhịp Trễ", "supported": true, "effect": "counter_bonus_tp_10"},
+      "kael_a2_active": {"branch": "A", "tier": 2, "name": "Xung Chấn Mở Khớp", "supported": true, "effect": "unlock_skill:shock_baton"},
+      "kael_a2_equip": {"branch": "A", "tier": 2, "name": "Chốt Chuyển Phản Ứng", "supported": true, "effect": "utopia_latch_85"},
+      "kael_a3_rule": {"branch": "A", "tier": 3, "name": "Phản Đòn Kép Vùng", "supported": false, "effect": "zone_counter_ally_unimplemented"},
+      "kael_a3_adv": {"branch": "A", "tier": 3, "name": "Mồi Lộ Chốt", "supported": false, "effect": "taunt_counter_unimplemented"},
+      "kael_a4_cap": {"branch": "A", "tier": 4, "name": "Đảo Thế Phán Quyết", "supported": false, "effect": "capstone_counter_unimplemented"},
+      "kael_b1_active": {"branch": "B", "tier": 1, "name": "San Tải Đồng Đội", "supported": true, "effect": "unlock_skill:anchor_split"},
+      "kael_b1_passive": {"branch": "B", "tier": 1, "name": "Vai Chịu Áp", "supported": true, "effect": "guard_pdef_plus_15pct"},
+      "kael_b2_active": {"branch": "B", "tier": 2, "name": "Lá Chắn Vách Đôi", "supported": false, "effect": "dual_zone_cover_unimplemented"},
+      "kael_b2_equip": {"branch": "B", "tier": 2, "name": "Giáp Ngoại Tuyến Cố Định", "supported": true, "effect": "ignore_offline_agi_penalty"},
+      "kael_b3_rule": {"branch": "B", "tier": 3, "name": "Hấp Thụ Tải Khớp", "supported": false, "effect": "absorb_js_heat_unimplemented"},
+      "kael_b3_adv": {"branch": "B", "tier": 3, "name": "Chốt Giữ Mục Tiêu Sống", "supported": false, "effect": "barrier_living_target_unimplemented"},
+      "kael_b4_cap": {"branch": "B", "tier": 4, "name": "Trụ Không Rời Vị Trí", "supported": true, "effect": "unlock_skill:capstone_kael_anchor"}
+    },
+    "lyra": {
+      "lyra_a1_active": {"branch": "A", "tier": 1, "name": "Cô Lập Mạch", "supported": true, "effect": "unlock_skill:circuit_isolate"},
+      "lyra_a1_passive": {"branch": "A", "tier": 1, "name": "Đọc Sai Lệch Dấu Giờ", "supported": true, "effect": "tech_stb_plus_10"},
+      "lyra_a2_active": {"branch": "A", "tier": 2, "name": "Đánh Dấu Điểm Ngắt", "supported": true, "effect": "unlock_skill:mark_breakpoint"},
+      "lyra_a2_equip": {"branch": "A", "tier": 2, "name": "Ngắt Tụ Không Quá Nhiệt", "supported": true, "effect": "utopia_tp_minus_5"},
+      "lyra_a3_rule": {"branch": "A", "tier": 3, "name": "Cắt Xích Tiếp Viện", "supported": false, "effect": "block_reinforce_unimplemented"},
+      "lyra_a3_adv": {"branch": "A", "tier": 3, "name": "Tách Mạch Sạch", "supported": true, "effect": "unlock_skill:clean_detach_action"},
+      "lyra_a4_cap": {"branch": "A", "tier": 4, "name": "Đứt Gãy Thời Gian Hệ Thống", "supported": false, "effect": "aoe_strip_cd_reset_unimplemented"},
+      "lyra_b1_active": {"branch": "B", "tier": 1, "name": "Ổn Định Xung Nhịp", "supported": false, "effect": "single_heal_cleanse_unimplemented"},
+      "lyra_b1_passive": {"branch": "B", "tier": 1, "name": "Băng Từ Phút Thứ Bảy", "supported": true, "effect": "status_res_plus_15"},
+      "lyra_b2_active": {"branch": "B", "tier": 2, "name": "Sóng Cân Áp Hạ Tầng", "supported": false, "effect": "party_heal_infra_unimplemented"},
+      "lyra_b2_equip": {"branch": "B", "tier": 2, "name": "Khuếch Đại Ngoại Tuyến", "supported": false, "effect": "offline_heal_20pct_unimplemented"},
+      "lyra_b3_rule": {"branch": "B", "tier": 3, "name": "Hồi Sinh Cấp Cứu Tức Thời", "supported": false, "effect": "instant_revive_unimplemented"},
+      "lyra_b3_adv": {"branch": "B", "tier": 3, "name": "Mỏ Neo Chống Trôi Biên", "supported": false, "effect": "party_anchor_tdef_unimplemented"},
+      "lyra_b4_cap": {"branch": "B", "tier": 4, "name": "Trường Đồng Chứng Tuyệt Đối", "supported": false, "effect": "capstone_guts_unimplemented"}
+    },
+    "orin": {
+      "orin_a1_active": {"branch": "A", "tier": 1, "name": "Piston Nặng", "supported": true, "effect": "unlock_skill:offline_piston"},
+      "orin_a1_passive": {"branch": "A", "tier": 1, "name": "Đòn Tựa Khối Lượng", "supported": false, "effect": "slow_bonus_dmg_unimplemented"},
+      "orin_a2_active": {"branch": "A", "tier": 2, "name": "Xả Tụ Xuyên Giáp", "supported": true, "effect": "unlock_skill:prewar_piston_orin"},
+      "orin_a2_equip": {"branch": "A", "tier": 2, "name": "Tiện Gioăng Chịu Nhiệt", "supported": true, "effect": "heat_red_10_cap_110"},
+      "orin_a3_rule": {"branch": "A", "tier": 3, "name": "Xả Áp Xung Kích", "supported": false, "effect": "vent_attack_push_unimplemented"},
+      "orin_a3_adv": {"branch": "A", "tier": 3, "name": "Ép Vỡ Khớp Một Nhịp", "supported": false, "effect": "js1_stb_bonus_unimplemented"},
+      "orin_a4_cap": {"branch": "A", "tier": 4, "name": "Búa Thủy Lực Toàn Phần", "supported": false, "effect": "capstone_hammer_unimplemented"},
+      "orin_b1_active": {"branch": "B", "tier": 1, "name": "Kẹp Khóa Trục", "supported": true, "effect": "unlock_skill:clamp_lock_clean"},
+      "orin_b1_passive": {"branch": "B", "tier": 1, "name": "Chốt Khớp Bền Bỉ", "supported": true, "effect": "rigging_tp_minus_5"},
+      "orin_b2_active": {"branch": "B", "tier": 2, "name": "Cáp Kéo Cứu Hộ", "supported": false, "effect": "cable_pull_unimplemented"},
+      "orin_b2_equip": {"branch": "B", "tier": 2, "name": "Khung Thép Tự Chủ", "supported": true, "effect": "offline_pdef_plus_15pct"},
+      "orin_b3_rule": {"branch": "B", "tier": 3, "name": "Thay Đầu Công Tác Nhanh", "supported": false, "effect": "free_head_swap_cd2_unimplemented"},
+      "orin_b3_adv": {"branch": "B", "tier": 3, "name": "Chèn Trục Bảo Toàn", "supported": false, "effect": "lock_infra_load_unimplemented"},
+      "orin_b4_cap": {"branch": "B", "tier": 4, "name": "Đòn Bẩy Hai Vai", "supported": true, "effect": "unlock_skill:capstone_orin_leverage"}
+    },
+    "seraphine": {
+      "sera_a1_active": {"branch": "A", "tier": 1, "name": "Tái Phân Bổ Nhịp", "supported": false, "effect": "turn_reallocate_unimplemented"},
+      "sera_a1_passive": {"branch": "A", "tier": 1, "name": "Đòn Bẩy Đối Soát", "supported": false, "effect": "scan_tp_bonus_unimplemented"},
+      "sera_a2_active": {"branch": "A", "tier": 2, "name": "Kiểm Toán Sai Lệch", "supported": false, "effect": "audit_debuff_unimplemented"},
+      "sera_a2_equip": {"branch": "A", "tier": 2, "name": "Tối Ưu Giao Thức UTOPIA", "supported": true, "effect": "utopia_init_4_tp_5"},
+      "sera_a3_rule": {"branch": "A", "tier": 3, "name": "Chuỗi Ghi Nợ Nhịp", "supported": false, "effect": "chain_refund_unimplemented"},
+      "sera_a3_adv": {"branch": "A", "tier": 3, "name": "Cắt Kênh Chi Viện", "supported": false, "effect": "enemy_init_delay_unimplemented"},
+      "sera_a4_cap": {"branch": "A", "tier": 4, "name": "Tổng Sổ Điều Phối", "supported": false, "effect": "full_party_init_order_unimplemented"},
+      "sera_b1_active": {"branch": "B", "tier": 1, "name": "Đóng Băng Bảo Lãnh Nâng Cao", "supported": false, "effect": "freeze_2r_dmg_unimplemented"},
+      "sera_b1_passive": {"branch": "B", "tier": 1, "name": "Quỹ Dự Trữ TP", "supported": false, "effect": "tp_overflow_shield_unimplemented"},
+      "sera_b2_active": {"branch": "B", "tier": 2, "name": "Cầu Chuyển Mạch Nâng Cao", "supported": false, "effect": "bridge_2r_shield25_unimplemented"},
+      "sera_b2_equip": {"branch": "B", "tier": 2, "name": "Vỏ Bọc Chuyển Mạch", "supported": false, "effect": "party_utopia_75_90_unimplemented"},
+      "sera_b3_rule": {"branch": "B", "tier": 3, "name": "Tài Khoản Ký Quỹ Lượt", "supported": false, "effect": "bank_turn_double_support_unimplemented"},
+      "sera_b3_adv": {"branch": "B", "tier": 3, "name": "Bảo Hiểm Hạ Tầng", "supported": false, "effect": "auto_trigger_heal30_unimplemented"},
+      "sera_b4_cap": {"branch": "B", "tier": 4, "name": "Hợp Đồng Đối Ứng Toàn Diện", "supported": false, "effect": "party_tp_half_unimplemented"}
+    }
+  },
+  "side_tracks": {
+    "indep_1": {"track": "INDEP", "rank": 1, "name": "Ý Chí Tách Biệt", "supported": true, "effect": "status_res_plus_10_sync0"},
+    "indep_2": {"track": "INDEP", "rank": 2, "name": "Khớp Tự Chủ", "supported": false, "effect": "indep_10pct_unimplemented"},
+    "indep_3": {"track": "INDEP", "rank": 3, "name": "Mỏ Neo Ký Ức Vững", "supported": false, "effect": "indep_chain_gain_unimplemented"},
+    "sync_1": {"track": "SYNC", "rank": 1, "name": "Mở Rộng Liên Kết", "supported": true, "effect": "sync1_guard_062"},
+    "sync_2": {"track": "SYNC", "rank": 2, "name": "Dẫn Nhịp Không Trễ", "supported": false, "effect": "break_sync_tp10_unimplemented"},
+    "sync_3": {"track": "SYNC", "rank": 3, "name": "Cộng Hưởng Hợp Lệnh", "supported": false, "effect": "sync1_2_overdrive_unimplemented"}
+  }
+}

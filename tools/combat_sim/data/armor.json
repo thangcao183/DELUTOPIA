@@ -1,0 +1,16 @@
+{
+  "version": "0.1.1",
+  "armors_slot2": {
+    "arm_vita_1": {"name": "Áo Y sinh VITA", "line": "UTOPIA", "arc": 1, "price": 300, "pdef": 6, "tdef": 8, "hp_bonus": 20, "agi_mod": 1, "overheat_recoil_red": 0.0},
+    "arm_welder_2": {"name": "Áo Khoác Thợ Hàn Cấp 0", "line": "OFFLINE", "arc": 2, "price": 500, "pdef": 12, "tdef": 8, "hp_bonus": 45, "agi_mod": -2, "overheat_recoil_red": 0.0},
+    "arm_domus_soft_3": {"name": "Giáp Mạch Mềm DOMUS", "line": "UTOPIA", "arc": 3, "price": 750, "pdef": 12, "tdef": 16, "hp_bonus": 60, "agi_mod": 2, "overheat_recoil_red": 0.0},
+    "arm_domus_cold_3": {"name": "Bộ Chịu Lạnh Vực Lọc", "line": "OFFLINE", "arc": 3, "price": 750, "pdef": 18, "tdef": 14, "hp_bonus": 85, "agi_mod": -2, "overheat_recoil_red": 0.0},
+    "arm_aurum_4": {"name": "Áo Giáp Điều Phối AURUM", "line": "UTOPIA", "arc": 4, "price": 950, "pdef": 16, "tdef": 22, "hp_bonus": 90, "agi_mod": 3, "overheat_recoil_red": 0.0},
+    "arm_sapper_4": {"name": "Áo Giáp Công Binh M-08", "line": "PREWAR", "arc": 4, "price": 950, "pdef": 22, "tdef": 20, "hp_bonus": 110, "agi_mod": -1, "overheat_recoil_red": 0.04},
+    "arm_vet_steel_5": {"name": "Giáp Thép Tấm Cựu Lính", "line": "OFFLINE", "arc": 5, "price": 1200, "pdef": 28, "tdef": 20, "hp_bonus": 150, "agi_mod": -3, "overheat_recoil_red": 0.0},
+    "arm_fortress_5": {"name": "Khung Giằng Pháo Đài", "line": "PREWAR", "arc": 5, "price": 1200, "pdef": 26, "tdef": 24, "hp_bonus": 140, "agi_mod": -1, "overheat_recoil_red": 0.04},
+    "arm_mnemos_6": {"name": "Giáp Cộng Hưởng MNEMOS", "line": "UTOPIA", "arc": 6, "price": 1450, "pdef": 24, "tdef": 34, "hp_bonus": 160, "agi_mod": 4, "overheat_recoil_red": 0.0},
+    "arm_core_guard_7": {"name": "Bộ Bảo Hộ Trạm Lõi", "line": "OFFLINE", "arc": 7, "price": 1700, "pdef": 38, "tdef": 32, "hp_bonus": 220, "agi_mod": -2, "overheat_recoil_red": 0.0},
+    "arm_core_shell_7": {"name": "Vỏ Chống Xung Lõi", "line": "PREWAR", "arc": 7, "price": 1700, "pdef": 36, "tdef": 36, "hp_bonus": 200, "agi_mod": 0, "overheat_recoil_red": 0.04}
+  }
+}

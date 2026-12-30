@@ -1,17 +1,19 @@
-# DELUTOPIA Combat Simulator (`tools/combat_sim/` — Đợt 3d.1)
+# DELUTOPIA Combat Simulator (`tools/combat_sim/` — Đợt 3d.2b-1)
 
-Công cụ Python 3 cục bộ (chỉ dùng thư viện chuẩn, **không cài dependency ngoài**) phục vụ mô phỏng tất định, kiểm tra bất biến luật chiến đấu và đối chiếu 5 trận mẫu trong [DELUTOPIA_He_thong_Chien_dau_0.2.md](../../02_Kich_ban_hien_co/DELUTOPIA_He_thong_Chien_dau_0.2.md).
+Công cụ Python 3 cục bộ (thuần thư viện chuẩn, **0 dependency ngoài**) tách hoàn toàn dữ liệu JSON khỏi mã xử lý để kiểm chứng công thức, `ObjectiveState` nghiêm ngặt, 18 mẫu kẻ địch World Bible Tập 7, AI theo trạng thái, bộ dựng build thực tế, kinh tế `29.000 Cred` và schema telemetry.
 
 ## Cấu trúc thư mục
-- `data/`: Dữ liệu tách hoàn toàn khỏi mã xử lý bằng JSON (`characters.json`, `equipment.json`, `skills.json`, `encounters.json`).
-- `schemas.py`: Định nghĩa cấu trúc dữ liệu (`Stats`, `Equipment`, `Skill`, `PartState`, `UnitState`, `StatusEffect`, `BattleState`) và bộ nạp JSON.
-- `progression.py`: Bộ tính `Level 1–40`, `EXP`, `AP` + trần `max(1, floor(AP × 40%))`, `SP`, chu kỳ tăng trưởng tự động 4 cấp và nội suy vũ khí `+0/+1/+2/+3`.
-- `engine.py`: Bộ mô phỏng chiến đấu tất định (`standard 1.00`, `adverse 0.95/1.05`, `seeded_rng`) kèm kiểm thử bất biến trực tiếp (âm `TP`, vượt ngân sách hành động, sai `INIT`, trang bị/thiết bị kế thừa sai, vượt trần `Chain`, phá nhầm `Part HP` khi `[TÁCH SẠCH]`).
-- `run_sim.py`: Chạy toàn bộ 7 kịch bản (5 trận mẫu + các nhánh build/Sync) và báo cáo trực tiếp mọi sai lệch so với tài liệu gốc.
-- `test_combat_sim.py`: Bộ `unittest` gồm kiểm tra dữ liệu, 7 kịch bản trên 3 chế độ và các ca tiêm lỗi (*fault-injection*).
+- `data/`: 9 tệp JSON tách khỏi mã: `characters.json`, `equipment.json`, `armor.json`, `skill_trees.json`, `skills.json`, `builds.json`, `encounters.json` (7 fixture regression), `enemies.json` (đúng 18 mẫu World Bible Tập 7), `arc_encounters.json` (7 trận build động Arc I–VII).
+- `schemas.py` & `progression.py`: Schema chuẩn & bộ tính `Lv 1–40`, `EXP`, `AP`, `SP`, 28 vũ khí `+0/+1/+2/+3`.
+- `builder.py`: Dựng `BattleStats` động không nhập tay, xác thực `AP/SP`/Level/Tier/Arc/Module `min_arc`/Inherited Terminal/Unique relics/kỹ năng đã học, và báo cáo tường minh `supported` vs. `unsupported` effects.
+- `enemy_ai.py`: Khởi tạo 18 mẫu kẻ địch theo cấp & chọn hành động động theo trạng thái trận đấu.
+- `engine.py`: Bộ mô phỏng chiến đấu tất định (`standard 1.00`, `adverse 0.95/1.05`, `seeded_rng`) với kiểm tra nghiêm ngặt thứ tự mục tiêu, Capstone phòng thủ có thời hạn, khóa an toàn `1 HP` ý thức sống và kiểm thử bất biến trực tiếp.
+- `economy.py`: Stress test ngân sách mạch chính `29.000 Cred` (đối chiếu `27.000 Cred`) dùng làm tròn trần số nguyên chính xác.
+- `metrics.py`: Schema ghi nhận `Win Rate`, `Clean Victory Rate`, `Average Rounds`, `HP/Item Consumption`, `Heat`, `Joint Stress`, `Civilian Loss`, `Infrastructure Damage`.
+- `run_sim.py` & `test_combat_sim.py`: CLI thực thi và bộ `14` `unittest` tự động.
 
 ## Lệnh chạy cục bộ
 ```bash
-python3 tools/combat_sim/run_sim.py --mode all --seed 47
+python3 tools/combat_sim/run_sim.py --suite all --mode all --seed 47 --economy
 python3 -m unittest discover -s tools/combat_sim -v
 ```

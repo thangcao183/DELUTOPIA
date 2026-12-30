@@ -45,13 +45,15 @@
     {"id": "S6", "owner": "seraphine", "name": "Chìa Khóa Tổng Sổ Six-Seal", "line": "UTOPIA", "arc": 7, "base": 74, "max": 82, "price": 0, "built_in_latch": true, "pen": 0.0, "heat_gen": 0}
   ],
   "modules_slot3": {
-    "mech_latch": {"name": "Chốt Cách Ly Cơ Học", "line": "OFFLINE", "price": 400, "activation_cost_action": true, "auth_lock_retention": 0.75},
-    "prewar_core_1": {"name": "Lõi Tụ Nhiệt Tiền chiến I", "line": "PREWAR", "price": 450, "activation_cost_action": false, "bonus_wpn": 6, "pen": 0.35, "base_heat": 40},
-    "prewar_core_1_heavy": {"name": "Lõi Tụ Nhiệt Tiền chiến I (Orin)", "line": "PREWAR", "price": 450, "activation_cost_action": false, "bonus_wpn": 8, "pen": 0.35, "base_heat": 45},
-    "prewar_core_2": {"name": "Lõi Tụ Nhiệt Tiền chiến II", "line": "PREWAR", "price": 900, "activation_cost_action": false, "bonus_wpn": 8, "pen": 0.35, "base_heat": 45},
-    "analog_tape_1": {"name": "Cuộn Băng Analog I", "line": "OFFLINE", "price": 450, "activation_cost_action": false, "dream_status_res_bonus": 15},
-    "analog_tape_2": {"name": "Cuộn Băng Analog II", "line": "OFFLINE", "price": 950, "activation_cost_action": false, "dream_status_res_bonus": 25},
-    "coolant_rig_2": {"name": "Bộ Tản Nhiệt Dầu Kép II", "line": "OFFLINE", "price": 880, "activation_cost_action": false, "heat_reduction": 12},
-    "inherited_terminal": {"name": "Thiết bị Đối soát Cầm tay Kế thừa", "line": "OFFLINE", "price": 0, "activation_cost_action": false, "unique_per_party": true}
+    "mech_latch": {"name": "Chốt Cách Ly Cơ Học", "line": "OFFLINE", "min_arc": 4, "price": 400, "activation_cost_action": true, "auth_lock_retention": 0.75, "unique_per_party": false},
+    "prewar_core_1": {"name": "Lõi Tụ Nhiệt Tiền chiến I", "line": "PREWAR", "min_arc": 2, "price": 450, "activation_cost_action": false, "bonus_wpn": 6, "pen": 0.35, "base_heat": 40, "unique_per_party": false},
+    "prewar_core_1_heavy": {"name": "Lõi Tụ Nhiệt Tiền chiến I (Orin)", "line": "PREWAR", "min_arc": 2, "price": 450, "activation_cost_action": false, "bonus_wpn": 8, "pen": 0.35, "base_heat": 45, "unique_per_party": false},
+    "prewar_core_2": {"name": "Lõi Tụ Nhiệt Tiền chiến II", "line": "PREWAR", "min_arc": 4, "price": 900, "activation_cost_action": false, "bonus_wpn": 8, "pen": 0.35, "base_heat": 45, "unique_per_party": false},
+    "prewar_core_3": {"name": "Lõi Tụ Nhiệt Tiền chiến III", "line": "PREWAR", "min_arc": 6, "price": 1400, "activation_cost_action": false, "bonus_wpn": 12, "pen": 0.35, "base_heat": 45, "unique_per_party": false},
+    "analog_tape_1": {"name": "Cuộn Băng Analog I", "line": "OFFLINE", "min_arc": 3, "price": 450, "activation_cost_action": false, "dream_status_res_bonus": 15, "unique_per_party": false},
+    "analog_tape_2": {"name": "Cuộn Băng Analog II", "line": "OFFLINE", "min_arc": 6, "price": 950, "activation_cost_action": false, "dream_status_res_bonus": 25, "unique_per_party": false},
+    "coolant_rig_1": {"name": "Bộ Tản Nhiệt Dầu Kép I", "line": "OFFLINE", "min_arc": 3, "price": 420, "activation_cost_action": false, "heat_reduction": 8, "unique_per_party": false},
+    "coolant_rig_2": {"name": "Bộ Tản Nhiệt Dầu Kép II", "line": "OFFLINE", "min_arc": 5, "price": 880, "activation_cost_action": false, "heat_reduction": 12, "unique_per_party": false},
+    "inherited_terminal": {"name": "Thiết bị Đối soát Cầm tay Kế thừa", "line": "OFFLINE", "min_arc": 5, "price": 0, "activation_cost_action": false, "unique_per_party": true, "requires_seraphine_absent": true}
   }
 }

@@ -1,0 +1,406 @@
+{
+  "version": "0.4.1-3d2b1",
+  "source": "04_Tong_hop/World_Bible/07_Ke_dich_va_Dai_canh_7_Arc.md §5 (Đúng 18 mẫu thực địa)",
+  "ontology_rules": {
+    "human_non_lethal": {"hp_zero_state": "incapacitated", "can_free_destroy": false, "living_consciousness_floor_1hp": false},
+    "posthuman_human": {"hp_zero_state": "incapacitated", "can_free_destroy": false, "part_break_causes_bodily_harm": true},
+    "occupied_machine": {"hp_zero_state": "fatal_if_chest_broken", "can_free_destroy": false, "chest_break_causes_civilian_loss": true},
+    "biopunk_system": {"hp_zero_state": "neutralized", "can_free_destroy": true, "collateral_warning_near_vats": true},
+    "living_architecture": {"hp_zero_state": "neutralized", "can_free_destroy": false, "collateral_warning_near_vats": true},
+    "biomech_machine": {"hp_zero_state": "destroyed", "can_free_destroy": true, "part_break_may_damage_infra": true},
+    "machine": {"hp_zero_state": "destroyed", "can_free_destroy": true},
+    "megastructure": {"hp_zero_state": "not_applicable_no_hp", "can_free_destroy": false, "resolved_by_objectives": true},
+    "combat_infrastructure": {"hp_zero_state": "destroyed", "can_free_destroy": true},
+    "cognitive_non_sentient": {"hp_zero_state": "destroyed", "can_free_destroy": true, "dream_only": true},
+    "living_consciousness": {"hp_zero_state": "forbidden_accidental_kill", "can_free_destroy": false, "living_consciousness_floor_1hp": true, "dream_only": true},
+    "cognitive_mirror": {"hp_zero_state": "resolved_by_perspectives", "can_free_destroy": false, "adapts_to_party_size": true, "dream_only": true}
+  },
+  "enemies": [
+    {
+      "index": 1,
+      "id": "macro_phage_unit",
+      "name": "Thể Thực Bào Vô Trùng (Macro-Phage Unit)",
+      "arc": 1,
+      "ontology": "biopunk_system",
+      "original_purpose": "Hệ miễn dịch nhân tạo tiêu diệt vi khuẩn kháng thuốc bảo vệ nội tạng ghép trong giếng VITA.",
+      "tactical_role": "Khống chế trói đơn mục tiêu",
+      "base_level": 4,
+      "level_scaling": {"hp_per_lv": 22, "atk_per_lv": 2, "def_per_lv": 1},
+      "base_stats": {"hp": 150, "stb": 50, "init": 10, "pwr": 15, "tec": 14, "pdef": 16, "tdef": 12, "wpn": 18},
+      "parts": [
+        {"id": "sterile_node", "name": "Hạch cảm biến vô trùng", "part_hp": 70, "stb": 35, "pdef": 14, "tdef": 10, "weak_tech": true, "break_consequence": "Giải phóng nhân vật bị bọc mà không tràn dịch sang bể tạng"}
+      ],
+      "skills": [
+        {"id": "gel_envelop", "name": "Bọc Màng Keo", "domain": "phys", "mult": 1.10, "tp_cost": 15, "cooldown": 2, "condition": "target_not_trapped", "telegraph": "Bọc màng keo khóa mục tiêu", "target_rule": "highest_tec_player", "applies_status": "pinned"},
+        {"id": "pressure_sweep", "name": "Quét Áp Suất", "domain": "phys", "mult": 1.00, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Lao ép tuyến đầu", "target_rule": "frontline_or_highest_hp"}
+      ],
+      "weaknesses": ["tech", "prewar_heat"],
+      "resistances": ["phys_light"],
+      "disable_conditions": ["hp_zero", "clean_detach:sterile_node"]
+    },
+    {
+      "index": 2,
+      "id": "shared_perfusion_node",
+      "name": "Mạng Tuần Hoàn Tập Thể (Shared Perfusion Node)",
+      "arc": 1,
+      "ontology": "living_architecture",
+      "original_purpose": "Giảm 60% điện năng và thuốc chống đông khi nuôi đồng bộ hàng chục buồng tim.",
+      "tactical_role": "Hồi giáp theo nhịp tim chung, cấm phá bừa",
+      "base_level": 5,
+      "level_scaling": {"hp_per_lv": 25, "atk_per_lv": 2, "def_per_lv": 2},
+      "base_stats": {"hp": 190, "stb": 55, "init": 8, "pwr": 14, "tec": 16, "pdef": 20, "tdef": 14, "wpn": 18},
+      "parts": [
+        {"id": "feedback_valve", "name": "Van hồi tiếp", "part_hp": 80, "stb": 35, "pdef": 18, "tdef": 12, "weak_tech": true, "break_consequence": "Phá bừa làm suy dịch bể tim dân sự (infrastructure_damage)"}
+      ],
+      "skills": [
+        {"id": "perfusion_regen", "name": "Bơm Tái Tạo Mô", "domain": "self_heal", "heal_amount": 35, "tp_cost": 10, "cooldown": 2, "condition": "hp_below_75pct_and_part_active:feedback_valve", "telegraph": "Bơm hồi mô giáp", "target_rule": "self"},
+        {"id": "pulse_surge", "name": "Xung Áp Mạch", "domain": "tech", "mult": 1.05, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Xả xung áp dịch", "target_rule": "lowest_tdef_player"}
+      ],
+      "weaknesses": ["tech"],
+      "resistances": ["phys"],
+      "disable_conditions": ["clean_detach:feedback_valve", "hp_zero_with_infra_penalty"]
+    },
+    {
+      "index": 3,
+      "id": "orphan_graft_mass",
+      "name": "Cụm Mô Tự Sinh Bỏ Ngỏ (Orphan Graft-Mass)",
+      "arc": 1,
+      "ontology": "living_architecture",
+      "original_purpose": "Dự án cũ nuôi mô tự hàn vết thương ngay trong hành lang cấp cứu.",
+      "tactical_role": "Chặn lối & phản đòn vật lý",
+      "base_level": 4,
+      "level_scaling": {"hp_per_lv": 20, "atk_per_lv": 2, "def_per_lv": 1},
+      "base_stats": {"hp": 165, "stb": 45, "init": 7, "pwr": 16, "tec": 10, "pdef": 18, "tdef": 10, "wpn": 18},
+      "parts": [
+        {"id": "nutrient_line", "name": "Ống cấp dịch tường sau", "part_hp": 65, "stb": 30, "pdef": 14, "tdef": 10, "weak_tech": true, "break_consequence": "Ngắt nguồn nuôi làm cụm mô ngừng mọc"}
+      ],
+      "skills": [
+        {"id": "tendon_lash", "name": "Quất Nhánh Gân", "domain": "phys", "mult": 1.15, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Kéo nhánh mô quất ngang", "target_rule": "last_attacker_or_frontline"}
+      ],
+      "weaknesses": ["prewar_heat", "tech"],
+      "resistances": ["phys"],
+      "disable_conditions": ["hp_zero", "part_broken:nutrient_line"]
+    },
+    {
+      "index": 4,
+      "id": "gantry_suture_rig",
+      "name": "Cụm Tay Phẫu Thuật Mất Lệnh (Gantry Suture-Rig)",
+      "arc": 1,
+      "ontology": "biomech_machine",
+      "original_purpose": "Chuyển cáng và khâu vi phẫu dưới rung chấn cầu kính mổ VITA.",
+      "tactical_role": "Khóa mục tiêu gần cáng cấp cứu",
+      "base_level": 5,
+      "level_scaling": {"hp_per_lv": 18, "atk_per_lv": 2, "def_per_lv": 1},
+      "base_stats": {"hp": 120, "stb": 45, "init": 11, "pwr": 18, "tec": 14, "pdef": 18, "tdef": 12, "wpn": 18},
+      "parts": [
+        {"id": "rail_latch", "name": "Chốt ray / Cảm biến hành trình", "part_hp": 70, "stb": 35, "pdef": 18, "tdef": 10, "weak_tech": true, "break_consequence": "Phá chốt ray làm hỏng ray cáng kế tiếp (infrastructure_damage); tách cảm biến giữ nguyên ray"}
+      ],
+      "skills": [
+        {"id": "suture_clamp", "name": "Kẹp Giữ Mạch Mất Lệnh", "domain": "phys", "mult": 1.25, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Khóa cắt về phía cáng", "target_rule": "protected_target_or_lowest_hp"}
+      ],
+      "weaknesses": ["tech"],
+      "resistances": [],
+      "disable_conditions": ["clean_detach:rail_latch", "hp_zero"]
+    },
+    {
+      "index": 5,
+      "id": "hex_limb_rig",
+      "name": "Thợ Đa Chi Quá Tải (Hex-Limb Rig)",
+      "arc": 2,
+      "ontology": "posthuman_human",
+      "original_purpose": "Cho phép một công nhân vận hành toàn bộ trạm ép nặng thay vì ba người.",
+      "tactical_role": "Đánh liên hoàn, gạt cận chiến nhẹ",
+      "base_level": 9,
+      "level_scaling": {"hp_per_lv": 26, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 260, "stb": 65, "init": 15, "pwr": 24, "tec": 14, "pdef": 28, "tdef": 18, "wpn": 28},
+      "parts": [
+        {"id": "neck_valve", "name": "Khớp phân áp sau gáy", "part_hp": 110, "stb": 45, "pdef": 24, "tdef": 16, "weak_tech": true, "break_consequence": "Phá vỡ làm tổn thương cột sống người thợ (civilian_loss)"}
+      ],
+      "skills": [
+        {"id": "multi_limb_flurry", "name": "Loạt Bốn Tay Ép", "domain": "phys", "mult": 1.30, "tp_cost": 15, "cooldown": 2, "condition": "part_active:neck_valve", "telegraph": "Vung liên hoàn bốn cánh tay", "target_rule": "highest_pwr_player"},
+        {"id": "heavy_shove", "name": "Đẩy Phôi Nóng", "domain": "phys", "mult": 1.00, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Quét ngang sàn ép", "target_rule": "frontline_or_highest_hp"}
+      ],
+      "weaknesses": ["counter", "tech"],
+      "resistances": ["phys_light"],
+      "disable_conditions": ["clean_detach:neck_valve", "non_lethal_ko"]
+    },
+    {
+      "index": 6,
+      "id": "shared_motor_quartet",
+      "name": "Tổ Hợp Đồng Vận Bốn Người (Shared-Motor Quartet)",
+      "arc": 2,
+      "ontology": "posthuman_assembly",
+      "original_purpose": "Bốn thợ nâng căn chỉnh khung thép nhiều tấn không lệch một milimét.",
+      "tactical_role": "Đồng bộ phản đòn 4 người (báo trước Unified Command)",
+      "base_level": 10,
+      "level_scaling": {"hp_per_lv": 30, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 320, "stb": 75, "init": 16, "pwr": 25, "tec": 18, "pdef": 30, "tdef": 22, "wpn": 30},
+      "parts": [
+        {"id": "sync_hub", "name": "Hộp chia nhịp trung tâm", "part_hp": 120, "stb": 50, "pdef": 26, "tdef": 18, "weak_tech": true, "break_consequence": "Cô lập tách 4 công nhân khỏi mạch đồng vận an toàn"}
+      ],
+      "skills": [
+        {"id": "synchronized_swing", "name": "Nhịp Quét Đồng Vận", "domain": "aoe_phys", "mult": 1.05, "tp_cost": 15, "cooldown": 2, "condition": "part_active:sync_hub", "telegraph": "Cả 4 xoay vai cùng một cung tròn", "target_rule": "party"},
+        {"id": "scattered_strike", "name": "Đòn Rời Rạc", "domain": "phys", "mult": 0.85, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Đòn lẻ không đồng bộ", "target_rule": "frontline_or_highest_hp"}
+      ],
+      "weaknesses": ["tech", "circuit_isolate"],
+      "resistances": ["single_target_phys_while_synced"],
+      "disable_conditions": ["clean_detach:sync_hub", "non_lethal_ko"]
+    },
+    {
+      "index": 7,
+      "id": "dead_man_press_rig",
+      "name": "Khung Tự Hành Không Phản Hồi (Dead-Man Press Rig)",
+      "arc": 2,
+      "ontology": "occupied_machine",
+      "original_purpose": "Giữ công nhân đứng vững qua ca 12 giờ không đánh rơi phôi nóng.",
+      "tactical_role": "Kinh dị công nghiệp: CẤM phá vỡ khoang ngực (người thợ ngất bên trong!)",
+      "base_level": 9,
+      "level_scaling": {"hp_per_lv": 32, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 360, "stb": 60, "init": 11, "pwr": 28, "tec": 12, "pdef": 34, "tdef": 20, "wpn": 32},
+      "parts": [
+        {"id": "escape_pin", "name": "Chốt thoát hiểm sau lưng", "part_hp": 140, "stb": 50, "pdef": 30, "tdef": 20, "weak_tech": false, "break_consequence": "Rút chốt sau khi khóa búa để cứu người thợ; phá khoang ngực gây tử vong (civilian_loss)!"}
+      ],
+      "skills": [
+        {"id": "escalating_press", "name": "Giáng Búa Tự Vệ Quá Tải", "domain": "phys", "mult": 1.40, "tp_cost": 0, "cooldown": 1, "condition": "hp_below_85pct", "telegraph": "Cảnh báo: Búa tăng lực ép khi bị đánh vào ngực!", "target_rule": "highest_hp_player"},
+        {"id": "routine_hammer", "name": "Nhịp Búa Dây Chuyền", "domain": "phys", "mult": 1.10, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Giáng búa theo chu kỳ vô thức", "target_rule": "frontline_or_highest_hp"}
+      ],
+      "weaknesses": ["clamp_lock_clean", "clean_detach"],
+      "resistances": ["frontal_phys"],
+      "disable_conditions": ["clean_detach:escape_pin"]
+    },
+    {
+      "index": 8,
+      "id": "arena_veteran",
+      "name": "Cựu Đấu Sĩ Khung Toàn Phần (Arena Veteran)",
+      "arc": 2,
+      "ontology": "posthuman_human",
+      "original_purpose": "Di sản Đấu trường Năng suất cũ nơi công nhân thay quá 70% cơ thể bằng máy trả nợ.",
+      "tactical_role": "Đấu sĩ giáp nặng phản đòn cận chiến",
+      "base_level": 10,
+      "level_scaling": {"hp_per_lv": 28, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 310, "stb": 70, "init": 14, "pwr": 27, "tec": 14, "pdef": 34, "tdef": 20, "wpn": 32},
+      "parts": [
+        {"id": "shoulder_plate", "name": "Giáp vai đấu trường", "part_hp": 130, "stb": 55, "pdef": 38, "tdef": 20, "staggers_owner_on_break": true, "break_consequence": "Tháo giáp giảm PDEF và ngắt thế phản đòn"}
+      ],
+      "skills": [
+        {"id": "arena_counter_bash", "name": "Đòn Vai Đấu Trường", "domain": "phys", "mult": 1.35, "tp_cost": 15, "cooldown": 2, "condition": "part_active:shoulder_plate", "telegraph": "Hạ vai dồn lực sàn gang", "target_rule": "highest_pwr_player"},
+        {"id": "iron_hook", "name": "Móc Gang Nặng", "domain": "phys", "mult": 1.05, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Vung móc tầm gần", "target_rule": "frontline_or_highest_hp"}
+      ],
+      "weaknesses": ["prewar_pen", "piston"],
+      "resistances": ["phys_light"],
+      "disable_conditions": ["non_lethal_ko", "clean_detach:shoulder_plate"]
+    },
+    {
+      "index": 9,
+      "id": "cryo_sealer_crawler",
+      "name": "Cỗ Trườn Hàn Lạnh (Cryo-Sealer Crawler)",
+      "arc": 3,
+      "ontology": "machine",
+      "original_purpose": "Tự động bò dọc ống lạnh tìm và hàn khe nứt kho lạnh DOMUS trong bão tuyết.",
+      "tactical_role": "Nhận nhầm hơi ấm con người là rò nhiệt, phun bọt đông cứng",
+      "base_level": 15,
+      "level_scaling": {"hp_per_lv": 26, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 310, "stb": 70, "init": 18, "pwr": 26, "tec": 30, "pdef": 34, "tdef": 26, "wpn": 36},
+      "parts": [
+        {"id": "cryo_nozzle", "name": "Vòi phun áp suất bọt lạnh", "part_hp": 130, "stb": 55, "pdef": 34, "tdef": 24, "weak_tech": true, "staggers_owner_on_break": true, "break_consequence": "Ngắt phun bọt đông cứng (hoặc mồi hướng để vá ống)"}
+      ],
+      "skills": [
+        {"id": "cryo_foam_lock", "name": "Phun Bọt Đông Cứng", "domain": "tech", "mult": 1.20, "tp_cost": 15, "cooldown": 2, "condition": "part_active:cryo_nozzle", "telegraph": "Nhắm nguồn thân nhiệt phun bọt khóa chân", "target_rule": "highest_hp_player", "applies_status": "pinned"},
+        {"id": "claw_scrape", "name": "Cào Móng Thép", "domain": "phys", "mult": 1.00, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Quét chân nhện trên lưới sắt", "target_rule": "lowest_pdef_player"}
+      ],
+      "weaknesses": ["prewar_heat", "tech"],
+      "resistances": ["cold"],
+      "disable_conditions": ["hp_zero", "part_broken:cryo_nozzle"]
+    },
+    {
+      "index": 10,
+      "id": "leviathan_intake",
+      "name": "Vòng Hút LEVIATHAN & Mảng Băng Ngầm",
+      "arc": 3,
+      "ontology": "megastructure",
+      "original_purpose": "Lọc và đẩy nước sạch 40 năm chấm dứt dịch bệnh đường ruột Khu 7.",
+      "tactical_role": "Hạ tầng khổng lồ không thanh HP — tạo sóng cuốn mỗi 2 vòng",
+      "base_level": 15,
+      "level_scaling": {"hp_per_lv": 0, "atk_per_lv": 2, "def_per_lv": 0},
+      "base_stats": {"hp": 9999, "stb": 999, "init": 12, "pwr": 32, "tec": 28, "pdef": 99, "tdef": 99, "wpn": 34},
+      "parts": [
+        {"id": "intake_valve", "name": "Van xả áp hồ lọc", "part_hp": 160, "stb": 60, "pdef": 40, "tdef": 30, "break_consequence": "Khóa van an toàn dừng vòng hút; phá vỡ làm ngập cầu (infrastructure_damage)"}
+      ],
+      "skills": [
+        {"id": "vortex_pull", "name": "Vòng Xoáy Dìm Cầu", "domain": "aoe_phys", "mult": 1.15, "tp_cost": 0, "cooldown": 2, "condition": "even_round", "telegraph": "Mỗi 2 vòng tạo sóng kéo cuốn trôi vị trí đứng", "target_rule": "party"},
+        {"id": "ice_drift", "name": "Mảng Băng Va Chạm", "domain": "phys", "mult": 0.90, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Mảng băng va vào nhịp cầu", "target_rule": "lowest_hp_player"}
+      ],
+      "weaknesses": ["cable_pull", "valve_objective"],
+      "resistances": ["all_direct_hp_damage"],
+      "disable_conditions": ["clean_detach:intake_valve"]
+    },
+    {
+      "index": 11,
+      "id": "hybrid_repossessor",
+      "name": "Kẻ Thu Hồi Lai Tiền Chiến (Hybrid Repossessor)",
+      "arc": 4,
+      "ontology": "posthuman_human",
+      "original_purpose": "Ghép trái phép tay khóa từ AURUM với lõi tụ nhiệt tiền chiến ở Chợ Đêm.",
+      "tactical_role": "Khóa đồ UTOPIA + xả đòn xuyên giáp (tự quá nhiệt nếu bị ép xả liên tiếp)",
+      "base_level": 20,
+      "level_scaling": {"hp_per_lv": 28, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 420, "stb": 85, "init": 26, "pwr": 38, "tec": 30, "pdef": 38, "tdef": 32, "wpn": 46},
+      "parts": [
+        {"id": "prewar_shoulder_core", "name": "Lõi tụ nhiệt rò khói trên vai", "part_hp": 160, "stb": 65, "pdef": 36, "tdef": 28, "weak_tech": true, "staggers_owner_on_break": true, "break_consequence": "Kích quá nhiệt lõi lộ sơ hở lớn"}
+      ],
+      "skills": [
+        {"id": "seed_lock_swipe", "name": "Quét Khóa Từ AURUM", "domain": "tech", "mult": 1.15, "tp_cost": 15, "cooldown": 2, "condition": "target_has_utopia", "telegraph": "Tay trái quét khóa tính năng UTOPIA", "target_rule": "utopia_user_or_highest_agi", "applies_status": "auth_lock"},
+        {"id": "unstable_prewar_blast", "name": "Xả Tụ Chợ Đêm", "domain": "phys", "mult": 1.45, "pen": 0.30, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Tụ vai rít o-o-o chuẩn bị xả xuyên giáp", "target_rule": "frontline_or_highest_hp", "self_heat": 55}
+      ],
+      "weaknesses": ["self_overheat", "turn_reallocate"],
+      "resistances": ["phys_unpenetrated"],
+      "disable_conditions": ["non_lethal_ko", "part_broken:prewar_shoulder_core"]
+    },
+    {
+      "index": 12,
+      "id": "escrow_pylon",
+      "name": "Trụ Khóa Từ Tự Hành (Escrow Pylon)",
+      "arc": 4,
+      "ontology": "machine",
+      "original_purpose": "Niêm phong tài sản thế chấp ngăn thất thoát hàng khi tài khoản bị đóng băng.",
+      "tactical_role": "Khóa vật tư & kéo cửa cuốn sập dần mỗi vòng (bung toàn lực phá hủy được)",
+      "base_level": 20,
+      "level_scaling": {"hp_per_lv": 24, "atk_per_lv": 2, "def_per_lv": 2},
+      "base_stats": {"hp": 260, "stb": 70, "init": 22, "pwr": 28, "tec": 36, "pdef": 42, "tdef": 30, "wpn": 40},
+      "parts": [
+        {"id": "magnetic_coil", "name": "Cuộn khóa từ cửa cuốn", "part_hp": 110, "stb": 50, "pdef": 38, "tdef": 24, "weak_tech": true, "staggers_owner_on_break": true, "break_consequence": "Mở khóa vật tư & dừng cửa cuốn"}
+      ],
+      "skills": [
+        {"id": "escrow_seal_pulse", "name": "Xung Niêm Phong Kho", "domain": "tech", "mult": 1.15, "tp_cost": 0, "cooldown": 1, "condition": "always", "telegraph": "Quét lưới đỏ khóa vật tư & hạ cửa cuốn", "target_rule": "highest_tec_player"}
+      ],
+      "weaknesses": ["tech", "prewar_pen", "inherited_freeze"],
+      "resistances": ["phys_light"],
+      "disable_conditions": ["hp_zero"]
+    },
+    {
+      "index": 13,
+      "id": "argus_platform",
+      "name": "Nền Tảng Chỉ Huy Chiến Trường ARGUS",
+      "arc": 5,
+      "ontology": "combat_infrastructure",
+      "original_purpose": "Bảo vệ các trục hạ tầng và bệnh viện khỏi bạo loạn vũ trang quy mô lớn.",
+      "tactical_role": "Hạ tầng đạn thật chia cắt đội hình + khóa sóng UTOPIA",
+      "base_level": 22,
+      "level_scaling": {"hp_per_lv": 25, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 210, "stb": 90, "init": 26, "pwr": 52, "tec": 32, "pdef": 48, "tdef": 38, "wpn": 38},
+      "parts": [
+        {"id": "seed_suppressor", "name": "Trạm Áp Chế Seed", "part_hp": 210, "stb": 90, "pdef": 48, "tdef": 38, "weak_tech": true, "staggers_owner_on_break": true, "break_consequence": "Mở khóa 100% đồ UTOPIA toàn đội"},
+        {"id": "wall_lift", "name": "Nguồn Nâng Vách", "part_hp": 195, "stb": 90, "pdef": 50, "tdef": 40, "break_consequence": "Hạ vách ngăn mở lối hộ tống Rin"}
+      ],
+      "skills": [
+        {"id": "argus_crossfire", "name": "Đạn Thật Crossfire", "domain": "phys", "mult": 1.45, "pen": 0.25, "tp_cost": 0, "cooldown": 1, "condition": "always", "telegraph": "Laser dẫn bắn chéo xuyên giáp 25%", "target_rule": "guarding_or_highest_hp_player"},
+        {"id": "sonic_lockdown", "name": "Sóng Âm Khóa Hành Lang", "domain": "tech", "mult": 1.00, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Phóng sóng âm công kích TDEF", "target_rule": "lowest_tdef_player"}
+      ],
+      "weaknesses": ["prewar_pen", "tech", "offline_gear"],
+      "resistances": ["utopia_locked"],
+      "disable_conditions": ["hp_zero", "all_parts_broken"]
+    },
+    {
+      "index": 14,
+      "id": "the_echo",
+      "name": "The Echo (Tiếng Vọng Dự Báo)",
+      "arc": 6,
+      "ontology": "cognitive_non_sentient",
+      "original_purpose": "Mô-đun dự báo phản xạ bù trễ tín hiệu trong các phiên trị liệu động.",
+      "tactical_role": "Học thói quen lặp lại của người chơi và phản đòn trước (phá hủy được)",
+      "base_level": 30,
+      "level_scaling": {"hp_per_lv": 24, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 380, "stb": 100, "init": 34, "pwr": 44, "tec": 56, "pdef": 56, "tdef": 56, "wpn": 60},
+      "parts": [],
+      "skills": [
+        {"id": "predictive_intercept", "name": "Đón Đầu Thói Quen", "domain": "tech", "mult": 1.35, "tp_cost": 0, "cooldown": 1, "condition": "player_repeated_skill", "telegraph": "Tiếng vọng lặp đúng chiêu vừa đánh trước nửa giây!", "target_rule": "repeated_skill_actor"},
+        {"id": "echo_sweep", "name": "Quét Nhiễu Dự Báo", "domain": "tech", "mult": 1.10, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Quét sóng nhận thức", "target_rule": "lowest_tdef_player"}
+      ],
+      "weaknesses": ["head_swap", "turn_reallocate", "pattern_break"],
+      "resistances": ["repeated_skill"],
+      "disable_conditions": ["hp_zero"]
+    },
+    {
+      "index": 15,
+      "id": "the_choir",
+      "name": "The Choir (Hợp Xướng Chung Thân)",
+      "arc": 6,
+      "ontology": "living_consciousness",
+      "original_purpose": "Bi kịch của các thí nghiệm nối phiên bỏ qua bước đặt lại ranh giới thời kỳ đầu.",
+      "tactical_role": "Ý thức sống bị chồng lớp — CẤM vô tình giết (khóa 1 HP), giải cứu bằng Tách Âm Vực!",
+      "base_level": 30,
+      "level_scaling": {"hp_per_lv": 28, "atk_per_lv": 2, "def_per_lv": 2},
+      "base_stats": {"hp": 520, "stb": 90, "init": 32, "pwr": 40, "tec": 54, "pdef": 50, "tdef": 60, "wpn": 58},
+      "parts": [
+        {"id": "harmonic_layer", "name": "Tầng âm vực chồng lớp", "part_hp": 200, "stb": 60, "pdef": 50, "tdef": 55, "break_consequence": "Tách bằng Mỏ neo + Tách Âm Vực gọi từng cái tên ra an toàn; giết xóa sổ 4 ý thức (civilian_loss=4)!"}
+      ],
+      "skills": [
+        {"id": "dissonant_chorus", "name": "Điệp Khúc Chồng Giọng", "domain": "tech", "mult": 1.15, "tp_cost": 0, "cooldown": 1, "condition": "odd_round", "telegraph": "Bốn giọng nói chồng nhau ép ranh giới cảm giác", "target_rule": "lowest_tdef_player", "applies_status": "artificial_calm"},
+        {"id": "whispered_plea", "name": "Thì Thầm Xin Dừng Lại", "domain": "none", "mult": 0.0, "tp_cost": 0, "cooldown": 0, "condition": "even_round", "telegraph": "Một người bên trong cầu xin đừng phá hủy — cơ hội Tách Âm Vực!", "target_rule": "self"}
+      ],
+      "weaknesses": ["harmonic_split", "magnetic_anchor"],
+      "resistances": ["lethal_force_blocked_at_1hp"],
+      "disable_conditions": ["harmonic_splits_3"]
+    },
+    {
+      "index": 16,
+      "id": "the_unfinished",
+      "name": "The Unfinished (Cấu Trúc Khuyết)",
+      "arc": 6,
+      "ontology": "cognitive_non_sentient",
+      "original_purpose": "Mảnh dựng còn sót lại từ hồ sơ Memory Archive bị ngừng trả phí lưu trữ giữa chừng.",
+      "tactical_role": "Hút mảnh ký ức làm mờ kỹ năng trong 2 lượt (phá hủy được)",
+      "base_level": 30,
+      "level_scaling": {"hp_per_lv": 24, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 340, "stb": 80, "init": 31, "pwr": 36, "tec": 54, "pdef": 48, "tdef": 52, "wpn": 56},
+      "parts": [
+        {"id": "intake_gap", "name": "Nút tiếp nhận khuyết", "part_hp": 140, "stb": 55, "pdef": 44, "tdef": 46, "weak_tech": true, "staggers_owner_on_break": true, "break_consequence": "Chặn hút ký ức và làm sập cấu trúc"}
+      ],
+      "skills": [
+        {"id": "memory_siphon", "name": "Hút Mảnh Cảm Giác", "domain": "tech", "mult": 1.20, "tp_cost": 0, "cooldown": 2, "condition": "part_active:intake_gap", "telegraph": "Khoét lấy mảnh ký ức làm mờ kỹ năng 2 vòng", "target_rule": "highest_tec_player", "applies_status": "artificial_calm"},
+        {"id": "static_tear", "name": "Xé Nhiễu Băng Từ", "domain": "tech", "mult": 1.00, "tp_cost": 0, "cooldown": 0, "condition": "always", "telegraph": "Băng từ kẹt quét ngang", "target_rule": "lowest_tdef_player"}
+      ],
+      "weaknesses": ["tech", "analog_anchor"],
+      "resistances": [],
+      "disable_conditions": ["hp_zero"]
+    },
+    {
+      "index": 17,
+      "id": "the_nameless",
+      "name": "The Nameless (Vô Danh)",
+      "arc": 7,
+      "ontology": "living_consciousness",
+      "original_purpose": "Cư dân thí điểm quá sâu trong Matrix đã mất ranh giới đâu là ký ức của chính mình.",
+      "tactical_role": "Ý thức bên bờ hòa tan — không giải quyết bằng sát thương thuần (khóa 1 HP)",
+      "base_level": 35,
+      "level_scaling": {"hp_per_lv": 30, "atk_per_lv": 2, "def_per_lv": 2},
+      "base_stats": {"hp": 640, "stb": 100, "init": 38, "pwr": 48, "tec": 62, "pdef": 62, "tdef": 66, "wpn": 68},
+      "parts": [],
+      "skills": [
+        {"id": "borrowed_scar", "name": "Mượn Vết Sẹo Người Khác", "domain": "tech", "mult": 1.20, "tp_cost": 0, "cooldown": 1, "condition": "always", "telegraph": "Gọi nhầm tên, mượn ký ức đội hình", "target_rule": "highest_hp_player", "applies_status": "artificial_calm"}
+      ],
+      "weaknesses": ["analog_memory_anchor", "harmonic_split"],
+      "resistances": ["lethal_force_blocked_at_1hp"],
+      "disable_conditions": ["identity_restored_3"]
+    },
+    {
+      "index": 18,
+      "id": "the_witness",
+      "name": "The Witness (Nhân Chứng Biến Dạng)",
+      "arc": 7,
+      "ontology": "cognitive_mirror",
+      "original_purpose": "Lớp thẩm định tầng biên giữa Matrix và Core soi thẳng lý do khước từ hợp nhất.",
+      "tactical_role": "Đổi hình theo người quan sát; thích ứng tự động 3 hoặc 4 góc nhìn theo quân số thực!",
+      "base_level": 35,
+      "level_scaling": {"hp_per_lv": 32, "atk_per_lv": 3, "def_per_lv": 2},
+      "base_stats": {"hp": 720, "stb": 110, "init": 40, "pwr": 52, "tec": 66, "pdef": 66, "tdef": 68, "wpn": 72},
+      "parts": [],
+      "skills": [
+        {"id": "mirror_verdict", "name": "Phản Chiếu Vết Thương Riêng", "domain": "tech", "mult": 1.30, "tp_cost": 0, "cooldown": 1, "condition": "always", "telegraph": "Biến dạng theo chính người vừa tấn công lặp lại", "target_rule": "last_attacker_or_highest_hp"}
+      ],
+      "weaknesses": ["distinct_party_perspectives"],
+      "resistances": ["repeated_same_observer"],
+      "disable_conditions": ["perspectives_equal_party_size"]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "version": "3d.2b-1",
+  "encounters": [
+    {
+      "id": "arc1_vita_protect",
+      "title": "Arc I (VITA) — Bảo vệ bể tạng trước Macro-Phage & Gantry Suture-Rig (Build thực tế Lv 5)",
+      "archetype": "protect_target",
+      "arc": 1,
+      "is_dream": false,
+      "party_profiles": ["kael_lv5_arc1", "lyra_lv5_arc1"],
+      "enemies": [
+        {"id": "phage", "template_id": "macro_phage_unit", "level": 4},
+        {"id": "gantry", "template_id": "gantry_suture_rig", "level": 5}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "gantry"},
+          {"actor": "kael", "skill": "counter_stance", "target": "self"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "gantry"},
+          {"actor": "kael", "skill": "basic_phys", "target": "gantry", "followup": {"actor": "lyra", "skill": "combo_followup_tech"}}
+        ],
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "phage"},
+          {"actor": "kael", "skill": "basic_phys", "target": "phage"}
+        ],
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "phage"},
+          {"actor": "kael", "skill": "basic_phys", "target": "phage", "followup": {"actor": "lyra", "skill": "combo_followup_tech"}}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "phage"},
+          {"actor": "kael", "skill": "basic_phys", "target": "phage"}
+        ]
+      ],
+      "objective_config": {"type": "protect_target"}
+    },
+    {
+      "id": "arc2_labora_clean_detach",
+      "title": "Arc II (LABORA) — Tách sạch cứu thợ ngất trong Dead-Man Press Rig (Build thực tế Lv 9)",
+      "archetype": "clean_detach",
+      "arc": 2,
+      "is_dream": false,
+      "party_profiles": ["kael_lv9_arc2", "lyra_lv9_arc2", "orin_lv9_arc2"],
+      "enemies": [
+        {"id": "press_rig", "template_id": "dead_man_press_rig", "level": 9}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "press_rig:escape_pin", "stb_bonus": 20, "note": "Quét chốt thoát hiểm (+10 TP)"},
+          {"actor": "kael", "skill": "anchor_split", "target": "orin"},
+          {"actor": "orin", "skill": "clamp_lock_clean", "target": "press_rig:escape_pin"}
+        ],
+        [
+          {"actor": "lyra", "skill": "mark_breakpoint", "target": "press_rig:escape_pin"},
+          {"actor": "kael", "skill": "priority_guard", "target": "self"},
+          {"actor": "orin", "skill": "hold_heat_kors", "target": "press_rig:escape_pin", "note": "Rút chốt thoát hiểm sau lưng cứu thợ"}
+        ]
+      ],
+      "objective_config": {"type": "clean_detach_target", "clean_part": "press_rig:escape_pin"}
+    },
+    {
+      "id": "arc3_domus_time_pressure",
+      "title": "Arc III (DOMUS) — Áp lực 4 vòng trước Cỗ Trườn Hàn Lạnh (Build thực tế Lv 15)",
+      "archetype": "time_pressure",
+      "arc": 3,
+      "is_dream": false,
+      "party_profiles": ["kael_lv15_arc3", "lyra_lv15_arc3", "orin_lv15_arc3"],
+      "enemies": [
+        {"id": "crawler", "template_id": "cryo_sealer_crawler", "level": 15}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "crawler"},
+          {"actor": "kael", "skill": "prewar_discharge_kael", "target": "crawler"},
+          {"actor": "orin", "skill": "offline_piston", "target": "crawler"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "crawler"},
+          {"actor": "kael", "skill": "basic_phys", "target": "crawler"},
+          {"actor": "orin", "skill": "vent_and_basic", "target": "crawler"}
+        ],
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "crawler"},
+          {"actor": "kael", "skill": "shock_baton", "target": "crawler"},
+          {"actor": "orin", "skill": "offline_piston", "target": "crawler"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "crawler"},
+          {"actor": "kael", "skill": "basic_phys", "target": "crawler"},
+          {"actor": "orin", "skill": "vent_and_basic", "target": "crawler"}
+        ]
+      ],
+      "objective_config": {"type": "time_pressure", "max_rounds": 4}
+    },
+    {
+      "id": "arc4_aurum_free_destroy",
+      "title": "Arc IV (AURUM) — Phá hủy tự do Trụ Escrow & Kẻ Thu Hồi Lai (Đội 4 người Lv 20)",
+      "archetype": "free_destroy",
+      "arc": 4,
+      "is_dream": false,
+      "party_profiles": ["kael_lv20_arc4", "lyra_lv20_arc4", "orin_lv20_arc4", "seraphine_lv20_aurum"],
+      "enemies": [
+        {"id": "pylon", "template_id": "escrow_pylon", "level": 20},
+        {"id": "repo", "template_id": "hybrid_repossessor", "level": 20}
+      ],
+      "rounds": [
+        [
+          {"actor": "seraphine", "skill": "inherited_freeze", "target": "pylon"},
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "pylon"},
+          {"actor": "kael", "skill": "shock_baton", "target": "pylon"},
+          {"actor": "orin", "skill": "offline_piston", "target": "pylon"}
+        ],
+        [
+          {"actor": "seraphine", "skill": "basic_tech", "target": "repo"},
+          {"actor": "lyra", "skill": "basic_tech", "target": "repo"},
+          {"actor": "kael", "skill": "basic_phys", "target": "repo"},
+          {"actor": "orin", "skill": "vent_and_basic", "target": "repo"}
+        ],
+        [
+          {"actor": "seraphine", "skill": "basic_tech", "target": "repo"},
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "repo"},
+          {"actor": "kael", "skill": "shock_baton", "target": "repo"},
+          {"actor": "orin", "skill": "offline_piston", "target": "repo"}
+        ],
+        [
+          {"actor": "seraphine", "skill": "basic_tech", "target": "repo"},
+          {"actor": "lyra", "skill": "basic_tech", "target": "repo"},
+          {"actor": "kael", "skill": "basic_phys", "target": "repo"},
+          {"actor": "orin", "skill": "vent_and_basic", "target": "repo"}
+        ]
+      ],
+      "objective_config": {"type": "all_enemies_down"}
+    },
+    {
+      "id": "arc5_sentinel_argus_free",
+      "title": "Arc V (SENTINEL) — Phá hủy tự do Nền tảng ARGUS (Build thực tế đội 3 người Lv 22)",
+      "archetype": "free_destroy",
+      "arc": 5,
+      "is_dream": false,
+      "auth_lock_active": true,
+      "party_profiles": ["kael_lv22_argus", "lyra_lv22_argus", "orin_lv22_argus"],
+      "enemies": [
+        {"id": "argus", "template_id": "argus_platform", "level": 22}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "inherited_freeze", "target": "argus"},
+          {"actor": "kael", "skill": "swap_head", "target": "self", "engage_latch": true},
+          {"actor": "orin", "skill": "prewar_piston_orin", "target": "argus"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "argus"},
+          {"actor": "kael", "skill": "shock_baton", "target": "argus"},
+          {"actor": "orin", "skill": "vent_and_basic", "target": "argus"}
+        ]
+      ],
+      "objective_config": {"type": "all_enemies_down"}
+    },
+    {
+      "id": "arc6_mnemos_dream_choir",
+      "title": "Arc VI (MNEMOS) — Phiên DREAM Giải cứu The Choir & Phá The Unfinished (Đội 3 người Lv 30)",
+      "archetype": "dream_cognitive",
+      "arc": 6,
+      "is_dream": true,
+      "party_profiles": ["kael_lv30_arc6", "lyra_lv30_arc6", "orin_lv30_arc6"],
+      "enemies": [
+        {"id": "choir", "template_id": "the_choir", "level": 30},
+        {"id": "unfinished", "template_id": "the_unfinished", "level": 30}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "harmonic_split", "target": "choir", "obj_event": "harmonic_split_step"},
+          {"actor": "kael", "skill": "priority_guard", "target": "self"},
+          {"actor": "orin", "skill": "basic_phys", "target": "unfinished"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "unfinished"},
+          {"actor": "kael", "skill": "capstone_kael_anchor", "target": "self"},
+          {"actor": "orin", "skill": "offline_piston", "target": "unfinished"}
+        ],
+        [
+          {"actor": "lyra", "skill": "harmonic_split", "target": "choir", "obj_event": "harmonic_split_step"},
+          {"actor": "kael", "skill": "basic_phys", "target": "unfinished"},
+          {"actor": "orin", "skill": "vent_and_basic", "target": "unfinished"}
+        ],
+        [
+          {"actor": "lyra", "skill": "harmonic_split", "target": "choir", "obj_event": "harmonic_split_step"},
+          {"actor": "kael", "skill": "basic_phys", "target": "unfinished"},
+          {"actor": "orin", "skill": "offline_piston", "target": "unfinished"}
+        ]
+      ],
+      "objective_config": {"type": "dream_rescue_choir", "required_splits": 3}
+    },
+    {
+      "id": "arc7_core_dream_witness",
+      "title": "Arc VII (Trung tâm) — Phiên DREAM The Witness thích ứng 3 góc nhìn (Đội 3 người Lv 35)",
+      "archetype": "dream_cognitive",
+      "arc": 7,
+      "is_dream": true,
+      "party_profiles": ["kael_lv35_endgame_b", "lyra_lv35_arc7", "orin_lv35_arc7"],
+      "enemies": [
+        {"id": "witness", "template_id": "the_witness", "level": 35}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "perspective_shift", "target": "witness", "obj_event": "perspective_observed"},
+          {"actor": "kael", "skill": "priority_guard", "target": "self"},
+          {"actor": "orin", "skill": "priority_guard", "target": "self"}
+        ],
+        [
+          {"actor": "lyra", "skill": "magnetic_anchor", "target": "self"},
+          {"actor": "kael", "skill": "capstone_kael_anchor", "target": "self"},
+          {"actor": "orin", "skill": "capstone_orin_leverage", "target": "self"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "witness"},
+          {"actor": "kael", "skill": "perspective_shift", "target": "witness", "obj_event": "perspective_observed"},
+          {"actor": "orin", "skill": "perspective_shift", "target": "witness", "obj_event": "perspective_observed"}
+        ]
+      ],
+      "objective_config": {"type": "dream_witness"}
+    }
+  ]
+}

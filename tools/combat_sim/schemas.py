@@ -1,11 +1,11 @@
-"""Data schemas and JSON loaders for DELUTOPIA combat simulator."""
+"""Data schemas and JSON loaders for DELUTOPIA combat simulator (3d.2b-1)."""
 
 from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Set
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 
@@ -50,6 +50,21 @@ class Equipment:
     built_in_latch: bool = False
     pen: float = 0.0
     heat_gen: int = 0
+    unique_relic: bool = False
+
+
+@dataclass
+class Armor:
+    id: str
+    name: str
+    line: str
+    arc: int
+    price: int
+    pdef: int
+    tdef: int
+    hp_bonus: int
+    agi_mod: int = 0
+    overheat_recoil_red: float = 0.0
 
 
 @dataclass
@@ -79,8 +94,11 @@ class Skill:
     is_reaction: bool = False
     resets_js: bool = False
     locks_breakpoint_rounds: int = 0
+    grants_defensive_capstone_rounds: int = 0
     applies_status: Optional[str] = None
+    status_base_pct: int = 100
     clears_status: Optional[str] = None
+    cooldown_rounds: int = 0
     deterministic_hit: bool = False
 
 
@@ -88,6 +106,8 @@ class Skill:
 class StatusEffect:
     id: str
     rounds_left: int
+    applied_round: int
+    group: str = "window"  # window | overheat | dot | immunity
     source: str = ""
 
 
@@ -112,6 +132,20 @@ class PartState:
 
 
 @dataclass
+class ObjectiveState:
+    """Tracks concrete narrative & tactical objectives with strict validation."""
+    obj_type: str
+    flags: Dict[str, bool] = field(default_factory=dict)
+    counters: Dict[str, int] = field(default_factory=dict)
+    perspectives_seen: List[str] = field(default_factory=list)
+    tactical_victory: bool = False
+    civilian_loss: int = 0
+    infrastructure_damage: int = 0
+    narrative_consequences: List[str] = field(default_factory=list)
+    failed_conditions: List[str] = field(default_factory=list)
+
+
+@dataclass
 class UnitState:
     id: str
     name: str
@@ -130,21 +164,47 @@ class UnitState:
     max_stb: int = 0
     stb: int = 0
     heat: int = 0
-    overheat_lock_rounds: int = 0
+    heat_cap: int = 100
+    heat_reduction_flat: int = 0
+    overheat_recoil_red: float = 0.0
+    overheat_active_rounds: int = 0
+    overheat_applied_round: int = 0
     joint_stress: int = 0
     wear: int = 100
     latch_engaged: bool = False
     built_in_latch: bool = False
+    utopia_latch_retention: float = 0.75
+    tp_cost_flat_red: int = 0
+    rigging_tp_red: int = 0
+    status_res_flat_bonus: int = 0
+    dream_status_res_bonus: int = 0
+    tech_stb_bonus: int = 0
+    counter_bonus_tp: int = 0
+    counter_next_dmg_bonus: float = 0.0
+    guard_pdef_bonus_pct: float = 0.0
+    sync1_guard_mult: float = 0.70
+    indep1_active: bool = False
+    prewar_khe1_pen: float = 0.0
+    prewar_khe1_heat: int = 0
     weak_tech: bool = False
     is_part_unit: bool = False
     clears_auth_lock_on_death: bool = False
+    clean_disabled: bool = False
+    # Enemy template / ontology metadata
+    template_id: Optional[str] = None
+    ontology: str = "human_non_lethal"
     parts: Dict[str, PartState] = field(default_factory=dict)
     statuses: Dict[str, StatusEffect] = field(default_factory=dict)
+    status_immunity: Dict[str, int] = field(default_factory=dict)
+    skill_cooldowns: Dict[str, int] = field(default_factory=dict)
     script: List[Dict[str, Any]] = field(default_factory=list)
     # Per-round transient flags
     main_actions_used: int = 0
     reactions_used: int = 0
-    max_reactions: int = 1
+    defensive_reactions_used: int = 0
+    max_reactions: int = 1  # ALWAYS 1 baseline; +1 defensive-only ONLY while defensive_capstone_rounds > 0!
+    defensive_capstone_rounds: int = 0
+    defensive_capstone_applied_round: int = 0
     guard_mult_active: float = 1.0
     counter_stance_active: bool = False
     counter_consumed: bool = False
@@ -154,11 +214,18 @@ class UnitState:
     discharged_prewar_this_round: bool = False
     sync_active: bool = False
     sync_partner: Optional[str] = None
-    sync_cooldown: int = 0
+    break_sync_cooldown_rounds: int = 0
+    break_sync_applied_round: int = 0
+    last_skill_used: Optional[str] = None
+    # Build provenance & learned skills
+    built_from_profile: bool = False
+    unlocked_skills: Set[str] = field(default_factory=set)
+    supported_effects: List[str] = field(default_factory=list)
+    unsupported_effects: List[str] = field(default_factory=list)
 
     @property
     def alive(self) -> bool:
-        return self.hp > 0
+        return self.hp > 0 and not self.clean_disabled
 
 
 @dataclass
@@ -196,9 +263,13 @@ class BattleState:
     is_dream: bool
     auth_lock_active: bool
     units: Dict[str, UnitState]
+    objective: ObjectiveState
     chain: int = 0
     chain_gained_this_round: int = 0
     round_num: int = 0
+    items_used: int = 0
+    last_player_attacker_id: Optional[str] = None
+    last_repeated_actor_id: Optional[str] = None
     inherited_terminal_users: List[str] = field(default_factory=list)
     logs: List[ActionLogEntry] = field(default_factory=list)
     audit_issues: List[AuditIssue] = field(default_factory=list)
@@ -244,8 +315,11 @@ def load_skills() -> Dict[str, Skill]:
             is_reaction=cfg.get("is_reaction", False),
             resets_js=cfg.get("resets_js", False),
             locks_breakpoint_rounds=cfg.get("locks_breakpoint_rounds", 0),
+            grants_defensive_capstone_rounds=cfg.get("grants_defensive_capstone_rounds", 0),
             applies_status=cfg.get("applies_status"),
+            status_base_pct=cfg.get("status_base_pct", 100),
             clears_status=cfg.get("clears_status"),
+            cooldown_rounds=cfg.get("cooldown_rounds", 0),
             deterministic_hit=cfg.get("deterministic_hit", False),
         )
     return skills
@@ -253,6 +327,7 @@ def load_skills() -> Dict[str, Skill]:
 
 def load_equipment() -> Dict[str, Any]:
     raw = load_json("equipment.json")
+    relic_ids = {"K6", "K7", "L6", "L7", "O3", "O7", "O8", "S4", "S6"}
     weapons: Dict[str, Equipment] = {}
     for w in raw["weapons"]:
         weapons[w["id"]] = Equipment(
@@ -267,6 +342,7 @@ def load_equipment() -> Dict[str, Any]:
             built_in_latch=w.get("built_in_latch", False),
             pen=w.get("pen", 0.0),
             heat_gen=w.get("heat_gen", 0),
+            unique_relic=(w["id"] in relic_ids),
         )
     return {
         "weapons": weapons,
@@ -276,6 +352,30 @@ def load_equipment() -> Dict[str, Any]:
     }
 
 
+def load_armors() -> Dict[str, Armor]:
+    raw = load_json("armor.json")
+    armors: Dict[str, Armor] = {}
+    for aid, cfg in raw["armors_slot2"].items():
+        armors[aid] = Armor(
+            id=aid,
+            name=cfg["name"],
+            line=cfg["line"],
+            arc=cfg["arc"],
+            price=cfg["price"],
+            pdef=cfg["pdef"],
+            tdef=cfg["tdef"],
+            hp_bonus=cfg["hp_bonus"],
+            agi_mod=cfg.get("agi_mod", 0),
+            overheat_recoil_red=cfg.get("overheat_recoil_red", 0.0),
+        )
+    return armors
+
+
 def load_encounters() -> Dict[str, Dict[str, Any]]:
     raw = load_json("encounters.json")
+    return {enc["id"]: enc for enc in raw["encounters"]}
+
+
+def load_arc_encounters() -> Dict[str, Dict[str, Any]]:
+    raw = load_json("arc_encounters.json")
     return {enc["id"]: enc for enc in raw["encounters"]}

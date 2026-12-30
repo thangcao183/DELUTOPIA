@@ -114,17 +114,17 @@ Thống nhất 100% giữa Combat Foundation `0.2.1` §1.3 & §6 và Character P
 
 ### 5.2. Bảng Thu – Chi Thực Tế Từng Khoản 7 Arc *(Số dư cuối mỗi Arc luôn `> 0` · 0 giai đoạn âm tiền)*
 
-#### Bảng 5.2a — Người chơi đi **Mạch chính thuần** *(nâng trọn 4 vũ khí khởi đầu `K1/L1/O1/S1` lên `+3`, đủ giáp cuối game, mô-đun thiết yếu & 2 `Cal Kit` mua thêm)*
-| Arc | Thu `Cred` | Vũ khí & Nâng cấp | Giáp (Khe 2) | Mô-đun (Khe 3) | Vật tư & Bảo trì | `Cal Kit` | Tổng chi | **Số dư cuối Arc** |
+#### Bảng 5.2a — Người chơi đi **Mạch chính thuần** *(Đã duyệt ngân sách thử nghiệm **`29.000 Cred`** gồm đệm `+2.000 Cred` chống âm tiền khi tiêu hao thêm vật tư/hoàn điểm; giữ đối chiếu gốc `27.000 Cred`)*
+| Arc | Thu `Cred` *(Gốc `27k` → Thử nghiệm `29k`)* | Vũ khí & Nâng cấp | Giáp (Khe 2) | Mô-đun (Khe 3) | Vật tư & Bảo trì | `Cal Kit` | Tổng chi | **Số dư cuối (`29k` \| `27k`)** |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Arc I** | `1.200` | `0` | `600` *(2 áo I)* | `0` | `360` | `0` | `960` | **`+240`** |
-| **Arc II** | `2.200` | `940` *(K1/L1/O1 `+1`)* | `500` *(áo Orin)* | `450` *(Lõi I)* | `300` | `0` | `2.190` | **`+250`** |
-| **Arc III** | `3.000` | `0` | `1.500` *(2 áo III)* | `450` *(Analog I)* | `560` | `0` | `2.510` | **`+740`** |
-| **Arc IV** | `3.800` | `2.350` *(K1/L1/O1 `+2`, S1 `+1`)* | `950` *(áo Sera)* | `400` *(Chốt)* | `480` | `0` | `4.180` | **`+360`** |
-| **Arc V** | `4.800` | `1.950` *(S1 `+2`, K1 `+3`)* | `1.200` *(áo Kael)* | `400` *(Chốt 2)* | `580` | `0` | `4.130` | **`+1.030`** |
-| **Arc VI** | `5.600` | `2.700` *(L1/O1 `+3`)* | `1.450` *(áo Lyra)* | `950` *(Analog II)* | `580` | `450` | `6.130` | **`+500`** |
-| **Arc VII** | `6.400` | `1.300` *(S1 `+3`)* | `3.400` *(2 áo VII)* | `880` *(Tản II)* | `720` | `450` | `6.750` | **`+150`** |
-| **TỔNG** | **`27.000`** | **`9.240`** | **`9.600`** | **`3.530`** | **`3.580`** | **`900`** | **`26.850`** | **`+150`** *(+ tồn kho `24/16/30/10/20/6` nguyên liệu!)* |
+| **Arc I** | `1.200 → 1.400` *(+200)* | `0` | `600` *(2 áo I)* | `0` | `360` | `0` | `960` | **`+440 \| +240`** |
+| **Arc II** | `2.200 → 2.400` *(+200)* | `940` *(K1/L1/O1 `+1`)* | `500` *(áo Orin)* | `450` *(Lõi I)* | `300` | `0` | `2.190` | **`+650 \| +250`** |
+| **Arc III** | `3.000 → 3.200` *(+200)* | `0` | `1.500` *(2 áo III)* | `450` *(Analog I)* | `560` | `0` | `2.510` | **`+1.340 \| +740`** |
+| **Arc IV** | `3.800 → 4.100` *(+300)* | `2.350` *(K1/L1/O1 `+2`, S1 `+1`)* | `950` *(áo Sera)* | `400` *(Chốt)* | `480` | `0` | `4.180` | **`+1.260 \| +360`** |
+| **Arc V** | `4.800 → 5.100` *(+300)* | `1.950` *(S1 `+2`, K1 `+3`)* | `1.200` *(áo Kael)* | `400` *(Chốt 2)* | `580` | `0` | `4.130` | **`+2.230 \| +1.030`** |
+| **Arc VI** | `5.600 → 6.000` *(+400)* | `2.700` *(L1/O1 `+3`)* | `1.450` *(áo Lyra)* | `950` *(Analog II)* | `580` | `450` | `6.130` | **`+2.100 \| +500`** |
+| **Arc VII** | `6.400 → 6.800` *(+400)* | `1.300` *(S1 `+3`)* | `3.400` *(2 áo VII)* | `880` *(Tản II)* | `720` | `450` | `6.750` | **`+2.150 \| +150`** |
+| **TỔNG** | **`27.000 → 29.000`** | **`9.240`** | **`9.600`** | **`3.530`** | **`3.580`** | **`900`** | **`26.850`** | **`+2.150 \| +150`** *(Chịu tải tới **`+30%` vật tư + `+2` `Cal Kit`** vẫn dư `+176 Cred`!)* |
 
 #### Bảng 5.2b — Người chơi **Khám phá đầy đủ** *(mua thêm vũ khí trung/cuối game, nâng 6+ món gồm Tiền chiến lên `+3`, full giáp & mô-đun đa dòng, 3 `Cal Kit`)*
 | Arc | Thu `Cred` | Vũ khí & Nâng cấp | Giáp (Khe 2) | Mô-đun (Khe 3) | Vật tư & Bảo trì | `Cal Kit` | Tổng chi | **Số dư cuối Arc** |
@@ -160,7 +160,7 @@ Mọi vũ khí độc bản (`O3` từ thử tải `L-S03`, `K6` từ Vela hoặ
 4. **Đội 3 người thiếu Seraphine (Arc V–VII — sửa tính toán kinh tế chống động lực giết NPC):**
    - Chi phí đã đầu tư vào Khe 1 của Seraphine tại Arc IV (`S1` nâng `+1/+2` = **`950 Cred`** + `6` nguyên liệu) là **chi phí chìm không thu hồi được**; Khe 2 (`950 Cred`) và Khe 3 (`400 Cred`) trả về kho chung tái sử dụng được cho đội 3 người.
    - Chi phí tránh được từ Arc V–VII (`S1+3`: `1.300` + Giáp VII: `1.700` + vật tư riêng: `850` = **`3.850 Cred` gộp**) bị bào mòn trực tiếp bởi **chi phí vật tư & bảo trì tăng thêm cho đội 3 người thiếu *Turn Reallocate* (`+750–950 Cred`)** và **`950 Cred` chi phí chìm** → **Chênh lệch ròng thực tế chỉ còn `~1.950–2.150 Cred`** (vừa đủ mua dự phòng thêm thuốc & 1 mô-đun bù thiếu người, **hoàn toàn không tạo "phần thưởng kinh tế lớn"**). Đặc biệt, chênh lệch này **giống hệt nhau giữa nhánh Seraphine sống rời đội làm phản biện độc lập với nhánh cô tử vong** — tuyệt đối **không có bất kỳ động lực kinh tế nào khuyến khích người chơi để cô chết**!
-5. **Ít làm nhiệm vụ phụ (Chỉ đi mạch chính):** Chứng minh trực tiếp bằng Bảng 4.2 & 5.2a: số dư `Cred` cuối mọi Arc luôn dương (`+150 Cred` sau Arc VII) và tồn kho dư `24/16/30/10/20/6` nguyên liệu sau khi nâng trọn 4 vũ khí lên `+3`, `0` grind bắt buộc.
+5. **Ít làm nhiệm vụ phụ (Chỉ đi mạch chính):** Chứng minh trực tiếp bằng Bảng 4.2 & 5.2a: với ngân sách thử nghiệm `29.000 Cred` (đệm `+2.000` so với gốc `27.000`), số dư cuối mọi Arc luôn dương (`+2.150 Cred` cơ bản, `+176 Cred` ngay cả khi tiêu hao thêm `+30%` vật tư và `+2` `Cal Kit`) cùng tồn kho dư `24/16/30/10/20/6` nguyên liệu sau khi nâng trọn 4 vũ khí lên `+3`, `0` grind bắt buộc.
 
 ---
 

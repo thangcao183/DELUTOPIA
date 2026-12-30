@@ -1,0 +1,149 @@
+{
+  "version": "0.1.1-3d2b1",
+  "profiles": {
+    "kael_lv5_arc1": {
+      "char_id": "kael", "level": 5, "completed_arcs": 0, "encounter_arc": 1,
+      "ap_alloc": {"FOC": 2, "AGI": 2, "PWR": 2},
+      "sp_nodes": ["kael_a1_active", "kael_a1_passive", "kael_b1_active"],
+      "weapon_id": "K1", "upgrade_tier": 0, "armor_id": "arm_vita_1", "module_id": null
+    },
+    "lyra_lv5_arc1": {
+      "char_id": "lyra", "level": 5, "completed_arcs": 0, "encounter_arc": 1,
+      "ap_alloc": {"TEC": 2, "AGI": 2, "FOC": 2},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_b1_passive"],
+      "weapon_id": "L1", "upgrade_tier": 0, "armor_id": "arm_vita_1", "module_id": null
+    },
+    "kael_lv8_ls03": {
+      "char_id": "kael", "level": 8, "completed_arcs": 1, "encounter_arc": 2,
+      "ap_alloc": {"FOC": 4, "AGI": 4, "PWR": 3},
+      "sp_nodes": ["kael_a1_active", "kael_a1_passive", "kael_a2_active", "kael_b1_active"],
+      "weapon_id": "K1", "upgrade_tier": 1, "armor_id": "arm_vita_1", "module_id": "prewar_core_1"
+    },
+    "lyra_lv8_ls03": {
+      "char_id": "lyra", "level": 8, "completed_arcs": 1, "encounter_arc": 2,
+      "ap_alloc": {"TEC": 4, "AGI": 4, "FOC": 3},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_a2_active", "lyra_b1_passive"],
+      "weapon_id": "L1", "upgrade_tier": 1, "armor_id": "arm_vita_1", "module_id": null
+    },
+    "orin_lv8_ls03": {
+      "char_id": "orin", "level": 8, "completed_arcs": 1, "encounter_arc": 2,
+      "ap_alloc": {"PWR": 4, "FOC": 4, "VIT": 3},
+      "sp_nodes": ["orin_a1_active", "orin_a1_passive", "orin_a2_active", "orin_b1_active"],
+      "weapon_id": "O1", "upgrade_tier": 1, "armor_id": "arm_welder_2", "module_id": "prewar_core_1_heavy"
+    },
+    "kael_lv9_arc2": {
+      "char_id": "kael", "level": 9, "completed_arcs": 1, "encounter_arc": 2,
+      "ap_alloc": {"VIT": 4, "RES": 4, "PWR": 4},
+      "sp_nodes": ["kael_b1_active", "kael_b1_passive", "kael_b2_equip", "kael_a1_active"],
+      "weapon_id": "K3", "upgrade_tier": 1, "armor_id": "arm_welder_2", "module_id": null
+    },
+    "lyra_lv9_arc2": {
+      "char_id": "lyra", "level": 9, "completed_arcs": 1, "encounter_arc": 2,
+      "ap_alloc": {"TEC": 4, "AGI": 4, "FOC": 4},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_a2_active", "lyra_b1_passive"],
+      "weapon_id": "L3", "upgrade_tier": 1, "armor_id": "arm_vita_1", "module_id": null
+    },
+    "orin_lv9_arc2": {
+      "char_id": "orin", "level": 9, "completed_arcs": 1, "encounter_arc": 2,
+      "ap_alloc": {"VIT": 4, "RES": 4, "PWR": 4},
+      "sp_nodes": ["orin_b1_active", "orin_b1_passive", "orin_b2_equip", "orin_a1_active"],
+      "weapon_id": "O1", "upgrade_tier": 1, "armor_id": "arm_welder_2", "module_id": null
+    },
+    "kael_lv15_arc3": {
+      "char_id": "kael", "level": 15, "completed_arcs": 2, "encounter_arc": 3,
+      "ap_alloc": {"FOC": 8, "AGI": 7, "PWR": 6},
+      "sp_nodes": ["kael_a1_active", "kael_a1_passive", "kael_a2_active", "kael_a2_equip", "kael_b1_active"],
+      "weapon_id": "K4", "upgrade_tier": 1, "armor_id": "arm_domus_cold_3", "module_id": "prewar_core_1"
+    },
+    "lyra_lv15_arc3": {
+      "char_id": "lyra", "level": 15, "completed_arcs": 2, "encounter_arc": 3,
+      "ap_alloc": {"TEC": 8, "AGI": 7, "FOC": 6},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_a2_active", "lyra_a2_equip", "lyra_b1_passive"],
+      "weapon_id": "L4", "upgrade_tier": 1, "armor_id": "arm_domus_soft_3", "module_id": "analog_tape_1"
+    },
+    "orin_lv15_arc3": {
+      "char_id": "orin", "level": 15, "completed_arcs": 2, "encounter_arc": 3,
+      "ap_alloc": {"PWR": 8, "FOC": 7, "VIT": 6},
+      "sp_nodes": ["orin_a1_active", "orin_a1_passive", "orin_a2_active", "orin_a2_equip", "orin_b1_active"],
+      "weapon_id": "O3", "upgrade_tier": 1, "armor_id": "arm_domus_cold_3", "module_id": "coolant_rig_1"
+    },
+    "kael_lv20_arc4": {
+      "char_id": "kael", "level": 20, "completed_arcs": 3, "encounter_arc": 4,
+      "ap_alloc": {"FOC": 11, "AGI": 11, "PWR": 7},
+      "sp_nodes": ["kael_a1_active", "kael_a1_passive", "kael_a2_active", "kael_a2_equip", "kael_b1_active", "kael_b1_passive"],
+      "weapon_id": "K5", "upgrade_tier": 2, "armor_id": "arm_sapper_4", "module_id": "coolant_rig_1"
+    },
+    "lyra_lv20_arc4": {
+      "char_id": "lyra", "level": 20, "completed_arcs": 3, "encounter_arc": 4,
+      "ap_alloc": {"TEC": 11, "AGI": 11, "FOC": 7},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_a2_active", "lyra_a2_equip", "lyra_a3_adv", "lyra_b1_passive"],
+      "weapon_id": "L5", "upgrade_tier": 2, "armor_id": "arm_aurum_4", "module_id": "analog_tape_1"
+    },
+    "orin_lv20_arc4": {
+      "char_id": "orin", "level": 20, "completed_arcs": 3, "encounter_arc": 4,
+      "ap_alloc": {"PWR": 11, "FOC": 11, "VIT": 7},
+      "sp_nodes": ["orin_a1_active", "orin_a1_passive", "orin_a2_active", "orin_a2_equip", "orin_b1_active"],
+      "weapon_id": "O1", "upgrade_tier": 2, "armor_id": "arm_sapper_4", "module_id": "prewar_core_2"
+    },
+    "seraphine_lv20_aurum": {
+      "char_id": "seraphine", "level": 20, "completed_arcs": 3, "encounter_arc": 4,
+      "ap_alloc": {"AGI": 11, "FOC": 11, "TEC": 7},
+      "sp_nodes": ["sera_a1_active", "sera_a1_passive", "sera_a2_active", "sera_a2_equip", "sera_a3_rule", "sera_a3_adv", "sera_b1_active", "sera_b1_passive"],
+      "weapon_id": "S1", "upgrade_tier": 1, "armor_id": "arm_aurum_4", "module_id": "mech_latch"
+    },
+    "kael_lv22_argus": {
+      "char_id": "kael", "level": 22, "completed_arcs": 4, "encounter_arc": 5,
+      "ap_alloc": {"FOC": 12, "AGI": 11, "PWR": 9},
+      "sp_nodes": ["kael_a1_active", "kael_a1_passive", "kael_a2_active", "kael_a2_equip", "kael_a3_rule", "kael_a3_adv", "kael_b1_active", "kael_b1_passive", "kael_b2_equip"],
+      "weapon_id": "K4", "upgrade_tier": 2, "armor_id": "arm_vet_steel_5", "module_id": "mech_latch"
+    },
+    "lyra_lv22_argus": {
+      "char_id": "lyra", "level": 22, "completed_arcs": 4, "encounter_arc": 5,
+      "ap_alloc": {"TEC": 12, "AGI": 11, "FOC": 9},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_a2_active", "lyra_a2_equip", "lyra_a3_rule", "lyra_a3_adv", "lyra_b1_active", "lyra_b1_passive"],
+      "weapon_id": "L5", "upgrade_tier": 2, "armor_id": "arm_aurum_4", "module_id": "inherited_terminal"
+    },
+    "orin_lv22_argus": {
+      "char_id": "orin", "level": 22, "completed_arcs": 4, "encounter_arc": 5,
+      "ap_alloc": {"PWR": 12, "FOC": 11, "VIT": 9},
+      "sp_nodes": ["orin_a1_active", "orin_a1_passive", "orin_a2_active", "orin_a2_equip", "orin_a3_rule", "orin_a3_adv", "orin_b1_active", "orin_b1_passive", "orin_b2_equip"],
+      "weapon_id": "O3", "upgrade_tier": 2, "armor_id": "arm_sapper_4", "module_id": "prewar_core_2"
+    },
+    "kael_lv30_arc6": {
+      "char_id": "kael", "level": 30, "completed_arcs": 5, "encounter_arc": 6,
+      "ap_alloc": {"VIT": 17, "RES": 16, "PWR": 11},
+      "sp_nodes": ["kael_b1_active", "kael_b1_passive", "kael_b2_active", "kael_b2_equip", "kael_b3_rule", "kael_b3_adv", "kael_b4_cap", "kael_a1_active", "indep_1", "sync_1"],
+      "weapon_id": "K7", "upgrade_tier": 2, "armor_id": "arm_vet_steel_5", "module_id": "analog_tape_2"
+    },
+    "lyra_lv30_arc6": {
+      "char_id": "lyra", "level": 30, "completed_arcs": 5, "encounter_arc": 6,
+      "ap_alloc": {"TEC": 17, "RES": 16, "AGI": 11},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_a2_active", "lyra_a2_equip", "lyra_a3_adv", "lyra_b1_passive", "indep_1"],
+      "weapon_id": "L7", "upgrade_tier": 2, "armor_id": "arm_mnemos_6", "module_id": "analog_tape_2"
+    },
+    "orin_lv30_arc6": {
+      "char_id": "orin", "level": 30, "completed_arcs": 5, "encounter_arc": 6,
+      "ap_alloc": {"PWR": 17, "VIT": 16, "FOC": 11},
+      "sp_nodes": ["orin_a1_active", "orin_a1_passive", "orin_a2_active", "orin_a2_equip", "orin_b1_active", "orin_b1_passive", "orin_b2_equip", "sync_1"],
+      "weapon_id": "O7", "upgrade_tier": 2, "armor_id": "arm_fortress_5", "module_id": "inherited_terminal"
+    },
+    "kael_lv35_endgame_b": {
+      "char_id": "kael", "level": 35, "completed_arcs": 6, "encounter_arc": 7,
+      "ap_alloc": {"VIT": 20, "RES": 18, "PWR": 13},
+      "sp_nodes": ["kael_b1_active", "kael_b1_passive", "kael_b2_active", "kael_b2_equip", "kael_b3_rule", "kael_b3_adv", "kael_b4_cap", "kael_a1_active", "kael_a1_passive", "kael_a2_active", "indep_1", "indep_2", "indep_3"],
+      "weapon_id": "K1", "upgrade_tier": 3, "upgrade_branch": "B", "armor_id": "arm_core_guard_7", "module_id": "analog_tape_2"
+    },
+    "lyra_lv35_arc7": {
+      "char_id": "lyra", "level": 35, "completed_arcs": 6, "encounter_arc": 7,
+      "ap_alloc": {"TEC": 20, "RES": 18, "AGI": 13},
+      "sp_nodes": ["lyra_a1_active", "lyra_a1_passive", "lyra_a2_active", "lyra_a2_equip", "lyra_a3_adv", "lyra_b1_passive", "indep_1"],
+      "weapon_id": "L7", "upgrade_tier": 3, "upgrade_branch": "A", "armor_id": "arm_core_guard_7", "module_id": "analog_tape_2"
+    },
+    "orin_lv35_arc7": {
+      "char_id": "orin", "level": 35, "completed_arcs": 6, "encounter_arc": 7,
+      "ap_alloc": {"VIT": 20, "PWR": 18, "RES": 13},
+      "sp_nodes": ["orin_b1_active", "orin_b1_passive", "orin_b2_active", "orin_b2_equip", "orin_b3_rule", "orin_b3_adv", "orin_b4_cap", "orin_a1_active", "indep_1"],
+      "weapon_id": "O8", "upgrade_tier": 3, "upgrade_branch": "A", "armor_id": "arm_core_shell_7", "module_id": "inherited_terminal"
+    }
+  }
+}
