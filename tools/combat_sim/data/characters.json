@@ -1,0 +1,80 @@
+{
+  "version": "0.1.1",
+  "exp_formula": {
+    "base": 100,
+    "linear": 25,
+    "quadratic": 5
+  },
+  "sp_formula": {
+    "base_lv1": 1,
+    "per_level": 1,
+    "arc_climax_bonuses": {
+      "arc_1": 1,
+      "arc_2": 1,
+      "arc_3": 1,
+      "arc_4": 1,
+      "arc_5": 1,
+      "arc_6": 1
+    },
+    "tier_costs": [1, 3, 4, 7],
+    "max_sp_lv40": 46,
+    "full_tree_sp": 58
+  },
+  "ap_formula": {
+    "even_level_ap": 2,
+    "odd_level_ap": 1,
+    "cap_ratio": 0.40,
+    "min_cap_when_ap_positive": 1
+  },
+  "stat_order": ["VIT", "PWR", "AGI", "TEC", "RES", "FOC"],
+  "characters": {
+    "kael": {
+      "name": "Kael Ryn",
+      "role": "Vanguard / Counter-Tank",
+      "lv1": {"VIT": 12, "PWR": 10, "AGI": 9, "TEC": 7, "RES": 9, "FOC": 9},
+      "auto_cycle_4": [
+        {"VIT": 1, "PWR": 1, "AGI": 1, "TEC": 0, "RES": 0, "FOC": 1},
+        {"VIT": 1, "PWR": 1, "AGI": 1, "TEC": 0, "RES": 1, "FOC": 1},
+        {"VIT": 1, "PWR": 1, "AGI": 0, "TEC": 1, "RES": 0, "FOC": 1},
+        {"VIT": 1, "PWR": 1, "AGI": 1, "TEC": 0, "RES": 1, "FOC": 1}
+      ],
+      "cf_reference_lv35": {"VIT": 52, "PWR": 46, "AGI": 43, "TEC": 30, "RES": 40, "FOC": 49}
+    },
+    "lyra": {
+      "name": "Lyra Voss",
+      "role": "Tech Breaker / Anchor Support",
+      "lv1": {"VIT": 8, "PWR": 6, "AGI": 10, "TEC": 12, "RES": 11, "FOC": 9},
+      "auto_cycle_4": [
+        {"VIT": 0, "PWR": 0, "AGI": 1, "TEC": 1, "RES": 1, "FOC": 1},
+        {"VIT": 1, "PWR": 0, "AGI": 1, "TEC": 1, "RES": 1, "FOC": 1},
+        {"VIT": 0, "PWR": 1, "AGI": 1, "TEC": 1, "RES": 1, "FOC": 0},
+        {"VIT": 1, "PWR": 0, "AGI": 1, "TEC": 1, "RES": 1, "FOC": 1}
+      ],
+      "cf_reference_lv35": {"VIT": 36, "PWR": 24, "AGI": 46, "TEC": 58, "RES": 52, "FOC": 44}
+    },
+    "orin": {
+      "name": "Orin Kade",
+      "role": "Heavy Breaker / Load Rigger",
+      "lv1": {"VIT": 13, "PWR": 13, "AGI": 7, "TEC": 7, "RES": 8, "FOC": 8},
+      "auto_cycle_4": [
+        {"VIT": 1, "PWR": 1, "AGI": 1, "TEC": 0, "RES": 0, "FOC": 1},
+        {"VIT": 1, "PWR": 1, "AGI": 0, "TEC": 1, "RES": 1, "FOC": 1},
+        {"VIT": 1, "PWR": 1, "AGI": 1, "TEC": 0, "RES": 1, "FOC": 0},
+        {"VIT": 1, "PWR": 1, "AGI": 0, "TEC": 1, "RES": 1, "FOC": 1}
+      ],
+      "cf_reference_lv35": {"VIT": 62, "PWR": 58, "AGI": 29, "TEC": 30, "RES": 40, "FOC": 41}
+    },
+    "seraphine": {
+      "name": "Seraphine Dune",
+      "role": "Tactician / Turn Manipulator",
+      "lv1": {"VIT": 7, "PWR": 6, "AGI": 11, "TEC": 11, "RES": 9, "FOC": 12},
+      "auto_cycle_4": [
+        {"VIT": 0, "PWR": 0, "AGI": 1, "TEC": 1, "RES": 1, "FOC": 1},
+        {"VIT": 1, "PWR": 0, "AGI": 1, "TEC": 1, "RES": 1, "FOC": 1},
+        {"VIT": 0, "PWR": 1, "AGI": 1, "TEC": 1, "RES": 0, "FOC": 1},
+        {"VIT": 1, "PWR": 0, "AGI": 1, "TEC": 1, "RES": 1, "FOC": 1}
+      ],
+      "cf_reference_lv35": {"VIT": 34, "PWR": 27, "AGI": 54, "TEC": 52, "RES": 43, "FOC": 50}
+    }
+  }
+}

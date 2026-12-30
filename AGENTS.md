@@ -25,7 +25,7 @@ Tài liệu này định nghĩa bối cảnh dự án, kỷ luật canon, tiêu 
 | `02_Kich_ban_hien_co/` | Scene Outlines & kịch bản cảnh đang triển khai (`Arc I VITA 0.1`, `Đêm 47`) | Không gian làm việc chính cho đề cương hồi/cảnh, kịch bản hội thoại và phân nhánh nhiệm vụ. |
 | `03_Phan_tich_danh_gia/` | Kiểm toán 1.2 và `Luu_tru_truoc_1.2.zip` (ba báo cáo cũ cùng bản Word Arc I) | Tham chiếu các lỗ hổng đã được nhận diện để không lặp lại lỗi cũ; lưu các bài audit/review mới tại đây. |
 | `04_Tong_hop/` | Bản ghi nhớ tra cứu nhanh (`UTOPIA_Canon_Tom_tat.md`) | Bảng chỉ dẫn canon tóm tắt; cập nhật khi người dùng chính thức khóa (lock) thay đổi canon mới. |
-| `.agents/skills/` & `.claude/skills/` | Bộ 35 kỹ năng chuyên biệt cho thiết kế cốt truyện & JRPG | Nguồn quy trình chuyên môn được kích hoạt theo ngữ cảnh công việc. |
+| `.agents/skills/` & `.claude/skills/` | Bộ 37 kỹ năng chuyên biệt cho thiết kế cốt truyện & JRPG | Nguồn quy trình chuyên môn được kích hoạt theo ngữ cảnh công việc. |
 
 ---
 
@@ -117,11 +117,12 @@ Theo `PROJECT_PROGRESS.md`, các tệp gốc `Ho_so_lanh_dao_0.6`, `Character_Ar
   - `python3 tools/check_utopia.py` (hậu kiểm mặc định, bao gồm bộ quét gốc)
   - `python3 .agents/skills/jrpg-canon-guard/scripts/check_utopia_canon.py`
   - `python3 .agents/skills/game-docs/scripts/check_docs.py`
+  - `python3 tools/combat_sim/run_sim.py` và `python3 -m unittest discover -s tools/combat_sim` *(bộ mô phỏng & kiểm thử chiến đấu cục bộ dùng hoàn toàn thư viện chuẩn Python 3, không cài dependency ngoài)*
 - Bỏ qua các tham chiếu ngoài phạm vi sang skill lập trình/engine chưa cài (`$router`, `rpg`, `visual-novel`, `save-systems`) trong giai đoạn Pre-production Narrative.
 
 ### 6.2. Chọn skill theo đầu việc
 
-Khi làm nội dung UTOPIA, dùng `jrpg-canon-guard` làm nền. Chọn thêm skill theo sản phẩm cần bàn giao, thường tổng cộng 2–4 skill. Chỉ mở phần chuyên sâu khi có vấn đề tương ứng. Giữ cả 35 skill trong `.agents/skills/`. Các liên kết trong `.claude/skills/` dùng chung nguồn.
+Khi làm nội dung UTOPIA, dùng `jrpg-canon-guard` làm nền. Chọn thêm skill theo sản phẩm cần bàn giao, thường tổng cộng 2–4 skill. Chỉ mở phần chuyên sâu khi có vấn đề tương ứng. Giữ cả 37 skill trong `.agents/skills/`. Các liên kết trong `.claude/skills/` dùng chung nguồn.
 
 | Đầu việc | Skill chính ngoài `jrpg-canon-guard` | Khi cần đào sâu |
 |---|---|---|
@@ -131,6 +132,7 @@ Khi làm nội dung UTOPIA, dùng `jrpg-canon-guard` làm nền. Chọn thêm sk
 | Đời thường, thoại và hành động | [Nhịp sống, giọng riêng và hành động](.agents/skills/delutopia-prose-style/references/nhip-va-giong-rieng.md) | Có thể dành cả cảnh để nghỉ. Ưu tiên giọng riêng của người nói. Khi chuyển combat sang văn xuôi, giữ địa hình, mục tiêu, giới hạn, nhân quả và dư chấn. |
 | Tả cảnh tự đứng, cắt khỏi nhân vật | [Bảng phối 8 loại cảnh](.agents/skills/delutopia-prose-style/SKILL.md#cảnh-tự-đứng) | Ưu tiên Ballard, Perec, McCarthy. Chọn Peake, Sebald, Platonov cho kiến trúc, lịch sử, công nghiệp. Cho phép khung hình vắng người và nhịp riêng của không gian. |
 | Lập hành trình nhân vật | `character-arc` | `identity-denial` khi nhân vật tự biện minh, `moral-parallax` khi người quyết định và người chịu thiệt ở hai vị trí khác nhau |
+| Hồ sơ cuộc đời và giọng riêng | `delutopia-character-bible`, `delutopia-character-voice` | [Hồ sơ bổ sung 0.1](02_Kich_ban_hien_co/Character_Bible_0.1/00_Muc_luc.md) theo nhánh và người nghe. Orin giễu nhại nhẹ là đề xuất. Hai skill chức năng nằm ngoài 20 giọng văn. |
 | Lựa chọn, biến và sinh tử | `interactive-fiction` | `endings` khi kiểm tra cài cắm, cao trào và kết cục |
 | World Bible và công nghệ | `systemic-worldbuilding` | `governance-systems` cho Hội đồng và phe phái, `economic-systems` cho nợ và chuỗi cung ứng |
 | Chẩn đoán, phản biện, sửa bản thảo | `story-sense` nếu chưa rõ vấn đề, `story-analysis` nếu cần báo cáo | Dùng `revision`, `delutopia-prose-style` khi chuyển sang sửa văn bản |

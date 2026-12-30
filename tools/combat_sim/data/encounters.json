@@ -1,0 +1,407 @@
+{
+  "version": "0.2.1",
+  "encounters": [
+    {
+      "id": "vita_lv3",
+      "title": "Kiểm chứng 1 — Trận thường đầu game (Arc I · Lv 3)",
+      "arc": 1,
+      "is_dream": false,
+      "party": [
+        {"id": "lyra", "name": "Lyra", "level": 3, "hp": 224, "init": 13, "vit": 10, "pwr": 7, "agi": 13, "tec": 16, "res": 14, "foc": 12, "pdef": 15, "tdef": 18, "wpn": 16, "line": "OFFLINE"},
+        {"id": "kael", "name": "Kael", "level": 3, "hp": 272, "init": 12, "vit": 14, "pwr": 12, "agi": 12, "tec": 9, "res": 11, "foc": 13, "pdef": 21, "tdef": 14, "wpn": 18, "line": "UTOPIA"}
+      ],
+      "enemies": [
+        {"id": "g1", "name": "Bảo vệ #1", "init": 11, "hp": 110, "stb": 45, "pdef": 16, "tdef": 12, "pwr": 14, "wpn": 18, "weak_tech": false, "script": [{"action": "phys_attack", "target": "kael", "mult": 1.0}]},
+        {"id": "g2", "name": "Bảo vệ #2", "init": 10, "hp": 110, "stb": 45, "pdef": 16, "tdef": 12, "pwr": 14, "wpn": 18, "weak_tech": true, "script": [{"action": "phys_attack", "target": "kael", "mult": 1.0}]},
+        {"id": "arm", "name": "Tay máy Khử trùng", "init": 9, "hp": 90, "stb": 40, "pdef": 20, "tdef": 10, "pwr": 18, "wpn": 18, "is_part_unit": true, "weak_tech": true, "script": [{"action": "phys_attack", "target": "kael", "mult": 1.30}]}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "arm"},
+          {"actor": "kael", "skill": "counter_stance", "target": "self"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "arm"},
+          {"actor": "kael", "skill": "shock_baton", "target": "g1", "followup": {"actor": "lyra", "skill": "combo_followup_tech"}}
+        ],
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "g2"},
+          {"actor": "kael", "skill": "shock_baton", "target": "g2", "followup": {"actor": "lyra", "skill": "combo_followup_tech"}}
+        ]
+      ],
+      "victory_condition": "all_enemies_down",
+      "doc_reference": {
+        "win_round": 3,
+        "standard": {"kael_hp": 146, "kael_tp": 0, "lyra_hp": 224, "lyra_tp": 30},
+        "adverse": {"kael_hp": 139, "kael_tp": 0, "lyra_hp": 224, "lyra_tp": 30}
+      }
+    },
+    {
+      "id": "elite_ls03_lv8",
+      "title": "Kiểm chứng 2 — Elite cơ khí bung toàn lực (Arc II L-S03 · Lv 8)",
+      "arc": 2,
+      "is_dream": false,
+      "party": [
+        {"id": "lyra", "name": "Lyra", "level": 8, "hp": 300, "init": 17, "vit": 13, "pwr": 10, "agi": 17, "tec": 22, "res": 19, "foc": 15, "pdef": 20, "tdef": 25, "wpn": 24, "line": "OFFLINE"},
+        {"id": "kael", "name": "Kael", "level": 8, "hp": 372, "init": 16, "vit": 20, "pwr": 17, "agi": 16, "tec": 12, "res": 15, "foc": 18, "pdef": 30, "tdef": 20, "wpn": 26, "line": "UTOPIA", "slot3": "prewar_core_1"},
+        {"id": "orin", "name": "Orin", "level": 8, "hp": 420, "init": 11, "vit": 23, "pwr": 22, "agi": 11, "tec": 12, "res": 15, "foc": 15, "pdef": 36, "tdef": 20, "wpn": 30, "line": "OFFLINE", "slot3": "prewar_core_1_heavy"}
+      ],
+      "enemies": [
+        {
+          "id": "core",
+          "name": "Lõi Máy Kiểm Định Tiền Chiến",
+          "init": 14,
+          "hp": 580,
+          "stb": 120,
+          "pdef": 30,
+          "tdef": 26,
+          "pwr": 26,
+          "wpn": 32,
+          "weak_tech": true,
+          "parts": [
+            {"id": "armor", "name": "Giáp Trước", "part_hp": 220, "stb": 85, "pdef": 44, "tdef": 22, "weak_tech": true, "staggers_owner_on_break": true}
+          ],
+          "script": [
+            {"round": 1, "action": "aoe_phys", "mult": 1.15},
+            {"round": 2, "action": "phys_attack", "target": "orin", "mult": 1.50},
+            {"round": 3, "action": "phys_attack", "target": "orin", "mult": 1.50},
+            {"round": 4, "action": "phys_attack", "target": "orin", "mult": 1.50}
+          ]
+        }
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "core"},
+          {"actor": "kael", "skill": "prewar_discharge_kael", "target": "core:armor"},
+          {"actor": "orin", "skill": "prewar_piston_orin", "target": "core:armor"}
+        ],
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "core:armor"},
+          {"actor": "kael", "skill": "basic_phys", "target": "core"},
+          {"actor": "orin", "skill": "vent_and_basic", "target": "core"}
+        ],
+        [
+          {"actor": "lyra", "skill": "basic_tech", "target": "core"},
+          {"actor": "kael", "skill": "overdrive_phys_pair", "partner": "orin", "target": "core"},
+          {"actor": "orin", "skill": "basic_phys", "target": "core"}
+        ],
+        [
+          {"actor": "lyra", "skill": "circuit_isolate", "target": "core"},
+          {"actor": "kael", "skill": "basic_phys", "target": "core"},
+          {"actor": "orin", "skill": "offline_piston", "target": "core"}
+        ]
+      ],
+      "victory_condition": "all_enemies_down",
+      "doc_reference": {
+        "win_round": 4,
+        "standard": {"kael_hp": 308, "lyra_hp": 226, "orin_hp": 275, "orin_heat": 59},
+        "adverse": {"kael_hp": 305, "lyra_hp": 222, "orin_hp": 177, "orin_heat": 34}
+      }
+    },
+    {
+      "id": "kors_lv9_build_a",
+      "title": "Kiểm chứng 3a — Kors Venn 6 vòng (Arc II · Lv 9 · Build A Counter-Break + Piston)",
+      "arc": 2,
+      "is_dream": false,
+      "party": [
+        {"id": "lyra", "name": "Lyra", "level": 9, "hp": 320, "init": 18, "vit": 14, "pwr": 10, "agi": 18, "tec": 23, "res": 20, "foc": 17, "pdef": 22, "tdef": 26, "wpn": 26, "line": "OFFLINE"},
+        {"id": "kael", "name": "Kael", "level": 9, "hp": 392, "init": 17, "vit": 21, "pwr": 18, "agi": 17, "tec": 13, "res": 16, "foc": 19, "pdef": 32, "tdef": 22, "wpn": 28, "line": "UTOPIA"},
+        {"id": "orin", "name": "Orin", "level": 9, "hp": 440, "init": 12, "vit": 24, "pwr": 23, "agi": 12, "tec": 13, "res": 16, "foc": 16, "pdef": 37, "tdef": 22, "wpn": 32, "line": "OFFLINE"}
+      ],
+      "enemies": [
+        {
+          "id": "kors",
+          "name": "Kors Venn",
+          "init": 15,
+          "hp": 900,
+          "stb": 120,
+          "pdef": 30,
+          "tdef": 22,
+          "pwr": 28,
+          "wpn": 32,
+          "parts": [
+            {"id": "hip_rig", "name": "Bộ kích hông", "part_hp": 170, "stb": 55, "pdef": 30, "tdef": 22}
+          ],
+          "script": [
+            {"round": 1, "action": "phys_attack", "target": "kael", "mult": 1.35, "counter_part": "hip_rig"},
+            {"round": 2, "action": "phys_attack", "target": "kael", "mult": 1.00},
+            {"round": 3, "action": "phys_attack", "target": "orin", "mult": 1.20, "label": "Móc cầu trục trượt"},
+            {"round": 4, "action": "phys_attack", "target": "kael", "mult": 0.78, "label": "Nhóm quá khích"},
+            {"round": 5, "action": "none"},
+            {"round": 6, "action": "none"}
+          ]
+        }
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Đọc áp suất"},
+          {"actor": "kael", "skill": "counter_stance", "target": "self", "note": "Mở đường + Thế Phản Công"},
+          {"actor": "orin", "skill": "objective_action", "target": "kors", "note": "Piston đẩy bệ kích phụ"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Khoanh dấu chốt vai"},
+          {"actor": "kael", "skill": "basic_phys", "target": "kors", "note": "Đẩy thợ kỹ thuật (+20 TP)", "non_damaging_scene": true},
+          {"actor": "orin", "skill": "hold_heat_kors", "target": "kors:hip_rig", "note": "Giữ nhiệt + Tách sạch kích hông"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Cách ly tủ Edda 1/2"},
+          {"actor": "kael", "skill": "objective_action", "target": "kors", "note": "Trình phiếu định mức"},
+          {"actor": "orin", "skill": "brace_hook_kors", "target": "self", "priority_defend": true, "note": "Chắn Khung Thép đỡ móc"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Cách ly tủ Edda 2/2"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self", "note": "Che chắn nhóm quá khích"},
+          {"actor": "orin", "skill": "vent_joint_stress", "target": "self", "note": "Hồi khớp tay"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Đặt dự thảo an toàn"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self", "note": "Cắt mạch khung êm"},
+          {"actor": "orin", "skill": "hold_heat_kors", "target": "kors", "note": "Giữ nhiệt C04"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Kiểm tra vai Kors"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self", "note": "Giữ tải thay dưới móc"},
+          {"actor": "orin", "skill": "objective_action", "target": "kors", "note": "Rút chốt cứu vai Kors"}
+        ]
+      ],
+      "victory_condition": "complete_rounds_with_clean_detach:kors:hip_rig",
+      "doc_reference": {
+        "win_round": 6,
+        "standard": {"kael_hp": 256, "kael_tp": 10, "orin_hp": 396, "orin_tp": 15, "hip_rig_part_hp": 170},
+        "adverse": {"kael_hp": 249, "orin_hp": 394, "hip_rig_part_hp": 170}
+      }
+    },
+    {
+      "id": "kors_lv9_build_b",
+      "title": "Kiểm chứng 3b — Kors Venn 6 vòng (Arc II · Lv 9 · Build B Anchor Brace + Kẹp Khóa Trục)",
+      "arc": 2,
+      "is_dream": false,
+      "party": [
+        {"id": "lyra", "name": "Lyra", "level": 9, "hp": 320, "init": 18, "vit": 14, "pwr": 10, "agi": 18, "tec": 23, "res": 20, "foc": 17, "pdef": 22, "tdef": 26, "wpn": 26, "line": "OFFLINE"},
+        {"id": "kael", "name": "Kael", "level": 9, "hp": 392, "init": 17, "vit": 21, "pwr": 18, "agi": 17, "tec": 13, "res": 16, "foc": 19, "pdef": 32, "tdef": 22, "wpn": 28, "line": "UTOPIA"},
+        {"id": "orin", "name": "Orin", "level": 9, "hp": 440, "init": 12, "vit": 24, "pwr": 23, "agi": 12, "tec": 13, "res": 16, "foc": 16, "pdef": 37, "tdef": 22, "wpn": 32, "line": "OFFLINE"}
+      ],
+      "enemies": [
+        {
+          "id": "kors",
+          "name": "Kors Venn",
+          "init": 15,
+          "hp": 900,
+          "stb": 120,
+          "pdef": 30,
+          "tdef": 22,
+          "pwr": 28,
+          "wpn": 32,
+          "parts": [
+            {"id": "back_valve", "name": "Van mạch lưng", "part_hp": 150, "stb": 50, "pdef": 30, "tdef": 22}
+          ],
+          "script": [
+            {"round": 1, "action": "phys_attack", "target": "orin", "mult": 1.45},
+            {"round": 2, "action": "phys_attack", "target": "kael", "mult": 1.00},
+            {"round": 3, "action": "multi_attack", "attacks": [{"target": "kael", "mult": 0.80}, {"target": "orin", "mult": 1.20}]},
+            {"round": 4, "action": "phys_attack", "target": "kael", "mult": 0.80},
+            {"round": 5, "action": "none"},
+            {"round": 6, "action": "none"}
+          ]
+        }
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors:back_valve", "stb_bonus": 31, "note": "Quét chốt vai & mạch lưng"},
+          {"actor": "kael", "skill": "anchor_split", "target": "orin", "note": "San tải dự phòng cho Orin"},
+          {"actor": "orin", "skill": "clamp_lock_clean", "target": "kors:back_valve", "note": "Giữ nhiệt + Kẹp khóa ngang [TÁCH SẠCH]"}
+        ],
+        [
+          {"actor": "lyra", "skill": "mark_breakpoint", "target": "kors:back_valve", "note": "Đánh Dấu Điểm Ngắt (3 vòng)"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self", "note": "Trụ giữ trục đỡ Kors"},
+          {"actor": "orin", "skill": "vent_joint_stress", "target": "self", "note": "Hồi khớp sớm"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Cách ly tủ Edda 1/2"},
+          {"actor": "kael", "skill": "priority_guard", "target": "self", "note": "Canh cầu dao tổng 1/2"},
+          {"actor": "orin", "skill": "brace_hook_kors", "target": "self", "priority_defend": true, "note": "Đỡ móc cầu trục bằng Kẹp"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Cách ly tủ Edda 2/2"},
+          {"actor": "kael", "skill": "priority_guard", "target": "self", "note": "Canh cầu dao tổng 2/2"},
+          {"actor": "orin", "skill": "objective_action", "target": "kors", "resets_js_assist": true, "note": "Trình phiếu định mức (tổ đỡ khung reset JS)"}
+        ],
+        [
+          {"actor": "lyra", "skill": "clean_detach_action", "target": "kors:back_valve", "note": "Đặt dự thảo + gạt van xả lưng [TÁCH SẠCH]"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self", "note": "Cắt mạch khung êm"},
+          {"actor": "orin", "skill": "hold_heat_kors", "target": "kors", "note": "Giữ nhiệt C04"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "kors", "note": "Kiểm tra vai"},
+          {"actor": "kael", "skill": "objective_action", "target": "kors", "note": "Chốt phụ an toàn"},
+          {"actor": "orin", "skill": "objective_action", "target": "kors", "note": "Rút chốt cứu vai Kors"}
+        ]
+      ],
+      "victory_condition": "complete_rounds_with_clean_detach:kors:back_valve",
+      "doc_reference": {
+        "win_round": 6,
+        "standard": {"kael_hp": 261, "lyra_tp": 20, "orin_hp": 351, "back_valve_part_hp": 150},
+        "adverse": {"kael_hp": 254, "orin_hp": 347, "back_valve_part_hp": 150}
+      }
+    },
+    {
+      "id": "argus_lv22_3p",
+      "title": "Kiểm chứng 4 — Đội 3 người yếu nhất ở ARGUS (Arc V B03 · Lv 22)",
+      "arc": 5,
+      "is_dream": false,
+      "auth_lock_active": true,
+      "party": [
+        {"id": "lyra", "name": "Lyra", "level": 22, "hp": 568, "init": 32, "vit": 26, "pwr": 17, "agi": 32, "tec": 42, "res": 36, "foc": 30, "pdef": 36, "tdef": 50, "wpn": 52, "line": "UTOPIA", "slot3": "inherited_terminal"},
+        {"id": "kael", "name": "Kael", "level": 22, "hp": 688, "init": 30, "vit": 37, "pwr": 33, "agi": 30, "tec": 22, "res": 28, "foc": 34, "pdef": 48, "tdef": 38, "wpn": 52, "line": "UTOPIA"},
+        {"id": "orin", "name": "Orin", "level": 22, "hp": 772, "init": 20, "vit": 44, "pwr": 41, "agi": 20, "tec": 22, "res": 28, "foc": 29, "pdef": 56, "tdef": 38, "wpn": 56, "line": "OFFLINE", "slot3": "prewar_core_2"}
+      ],
+      "enemies": [
+        {"id": "wall_pwr", "name": "Nguồn Nâng Vách", "init": 26, "hp": 195, "stb": 90, "pdef": 50, "tdef": 40, "pwr": 48, "wpn": 44, "script": []},
+        {"id": "suppressor", "name": "Trạm Áp Chế Seed", "init": 26, "hp": 210, "stb": 90, "pdef": 48, "tdef": 38, "pwr": 48, "wpn": 44, "weak_tech": true, "clears_auth_lock_on_death": true, "script": []},
+        {"id": "sonic", "name": "Súng Sóng Âm", "init": 26, "hp": 145, "stb": 75, "pdef": 50, "tdef": 40, "pwr": 32, "wpn": 25, "script": [
+          {"round": 1, "action": "phys_attack", "target": "lyra", "mult": 1.0},
+          {"round": 2, "action": "multi_attack", "attacks": [{"target": "lyra", "mult": 1.0}, {"target": "orin", "mult": 1.0}]},
+          {"round": 3, "action": "none"}
+        ]},
+        {"id": "argus_fire", "name": "ARGUS Crossfire", "init": 26, "hp": 999, "stb": 999, "pdef": 99, "tdef": 99, "pwr": 52, "wpn": 38, "script": [
+          {"round": 1, "action": "phys_attack", "target": "kael", "mult": 1.50, "pen": 0.25},
+          {"round": 2, "action": "none", "note": "Quét trượt ô trái trống"},
+          {"round": 3, "action": "multi_attack", "attacks": [{"target": "kael", "mult": 1.50, "pen": 0.25}, {"target": "orin", "mult": 1.50, "pen": 0.25}]},
+          {"round": 4, "action": "phys_attack", "target": "kael", "mult": 1.50, "pen": 0.25}
+        ]}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "inherited_freeze", "target": "argus_fire"},
+          {"actor": "kael", "skill": "priority_guard", "target": "self"},
+          {"actor": "orin", "skill": "objective_action", "target": "argus_fire", "note": "Kéo tấm chắn che Rin"}
+        ],
+        [
+          {"actor": "lyra", "skill": "probe_insert_argus", "target": "suppressor"},
+          {"actor": "kael", "skill": "basic_phys", "target": "argus_fire", "non_damaging_scene": true, "note": "Đổi ô phải + đẩy lính"},
+          {"actor": "orin", "skill": "prewar_piston_orin", "target": "wall_pwr"}
+        ],
+        [
+          {"actor": "lyra", "skill": "probe_insert_argus", "target": "suppressor"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self"},
+          {"actor": "orin", "skill": "offline_piston_25", "target": "sonic"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "argus_fire", "note": "Quét mã mở chốt cửa thép"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self", "note": "Thế Phản Công / Che chắn chặn tổ Draxen"},
+          {"actor": "orin", "skill": "vent_joint_stress", "target": "self", "note": "Xả Áp Khớp giữ khung cửa"}
+        ]
+      ],
+      "victory_condition": "complete_rounds_and_subsystems:wall_pwr,suppressor,sonic",
+      "doc_reference": {
+        "win_round": 4,
+        "standard": {"kael_hp": 352, "kael_tp": 60, "lyra_hp": 462, "lyra_tp": 20, "orin_hp": 545, "orin_tp": 20},
+        "adverse": {"kael_hp": 335, "lyra_hp": 458, "orin_hp": 534}
+      }
+    },
+    {
+      "id": "dream_lv30_sync0",
+      "title": "Kiểm chứng 5a — Phiên DREAM Nấc 0 (Arc VI C01–C02 · Lv 30 · Đội 3 người)",
+      "arc": 6,
+      "is_dream": true,
+      "party": [
+        {"id": "lyra", "name": "Lyra", "level": 30, "hp": 704, "init": 41, "vit": 32, "pwr": 21, "agi": 41, "tec": 52, "res": 46, "foc": 38, "pdef": 45, "tdef": 79, "wpn": 64, "line": "OFFLINE", "slot3": "analog_tape_2"},
+        {"id": "kael", "name": "Kael", "level": 30, "hp": 872, "init": 38, "vit": 46, "pwr": 41, "agi": 38, "tec": 27, "res": 36, "foc": 42, "pdef": 62, "tdef": 61, "wpn": 66, "line": "OFFLINE"},
+        {"id": "orin", "name": "Orin", "level": 30, "hp": 980, "init": 26, "vit": 55, "pwr": 51, "agi": 26, "tec": 27, "res": 36, "foc": 35, "pdef": 72, "tdef": 65, "wpn": 70, "line": "OFFLINE", "slot3": "inherited_terminal"}
+      ],
+      "enemies": [
+        {"id": "solen", "name": "Solen Vane", "init": 35, "hp": 999, "stb": 999, "pdef": 60, "tdef": 70, "tec": 56, "wpn": 60, "script": [
+          {"round": 1, "action": "tech_attack", "target": "kael", "mult": 1.23},
+          {"round": 2, "action": "dual_tech_attack", "targets": ["kael", "orin"], "mult": 1.45},
+          {"round": 3, "action": "none"},
+          {"round": 4, "action": "none"}
+        ]},
+        {"id": "echo", "name": "The Echo", "init": 34, "hp": 380, "stb": 100, "pdef": 56, "tdef": 56, "tec": 56, "wpn": 60, "script": [
+          {"round": 1, "action": "tech_attack", "target": "orin", "mult": 1.10},
+          {"round": 2, "action": "none", "note": "Gộp trong Áp lực kép với Solen"},
+          {"round": 3, "action": "tech_attack", "target": "orin", "mult": 1.10},
+          {"round": 4, "action": "none"}
+        ]}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "magnetic_anchor", "target": "self"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self"},
+          {"actor": "orin", "skill": "swap_head", "target": "self", "new_wpn": 68, "note": "Đổi sang Kẹp (Wpn 68)"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "solen", "note": "Tranh luận 1/3"},
+          {"actor": "kael", "skill": "priority_guard", "target": "self"},
+          {"actor": "orin", "skill": "priority_guard", "target": "self"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "solen", "note": "Tranh luận 2/3"},
+          {"actor": "kael", "skill": "shock_quick_dream", "target": "echo"},
+          {"actor": "orin", "skill": "inherited_freeze", "target": "solen"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "solen", "note": "Tranh luận 3/3 (Trang 4)"}
+        ]
+      ],
+      "victory_condition": "complete_rounds",
+      "doc_reference": {
+        "win_round": 4,
+        "standard": {"kael_hp": 661, "orin_hp": 622, "echo_hp": 244},
+        "adverse": {"kael_hp": 651, "orin_hp": 604, "echo_hp": 251}
+      }
+    },
+    {
+      "id": "dream_lv30_sync1",
+      "title": "Kiểm chứng 5b — Phiên DREAM Đồng nhịp Nấc 1 V2 → Break Sync V3 (Arc VI · Lv 30)",
+      "arc": 6,
+      "is_dream": true,
+      "party": [
+        {"id": "lyra", "name": "Lyra", "level": 30, "hp": 704, "init": 41, "vit": 32, "pwr": 21, "agi": 41, "tec": 52, "res": 46, "foc": 38, "pdef": 45, "tdef": 79, "wpn": 64, "line": "OFFLINE", "slot3": "analog_tape_2"},
+        {"id": "kael", "name": "Kael", "level": 30, "hp": 872, "init": 38, "vit": 46, "pwr": 41, "agi": 38, "tec": 27, "res": 36, "foc": 42, "pdef": 62, "tdef": 61, "wpn": 66, "line": "OFFLINE"},
+        {"id": "orin", "name": "Orin", "level": 30, "hp": 980, "init": 26, "vit": 55, "pwr": 51, "agi": 26, "tec": 27, "res": 36, "foc": 35, "pdef": 72, "tdef": 65, "wpn": 70, "line": "OFFLINE", "slot3": "inherited_terminal"}
+      ],
+      "enemies": [
+        {"id": "solen", "name": "Solen Vane", "init": 35, "hp": 999, "stb": 999, "pdef": 60, "tdef": 70, "tec": 56, "wpn": 60, "script": [
+          {"round": 1, "action": "tech_attack", "target": "kael", "mult": 1.23},
+          {"round": 2, "action": "dual_tech_attack", "targets": ["kael", "orin"], "mult": 1.45},
+          {"round": 3, "action": "none"},
+          {"round": 4, "action": "none"}
+        ]},
+        {"id": "echo", "name": "The Echo", "init": 34, "hp": 380, "stb": 100, "pdef": 56, "tdef": 56, "tec": 56, "wpn": 60, "script": [
+          {"round": 1, "action": "tech_attack", "target": "orin", "mult": 1.10},
+          {"round": 2, "action": "none"},
+          {"round": 3, "action": "tech_attack", "target": "orin", "mult": 1.10},
+          {"round": 4, "action": "none"}
+        ]}
+      ],
+      "rounds": [
+        [
+          {"actor": "lyra", "skill": "magnetic_anchor", "target": "self"},
+          {"actor": "kael", "skill": "cover_guard", "target": "self"},
+          {"actor": "orin", "skill": "swap_head", "target": "self", "new_wpn": 68, "note": "Đổi sang Kẹp (Wpn 68)"}
+        ],
+        [
+          {"round_setup": "enable_sync_1", "pair": ["kael", "orin"]},
+          {"actor": "lyra", "skill": "objective_action", "target": "solen", "note": "Tranh luận 1/3"},
+          {"actor": "kael", "skill": "shock_quick_dream", "target": "echo"},
+          {"actor": "orin", "skill": "clamp_heavy_dream", "target": "echo"}
+        ],
+        [
+          {"round_setup": "break_sync", "pair": ["kael", "orin"]},
+          {"actor": "lyra", "skill": "objective_action", "target": "solen", "note": "Tranh luận 2/3"},
+          {"actor": "kael", "skill": "basic_phys", "target": "echo"},
+          {"actor": "orin", "skill": "inherited_freeze", "target": "solen"}
+        ],
+        [
+          {"actor": "lyra", "skill": "objective_action", "target": "solen", "note": "Tranh luận 3/3 (Trang 4)"}
+        ]
+      ],
+      "victory_condition": "complete_rounds",
+      "doc_reference": {
+        "win_round": 4,
+        "standard": {"kael_hp": 643, "orin_hp": 727, "echo_hp": 0},
+        "adverse": {"kael_hp": 631, "orin_hp": 715, "echo_hp": 0}
+      }
+    }
+  ]
+}

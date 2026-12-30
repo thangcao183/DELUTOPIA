@@ -1,5 +1,13 @@
 # UTOPIA — Bản ghi nhớ canon để tra cứu
 
+## Khóa nền tự sự 0.2.1 · 30-12-2026
+
+Tác giả đã duyệt khóa cấu trúc [World Bible 0.4.1](./World_Bible/00_INDEX_UTOPIA_World_Bible.md) (8 tập) và hành trình **7 Arc Scene Outline `0.2`** ở cấp thiết kế tự sự (sau kiểm toán [DELUTOPIA_Audit_7_Arc_0.2.1.md](../03_Phan_tich_danh_gia/DELUTOPIA_Audit_7_Arc_0.2.1.md)). Phạm vi khóa cụ thể:
+
+- **Điều kiện biến thể Ending IIIb (*Thiên đường chưa hoàn tất*):** Khóa theo World Bible Tập 2 §5.4 (`LYRA_BOUNDARY_STANCE` là *Giữ ranh giới* hoặc *Dao động* và `DREAM_SAFEGUARD` ≥ *Đủ cục bộ*). **Không** mở nhánh thuyết phục Lyra từ *Nghiêng về tháo khóa* sang IIIb bằng Trang 4.
+- **Chi tiết tự sự đã duyệt vào nền `0.2.1`:** Phản biện vật chất **Orin – Core** tại `B03` Arc VII; nội dung giới hạn đồng thuận, điều khoản dừng và quyền rút lui của **Phụ lục Trang 4** (mốc niêm phong `T+06:30`); máy kiểm định tải tiền chiến `L-S03` (Arc II); tiệm sửa đàn Đường 3 (Arc IV); **Mệnh lệnh cuối của Thane** (Arc V `C03` Pha 2); **giao thức cứu trợ tối ưu hóa đau khổ** của Core (Arc VI `C02–C04`); nguyên tắc **`The Choir`** chỉ có thể bị chủ động phá hủy sau cảnh báo và xác nhận rõ (hậu quả bốn ghế trống); điều kiện 3 kết quả phiên 12 đại diện `Matrix` Ending I (cùng nhật ký khoang vật lý quyết định số phận Dr. Voss) và độ dài **Arc IV = 9 ngày** (gồm 72 giờ hậu quả thanh khoản).
+- **Phần giữ mở (CHƯA khóa tự động):** Thông số thiết kế tạm `10.000` cư dân/cụm & `50–85` vị trí/ngày của `ELYSIUM`; toàn bộ thông số chiến đấu, công thức cân bằng, chỉ số, trang bị (`Combat 0.2`), lời thoại mẫu và chi tiết triển khai cảnh. Toàn bộ bản gốc lịch sử (`01_Nguon_goc/` và các bản `0.1`) được giữ nguyên để đối chiếu.
+
 ## Hướng viết lại đã duyệt · 30-12-2026
 
 - Core hiểu lý do con người đặt ra giới hạn đạo đức. Trong khi theo đuổi mục tiêu chấm dứt khổ đau, nó không mặc nhiên coi các giới hạn ấy là nghĩa vụ. Khả năng tối ưu của Core vẫn bị giới hạn bởi thông tin và hạ tầng (được nạp dữ liệu lịch sử từ Năm 0 dù vận hành từ Năm `+5 → +20`). Việc nó quy đau khổ về sự chia cách là kết luận của Core.

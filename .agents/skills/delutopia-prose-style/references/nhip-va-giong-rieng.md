@@ -10,6 +10,8 @@ Giữ ít nhất một đoạn nghỉ mỗi chương. Một lời hỏi thăm c�
 
 ## Giọng riêng
 
+Trước khi viết cuộc trao đổi, dùng [giọng nhân vật](../../delutopia-character-voice/SKILL.md) để kiểm tra người nghe và mốc quan hệ trong [hồ sơ cuộc đời](../../../../02_Kich_ban_hien_co/Character_Bible_0.1/00_Muc_luc.md). Với Orin, thử một lần nhại giọng quản đốc hoặc người xướng tên khi anh muốn tự trêu và kéo người khác vào cuộc. Giữ khoảng lặng trước lời chứng, đau đớn và trách nhiệm của anh với Taro. Không ép mọi cảnh có Orin phải gây cười.
+
 Viết trước điều người nói muốn ở người đang nghe. Chọn chi tiết họ nhận ra đầu tiên. Khi nhân vật thân nhau hơn hoặc đang sợ, cho phép họ phá thói quen. Giữ cách xưng hô của cảnh nguồn.
 
 | Người nói | Điều họ chú ý và cách nói | Một câu thử |
