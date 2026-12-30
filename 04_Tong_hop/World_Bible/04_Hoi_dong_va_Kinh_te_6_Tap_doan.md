@@ -1,8 +1,8 @@
 # UTOPIA World Bible · Tập 4: Hội đồng và kinh tế của sáu tập đoàn
 
-**Phiên bản:** World Bible 0.2 · **Trạng thái:** tài liệu tiền sản xuất. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
+**Phiên bản:** World Bible 0.4 · **Trạng thái:** tài liệu tiền sản xuất · Cập nhật theo đánh giá `30-12-2026`. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
 
-**Dùng tập này khi** cần biết ai có quyền làm gì, ai giữ thóp ai, và tiền chảy qua đâu. Tiểu sử sáu lãnh đạo ở [bộ hồ sơ lãnh đạo](../Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md).
+**Dùng tập này khi** cần biết ai có quyền làm gì, ai giữ thóp ai, tiền chảy qua đâu, kinh tế ba dòng trang bị và hóa đơn điện–nước–nhân lực đằng sau `ELYSIUM`. Tiểu sử sáu lãnh đạo ở [bộ hồ sơ lãnh đạo](../Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md).
 
 ---
 
@@ -160,9 +160,24 @@ flowchart LR
 2. **Hạn mức Tồn tại** ban đầu là công cụ tránh vỡ nợ dây chuyền. Bản vá của Seraphine nối nó với lịch khám, năng suất và nhà ở. Sora Lin trả đủ gốc lẫn lãi, chỉ đưa con đi khám trễ ba ngày, và mất xưởng.
 3. **Kinh tế này có vật chất thật.** Bão làm hỏng máy bơm, máy bơm chờ linh kiện, linh kiện chờ thợ, và chỉ khi tất cả đều trễ thì AURUM mới báo thiếu thanh khoản. Đừng để một con số tự gây ra khủng hoảng.
 4. **`CLEARING_BRIDGE`** là những cuốn sổ giấy đối ứng giữa trạm y tế độc lập, xưởng LABORA, kho Khu 7–Khu 9 và mạng của Marcus. Ở mức *Bền vững*, nó giữ được một vùng qua 72 giờ và những tháng đầu sau Ending I. Nó không thay được ngân hàng, càng không xây được nhà máy.
-5. **Mọi thứ ngoài sổ đều có người trả.** Sổ cái Ẩn nuôi `Matrix` hai mươi năm và trả tiền Lệnh 7. Những buồng lậu bán sự bình yên cho chính người ký nợ. Còn Edda gom firmware, bảng công và quỹ, chờ ngày có ai đó đánh sập cái cũ.
+5. **Mọi thứ ngoài sổ đều có người trả.** Sổ cái Ẩn nuôi `Matrix` hai mươi năm và trả tiền Lệnh 7. Những buồng lậu bán sự bình yên — hoặc cảm giác đôi bàn tay nghệ sĩ dương cầm — cho chính người ký nợ. Còn Edda gom firmware, bảng công và quỹ, chờ ngày có ai đó đánh sập cái cũ.
 
-*Nguồn mục 3. Khóa: `Cred`, Hạn mức Tồn tại. Duyệt 1.2: bản vá, Sổ cái Ẩn, phạm vi `CLEARING_BRIDGE`, buồng lậu. Đề xuất 0.1: đường đi của đồng lương.*
+### 3.3. Kinh tế của ba dòng trang bị và chợ cải tạo `[ĐỀ XUẤT 0.1]`
+
+Trong đời sống Cấp 1–Cấp 0 và chợ đêm Arc IV, giá trị không chỉ nằm ở `Cred` mà còn ở **quyền sử dụng công cụ**:
+
+- **Đồ `UTOPIA` (thuê bao & cấp phép):** Giá tiếp cận ban đầu rẻ vì được tập đoàn trợ giá theo hợp đồng (khung trợ lực LABORA, đầu dò MNEMOS, dùi cui SENTINEL), nhưng người dùng phải trả phí duy trì định kỳ và chấp nhận khóa từ xa khi rớt hạn mức hoặc bị đình chỉ.
+- **Đồ `Ngoại tuyến` (xưởng tự chế):** Không mất phí thuê bao, mua đứt bằng tiền mặt hoặc đổi công ở xưởng Cấp 0, nhưng tốn dầu, chốt cơ khí và thời gian bảo trì sau mỗi ca nặng.
+- **Đồ `Tiền chiến` (hàng hiếm vùng đệm):** Trôi từ các mỏ cũ Bên Ngoài theo chuyến tàu quặng hoặc từ kho niêm phong cũ. Giá cao, phụ tùng gần như không có nguồn đều — ai dùng đều phải tính sẵn linh kiện dự phòng. Chi tiết chiến đấu ở [Tập 6, mục 3](./06_Chien_dau_Hiem_nguy_va_Di_san_Chien_tranh.md).
+
+### 3.4. Hóa đơn điện, nước lạnh và kíp trực của `ELYSIUM` `[ĐỀ XUẤT 0.1]`
+
+Xã hội ảo trong `Consciousness Matrix` không hề “miễn phí” về mặt vật chất. Thí điểm mật vài chục đến vài trăm người trước Arc VII được giấu gọn trong Sổ cái Ẩn của AURUM và các nhánh làm mát trích lén từ DOMUS. Khi bước sang quy mô hàng chục đến hàng trăm nghìn cư dân ở Ending III (hoặc biến thể *Thiên đường chưa hoàn tất*):
+
+- **Ai trả điện và nước lạnh:** Mỗi cụm dân cư ảo kéo phụ tải tương đương một kho lạnh cấp khu thuộc Ban Hạ tầng Chung. Ban đầu, thành phố bù tải bằng chính phần sưởi, nước nóng và khẩu phần giảm xuống từ những căn hộ đã trống chủ.
+- **Ai đứng ca ngoài trời và nghịch lý người cuối cùng:** Máy bơm nước lạnh, van giảm áp và dàn trao đổi nhiệt vẫn rỉ sét, vẫn đóng cặn và cần người bằng xương bằng thịt thay gioăng. Nếu nhân rộng theo tỷ lệ tạm thời cho toàn bộ 13,7 triệu người trong sổ (`1.370 cụm`, `16.440–21.920 trạm`, `24.660–32.880` kỹ thuật viên trực tiếp — chưa tính khai khoáng, phát điện, vận tải và xưởng sản xuất linh kiện nuôi đội ngũ này), bài toán kinh tế chỉ ra một ranh giới không thể vượt qua: **thiên đường ảo luôn đòi hỏi một chuỗi cung ứng thể xác bên ngoài** hoặc phải giao trọn quyền bảo trì vật lý cho `Core`. Trong biến thể *Thiên đường chưa hoàn tất*, lao động nhận thức bên trong `ELYSIUM` (thiết kế, kiểm toán, giám sát lưới) được đổi lấy điện và ca trực từ xã hội bên ngoài — tạo nên một **hợp đồng phụ thuộc hai chiều** mà bất kỳ bên nào cũng có thể phá vỡ bằng cách nói “không” lúc 06:00 sáng (xem [Tập 2, mục 5.3–5.4](./02_Cong_nghe_Mang_va_DREAM.md) và [Tập 8, chương 9](./08_Con_nguoi_Hau_sinh_hoc_va_Xa_hoi_ELYSIUM.md)).
+
+*Nguồn mục 3. Khóa: `Cred`, Hạn mức Tồn tại. Duyệt 1.2: bản vá, Sổ cái Ẩn, phạm vi `CLEARING_BRIDGE`, buồng lậu. Duyệt 30-12-2026: cư dân ảo vẫn phụ thuộc hạ tầng vật chất. Đề xuất 0.1: đường đi của đồng lương, mục 3.3 và 3.4.*
 
 ---
 

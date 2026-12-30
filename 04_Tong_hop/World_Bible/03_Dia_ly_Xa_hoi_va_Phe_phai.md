@@ -1,16 +1,16 @@
 # UTOPIA World Bible · Tập 3: Thành phố, người sống trong đó và các phe
 
-**Phiên bản:** World Bible 0.2 · **Trạng thái:** tài liệu tiền sản xuất. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
+**Phiên bản:** World Bible 0.3 · **Trạng thái:** tài liệu tiền sản xuất · Cập nhật theo hướng viết lại đã duyệt ngày `30-12-2026`. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
 
-**Dùng tập này khi** cần biết một cảnh diễn ra ở đâu, chỗ ấy trông và nghe ra sao, ai có mặt, và họ bất đồng với nhau vì chuyện gì. Luật của `Seed` và `DREAM` ở [Tập 2](./02_Cong_nghe_Mang_va_DREAM.md). Lịch từng Arc ở [Tập 1](./01_Lich_su_va_Dong_thoi_gian.md).
+**Dùng tập này khi** cần biết một cảnh diễn ra ở đâu, hai mặt thẳng đứng giữa khu phố yên bình và hạ tầng khổng lồ bên dưới, ai có mặt, và họ bất đồng với nhau vì chuyện gì. Luật của `Seed`, `DREAM` và `ELYSIUM` ở [Tập 2](./02_Cong_nghe_Mang_va_DREAM.md). Lịch từng Arc ở [Tập 1](./01_Lich_su_va_Dong_thoi_gian.md). Kẻ địch và đại cảnh chiến đấu ở [Tập 7](./07_Ke_dich_va_Dai_canh_7_Arc.md).
 
 ---
 
-## 1. Thành phố bốn tầng
+## 1. Thành phố bốn tầng và hạ tầng bên dưới
 
 UTOPIA là một siêu đô thị duy nhất, lớn lên quanh những hạ tầng đầu tiên được sửa lại sau chiến tranh. Chỗ nào có điện và nước sớm thì thành trung tâm. Chỗ nào có muộn thì thành rìa. Bốn mươi bảy năm sau, khoảng cách ấy vẫn còn, chỉ khác là giờ nó được gọi là Cấp.
 
-Người ở tầng trên không cần độc ác mới sống yên được. Họ chỉ cần không nhìn thấy. Căn hộ Cấp 2 luôn ấm, và không có thông báo nào nói hơi ấm ấy vừa được rút từ đường ống của ai.
+Người ở tầng trên không cần độc ác mới sống yên được. Họ chỉ cần không nhìn xuống. Căn hộ Cấp 2 luôn ấm, có cây trên ban công và nắng sạch ngoài sân trường — những khu phố thật sự khiến người chơi hiểu vì sao con người muốn sống trong UTOPIA và bảo vệ nó. Thế nhưng ngay bên dưới lớp gạch lát êm ái ấy là **những giếng cơ sinh học và công nghiệp sâu hàng chục tầng**: bể nuôi nội tạng dưới VITA, hố lò ép và cầu trục dưới LABORA, guồng hút nước ngầm khổng lồ dưới Khu 7, và đáy tháp làm mát khổng lồ dưới Thành phố Trung tâm. Mỗi cỗ máy đáng sợ đó đều tồn tại để giữ cho một căn bếp ở tầng trên có nước ấm và một đứa trẻ có nhịp tim đều.
 
 ```mermaid
 flowchart TD
@@ -245,7 +245,23 @@ Bệnh viện là một nơi đang cứu người thật, đừng dựng nó th�
 
 **Đổi theo `DREAM_SAFEGUARD`.** *Thiếu:* trạm nối thẳng cáp trục, người bước ra cười giống nhau. *Đủ cục bộ:* hộp khóa cam và giấy đồng thuận ở một số trạm. *Bền vững:* mọi trạm lớn có khóa riêng, do đội Solen và kỹ thuật viên dân sự cùng giữ.
 
-*Nguồn mục 2. Khóa: Đêm 47, giới hạn của `DREAM`, tình trạng Dr. Voss chỉ đồng thuận liên kết hạn chế. Duyệt 1.2: tên nhân vật, tám biến, các mảnh Hồ sơ Voss, sổ bìa xám. Đề xuất 0.1: bố cục, ánh sáng, âm thanh, đạo cụ và các trận.*
+### 2.8. Thành phố Trung tâm, đáy tháp lạnh và khu phố mẫu ELYSIUM · Arc VII `[ĐỀ XUẤT 0.1]`
+
+**Đi qua.** Kíp ăn và trạm bàn giao ca đáy tháp làm mát · cầu nối ba cụm hạ tầng · trạm `DREAM` có dây mở vào khu phố mẫu `ELYSIUM` · phòng sáu chiếc ghế của Hội đồng · hành lang Khóa Chống Nối Tầng và Buồng Lõi.
+
+**Không khí.** Từ đáy tháp làm mát nhìn ngược lên, từng tầng đèn thành phố bật sáng lần lượt khi dòng nước lạnh dâng tới — quy mô đủ làm con người thấy mình bé nhỏ trước cỗ máy mình tự dựng. Trái ngược hoàn toàn, bước qua trạm có dây vào khu phố mẫu `ELYSIUM`, người chơi gặp một buổi sáng nắng ấm: chăn phơi ngoài ban công, con kênh nhỏ, hàng xóm đứng xem người ta khiêng cây đàn mắc ở khúc ngoặt cầu thang. Cuối cùng mới tới Buồng Lõi tối sạch, không trang trí, nơi mọi tiếng ồn đô thị lặng hẳn.
+
+**Vật nên có trong khung hình.** Bảng ký bàn giao ca máy lạnh ở đáy tháp. Chiếc đĩa men xanh bên rá gạo trong căn bếp mẫu. Sáu chiếc ghế ngang nhau không ghế nào cao hơn. Khóa Chống Nối Tầng bằng kim loại nguội đặt ngay tầm tay Lyra.
+
+### 2.9. Tuyến dân sự xuyên Arc: Hai mẹ con Khu 7 `[ĐỀ XUẤT 0.1]`
+
+Một gia đình bình thường nối thẳng từ thành tựu của UTOPIA trên mặt đất tới câu hỏi cuối của `ELYSIUM` (giọng văn mẫu ở [Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md)):
+
+- **Arc I (`VITA`, phòng phục hồi cạnh `A01`–`A02`):** Người mẹ đang tập dùng đôi tay phục hồi kẹp chiếc thìa và nhặt sạn trong gạo; hạt gạo bị bóp vụn, hai mẹ con cùng cười rồi người con nhặt nốt trước khi đi làm. Khi nhóm quay lại sau cao trào (`D03`), đôi tay phục hồi hoạt động vững hơn và bà tập cài khuy áo cho con — không phủ nhận giá trị thật của VITA và không buộc tuyến này vào sinh tử của Nia. *(Đồng bộ bệnh sử: đôi tay phục hồi tốt nhờ gói can thiệp VITA, nhưng chứng thoái hóa vận động thân dưới/chi dưới không thuộc gói Cấp 1 vẫn tiếp tục tiến triển theo thời gian.)*
+- **Arc III (`DOMUS`, bếp Khu 7 & trạm bơm):** Chứng suy yếu thân dưới khiến người mẹ dần phải nằm yên trên giường sát vách; dù đôi tay phục hồi vẫn khéo, vì nằm ngửa khó xoay người và giữ ấm hai tay dưới chăn nên bà quen co đầu gối lấy gót chân gõ vào chân vách gọi con. Người con xin mang phần cháo về cho mẹ (`P01`), ngủ gục trong ca trực ban ngày phụ canh bơm (`B03`, 06:00–16:00 ngày 3), rồi được đổi ca về căn hộ cạnh phòng mẹ vào tối `B04`. Trong đêm `B04–B05`, máy bơm ngừng hẳn và đồng hồ cơ ghi nhận giờ dừng. Gặp lại sau bão (`D01`), cô chỉ hỏi Kael máy bơm ngừng lúc mấy giờ — giữ kín hoàn toàn chi tiết đêm ấy cho tới [Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md).
+- **Hậu kỳ:** Ở Ending I (tùy chuẩn bị), hai mẹ con có thể phải chia ca trực để giữ máy khu phố. Ở Ending II, người mẹ nhận đôi tay đã hiệu chỉnh lại. Ở Ending III (`ELYSIUM`), mẹ sang trước sáu tuần và tự xin hệ thống thêm sạn vào gạo để thấy ngón tay mới còn nhặt được; rồi khi ranh giới bắt đầu rò, cả hai cùng sống lại đêm tiếng gót chân gõ vào vách từ hai phía đối diện.
+
+*Nguồn mục 2. Khóa: Đêm 47, giới hạn của `DREAM`, tình trạng Dr. Voss chỉ đồng thuận liên kết hạn chế. Duyệt 1.2: tên nhân vật, tám biến, các mảnh Hồ sơ Voss, sổ bìa xám. Duyệt 30-12-2026: định hướng đại cảnh hạ tầng và khu phố mẫu `ELYSIUM`. Đề xuất 0.1: bố cục, ánh sáng, âm thanh, đạo cụ, mục 2.8 và tuyến hai mẹ con Khu 7.*
 
 ---
 

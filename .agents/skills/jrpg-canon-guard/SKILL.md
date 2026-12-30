@@ -38,3 +38,4 @@ Protect canon integrity and translate systemic technocratic conflicts into concr
      python3 .agents/skills/jrpg-canon-guard/scripts/check_utopia_canon.py <path-to-file-or-dir>
      ```
    - Resolve all `ERROR` findings immediately and review any `WARNING` flags against [`references/utopia-canon-matrix.md`](./references/utopia-canon-matrix.md) before handing off to the user.
+   - **Negation Wording Tip:** When writing explicit canon reminders in prose or checklists, place a direct negation prefix right before the guarded phrase (e.g., `không có quyền tự bãi nhiệm Selene`, `chưa từng đồng ý hợp nhất`, `không ký thay cho Kael`) rather than indirect phrasing like `"không do ... bãi nhiệm"` or `"gán sai ... đồng ý"`, so the automated scanner does not raise false positives.

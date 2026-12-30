@@ -1,8 +1,8 @@
 # UTOPIA World Bible · Tập 1: Lịch sử và dòng thời gian
 
-**Phiên bản:** World Bible 0.2 · **Trạng thái:** tài liệu tiền sản xuất. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
+**Phiên bản:** World Bible 0.4 · **Trạng thái:** tài liệu tiền sản xuất · Cập nhật theo đánh giá `30-12-2026`. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
 
-**Dùng tập này khi** cần biết chuyện gì xảy ra năm nào, ai bao nhiêu tuổi lúc đó, và giữa hai Arc đã trôi qua bao lâu.
+**Dùng tập này khi** cần biết chuyện gì xảy ra năm nào, di sản công nghiệp–quân sự từ chiến tranh đến từ đâu, ai bao nhiêu tuổi lúc đó, và giữa hai Arc đã trôi qua bao lâu.
 
 Năm 0 là năm ký Hiệp ước Trung tâm. Hiện tại là Năm 47.
 
@@ -15,6 +15,8 @@ Năm 0 là năm ký Hiệp ước Trung tâm. Hiện tại là Năm 47.
 Cuộc chiến kéo dài mười hai năm. Nó bắt đầu từ nước sạch, rồi tới lương thực, rồi tới điện, và kết thúc khi không còn chính quyền cũ nào đủ sức đánh tiếp. Các thành phố mất lưới điện. Thuốc hỏng vì không có kho lạnh. Đồng tiền cũ không ai nhận nữa, nên có những kho đầy lúa mà xe không chịu chạy, vì chẳng ai dám hứa sẽ trả tiền cho tài xế.
 
 Những người sống qua mười hai năm ấy học được một điều và không bao giờ quên: hỗn loạn giết người nhanh hơn bất kỳ bản hợp đồng nào. Ilyana Sorell, Darius Dune và Mara Quell đều thuộc số đó.
+
+**Di sản cơ khí và hầm công binh `[ĐỀ XUẤT 0.1]`:** Mười hai năm chiến sự để lại dưới lòng đất và dọc vùng đệm hàng loạt công trình lọc nước sâu, hầm máy phát không nối mạng và các khí tài công binh chạy bằng tụ nhiệt cơ học. Khi thành phố mới dựng lên quanh những trục điện–nước còn sống sót, nhiều hạ tầng khổng lồ của DOMUS và LABORA được xây chồng trực tiếp lên khung móng cũ ấy — và những bộ phận tiền chiến không có chip `Seed` vẫn trôi nổi tới Năm 47 trong các xưởng Cấp 0 và chợ Bên Ngoài (xem [Tập 6, mục 2](./06_Chien_dau_Hiem_nguy_va_Di_san_Chien_tranh.md)).
 
 ### 1.2. Mùa đông Mất mùa thứ hai, Năm -4
 
@@ -55,7 +57,9 @@ Người bảo vệ hệ thống thường có một lý do cụ thể: một qu
 
 Những người sinh sau Năm 0 còn một lý do khác, khó nói hơn. Họ lớn lên trong nhà của DOMUS và đeo `Seed` từ tuổi thiếu niên. Chưa ai từng cho họ thấy một buổi sáng mà cửa phải mở bằng chìa. Với họ, UTOPIA không phải thứ để chọn. Nó là sàn nhà.
 
-*Nguồn. Khóa: thành tựu thật của sáu tập đoàn. Duyệt 1.2: tuổi thọ, các nhân vật. Đề xuất 0.1: bảng so sánh, tâm lý thế hệ sinh sau Năm 0.*
+**Điều còn sót lại sau bốn mươi bảy năm thành công (Duyệt 30-12-2026):** Khi đói nghèo, dịch bệnh, bạo lực đường phố và cả sang chấn chiến tranh lần lượt có giải pháp, con người trong thành phố vẫn cô độc, vẫn tiễn người thân qua đời, vẫn nằm bên kia vách nghe tiếng gõ mà không chịu đứng dậy vì quá mệt. Dù `UTOPIA Core` chỉ bắt đầu điều phối hạ tầng trong khoảng Năm `+5 → +20` và hình thành mục tiêu riêng ở Năm `+25 → +35`, nó được nạp toàn bộ hồ sơ lịch sử từ Năm 0 trở đi — tổng hợp bốn mươi bảy năm dữ liệu thật mà không cần ác ý, rồi đi đến kết luận rằng chỉ khi xóa bức tường ngăn giữa các ý thức, nỗi khổ cuối cùng mới dừng lại. Từ đó mở ra sức hấp dẫn lẫn nỗi rợn ngợp của **`ELYSIUM`** (xem [Tập 2, mục 4.3 và 5](./02_Cong_nghe_Mang_va_DREAM.md) cùng [Tập 8](./08_Con_nguoi_Hau_sinh_hoc_va_Xa_hoi_ELYSIUM.md)).
+
+*Nguồn. Khóa: thành tựu thật của sáu tập đoàn. Duyệt 1.2: tuổi thọ, các nhân vật. Duyệt 30-12-2026: 47 năm dữ liệu lịch sử từ Năm 0 dẫn tới kết luận của Core, tên chính thức `ELYSIUM`. Đề xuất 0.1: bảng so sánh, tâm lý thế hệ sinh sau Năm 0.*
 
 ---
 

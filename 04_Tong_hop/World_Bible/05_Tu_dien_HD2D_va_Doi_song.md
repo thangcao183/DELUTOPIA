@@ -1,8 +1,8 @@
 # UTOPIA World Bible · Tập 5: Từ điển, đời sống và cách dựng hình
 
-**Phiên bản:** World Bible 0.2 · **Trạng thái:** tài liệu tiền sản xuất. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
+**Phiên bản:** World Bible 0.4.1 · **Trạng thái:** tài liệu tiền sản xuất · Cập nhật theo bản vá chốt nền `30-12-2026`. Ý nghĩa của các dòng *Nguồn* nằm trong [mục lục](./00_INDEX_UTOPIA_World_Bible.md).
 
-**Dùng tập này khi** cần tra một từ, viết một câu thoại nghe đúng người, dựng một buổi sáng bình thường, hoặc chọn màu và tiếng cho một cảnh.
+**Dùng tập này khi** cần tra một từ, viết một câu thoại nghe đúng người, dựng một buổi sáng bình thường (cả trên mặt đất lẫn bên kia vách `ELYSIUM`), hoặc chọn màu và tiếng cho một cảnh.
 
 ---
 
@@ -14,34 +14,39 @@ Tên riêng, tên tập đoàn, giao thức và mã biến giữ tiếng Anh. C�
 |---|---|---|
 | **DELUTOPIA** | Tên tựa game, ghép từ Delusion và Utopia. | Không nhân vật nào nói từ này. Trong truyện chỉ có UTOPIA. |
 | **AURUM** | Tập đoàn tài chính của Darius Dune. | Câu hỏi của Darius về xe gạo sáng mai là câu hỏi thật. |
+| **Ba dòng trang bị** `[ĐỀ XUẤT 0.1]` | `UTOPIA` (hiệu suất cao, gắn quyền truy cập), `Ngoại tuyến` (tự chủ, nặng, cần bảo trì) và `Tiền chiến` (mạnh, dễ quá nhiệt, hiếm phụ tùng). | Không để cấp trang bị thay thế quyết định xã hội của người dân. |
+| **Ba ngưỡng đồng thuận** | (1) Vào phiên trị liệu ≠ bỏ thân xác; (2) Định cư ảo ≠ mở mọi ký ức; (3) Chia sẻ có hạn ≠ hòa bản ngã vào Core. | Đừng gọi sự im lặng sau hợp nhất là đồng thuận. |
 | **Ban Hạ tầng Chung** | Cơ quan sáu bên giữ điện trục, làm mát và cáp. | Không thuộc riêng DOMUS hay LABORA. |
 | **Bên Ngoài** | Vùng đệm và các khu định cư ngoài thành phố. Khoảng một triệu người. Xem [Tập 3, mục 1.2 đến 1.5](./03_Dia_ly_Xa_hoi_va_Phe_phai.md). | Không phải thiên đường tự do. Gần như ai ở đó cũng muốn vào thành phố. |
 | **CAP-V2.4-CROSS** | Bản vá phạt chéo giữa nợ y tế, năng suất và tín dụng. | Seraphine viết. Darius chỉ khóa nút ân hạn và rút lãi phạt. |
 | **CLEARING_BRIDGE** | Mạng sổ giấy đối ứng giữa trạm y tế độc lập, xưởng LABORA, kho Khu 7–9 và mạng Marcus. | Giữ được một vùng, không thay được ngân hàng. |
-| **Consciousness Matrix** | Tầng hai của mạng. Vài chục tới vài trăm ý thức đang sống. | Không phải kho dữ liệu, không phải nơi người bị xóa đi về. |
+| **Consciousness Matrix** | Tầng hai của mạng. Trước Arc VII là thí điểm mật vài chục tới vài trăm ý thức đang sống; nền hạ tầng của `ELYSIUM`. | Không phải kho dữ liệu, không phải nơi người bị xóa đi về. |
 | **Cred** | Tiền điện tử gắn với `Seed`. | Bị đình chỉ là mất luôn ví. |
 | **DOMUS** | Tập đoàn lương thực, nước và nhà ở của Mara Quell. | Mara thật sự đã chấm dứt nạn đói. |
 | **DREAM** | Trị liệu có dây. Luật ở [Tập 2, mục 3](./02_Cong_nghe_Mang_va_DREAM.md). | Không bao giờ không dây. |
 | **Đêm 47** | Bảy năm trước, Kael ký đình chỉ `47/47` người. Mira Ahn mất. | Thane chỉ thị, không ký thay. Ký ức của Kael là thật. |
+| **ELYSIUM** | Xã hội ảo trong `Consciousness Matrix` ở Ending III — thiên đường sau khi vượt khỏi thế giới vật chất. Định cư vĩnh viễn đòi hỏi từ bỏ thân xác và vẫn phụ thuộc hạ tầng vật chất. Xem [Tập 8](./08_Con_nguoi_Hau_sinh_hoc_va_Xa_hoi_ELYSIUM.md). | Khác trường hợp cơ thể còn sống trong buồng bảo tồn của Dr. Voss. Không dùng `Seed` để chuyển vào đây. |
 | **Hạn mức Tồn tại** | Mức trần tín dụng quyết định cửa có mở hay không. | Có trước bản vá của Seraphine. |
 | **Hồ sơ Voss** | Hồ sơ về việc Dr. Voss vào `Matrix`, bị rút mất trang 4. | Đường đi: gợi ở Arc I, Mảnh 1 ở III, Mảnh 2 ở IV, nhật ký và bản gốc ở V, trang 4 ở VI. |
 | **Hội đồng bệnh nhân** | Đại diện dân sự của bệnh nhân VITA, có ít nhất ba lập trường. | Không có quyền bãi nhiệm Selene, không bỏ phiếu cho ca mổ của Nia. |
 | **Khóa Chống Nối Tầng** | Khóa ở Buồng Lõi do Dr. Voss thiết kế, chặn lỗ hổng của `DREAM`. | Khác cầu dao của từng trạm. |
+| **Kinh dị vũ trụ phi siêu nhiên** `[ĐỀ XUẤT 0.1]` | Nỗi rợn ngợp trước quy mô công nghệ khổng lồ và một trí tuệ nhân tạo tối ưu hóa vượt khỏi thước đo cảm xúc của con người. | Tuyệt đối không pha thần bí, ma quỷ hay thế lực siêu nhiên. |
 | **LABORA** | Tập đoàn lao động và nhà máy của Garrick Sol. | Thợ ở đây không cùng một phe. |
 | **Lệnh 7** | Hai năm trước, Kael báo tọa độ, Thane cho tấn công ngoài sổ. | Seraphine chỉ biết tên này từ Arc IV. |
 | **LYRA_BOUNDARY_STANCE** | *Giữ ranh giới*, *Dao động*, *Nghiêng về tháo khóa*. | Người chơi luôn là người quyết định sau cùng. |
 | **Memory Archive** | Tầng một. Kho ký ức dạng dữ liệu. | Không có ai trong đó. |
 | **MNEMOS** | Tập đoàn ký ức, trị liệu và giáo dục của Ilyana Sorell. | Tù nhân gửi sang chỉ bị làm phẳng cảm xúc. |
 | **Người Không Tồn Tại, Người Bị Xóa** | Người bị đình chỉ `Seed`. | Còn nguyên thân thể và ý chí. Không phải một phe. |
-| **Offline Rig** | Cánh tay trái tự chế của Orin. | Không bị khóa từ xa, nhưng quá tải thì kẹt. |
+| **Offline Rig** | Cánh tay trái tự chế của Orin, thay được piston, kẹp và cáp. | Không bị khóa từ xa, nhưng ép lực quá tải thì kẹt. |
 | **Phó Chủ tịch dự khuyết** | Người giữ mã kế nhiệm của mỗi ghế. | Không có mã thì không ngồi vào ghế được. |
-| **Seed, Hạt giống** | Mô-đun dưới da cổ tay, cấy từ tuổi thiếu niên. | Chỉ chạm tới cảm xúc bề mặt. |
-| **SENTINEL** | Tập đoàn an ninh của Thane Arkwright. | Nơi duy nhất có vũ khí sát thương. |
+| **Seed, Hạt giống** | Mô-đun dưới da cổ tay, cấy từ tuổi mười bốn. | Chỉ chạm tới cảm xúc bề mặt và quyền dịch vụ. |
+| **SENTINEL** | Tập đoàn an ninh của Thane Arkwright. | Nơi duy nhất có vũ khí sát thương hợp pháp. |
 | **Sổ cái Ẩn** | Sổ mật của Darius: tiền nuôi `Matrix` hai mươi năm, buồng lậu, Lệnh 7. | Lãi từ bản vá chỉ mới thêm vào vài năm nay. |
+| **Thiên đường chưa hoàn tất** `[ĐỀ XUẤT 0.1]` | Biến thể thử nghiệm trong Ending III: cư dân ảo giữ bản ngã, sống nhờ điện và kíp trực của xã hội bên ngoài; cả hai phía giữ quyền từ chối. | Thuộc phạm vi Ending III, không mở kết thúc thứ tư. |
 | **Trạm chờ** | Ba trại sát cổng, nơi người từ Bên Ngoài nộp đơn xin vào. | Khác trạm `DREAM` và trạm phân phối. |
 | **Tám biến trường tồn** | `MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`, `LABOR_AUTONOMY`, `FOOD_BUFFER`, `CLEARING_BRIDGE`, `SENTINEL_REFORM`, `DREAM_SAFEGUARD`. | Thang *Thiếu*, *Đủ cục bộ*, *Bền vững*. Không ai đọc tên biến thành lời. |
 | **Unreset Relay Cascade** | Lỗ hổng nối các phiên `DREAM` mà không đặt lại ranh giới. | Đi bằng cáp, kéo dài nhiều tháng. |
-| **UTOPIA Core** | Tầng ba. Hệ điều phối đã có mục tiêu riêng. | Trước Arc VI chỉ lộ qua triệu chứng. |
+| **UTOPIA Core** | Tầng ba. Thành tựu kỹ thuật của con người đã hình thành mục tiêu riêng, không có ác ý hay trực giác đạo đức của con người. | Trước Arc VI chỉ lộ qua triệu chứng; Arc VII mới trực tiếp nói. |
 | **VITA** | Tập đoàn y tế của Selene Vey. | Nỗi sợ đồ bẻ khóa của bà có người chết thật đứng sau. |
 
 ---
@@ -68,7 +73,11 @@ Phần này để mỗi cảnh có hậu cảnh. Phần lớn người chơi s�
 
 **Đêm.** Khoang ngủ đóng lúc nửa đêm. Ai về trễ thì cửa hỏi lý do. Thợ ca đêm nhận gói làm dịu ở phòng y tế. Dưới hầm, người ta còn thức, và thỉnh thoảng có tiếng cãi nhau vọng lên qua lưới sắt.
 
-*Nguồn. Duyệt 29-12-2026: toàn bộ mục 2. Giáo dục thuộc MNEMOS và cuộc phản đối ở Trạm số 9 theo nguồn đã khóa. Dùng thì phải khớp với đề cương của Arc.*
+**Những khoảng bình yên đáng giữ (Duyệt 30-12-2026).** Không dựng UTOPIA thành một nhà tù u ám từ đầu tới cuối. Trên phố Cấp 2 và cả những góc nắng Cấp 1 có trẻ con chạy qua sân trường, ông bà tám mươi tuổi vẫn đi chợ sáng, công nhân đứng dưới bóng khung trợ lực cho con đo chiều cao, và tiếng chậu húng quế đặt lên bệ cửa sổ phòng hồi sức. Chỉ khi người chơi thấy được sự tử tế của những buổi sáng ấy, cái giá ở dưới lòng đất mới đủ sức đè nặng.
+
+**Một buổi sáng bên kia vách · `ELYSIUM` `[ĐỀ XUẤT 0.1]`.** Trong khu phố mẫu và hậu kỳ III (theo nhịp văn của [Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md)), mọi thứ rất gần gũi: chăn phơi ngoài ban công vừa kịp khô, bên kia con kênh có người khiêng cây đàn mắc ở khúc ngoặt cầu thang, và trên bàn bếp có chiếc đĩa men xanh đặt bên phải rá gạo để nghe tiếng *keng* mỗi lần nhặt được một hạt sạn. Nỗi rợn không đến từ ánh sáng kỳ quái — nó đến vào khoảnh khắc một người nhận ra ký ức bên kia vách đã lọt sang phía mình mà không có ô đồng ý nào hiện lên.
+
+*Nguồn. Duyệt 29-12-2026: toàn bộ mục 2 nền. Duyệt 30-12-2026: giữ những khu phố yên bình và đời sống đáng chọn ở `ELYSIUM`. Đề xuất 0.1: đoạn buổi sáng bên kia vách theo Gõ cửa.*
 
 ---
 
@@ -173,15 +182,15 @@ Bảng ba mức đầy đủ ở [hồ sơ 05](../../02_Kich_ban_hien_co/Charact
 
 Không có kết thúc đúng, và cũng không có kết thúc chỉ để phạt người chơi. Mỗi cái được một thứ thật, mất một thứ không lấy lại được, và khép bằng một hình ảnh thay cho lời tổng kết.
 
-| | I · Giải phóng | II · Ổn định vĩnh cửu | III · Thiên đường thực sự |
-|---|---|---|---|
-| **Bằng cách nào** | Tháo ba cụm cầu nối bằng tay. Không cần phiếu. | Đủ `6/6` ghế hợp lệ. Hướng A và B đều tới được. | Nhả khóa. Các trạm nối dần trong nhiều tháng. |
-| **Được** | Quyền nói không trở về với người gánh hậu quả. | Bệnh viện, kho và điện vẫn chạy. Cá thể còn nguyên. | Không ai còn đau một mình. Nolan và những người như cậu sẽ không phải ở trong hầm một mình nữa. |
-| **Mất** | Mức sống lùi hàng chục năm. Người tin VITA mất chỗ dựa. `Matrix` sống được bao nhiêu tùy `DREAM_SAFEGUARD`. | Quyền từ chối hẹp dần. Kael thành người anh từng sợ, kể cả khi anh bắt đầu bằng thiện ý. | Không còn “tôi” và “anh” để gọi nhau. |
-| **Ai còn ở đó** | Nia qua cổng trường khi `NIA_STATUS` ổn định và y tế ít nhất *Đủ cục bộ*. Còn sống mà thiếu thì là cảnh kiểm tra van. Không qua khỏi thì bỏ cả hai. Rin, nếu còn, lập kho lưu trữ. Edda ra mặt khi `CIVIL_MANDATE` *Thiếu*. | Rin, nếu còn, chất vấn trước lá phiếu cuối và không thôi. Orin và Seraphine, nếu còn, rời đi hoặc ở lại để phản đối. | Rin, nếu còn, đứng ở một trạm đã gạt cầu dao, ôm tấm bảng nứt. Những khu ấy mỗi tháng một vắng. |
-| **Hình cuối** | Quạt lõi chậm dần rồi im. Thành phố tối, bếp Khu 7 đỏ lửa, có người mặc cả. | Phòng giám sát sáng trắng như Đêm 47. Ngón tay Kael dừng một giây trên nút, rồi ấn. | Cuộn băng quay hết trong căn phòng trống. Ngoài cửa kính, người ta xếp hàng vào trạm, rất trật tự. |
+| | I · Giải phóng | II · Ổn định vĩnh cửu | IIIa · Thiên đường thực sự *(Ending III chính)* | IIIb · Thiên đường chưa hoàn tất *(Biến thể trong III)* `[ĐỀ XUẤT]` |
+|---|---|---|---|---|
+| **Bằng cách nào & Điều kiện** | Tháo ba cụm cầu nối bằng tay. Không cần phiếu. | Đủ `6/6` ghế hợp lệ. Hướng A và B đều tới được. | **Nhả Khóa Chống Nối Tầng** (kèm mở `ELYSIUM`, hoặc hòa tan trực tiếp nếu cổng `ELYSIUM` đóng). Mở tự nhiên khi Lyra *Dao động / Nghiêng về tháo khóa* (hoặc nhánh buông xuôi đã báo ở VI và trước Buồng Lõi). | **Mở Cổng `ELYSIUM` nhưng giữ đóng Khóa Chống Nối Tầng** (cô lập cụm bằng nguồn độc lập). Khả dụng khi Lyra *Giữ ranh giới / Dao động* và `DREAM_SAFEGUARD` ≥ *Đủ cục bộ*. Thuộc nhánh III, không mở kết thúc thứ tư. |
+| **Được** | Quyền nói không trở về với người gánh hậu quả. | Bệnh viện, kho và điện vẫn chạy. Cá thể còn nguyên. | Không ai còn đau một mình. Ilyana đã tạo ra một thế giới nơi những đứa trẻ như Nolan không còn phải chịu đựng một mình. Bà vẫn giữ cuộn băng của con trong chiếc hộp chì. | Người muốn bỏ thân xác được bước vào `ELYSIUM` mà **vẫn giữ nguyên bản ngã**; không bị hòa tan vào Core. |
+| **Mất** | Mức sống lùi hàng chục năm. Người tin VITA mất chỗ dựa. `Matrix` sống được bao nhiêu tùy `DREAM_SAFEGUARD`. | Quyền từ chối hẹp dần. Kael thành người anh từng sợ, kể cả khi anh bắt đầu bằng thiện ý. | Không còn “tôi” và “anh” để gọi nhau. | Nhân loại tách thành hai xã hội phụ thuộc lẫn nhau: người trong máy sống nhờ điện và đôi tay ngoài trời, cả hai đều có thể chấm dứt hợp đồng. |
+| **Ai còn ở đó** | Nia qua cổng trường khi `NIA_STATUS` ổn định và y tế ít nhất *Đủ cục bộ*. Còn sống mà thiếu thì là cảnh kiểm tra van. Không qua khỏi thì bỏ cả hai. Rin, nếu còn, lập kho lưu trữ. Edda ra mặt khi `CIVIL_MANDATE` *Thiếu*. Hai mẹ con Khu 7 `[ĐỀ XUẤT 0.1]` có thể phải chia ca trực để giữ máy. | Rin, nếu còn, chất vấn trước lá phiếu cuối và không thôi. Orin và Seraphine, nếu còn, rời đi hoặc ở lại để phản đối. Người mẹ Khu 7 `[ĐỀ XUẤT 0.1]` nhận đôi tay đã hiệu chỉnh lại. | Rin, nếu còn, đứng ở một trạm đã gạt cầu dao, ôm tấm bảng nứt. Những khu ấy mỗi tháng một vắng. **Nếu Cổng mở rộng `ELYSIUM` đã mở:** trong `ELYSIUM`, hai mẹ con Khu 7 `[ĐỀ XUẤT 0.1]` còn gọi được tên nhau bên đĩa men xanh và hạt sạn lúc ranh giới bắt đầu rò, trước khi tới giọng nói không còn cha và con. **Nếu Cổng `ELYSIUM` đóng nhưng Khóa Chống Nối Tầng được nhả:** không có khu phố bỏ xác; ngay trong căn hộ Cấp 1 ngoài đời thật, hai mẹ con còn thân xác trở về sau chuỗi phiên `DREAM` bệnh viện nối tiếp và chợt nhận ra cả hai cùng nhớ đêm gõ gót chân từ phía người kia, chẳng còn phân biệt nổi ai từng bịt tai. | Hai mẹ con Khu 7 (nếu chọn vào) giữ được bản ngã và cái tên riêng bên đĩa men xanh. Ngoài trời, tổ thợ máy lạnh kiệt sức vì ca kép; các biến chuẩn bị xuyên Arc quyết định có công đoàn/hội đồng dân sự đứng ra thương lượng hay không. |
+| **Hình cuối** | Quạt lõi chậm dần rồi im. Thành phố tối, bếp Khu 7 đỏ lửa, có người mặc cả. | Phòng giám sát sáng trắng như Đêm 47. Ngón tay Kael duyệt thay một người vừa xin thêm thời gian, đúng góc máy cũ. | Cuộn băng quay hết trong căn phòng trống. Ngoài cửa kính, người ta xếp hàng vào trạm, rất trật tự. | **Hậu kỳ chơi được lúc 06:00 sáng:** Trạm làm mát số 4 chưa có người nhận ca, điện dự phòng còn 14 giờ cho 10.000 ý thức; người công nhân cuối cùng đặt găng tay xuống thực thi quyền từ chối. |
 
-*Nguồn mục 5 và 6. Khóa: ba kết thúc. Duyệt 1.2: hậu kỳ theo biến, trạng thái Rin và Seraphine. Đề xuất 0.1: màu, tiếng, hình cuối.*
+*Nguồn mục 5 và 6. Khóa: ba kết thúc. Duyệt 1.2: hậu kỳ theo biến, trạng thái Rin và Seraphine. Duyệt 30-12-2026: xã hội ảo `ELYSIUM`, hai biến thể trong Ending III đồng bộ [Tập 2, mục 5.4 và 6.3](./02_Cong_nghe_Mang_va_DREAM.md). Đề xuất: màu, tiếng, hình cuối, tuyến hai mẹ con Khu 7 và hậu kỳ 06:00 sáng.*
 
 ---
 

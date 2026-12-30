@@ -25,7 +25,7 @@ Tài liệu này định nghĩa bối cảnh dự án, kỷ luật canon, tiêu 
 | `02_Kich_ban_hien_co/` | Scene Outlines & kịch bản cảnh đang triển khai (`Arc I VITA 0.1`, `Đêm 47`) | Không gian làm việc chính cho đề cương hồi/cảnh, kịch bản hội thoại và phân nhánh nhiệm vụ. |
 | `03_Phan_tich_danh_gia/` | Kiểm toán 1.2 và `Luu_tru_truoc_1.2.zip` (ba báo cáo cũ cùng bản Word Arc I) | Tham chiếu các lỗ hổng đã được nhận diện để không lặp lại lỗi cũ; lưu các bài audit/review mới tại đây. |
 | `04_Tong_hop/` | Bản ghi nhớ tra cứu nhanh (`UTOPIA_Canon_Tom_tat.md`) | Bảng chỉ dẫn canon tóm tắt; cập nhật khi người dùng chính thức khóa (lock) thay đổi canon mới. |
-| `.agents/skills/` & `.claude/skills/` | Bộ 18 kỹ năng chuyên biệt cho thiết kế cốt truyện & JRPG | Nguồn quy trình chuyên môn được kích hoạt theo ngữ cảnh công việc. |
+| `.agents/skills/` & `.claude/skills/` | Bộ 19 kỹ năng chuyên biệt cho thiết kế cốt truyện & JRPG | Nguồn quy trình chuyên môn được kích hoạt theo ngữ cảnh công việc. |
 
 ---
 
@@ -104,6 +104,7 @@ Theo `PROJECT_PROGRESS.md`, các tệp gốc `Ho_so_lanh_dao_0.6`, `Character_Ar
    - Mỗi Arc bắt buộc có **ít nhất 2 cảnh đời thường không chiến đấu** để nuôi dưỡng quan hệ nhóm và nhịp thở cảm xúc.
 5. **Thoại đa tầng (Subtext over Lectures):**
    - Nhân vật không phát biểu diễn văn triết học thay tác giả. Lời thoại phải phản ánh xuất thân nghề nghiệp, vết thương quá khứ và điều nhân vật cố tình né tránh nói thẳng.
+   - **Văn phong chuẩn DELUTOPIA:** Áp dụng skill `delutopia-prose-style` (hòa quyện Kafka · Poe · Philip K. Dick · Blade Runner) khi viết hoặc biên tập đề cương, kịch bản cảnh và thoại.
 
 ---
 
@@ -120,16 +121,16 @@ Theo `PROJECT_PROGRESS.md`, các tệp gốc `Ho_so_lanh_dao_0.6`, `Character_Ar
 
 ### 6.2. Chọn skill theo đầu việc
 
-Khi làm nội dung UTOPIA, dùng `jrpg-canon-guard` làm nền. Chọn thêm skill theo sản phẩm cần bàn giao, thường tổng cộng 2–4 skill. Chỉ mở phần chuyên sâu khi có vấn đề tương ứng. Giữ cả 18 skill trong `.agents/skills/`. Các liên kết trong `.claude/skills/` dùng chung nguồn.
+Khi làm nội dung UTOPIA, dùng `jrpg-canon-guard` làm nền. Chọn thêm skill theo sản phẩm cần bàn giao, thường tổng cộng 2–4 skill. Chỉ mở phần chuyên sâu khi có vấn đề tương ứng. Giữ cả 19 skill trong `.agents/skills/`. Các liên kết trong `.claude/skills/` dùng chung nguồn.
 
 | Đầu việc | Skill chính ngoài `jrpg-canon-guard` | Khi cần đào sâu |
 |---|---|---|
-| Chia hồi, lập Scene Outline | `outline-collaborator` | `scene-sequencing` để cân nhịp, chuyển cảnh và khoảng nghỉ |
-| Viết cảnh chi tiết | `story-collaborator` | `dialogue` để sửa giọng và hàm ý |
+| Chia hồi, lập Scene Outline | `outline-collaborator`, `delutopia-prose-style` | `scene-sequencing` để cân nhịp, chuyển cảnh và khoảng nghỉ |
+| Viết cảnh chi tiết | `story-collaborator`, `delutopia-prose-style` | `dialogue` để sửa giọng và hàm ý |
 | Lập hành trình nhân vật | `character-arc` | `identity-denial` khi nhân vật tự biện minh, `moral-parallax` khi người quyết định và người chịu thiệt ở hai vị trí khác nhau |
 | Lựa chọn, biến và sinh tử | `interactive-fiction` | `endings` khi kiểm tra cài cắm, cao trào và kết cục |
 | World Bible và công nghệ | `systemic-worldbuilding` | `governance-systems` cho Hội đồng và phe phái, `economic-systems` cho nợ và chuỗi cung ứng |
-| Chẩn đoán, phản biện, sửa bản thảo | `story-sense` nếu chưa rõ vấn đề, `story-analysis` nếu cần báo cáo | Dùng `revision` khi chuyển sang sửa văn bản |
+| Chẩn đoán, phản biện, sửa bản thảo | `story-sense` nếu chưa rõ vấn đề, `story-analysis` nếu cần báo cáo | Dùng `revision`, `delutopia-prose-style` khi chuyển sang sửa văn bản |
 | Chuyển thoại sang Ink, Yarn, JSON | `dialogue-systems` | Chỉ khi cần cấu trúc triển khai |
 | Viết GDD hoặc đặc tả gameplay | `game-docs` | Dùng `check_docs.py` theo phạm vi tài liệu |
 
