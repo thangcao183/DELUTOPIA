@@ -1,5 +1,7 @@
 # DELUTOPIA — Báo Cáo Kiểm Toán Liên Arc (Đợt 2e · Bản 0.2.1)
 
+> **Đính chính 01-01-2027:** Bản này giữ nguyên làm hồ sơ lịch sử. Một số kết luận “Đạt” và “Khớp 100%” không còn đúng (tuyến hai mẹ con Khu 7, vật chứng 17 phút, Mảnh 2 và tên Lệnh 7 xuất hiện ở `C04` Arc IV chứ không phải `D03`; nhánh *Nghiêng về tháo khóa* sang IIIb đã chốt là không mở). Xem [rà soát 0.2.2](./DELUTOPIA_Ra_soat_Cot_truyen_0.2.2.md).
+
 **Phiên bản:** Audit 0.2.1 · **Ngày hoàn thành:** `30-12-2026` · **Trạng thái:** Hoàn tất kiểm toán nền tự sự 7/7 Arc `0.2` (chờ tác giả duyệt khóa nền tự sự trước khi chuyển sang Combat `0.2` và Scene Script).  
 **Phạm vi kiểm toán:** Toàn bộ 7 đề cương cảnh độc lập `0.2` tại [02_Kich_ban_hien_co/](../02_Kich_ban_hien_co/), đối chiếu chéo với [Canon tóm tắt](../04_Tong_hop/UTOPIA_Canon_Tom_tat.md), [World Bible 0.4.1](../04_Tong_hop/World_Bible/00_INDEX_UTOPIA_World_Bible.md), [Hồ sơ 6 Lãnh đạo](../04_Tong_hop/Ho_so_Lanh_dao/00_INDEX_Ho_so_Lanh_dao.md), bộ [Character_Arc_1.2_De_xuat](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), kịch bản [Đêm 47 0.2](../02_Kich_ban_hien_co/UTOPIA_Dem_47_Kich_ban_0.2.md) và đoạn thử [Gõ cửa](../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md). Các bản `0.1` gốc được bảo toàn nguyên vẹn để đối chiếu.
 

@@ -1,7 +1,9 @@
 # DELUTOPIA · Báo Cáo Kiểm Chứng Mô Phỏng & Kết Nối Build Thực Tế (Đợt 3d.2a)
 
 **Phiên bản:** Báo cáo 3d.2a · **Ngày chạy:** `30-12-2026` · **Trạng thái:** `[ĐÃ CHẠY THỰC TẾ — CHƯA CÂN BẰNG ĐẠI TRÀ 3d.2b–3d.3]`  
-**Công cụ:** [tools/combat_sim/README.md](../tools/combat_sim/README.md) (`17/17` `unittest` ĐẠT trong `0.017s`)  
+**Công cụ:** [tools/combat_sim/README.md](../tools/combat_sim/README.md) (`17/17` `unittest` ĐẠT trong `0.017s`)
+
+> **Đính chính 01-01-2027:** Kết luận về nhánh vô hiệu hóa `ARGUS` không phá hủy ở bảng dưới đã được [báo cáo 3d.2b-1](./DELUTOPIA_Bao_cao_Mo_phong_3d2b1.md) thay thế: với `STB 90`, chưa có đường này. “Bỏ giữ nhiệt → `DEFEAT`” ở trận Kors là giới hạn của mô phỏng; trong truyện, lò nguội là một kết cục và câu chuyện chạy tiếp.
 **Tài liệu đã đồng bộ Phần A:** [Combat Foundation 0.2.1](../02_Kich_ban_hien_co/DELUTOPIA_He_thong_Chien_dau_0.2.md) · [Character Progression 0.1.1](../02_Kich_ban_hien_co/DELUTOPIA_Tien_trien_Nhan_vat_va_Ky_nang_0.1.md) · [Equipment 0.1.1](../02_Kich_ban_hien_co/DELUTOPIA_Trang_bi_Che_tao_va_Kinh_te_0.1.md)
 
 ---
