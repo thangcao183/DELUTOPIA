@@ -7,7 +7,7 @@
 
 > **Quy ước 3 nhãn nguồn:**
 > - **`[CANON ĐÃ KHÓA]`** — Bất biến từ Canon `1.1`, `Story 0.8`, [AGENTS.md](../../AGENTS.md) và [UTOPIA_Canon_Tom_tat.md](../UTOPIA_Canon_Tom_tat.md).
-> - **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** — Nội dung đã vá đồng bộ sau kiểm toán trong [Character_Arc_1.2_De_xuat/](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.2](../World_Bible/00_INDEX_UTOPIA_World_Bible.md) và các đề cương cảnh `Arc I–III 0.1`.
+> - **`[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`** — Nội dung đã vá đồng bộ sau kiểm toán trong [Character_Arc_1.2_De_xuat/](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.4.1](../World_Bible/00_INDEX_UTOPIA_World_Bible.md) và các đề cương cảnh `Arc I–VII 0.2`.
 > - **`[ĐỀ XUẤT MỞ RỘNG — ĐÃ DUYỆT]`** — Chi tiết đời tư, vết thương (*Ghost*), đạo cụ HD-2D, thói quen cơ thể và thoại mẫu bổ sung cho 4 lãnh đạo (`Selene Vey`, `Garrick Sol`, `Darius Dune`, `Thane Arkwright`) đã được người dùng duyệt áp dụng ngày `29-12-2026` *(giữ lưu ý đối chiếu nếu sau này bổ sung tệp gốc `Ho_so_lanh_dao_0.6`)*.
 
 > **Câu hỏi triết học trung tâm (*Moral Parallax*):** *“Nếu một nền văn minh thực sự cứu được con người, liệu nó có quyền tước khả năng từ chối của họ?”* Không lãnh đạo nào trong Hội đồng là phản diện hoạt hình ác thuần túy; tất cả đều có thành tựu cứu người thật và điểm mù đạo đức thật.

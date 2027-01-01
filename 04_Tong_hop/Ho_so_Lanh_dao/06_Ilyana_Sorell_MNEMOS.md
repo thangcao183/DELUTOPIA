@@ -33,7 +33,7 @@
 - Sinh con trai duy nhất **Nolan Sorell** lúc ~21 tuổi (`Năm -17`). Vào **Năm 0** khi Chiến tranh Tài nguyên vừa ngừng bắn (Ilyana ~38 tuổi), Nolan (17 tuổi) từng tham gia đội cứu nạn dân sự vùng sập hầm cuối chiến tranh; cậu sống sót lành lặn về thể xác nhưng mắc chứng hồi tưởng sang chấn nặng kháng mọi loại thuốc an thần suốt ba năm liền. Cậu không thể ngủ liên tục quá bốn mươi phút vì cứ nhắm mắt là nghe tiếng những người bị chôn vùi gọi tên mình.
 - Đêm trước khi phòng thí nghiệm của Ilyana hoàn thiện nguyên mẫu trị liệu lâm sàng đầu tiên, Nolan tự kết liễu đời mình. Trong băng ghi âm ngắn để lại cho mẹ, cậu chỉ nói: *“Con không muốn quên họ, mẹ ạ. Con chỉ không chịu nổi việc đêm nào cũng phải ở trong hầm đó một mình thêm lần nữa.”*
 - **Cú chấn thương kép định hình Ilyana:**
-  1. **Ám ảnh đến chậm:** Bà tin cả đời mình đã chậm đúng vài tháng — mỗi bệnh nhân chấn thương chưa chạm tới phòng trị liệu đều là một Nolan khác đang chờ đêm cuối cùng.
+  1. **Ám ảnh đến chậm:** Bà tin cả đời mình đã chậm đúng một đêm — mỗi bệnh nhân chấn thương chưa chạm tới phòng trị liệu đều là một Nolan khác đang chờ đêm cuối cùng.
   2. **Giới hạn nghiệt ngã của `Memory Archive`:** Lưu trữ toàn bộ hình ảnh, giọng nói hay dữ liệu thần kinh vào `Memory Archive` chỉ tạo ra dữ liệu chết không có ý thức và **không bao giờ hồi sinh được người đã mất** `[CANON ĐÃ KHÓA]`.
 
 ---

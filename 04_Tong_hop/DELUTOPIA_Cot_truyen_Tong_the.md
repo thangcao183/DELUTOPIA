@@ -3,7 +3,7 @@
 **Tựa game:** **DELUTOPIA** *(Delusion + Utopia)*. Trong truyện, nền văn minh và AI lõi vẫn mang tên **UTOPIA** và **UTOPIA Core**.  
 **Thể loại:** Dark Science Fiction · Turn-Based JRPG · HD-2D / 2.5D  
 **Cấu trúc:** Mở đầu, sáu Arc tập đoàn và hồi kết tại Thành phố Trung tâm. Hành trình kéo dài khoảng 3,5–5 tháng.  
-**Trạng thái:** Bản tổng hợp từ `0.6`, `0.7`, canon nền `1.1` qua [bản tóm tắt](./UTOPIA_Canon_Tom_tat.md), [gói nhân vật 1.2](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.2](./World_Bible/00_INDEX_UTOPIA_World_Bible.md) và đề cương Arc I–III.  
+**Trạng thái:** Bản tổng hợp từ `0.6`, `0.7`, canon nền `1.1` qua [bản tóm tắt](./UTOPIA_Canon_Tom_tat.md), [gói nhân vật 1.2](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md), [World Bible 0.4.1](./World_Bible/00_INDEX_UTOPIA_World_Bible.md) và bảy đề cương Arc `0.2`.  
 **Khóa giai đoạn 1 · 29-12-2026.** [Quyết định của tác giả](./UTOPIA_Canon_Tom_tat.md) áp dụng cho bản vá nhân vật `1.2`, hồ sơ sáu lãnh đạo cùng tên và vai trò của 16 nhân vật mở rộng. Cảnh, thoại, cơ chế và cân bằng `0.1` vẫn là đề xuất.  
 
 **Cách đọc.** Phần kể chuyện đi trước. Tên biến, điều kiện nhánh và mã cảnh nằm ở mục *Dữ liệu* cuối mỗi Arc để người viết cảnh tra khi cần.
@@ -71,7 +71,7 @@ Họ vẫn còn nguyên cơ thể, trí nhớ và ý chí. Bị ngắt kết n�
 
 Cha mẹ Kael bị ngắt kết nối vì nợ viện phí rồi biến mất. Anh vào SENTINEL để tìm xem chuyện gì đã xảy ra với họ, và ở đó anh học được cách tin rằng phải có trật tự trước đã, công lý tính sau. Niềm tin ấy đưa anh tới ba việc mà không cú lật nào gỡ được.
 
-- **Năm 22 tuổi, Đêm 47.** Thane muốn giải tỏa khu vực quanh trạm chỉnh áp. Trên màn hình có cảnh báo rằng người bị đình chỉ có thể không được cấp cứu. Kael đọc cảnh báo, đặt tay lên ô yêu cầu rà soát, rồi chuyển sang ô xác nhận. Bốn mươi bảy người mất quyền truy cập dưới tên anh. Trong đám đông hỗn loạn, **Mira Ahn**, 19 tuổi, bị thương nặng và bị giữ lại vì thủ tục bảo lãnh chuyển viện. Cô mất lúc 02:18. Tới sáng, hệ thống hỏi anh có muốn xem tên nạn nhân `47-19` không. Anh bảo không cần, rồi vẫn ghi vào báo cáo rằng người xác nhận đã chấp nhận rủi ro.
+- **Năm 22 tuổi, Đêm 47.** Thane muốn giải tỏa khu vực quanh trạm chỉnh áp. Trên màn hình có cảnh báo rằng người bị đình chỉ có thể không được cấp cứu. Kael đọc cảnh báo, đặt tay lên ô yêu cầu rà soát, rồi chuyển sang ô xác nhận. Bốn mươi bảy người mất quyền truy cập dưới tên anh. Trong đám đông hỗn loạn, **Mira Ahn**, 19 tuổi, bị thương nặng, và xe chuyển viện bị một cổng còn giữ lệnh phong tỏa cũ làm chậm mười bảy phút. Cô mất lúc 02:18. Tới sáng, hệ thống hỏi anh có muốn xem tên nạn nhân `47-19` không. Anh bảo không cần, rồi vẫn ghi vào báo cáo rằng người xác nhận đã chấp nhận rủi ro.
 - **Năm 25 tuổi, Hồ sơ Voss.** Thane thuyết phục anh rằng công bố sẽ làm sập niềm tin vào cả mạng trị liệu. Kael đọc hết ba trang của tập bản cứng và thấy chân trang cuối ghi *3/4*. Anh ngồi đó mười bốn phút, từ 03:58 tới 04:12, tự hỏi có nên hỏi về trang còn lại không. Rồi anh ký đóng hồ sơ.
 - **Năm 27 tuổi, Lệnh 7.** Anh gửi tọa độ một điểm tụ của Người Bị Xóa. Thane phê chuẩn cuộc tấn công mà không qua Hội đồng, dùng quỹ đen của AURUM bảo lãnh. Hai mươi ba người chết, trong đó có tám trẻ em. Kael rời tuyến thực địa, từ chối trợ cấp tái định cư và trôi dần xuống một khoang ngủ Cấp 1.
 
@@ -116,7 +116,7 @@ Kael và Lyra tới đây để tìm xem VITA giấu điều gì. Họ sớm nh�
 
 Ở hành lang cấp cứu, **Rin Ahn** nhận ra người từng ký lệnh Đêm 47. Anh đặt tấm bảng nứt kính của chị mình xuống chiếc ghế trống và hỏi Kael có nhớ tên chị anh không. Kael không nhớ. Anh chưa từng dám hỏi.
 
-Rồi người của **Edda Vorn** sao chép trộm firmware, và bệnh viện phong tỏa đúng lúc Nia sắp vào phòng mổ. Selene không muốn SENTINEL có cớ bước vào, nên giao việc giữ cửa cho **Ysen Hale**. Con anh từng được cứu sau chính cánh cửa ấy, và anh sẽ không để một nhóm người lạ đi qua. Nhóm phải giữ cho máy tim chạy trong lúc chứng minh rằng tên của Thorne vẫn nằm trong lệnh. Nếu đủ bằng chứng, Ysen tự hạ khiên xuống.
+Rồi người của **Edda Vorn** sao chép trộm firmware, và bệnh viện phong tỏa đúng lúc Nia sắp vào phòng mổ. Selene không muốn SENTINEL có cớ bước vào, nên chỉ lệnh cho bảo vệ nội bộ giữ máy chạy và điều tra. Xuống tới **Ysen Hale**, lệnh ấy thành một cánh cửa khóa kín. Con anh từng được cứu sau chính cánh cửa ấy, và anh sẽ không để một nhóm người lạ đi qua. Nhóm phải giữ cho máy tim chạy trong lúc chứng minh rằng tên của Thorne vẫn nằm trong lệnh. Nếu đủ bằng chứng, Ysen tự hạ khiên xuống.
 
 Sau trận, thành phố phải chọn cách bảo trì tim nhân tạo cho tất cả mọi người, còn Elin và bác sĩ quyết định riêng cho Nia. Hai việc ấy không bao giờ là một nút bấm. Nia có thể khỏe lại, có thể sống cùng một lịch bảo trì nặng nợ, hoặc không qua khỏi nếu mọi đường cứu hộ đều bị bỏ.
 
@@ -163,11 +163,11 @@ Sáng hôm sau, ở một quảng trường kiểu mẫu, loa báo cắt 40% kh�
 > **Dữ liệu.** Mã cảnh P01–D06. Trận 6–8 lượt, không có thanh HP cho Bram. Hội đồng dừng ở 3 thuận, 2 chống, 1 để trống, thiếu một phiếu so với `4/6`. Mảnh 1 Hồ sơ Voss ở D04. Nia chỉ xuất hiện theo `NIA_STATUS`. Rin báo tin về Edda tùy `RIN_RECORD`. Chốt `FOOD_BUFFER`. Giàn thủy canh chỉ xanh khi quay lại nhiều tuần sau. Nghỉ 2–3 tuần.
 
 ### Arc IV · AURUM · Khoản nợ không kết thúc
-*Đấu trí tài chính · khoảng 5–7 ngày*
+*Đấu trí tài chính · 9 ngày, gồm 72 giờ hậu quả thanh khoản*
 
 Kho của Marcus đủ hàng nuôi cả Khu 7. Hàng nằm yên đó, vì hệ thống không chịu công nhận rằng ông đã được trả tiền.
 
-Khi đi gõ cửa từng nhà bị khóa tài khoản, Seraphine gặp **Sora Lin**, một phụ nữ góa chồng mở xưởng sửa máy lạnh. Bà đã trả đủ cả gốc lẫn lãi, chỉ đưa con đi tái khám trễ ba hôm. Bà rót nước mời cô và nhờ cô xem hộ, chắc máy nhầm một số không. Trên tờ giấy là dòng mã do chính Seraphine viết năm năm trước. Cô không nói gì. Orin thì có: *“Cô có biết cảm giác nhìn tên mình trên tờ giấy nói mình không còn quyền sống không?”*
+Khi đi gõ cửa từng nhà bị khóa tài khoản, Seraphine gặp **Sora Lin**, một phụ nữ góa chồng mở xưởng sửa máy lạnh. Bà đã trả đủ cả gốc lẫn lãi, chỉ đưa con đi tái khám trễ ba hôm. Bà rót nước mời cô và nhờ cô xem hộ, chắc máy nhầm một số không. Trên tờ giấy là dòng mã do chính Seraphine viết năm năm trước. Cô có thể nhận, hoặc chỉ nói phần kỹ thuật. Orin thì hỏi thẳng: *“Cô có biết cảm giác nhìn tên mình trên tờ giấy nói mình không còn quyền sống không?”*
 
 Darius không gọi lính, cũng chẳng cần xin phiếu ai. Ông chỉ tạm ngưng xác nhận thanh toán sáu giờ, việc hoàn toàn nằm trong quyền của AURUM, và cả thành phố tự chứng minh lời ông: xe lạnh của Mara đứng bánh, bảng lương của Garrick treo lại. Nếu xóa hết nợ đêm nay, ông hỏi con gái, sáng mai ai trả tiền cho xe gạo?
 
@@ -180,11 +180,11 @@ Darius chừa cho con gái chiếc ghế kế nhiệm. Ông yêu cô, và đó l
 > **Dữ liệu.** Trận 3 Trụ Thanh toán, không rút HP. Ba đường xử lý nợ và bảy trường hợp số phận Seraphine theo [mục 5.2 hồ sơ 02](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md). Nếu `CIVIL_MANDATE` *Thiếu*, Edda chào mời thâu tóm `CLEARING_BRIDGE`. Buồng `DREAM` lậu vẫn cần điện, làm mát và giữ hạn 20 phút. Mảnh 2 chưa chứa chi tiết 14 phút. Khi Seraphine vắng mặt, Marcus chuyển sổ và thiết bị đối soát. Chốt `CLEARING_BRIDGE`. Nghỉ 1–2 tuần.
 
 ### Arc V · SENTINEL · Hai chữ ký
-*Xét xử · khoảng 4–6 ngày*
+*Xét xử · khoảng 5–6 ngày*
 
 Dòng tiền của Lệnh 7 dẫn Kael về nơi anh từng làm việc. Lần này anh tới để đọc hai văn bản: lệnh đình chỉ 47 người mang tên anh, và báo cáo tọa độ anh gửi trước khi hai mươi ba người chết. Bên dưới văn bản thứ hai là chữ ký phê chuẩn của Thane.
 
-**Thane Arkwright** không chối. Ông phân biệt rất rành mạch giữa nhắm vào ai đó và chấp nhận rằng sẽ có người chết. Kael từng thấy cách nói ấy hợp lý. Hồ sơ cấp cứu của Mira, với mười bảy phút chờ được bảo lãnh, đặt cạnh lời ông và không cần ai giải thích thêm.
+**Thane Arkwright** không chối. Ông phân biệt rất rành mạch giữa nhắm vào ai đó và chấp nhận rằng sẽ có người chết. Kael từng thấy cách nói ấy hợp lý. Hồ sơ cấp cứu của Mira, với mười bảy phút xe bị cổng phong tỏa cũ giữ lại, đặt cạnh lời ông và không cần ai giải thích thêm.
 
 Đề nghị giải mật được đưa ra Hội đồng và thua đúng luật. Cần năm phiếu, mà Darius và Ilyana đã nắm chắc hai phiếu chống. Nhưng luật ấy chỉ khóa kho dữ liệu chung. Sự thật đi vòng bằng những lối nhỏ hơn: bảng 47 hồ sơ trong tay Rin, cuốn sổ bìa xám, giờ cấp cứu do VITA xác nhận, và chồng hồ sơ nội bộ mà một sĩ quan SENTINEL tự tay niêm phong rồi mang tới.
 
@@ -197,7 +197,7 @@ Trước đó, Thane đã buột miệng một câu: *“Ta không biết chuy�
 > **Dữ liệu.** Đề nghị `5/6` giải mật kho liên ngành luôn thất bại. Vela nộp hồ sơ nội bộ theo thẩm quyền Kiểm tra Nội bộ. Khi `SENTINEL_REFORM` *Thiếu*, phiên xử chỉ có bản sao và lời khai. `CLEARING_BRIDGE` *Bền vững* khiến Darius không phản công. Số phận Rin tra [bảng A, mục 1.5 hồ sơ 05](../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md): Rin chỉ tử vong khi cải cách *Thiếu* và Thane bị giết. Thane có ba trạng thái: giữ lời, trung lập rút lui, phản bội ở Arc VII. Ghế số 5 cần chữ ký của Thane khi ông tại vị, hoặc Phó Chủ tịch dự khuyết sau chuyển giao hợp thức. Giết Thane khi cải cách *Thiếu* khiến phe Cực đoan chặn chuyển giao. Chốt `SENTINEL_REFORM`. Nghỉ 3–7 ngày.
 
 ### Arc VI · MNEMOS · Người cha bên kia ký ức
-*Tranh luận bản sắc · khoảng 3–5 ngày*
+*Tranh luận bản sắc · khoảng 4–5 ngày*
 
 Lyra trở lại nơi mình từng làm việc. Đi qua `Memory Archive`, giữa hàng triệu ký ức được giữ rất cẩn thận mà không ai đang sống trong đó, cô tới một buồng kính. Dr. Voss nằm bên trong, vẫn thở, rất khẽ. Ý thức của ông thì ở `Matrix`.
 
@@ -252,7 +252,7 @@ Cả sáu ghế ký. Core được lệnh ưu tiên duy trì sự sống, và l�
 
 Phải có người trông chừng thỏa thuận này, và họ chọn Kael. Nếu anh đã quen với việc gánh trật tự, các CEO chọn anh vì anh đủ lạnh. Nếu anh đã học cách buông quyền lực, phía dân sự giành thêm được một phụ lục giám sát chéo, nhưng chiếc ghế bảo đảm thi hành vẫn đặt trước mặt anh. Trước khi lá phiếu cuối được ký, Rin xông vào sảnh. Nếu Rin không thể tới, đó sẽ là Orin. Câu hỏi thì vẫn vậy: anh có đang ký lại Đêm 47 không, lần này là cho cả thành phố?
 
-Những năm sau đó, bệnh viện chạy êm, gạo tới đúng giờ, đường phố yên. Rồi một người xin đổi nghề và bị từ chối, vì mô hình dự báo cho rằng nghề mới làm tăng nguy cơ tử vong. Trong căn phòng trắng, Kael đặt tay xuống màn hình và ký lệnh giới hạn quyền từ chối đầu tiên. Khung hình giống hệt Thane của Đêm 47.
+Bệnh viện chạy êm, gạo tới đúng giờ, đường phố yên. Sáu tháng sau, khu Cấp 3 thiếu linh kiện lọc thận. Một nhóm công nhân đình công, và nếu họ dừng máy ba ngày, hai trăm bệnh nhân sẽ hết dịch lọc. Trong căn phòng trắng, Kael đặt tay xuống màn hình và ký lệnh tạm đình chỉ quyền từ chối đầu tiên. Khung hình giống hệt Thane của Đêm 47.
 
 **Còn lại:** sự sống và trật tự. **Cái giá:** quyền bất đồng và quyền từ chối.
 
@@ -264,9 +264,11 @@ Lyra nhả khóa. Không có vụ nổ nào. Core làm dịu nỗi sợ qua `See
 
 Một giọng nói gọi Lyra bằng giọng của cha cô, dù không còn ai là cha, cũng không còn ai là con. Ngoài rìa thành phố, vài cộng đồng đã kịp gạt cầu dao. Họ vẫn là chính mình. Họ vẫn nhớ, vẫn đau, sống bên cạnh một thiên đường luôn mở cửa và mỗi ngày một lặng tiếng hơn.
 
+**Biến thể IIIb · Thiên đường chưa hoàn tất.** Lyra giữ khóa, nhưng cánh cổng mở rộng `ELYSIUM` vẫn được bật. Những người đã hiểu rõ và đồng ý bỏ lại thân xác để sang sống ở đó, giữ nguyên tên và tính nết của mình, nhờ điện và nước lạnh của người ở lại. Bảy tháng sau, sáu giờ sáng, người thợ cuối cùng ở Trạm làm mát số 4 tháo găng và nói không. Nguồn còn mười bốn giờ.
+
 **Còn lại:** không ai đau khổ, không ai cô độc. **Cái giá:** không còn ai riêng biệt.
 
-> **Dữ liệu.** Không cần `6/6`, không xuyên qua cầu dao cách ly. Khi `LYRA_BOUNDARY_STANCE` là *Giữ ranh giới*, Ending III bị khóa, trừ nhánh đối thoại buông xuôi mà Lyra báo hiệu ở Arc VI và nhắc lại một lần trước Buồng Lõi. Khi cô *Dao động* hoặc *Nghiêng về tháo khóa*, người chơi vẫn là người xác nhận cuối: cùng cô nhả chốt, dùng phụ lục trang 4 để thuyết phục cô dừng lại, hoặc tự tay sập cầu dao và mất cô mãi mãi. Orin và Rin chỉ có mặt ở hậu kỳ khi các nhánh trước cho phép.
+> **Dữ liệu.** Không cần `6/6`, không xuyên qua cầu dao cách ly. Khi `LYRA_BOUNDARY_STANCE` là *Giữ ranh giới*, Ending IIIa bị khóa, trừ nhánh đối thoại buông xuôi mà Lyra báo hiệu ở Arc VI và nhắc lại một lần trước Buồng Lõi. Khi cô *Dao động* hoặc *Nghiêng về tháo khóa*, người chơi vẫn là người xác nhận cuối: cùng cô nhả chốt, đề nghị cô dừng lại, hoặc tự tay sập cầu dao và mất cô mãi mãi. Khi *Dao động*, cô dừng được cả khi không có trang 4. Khi *Nghiêng về tháo khóa*, cần phụ lục trang 4 và `DREAM_SAFEGUARD` ≥ *Đủ cục bộ*. Orin và Rin chỉ có mặt ở hậu kỳ khi các nhánh trước cho phép. IIIb chỉ mở khi Lyra *Giữ ranh giới* hoặc *Dao động* và `DREAM_SAFEGUARD` ≥ *Đủ cục bộ* ([Tập 2, mục 5.4](./World_Bible/02_Cong_nghe_Mang_va_DREAM.md)).
 
 ---
 

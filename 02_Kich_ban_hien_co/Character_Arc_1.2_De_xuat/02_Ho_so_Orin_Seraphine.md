@@ -13,7 +13,7 @@
 Trong bộ tứ nhân vật chính, **Orin Kade** và **Seraphine Dune** là hai đầu đối diện của cùng một sợi dây chuyền kinh tế: **cơ chế khấu trừ tự động nối từ cấy ghép y tế (`VITA`) → hợp đồng năng suất lao động (`LABORA`) → hạn mức tín dụng (`AURUM`)**.
 
 - **Orin** là cơ thể thật nằm ở đáy sợi dây chuyền ấy — người mất cánh tay cơ khí vì không còn đủ năng suất trả phí duy trì, từng làm tổn thương kẻ khác trên sàn đấu và vận chuyển hàng nguy hiểm chỉ để giữ mình không bị xóa khỏi bảng tồn tại.
-- **Seraphine** là bộ óc từng ngồi trên đỉnh sợi dây chuyền ấy — con gái chủ tịch `AURUM` **Darius Dune** và là đồng tác giả **bản vá hàm phạt chéo `CAP-V2.4-CROSS`** trên nền thuật toán **Hạn mức Tồn tại**, kẻ từng gọi những hộ gia đình bị cắt hạn mức là *"biên độ rủi ro cần thiết để giữ xe lương thực chạy đúng giờ"*.
+- **Seraphine** là bộ óc từng ngồi trên đỉnh sợi dây chuyền ấy — con gái chủ tịch `AURUM` **Darius Dune** và là tác giả **bản vá hàm phạt chéo `CAP-V2.4-CROSS`** trên nền thuật toán **Hạn mức Tồn tại**, kẻ từng gọi những hộ gia đình bị cắt hạn mức là *"biên độ rủi ro cần thiết để giữ xe lương thực chạy đúng giờ"*.
 
 Cả hai đều **không có bàn tay sạch**. Cả hai đều không tin vào lời hứa hẹn đạo đức suông. Thứ duy nhất buộc họ cùng đứng trên một chiến tuyến không phải tình bạn, mà là sự thực dụng tàn nhẫn: Orin hiểu máy móc và đường dây dưới mặt đất mà bảng tính của Seraphine không thấy; Seraphine đọc được dòng tiền và bản hợp đồng đang bóp cổ những công nhân mà tay trần của Orin không cắt nổi.
 
@@ -197,7 +197,7 @@ Không hướng nào là "đúng tuyệt đối"; cả hai đều nảy sinh t�
 - **Tên đầy đủ:** Seraphine Dune
 - **Tuổi `[ĐỀ XUẤT]`:** 29
 - **Xuất thân:** Tầng trên Thành phố Trung tâm — con gái duy nhất của **Darius Dune**, Chủ tịch **AURUM** và thành viên Hội đồng UTOPIA.
-- **Vai trò xã hội hiện tại:** Cựu kiến trúc sư định lượng rủi ro cấp cao của `AURUM`, đồng tác giả **bản vá hàm phạt chéo `CAP-V2.4-CROSS`** trên nền thuật toán **Hạn mức Tồn tại**; hiện rút khỏi chức vụ chính thức trong tập đoàn, hoạt động như chuyên gia kiểm toán dòng tiền bán độc lập (hỗ trợ chiến thuật từ xa ở Arc I–II, hiện diện thực địa cuối Arc III và chính thức vào đội hình chiến đấu từ Arc IV).
+- **Vai trò xã hội hiện tại:** Cựu kiến trúc sư định lượng rủi ro cấp cao của `AURUM`, tác giả **bản vá hàm phạt chéo `CAP-V2.4-CROSS`** trên nền thuật toán **Hạn mức Tồn tại**; hiện rút khỏi chức vụ chính thức trong tập đoàn, hoạt động như chuyên gia kiểm toán dòng tiền bán độc lập (hỗ trợ chiến thuật từ xa ở Arc I–II, hiện diện thực địa cuối Arc III và chính thức vào đội hình chiến đấu từ Arc IV).
 
 ### Quỹ đạo cuộc đời
 

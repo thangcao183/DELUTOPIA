@@ -46,7 +46,7 @@
 | **TỔNG HỢP (`metrics.py`)** | **`42`** | **`100.0%`** | **`100.0%`** | **`3.50`** | **`16.61%`** | **`59% / 2/2`** | **`0 / 0`** |
 
 - **Chi tiết 7 trận Arc I–VII theo 5 dạng trận bắt buộc (`standard`):**
-  1. `arc1_vita_protect` (*Bảo vệ mục tiêu · Lv 5*): **VICTORY V4**, HP mất `20.44%`, `CivLoss 0`, `0` hiệu ứng chưa hỗ trợ.
+  1. `arc1_vita_protect` (*đặt tên bảo vệ mục tiêu, thực tế mới là hạ toàn bộ kẻ địch: chưa có máy tim hay bể tạng nào có thể thua · Lv 5*): **VICTORY V4**, HP mất `20.44%`, `CivLoss 0`, `0` hiệu ứng chưa hỗ trợ.
   2. `arc2_labora_clean_detach` (*Tách sạch `Dead-Man Press Rig` · Lv 9*): **VICTORY V2**, cứu thợ ngất giữ `Part HP 140/140`, HP mất `9.24%` *(kiểm thử âm tính chứng minh phá vỡ ngực gây `DEFEAT` + `CivLoss = 1`)*.
   3. `arc3_domus_time_pressure` (*Áp lực `4` vòng · Lv 15*): **VICTORY V1** (`1` hiệu ứng chưa hỗ trợ: `orin_a1_passive`).
   4. `arc4_aurum_free_destroy` (*Phá hủy tự do đội 4 người có Seraphine · Lv 20*): **VICTORY V2**, HP mất `2.66%` (`8` hiệu ứng chưa hỗ trợ, chủ yếu nhánh đảo lượt Seraphine).
@@ -60,4 +60,9 @@
 
 - **Tín hiệu cân bằng sớm phát hiện từ build thực tế (chưa tự chỉnh cân bằng tại `3d.2b-1`):** Ở `Arc III` (`cryo_sealer_crawler 310 HP`) và `Arc V` (`argus_platform 210 HP`), đội dựng động có vũ khí `+1/+2` & Lõi Tiền chiến kết thúc kẻ địch đơn lẻ ngay **V1** (`Avg Rounds = 2.43`). Đây là dữ liệu thực tế quan trọng để **Đợt `3d.2b-2` / `3d.3`** điều chỉnh mật độ tổ đội địch (2–3 đơn vị/trận) và đường cong HP giữa–cuối game.
 - **Hiệu ứng vẫn đang `unsupported` (báo cáo tường minh trong mọi lần chạy):** Toàn bộ nhánh đảo lượt/ký quỹ Seraphine (`7` nút), các nút đổi luật Tầng 3–4 vùng của Kael/Lyra/Orin (`13` nút), `indep_2/3` & `sync_2/3`, và nhánh công năng đặc biệt `+3A/+3B` của 25/28 vũ khí.
+- **Giới hạn bổ sung (đính chính 01-01-2027, chưa sửa trong mã):**
+  - *Đóng Băng Bảo Lãnh* và *Cầu Chuyển Mạch* (bản nền và bản kế thừa) mới chỉ trừ `TP` và ghi nhật ký; chưa ngắt chi viện, hồi giáp hay tạo lá chắn, và mô phỏng chưa tự báo `unsupported` cho hai kỹ năng này.
+  - *Khóa Xác Thực* do đòn địch gắn, *Êm Dịu Nhân Tạo* và *Hút Mảnh Cảm Giác* mới là nhãn, chưa đổi chỉ số hay chặn kỹ năng. HP mất ở trận Arc IV, VI, VII vì vậy là cận dưới.
+  - Trận `ARGUS` build động chưa có Rin và cho đánh thẳng thân máy, nên không dùng để đánh giá `B02–B03` Arc V.
+  - Trận Arc II để Orin làm cả hai việc kẹp và rút chốt; trận Arc IV ghép hai kẻ địch không cùng cảnh. Cả hai là trận thử số liệu, chưa đúng cảnh trong đề cương.
 - **Chưa chạy:** Chưa chạy Monte Carlo đại trà nhiều hạt giống, chưa cân bằng boss toàn bộ 7 Arc và chưa triển khai Scene Script.

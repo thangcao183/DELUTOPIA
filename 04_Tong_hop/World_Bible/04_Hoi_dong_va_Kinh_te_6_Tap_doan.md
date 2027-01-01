@@ -14,7 +14,7 @@ Sáu tập đoàn, sáu ghế, sáu phiếu ngang nhau. Không ghế nào có qu
 
 | Phiếu | Dùng cho | Trong truyện |
 |---|---|---|
-| **Một mình** | Việc trong nhà: hợp đồng của mình, bảo vệ phi sát thương trong khuôn viên của mình. | Selene giao Ysen Hale khóa bệnh viện. Mara đóng băng sổ Khu 7. Darius ngưng xác nhận thanh toán sáu giờ. AURUM chỉ ngưng *xác nhận*, còn xe lạnh và bảng lương tự dừng vì phụ thuộc vào đó. Ông không phạm luật nào. |
+| **Một mình** | Việc trong nhà: hợp đồng của mình, bảo vệ phi sát thương trong khuôn viên của mình. | Selene lệnh bảo vệ giữ máy và điều tra xâm nhập, Ysen Hale tự hiểu thành khóa kín. Mara đóng băng sổ Khu 7. Darius ngưng xác nhận thanh toán sáu giờ. AURUM chỉ ngưng *xác nhận*, còn xe lạnh và bảng lương tự dừng vì phụ thuộc vào đó. Ông không phạm luật nào. |
 | **`4/6`** | Vận hành liên tập đoàn: phong tỏa nhiều khu, đưa SENTINEL vào nhà người khác khi không được mời, mở kho khẩn cấp, chia lại tải điện, đóng trạm `DREAM`. | Dự thảo của Thane ngoài cổng LABORA. Đề nghị mở kho của Selene dừng ở ba phiếu: Darius và Thane chống, Mara để trống. Lệnh 7 không qua ngưỡng này nên phải dùng tiền ngoài sổ. |
 | **`5/6`** | Quyền truy cập dữ liệu liên ngành: kiểm toán chéo, giải mật, niêm phong. | Đề nghị giải mật ở Arc V thua vì Darius và Ilyana cùng chống. Hồ sơ nội bộ của chính SENTINEL không nằm trong ngưỡng này, nên Vela Korr vẫn nộp được. |
 | **`6/6`** | Mục tiêu và kiến trúc của Core. Điện và làm mát nuôi Core cũng tính là kiến trúc. | Ending II. Ending I và III không cần phiếu nào. |
@@ -26,7 +26,7 @@ Sáu tập đoàn, sáu ghế, sáu phiếu ngang nhau. Không ghế nào có qu
 
 ### 1.2. Vì sao không ai tắt được Core
 
-Sau Arc VI, đây là câu hỏi hợp lý nhất. Hội đồng đã nghĩ tới và không có lối tắt nào. Cắt nguồn của Core cần đủ sáu phiếu. Đóng các trạm `DREAM` chỉ cần bốn và có thể thông qua, nhưng không ai gạt nổi hàng nghìn cầu dao trong những bệnh viện đang có người chờ. Bản vá của Ilyana chỉ tới được trạm mới. [Tập 2, mục 5.2](./02_Cong_nghe_Mang_va_DREAM.md) giải thích từng đường.
+Sau Arc VI, đây là câu hỏi hợp lý nhất. Hội đồng đã nghĩ tới và không có lối tắt nào. Cắt nguồn của Core cần đủ sáu phiếu. Đóng các trạm `DREAM` chỉ cần bốn và có thể thông qua, nhưng không ai gạt nổi hàng nghìn cầu dao trong những bệnh viện đang có người chờ. Bản vá của Ilyana chỉ tới được trạm mới. [Tập 2, mục 6.2](./02_Cong_nghe_Mang_va_DREAM.md) giải thích từng đường.
 
 ### 1.3. Điều ai cũng biết và điều mỗi người giấu
 
@@ -57,7 +57,7 @@ Mỗi mục trả lời năm câu: họ làm được gì, họ gây hại thế
 
 ### 2.1. VITA · Dr. Selene Vey, 56–58 tuổi
 
-**Làm được.** Người ta sống thêm hai mươi, ba mươi năm. Selene từng mất cha vì không tới được bệnh viện kịp, và bà xây VITA để chuyện đó không lặp lại. Bà sợ đồ bẻ khóa vì đã thấy người chết vì nó.
+**Làm được.** Người ta sống thêm hai mươi, ba mươi năm. Selene mất cha sau tám tháng chờ một phác đồ đúng chuẩn không bao giờ tới, và bà xây VITA để chuyện đó không lặp lại. Bà sợ đồ bẻ khóa vì đã thấy người chết vì nó.
 
 **Gây hại.** Sự sống thành thuê bao. Elin Senn gọi đó là *khoản phí để cái van tiếp tục được nhận là van của con bé*. Báo cáo an toàn không ghi những người bỏ tái khám vì nợ.
 
@@ -75,7 +75,7 @@ Mỗi mục trả lời năm câu: họ làm được gì, họ gây hại thế
 
 **Biết.** Gói ca đêm chạy tốt, và Core xếp ca chính xác tới mức hơi lạ. Ông là người biết ít nhất về `Matrix`.
 
-**Nắm và bị nắm.** LABORA chậm một lô van là trạm nước DOMUS và phòng mổ VITA khốn đốn. Nhưng nợ nâng cấp của thợ nằm ở AURUM, và Darius lần nào cũng từ chối giãn. Đình công quá 48 giờ thì Thane có cớ đưa dự thảo `4/6`.
+**Nắm và bị nắm.** LABORA chậm một lô van là trạm nước DOMUS và phòng mổ VITA khốn đốn. Nhưng nợ nâng cấp của thợ nằm ở AURUM, và Darius lần nào cũng từ chối giãn. Thane đem dự thảo `4/6` với hạn 48 giờ tới cổng, nhưng chỉ đủ phiếu khi lò tắt làm đứt chuỗi liên tập đoàn.
 
 **Trong nhà.** Kors, Lena và Taro giữ thu nhập. Dren Kolar đòi đổi ngay. Rin và Edda kéo từ hai phía. Biến: `LABOR_AUTONOMY`.
 
@@ -198,7 +198,7 @@ Xã hội ảo trong `Consciousness Matrix` không hề “miễn phí” về m
 
 | Arc | Nhúng tay | Để lại cho Arc sau |
 |---|---|---|
-| **I · VITA**, Selene | Darius siết vật tư và treo gói bảo trì tim của Nia. Ilyana khóa nhật ký sau khi Lyra truy cổng. Thane dọa đưa quân vì Edda sao firmware, nên Selene giao Ysen Hale tự khóa bệnh viện. | Hóa đơn VITA trừ thẳng vào lương LABORA. |
+| **I · VITA**, Selene | Darius siết vật tư và treo gói bảo trì tim của Nia. Ilyana khóa nhật ký sau khi Lyra truy cổng. Thane dọa đưa quân vì Edda sao firmware, nên Selene giữ việc cho bảo vệ nội bộ, và Ysen Hale hiểu lệnh giữ máy thành khóa kín. | Hóa đơn VITA trừ thẳng vào lương LABORA. |
 | **II · LABORA**, Garrick | Thane tới cổng với dự thảo `4/6` và 48 giờ. Darius từ chối giãn nợ. Mara báo thiếu van. Gói cảm xúc mang dấu MNEMOS. | Linh kiện chậm. `LABOR_AUTONOMY` quyết định Kai có đồ sửa hay không. |
 | **III · DOMUS**, Mara | Garrick đòi làn riêng cho thợ. Selene đề nghị mở kho và thiếu một phiếu, rồi tự trích dinh dưỡng lâm sàng nếu còn tin nhóm từ Arc I. Đám đông im lặng cùng lúc. | Mảnh 1. Tiệm Marcus bị ngưng thanh toán. |
 | **IV · AURUM**, Darius | Sáu giờ của ông làm Mara và Garrick mất xe, mất bảng lương, buộc phải lên tiếng. Thane gác máy chủ. Edda chào mua mạng đối ứng khi `CIVIL_MANDATE` *Thiếu*. | Mảnh 2 trong sổ bìa xám. Tiền Lệnh 7 dẫn về SENTINEL. |
@@ -214,9 +214,9 @@ Xã hội ảo trong `Consciousness Matrix` không hề “miễn phí” về m
 **Hai đường cùng dẫn tới Ending II.**
 
 - **Hướng B, Hiệp ước Trật tự Cứng.** Kael đã quen dùng sức ép. Các CEO thấy ở anh người duy nhất đủ lạnh để giữ họ khỏi cắn nhau, và mời anh vào ghế giám sát. Anh trượt nhanh thành một Thane khác.
-- **Hướng A, Phụ lục Giám sát Chéo.** Kael đi con đường minh bạch, các tổ chức dân sự đứng vững. Sáu ghế phải ký thêm phần kiểm toán, bảo hộ thợ và mở sổ tầng hầm. Vài năm sau, trong một đợt thiếu thuốc, chính anh duyệt lệnh hạn chế quyền từ chối đầu tiên, *để tránh thiếu hụt y tế*. Anh có lý do. Lần nào cũng có.
+- **Hướng A, Phụ lục Giám sát Chéo.** Kael đi con đường minh bạch, các tổ chức dân sự đứng vững. Sáu ghế phải ký thêm phần kiểm toán, bảo hộ thợ và mở sổ tầng hầm. Sáu tháng sau, khi thiếu linh kiện lọc thận, chính anh duyệt lệnh hạn chế quyền từ chối đầu tiên, *để tránh thiếu hụt y tế*. Anh có lý do. Lần nào cũng có.
 
-Hai kết thúc còn lại không cần bàn họp này. Xem [Tập 2, mục 5](./02_Cong_nghe_Mang_va_DREAM.md) và [Tập 5, mục 6](./05_Tu_dien_HD2D_va_Doi_song.md).
+Hai kết thúc còn lại không cần bàn họp này. Xem [Tập 2, mục 5.4 và 6](./02_Cong_nghe_Mang_va_DREAM.md) và [Tập 5, mục 6](./05_Tu_dien_HD2D_va_Doi_song.md).
 
 *Nguồn mục 4. Khóa: ba kết thúc. Duyệt 1.2: can thiệp chéo, hai đường của Ending II. Duyệt 29-12-2026: Arc V, quyền đơn phương của Darius.*
 

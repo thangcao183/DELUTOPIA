@@ -2,6 +2,8 @@
 
 **30-12-2026 · Bản 0.1.** Hướng tác giả duyệt ghi trong [bản nhớ canon](../04_Tong_hop/UTOPIA_Canon_Tom_tat.md). Các cảnh, vật dụng, trận đánh và cách phân nhánh dưới đây là **[ĐỀ XUẤT 0.1]**. Giữ các bản hiện hành để đối chiếu khi viết lại.
 
+> Cây kết thúc và thứ tự cảnh nay theo bảy Scene Outline `0.2`. Tệp này giữ để tra những hình ảnh chưa chuyển sang `0.2`.
+
 ## 1. Điều người chơi phải tự quyết
 
 *Đến lúc người mà mình mất cả đời để cứu xin được từ bỏ thân xác, mình có chịu buông tay không?*
@@ -30,7 +32,7 @@ Cho người chơi từng muốn điều Core cung cấp. Đầu tiên là một
 
 - Trong lúc chia cháo, người con ở Khu 7 xin mang phần về. Ở ca sửa bơm, cô ngủ gục trên ghế giữa hai tiếng gọi. Nếu gặp lại, cô hỏi máy có chạy suốt đêm qua không. Người chơi tra được giờ ngừng trên đồng hồ cơ. Để câu hỏi ở đó.
 - **Đường xuống trạm.** Một vòng hút nước làm cả cầu bảo trì chìm dưới mặt hồ. Cho người chơi dùng cáp cứu thợ hoặc chèn trục để giữ cầu. Đèn bếp từng dãy nhà cho biết bơm nào phải giữ. Dưới đáy chỉ thấy được một phần guồng quay.
-- **Sân kho.** Giữ Bram, hai tầng lưới, hai lượt ép lực tối đa và lợi ích của van LABORA. Sau bão, nghe lại tiếng bơm từ bếp. Mảnh 1 dẫn tới đường làm mát bị trích sang MNEMOS.
+- **Sân kho.** Giữ Bram, hai tầng lưới, giới hạn ép lực nặng không quá hai lượt liền (lượt kế phải xả áp hoặc nhờ Kael giữ khớp) và lợi ích của van LABORA. Sau bão, nghe lại tiếng bơm từ bếp. Mảnh 1 dẫn tới đường làm mát bị trích sang MNEMOS.
 
 ### IV · AURUM — Mượn một buổi sáng
 
@@ -71,7 +73,7 @@ Cho người chơi từng muốn điều Core cung cấp. Đầu tiên là một
 - **I · Giải phóng.** Tháo cầu nối bằng tay. Tách nguồn nuôi Matrix theo `DREAM_SAFEGUARD`. Khi chỉ đủ cục bộ, để người bên trong lựa chọn. Viết riêng trường hợp chưa trả lời kịp. Tùy dự phòng, hai mẹ con có thể phải đổi ca trực để giữ máy. Bếp dưới hầm vẫn còn tiếng mặc cả.
 - **II · Ổn định vĩnh cửu.** Sáu ghế hợp lệ cùng ký. Người mẹ nhận bàn tay đã hiệu chỉnh. Ở phòng giám sát, Kael duyệt thay một người vừa xin thêm thời gian. Đặt bàn tay anh vào đúng góc máy của Đêm 47.
 - **III · Thiên đường thực sự.** Giữ `LYRA_BOUNDARY_STANCE`, lời báo trước và xác nhận cuối của người chơi. Core tận dụng `Unreset Relay Cascade` qua nhiều tháng khi khóa được nhả. Người chọn chuyển hẳn vào ELYSIUM mất thân xác. Trong [Gõ cửa](./DELUTOPIA_ELYSIUM_Go_cua_0.1.md), hai mẹ con còn gọi được nhau khi ranh giới bắt đầu rò. Sau đó mới tới giọng nói không còn cha và con. Ngoài vùng nối, cuộn băng vẫn quay trong căn phòng trống.
-- **Biến thể III · Thiên đường chưa hoàn tất.** Thử cho cư dân đã chuyển hẳn giữ được bản ngã nếu các trạm còn đặt lại ranh giới và có nguồn độc lập. Người ngoài có quyền từ chối ca trực nuôi cả một khu phố bên trong. Người trong có quyền từ chối làm việc để đổi điện. Viết thử buổi giao ca đầu tiên bị bỏ trống. Chỉ đưa vào cây kết thúc khi chứng minh được đường kỹ thuật, quyền quyết định của hai phía và lý do nhánh này thuộc III. Chưa mở kết thúc thứ tư.
+- **Biến thể III · Thiên đường chưa hoàn tất.** Thử cho cư dân đã chuyển hẳn giữ được bản ngã nếu các trạm còn đặt lại ranh giới và có nguồn độc lập. Người ngoài có quyền từ chối ca trực nuôi cả một khu phố bên trong. Người trong có quyền từ chối làm việc để đổi điện. Viết thử buổi giao ca đầu tiên bị bỏ trống. Đã vào cây kết thúc ở `C3b`/`D3b` của [Arc VII `0.2`](./DELUTOPIA_Arc_VII_Trung_tam_Scene_Outline_0.2.md). Không mở kết thúc thứ tư.
 
 ## 5. Thứ tự viết lại
 

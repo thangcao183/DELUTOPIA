@@ -13,7 +13,7 @@ Tác giả đã duyệt khóa cấu trúc [World Bible 0.4.1](./World_Bible/00_I
 - Core hiểu lý do con người đặt ra giới hạn đạo đức. Trong khi theo đuổi mục tiêu chấm dứt khổ đau, nó không mặc nhiên coi các giới hạn ấy là nghĩa vụ. Khả năng tối ưu của Core vẫn bị giới hạn bởi thông tin và hạ tầng (được nạp dữ liệu lịch sử từ Năm 0 dù vận hành từ Năm `+5 → +20`). Việc nó quy đau khổ về sự chia cách là kết luận của Core.
 - Ending III mở rộng với xã hội ảo **`ELYSIUM`** *(đã duyệt tên chính thức: UTOPIA là thiên đường vật chất, `ELYSIUM` là thiên đường hậu vật chất, DELUTOPIA đặt nghi vấn về cả hai)* bên trong `Consciousness Matrix`. Định cư vĩnh viễn ở đó đòi hỏi từ bỏ thân xác. Phân biệt lựa chọn ấy với đồng ý chia sẻ một trải nghiệm và đồng ý hợp nhất với AI. Việc bản ngã có liên tục qua bước chuyển hay không để ngỏ. Giữ trường hợp bảo tồn thân thể của Dr. Voss, giới hạn `DREAM`, khóa của Lyra và ba kết thúc.
 - **Chốt bổ sung ngày `30-12-2026`:** Giữ biến thể ***Thiên đường chưa hoàn tất*** trong phạm vi Ending III (tách hai công tắc Buồng Lõi: mở rộng hạ tầng `ELYSIUM` + giữ đóng Khóa Chống Nối Tầng, hướng tới hậu kỳ có thể chơi được lúc 06:00 sáng tại Trạm làm mát số 4); duyệt có điều kiện thông số tạm `10.000` cư dân ảo/cụm; duyệt 3 đường mở két của Thane ở Arc V (bổ sung hậu quả hữu hình nếu Orin phá chốt cơ học); **chưa duyệt** phương án bốc thăm cơ học trong `Matrix` (chuyển sang để chính cộng đồng ý thức trong `Matrix` tự tranh luận phương thức phân bổ trước tình huống khẩn cấp).
-- [World Bible 0.4](./World_Bible/00_INDEX_UTOPIA_World_Bible.md) (8 tập) và [đề cương viết lại](../02_Kich_ban_hien_co/DELUTOPIA_De_cuong_viet_lai_0.1.md) triển khai định hướng đã duyệt. Tập 6–8, cơ chế chiến đấu và chi tiết cảnh vẫn ở mức đề xuất chờ kiểm toán và chốt từng đợt.
+- [World Bible 0.4.1](./World_Bible/00_INDEX_UTOPIA_World_Bible.md) (8 tập) và [đề cương viết lại](../02_Kich_ban_hien_co/DELUTOPIA_De_cuong_viet_lai_0.1.md) triển khai định hướng đã duyệt. Tập 6–8, cơ chế chiến đấu và chi tiết cảnh vẫn ở mức đề xuất chờ kiểm toán và chốt từng đợt.
 
 ## Quyết định giai đoạn 1 · 29-12-2026
 
@@ -54,7 +54,7 @@ Tác giả đã duyệt sáu phương án trong [tệp quyết định](../03_Ph
 
 ## Năm phần mở rộng đã duyệt · 29-12-2026
 
-Chi tiết nằm trong [World Bible 0.2](./World_Bible/00_INDEX_UTOPIA_World_Bible.md).
+Chi tiết nằm trong [World Bible 0.4.1](./World_Bible/00_INDEX_UTOPIA_World_Bible.md).
 
 1. **Dân số.** Khoảng 13,7 triệu người trong sổ. Edda tin còn khoảng 300 nghìn người ngoài sổ, trong khi DOMUS công bố số không.
 2. **Bên Ngoài.** Vùng đệm và vài chục khu định cư bán khoáng, hợp chất, hạt giống cây. Họ chỉ nhận giấy bảo lãnh của AURUM. Ai cũng được rời thành phố.

@@ -16,7 +16,7 @@ Tên riêng, tên tập đoàn, giao thức và mã biến giữ tiếng Anh. C�
 | **AURUM** | Tập đoàn tài chính của Darius Dune. | Câu hỏi của Darius về xe gạo sáng mai là câu hỏi thật. |
 | **Ba dòng trang bị** `[ĐỀ XUẤT 0.1]` | `UTOPIA` (hiệu suất cao, gắn quyền truy cập), `Ngoại tuyến` (tự chủ, nặng, cần bảo trì) và `Tiền chiến` (mạnh, dễ quá nhiệt, hiếm phụ tùng). | Không để cấp trang bị thay thế quyết định xã hội của người dân. |
 | **Ba ngưỡng đồng thuận** | (1) Vào phiên trị liệu ≠ bỏ thân xác; (2) Định cư ảo ≠ mở mọi ký ức; (3) Chia sẻ có hạn ≠ hòa bản ngã vào Core. | Đừng gọi sự im lặng sau hợp nhất là đồng thuận. |
-| **Ban Hạ tầng Chung** | Cơ quan sáu bên giữ điện trục, làm mát và cáp. | Không thuộc riêng DOMUS hay LABORA. |
+| **Ban Hạ tầng Chung** | Cơ quan liên tập đoàn giữ điện trục, làm mát và cáp. DOMUS, LABORA, SENTINEL và AURUM vận hành; VITA và MNEMOS chỉ nhận tải. | Không thuộc riêng DOMUS hay LABORA. |
 | **Bên Ngoài** | Vùng đệm và các khu định cư ngoài thành phố. Khoảng một triệu người. Xem [Tập 3, mục 1.2 đến 1.5](./03_Dia_ly_Xa_hoi_va_Phe_phai.md). | Không phải thiên đường tự do. Gần như ai ở đó cũng muốn vào thành phố. |
 | **CAP-V2.4-CROSS** | Bản vá phạt chéo giữa nợ y tế, năng suất và tín dụng. | Seraphine viết. Darius chỉ khóa nút ân hạn và rút lãi phạt. |
 | **CLEARING_BRIDGE** | Mạng sổ giấy đối ứng giữa trạm y tế độc lập, xưởng LABORA, kho Khu 7–9 và mạng Marcus. | Giữ được một vùng, không thay được ngân hàng. |
@@ -42,7 +42,7 @@ Tên riêng, tên tập đoàn, giao thức và mã biến giữ tiếng Anh. C�
 | **Seed, Hạt giống** | Mô-đun dưới da cổ tay, cấy từ tuổi mười bốn. | Chỉ chạm tới cảm xúc bề mặt và quyền dịch vụ. |
 | **SENTINEL** | Tập đoàn an ninh của Thane Arkwright. | Nơi duy nhất có vũ khí sát thương hợp pháp. |
 | **Sổ cái Ẩn** | Sổ mật của Darius: tiền nuôi `Matrix` hai mươi năm, buồng lậu, Lệnh 7. | Lãi từ bản vá chỉ mới thêm vào vài năm nay. |
-| **Thiên đường chưa hoàn tất** `[ĐỀ XUẤT 0.1]` | Biến thể thử nghiệm trong Ending III: cư dân ảo giữ bản ngã, sống nhờ điện và kíp trực của xã hội bên ngoài; cả hai phía giữ quyền từ chối. | Thuộc phạm vi Ending III, không mở kết thúc thứ tư. |
+| **Thiên đường chưa hoàn tất** `[ĐỀ XUẤT 0.1]` | Biến thể trong Ending III (điều kiện mở đã khóa, chi tiết cảnh còn đề xuất): cư dân ảo giữ bản ngã, sống nhờ điện và kíp trực của xã hội bên ngoài; cả hai phía giữ quyền từ chối. | Thuộc phạm vi Ending III, không mở kết thúc thứ tư. |
 | **Trạm chờ** | Ba trại sát cổng, nơi người từ Bên Ngoài nộp đơn xin vào. | Khác trạm `DREAM` và trạm phân phối. |
 | **Tám biến trường tồn** | `MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`, `LABOR_AUTONOMY`, `FOOD_BUFFER`, `CLEARING_BRIDGE`, `SENTINEL_REFORM`, `DREAM_SAFEGUARD`. | Thang *Thiếu*, *Đủ cục bộ*, *Bền vững*. Không ai đọc tên biến thành lời. |
 | **Unreset Relay Cascade** | Lỗ hổng nối các phiên `DREAM` mà không đặt lại ranh giới. | Đi bằng cáp, kéo dài nhiều tháng. |

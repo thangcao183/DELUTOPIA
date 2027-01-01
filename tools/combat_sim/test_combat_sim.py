@@ -271,21 +271,15 @@ class TestBuildValidationAndEnemyFramework(unittest.TestCase):
         profiles = load_json("builds.json")["profiles"]
         # 1. Living consciousness (The Choir) NEVER drops below 1 HP from accidental direct damage!
         orin30 = validate_and_build_unit("o30", profiles["orin_lv30_arc6"]).unit
-        choir = instantiate_enemy("the_choir", level=30, instance_id="choir")
-        choir.hp = 10  # Nearly empty HP
+        # Repeat the hit until HP would fall below zero, so the floor itself is exercised.
         enc_c = {
             "id": "choir_floor", "title": "Choir 1HP floor", "arc": 6, "is_dream": True,
-            "enemies": [], "rounds": [[{"actor": "orin", "skill": "basic_phys", "target": "choir"}]],
+            "enemies": [{"id": "choir", "template_id": "the_choir", "level": 30}],
+            "rounds": [[{"actor": "orin", "skill": "basic_phys", "target": "choir"}] for _ in range(5)],
             "objective_config": {"type": "dream_rescue_choir", "required_splits": 3},
         }
-        sim = CombatSimulator("standard")
-        st_c = sim.build_state(enc_c, party_override=[orin30])
-        st_c.units["choir"] = choir
-        # Run round 1 directly via run_encounter by passing choir inside encounter
-        enc_c2 = copy.deepcopy(enc_c)
-        enc_c2["enemies"] = [{"id": "choir", "template_id": "the_choir", "level": 30}]
-        st_c2 = sim.run_encounter(enc_c2, party_override=[orin30])
-        self.assertGreaterEqual(st_c2.units["choir"].hp, 1)
+        st_c = CombatSimulator("standard").run_encounter(enc_c, party_override=[orin30])
+        self.assertEqual(st_c.units["choir"].hp, 1)
 
         # 2. Breaking Dead-Man Press Rig chest (HP -> 0) causes civilian_loss = 1 & DEFEAT!
         orin22 = validate_and_build_unit("o22", profiles["orin_lv22_argus"]).unit

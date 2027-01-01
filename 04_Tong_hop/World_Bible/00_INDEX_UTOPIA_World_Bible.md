@@ -3,7 +3,7 @@
 **Tựa game:** DELUTOPIA, ghép từ Delusion và Utopia — đặt nghi vấn về cả hai thiên đường: **UTOPIA** (thế giới vật chất) và **`ELYSIUM`** (thế giới ảo trong `Consciousness Matrix`). Trong truyện, nền văn minh và hệ thống lõi vẫn tên là UTOPIA và `UTOPIA Core`.
 **Phiên bản:** World Bible 0.4.1 · `30-12-2026` · **Giai đoạn:** tiền sản xuất (bản vá chốt nền thế giới trước khi viết lại độc lập 7 Arc).
 
-Tám tập này trả lời câu hỏi về thế giới, hạ tầng, con người hậu sinh học, xã hội ảo `ELYSIUM`, chiến đấu và đại cảnh. Diễn biến truyện nằm ở [cốt truyện tổng thể](../DELUTOPIA_Cot_truyen_Tong_the.md), [đề cương viết lại bảy Arc](../../02_Kich_ban_hien_co/DELUTOPIA_De_cuong_viet_lai_0.1.md) và các đề cương cảnh chi tiết. Khi hai nơi lệch nhau về một cảnh cụ thể, theo đề cương mới nhất, rồi báo để sửa ở đây.
+Tám tập này trả lời câu hỏi về thế giới, hạ tầng, con người hậu sinh học, xã hội ảo `ELYSIUM`, chiến đấu và đại cảnh. Diễn biến truyện nằm ở [cốt truyện tổng thể](../DELUTOPIA_Cot_truyen_Tong_the.md), bảy đề cương cảnh Arc `0.2` trong `02_Kich_ban_hien_co/` và, để tra lịch sử, [đề cương viết lại bảy Arc](../../02_Kich_ban_hien_co/DELUTOPIA_De_cuong_viet_lai_0.1.md). Khi hai nơi lệch nhau về một cảnh cụ thể, theo đề cương mới nhất, rồi báo để sửa ở đây. Số phiên bản ở đầu mỗi tập là của riêng tập ấy; cả bộ là `0.4.1`.
 
 ---
 
@@ -31,8 +31,8 @@ Cuối mỗi mục có một dòng *Nguồn*, cho biết phần nào chắc tớ
 | **Khóa** (K) | Bất biến trong [quy chuẩn dự án](../../AGENTS.md) và [bản canon tóm tắt](../UTOPIA_Canon_Tom_tat.md). | Không. |
 | **Duyệt 1.2** (D) | Các bản vá nhân vật đã được tác giả duyệt, gồm tên và vai trò của 16 nhân vật mở rộng. | Chỉ khi tác giả đổi ý hoặc có bản gốc. |
 | **Duyệt 29-12-2026** | Các quyết định cốt truyện, dân số, Bên Ngoài, tuổi cấy `Seed` và đời sống trong [bản canon tóm tắt](../UTOPIA_Canon_Tom_tat.md). | Như trên. |
-| **Duyệt 30-12-2026** | Bản chất `UTOPIA Core`, hướng mở rộng xã hội ảo `ELYSIUM` (tên tạm), ba ngưỡng đồng thuận và định hướng quy mô thế giới–chiến đấu trong [tài liệu bàn giao](../DELUTOPIA_Ban_giao_Antigravity.md). | Như trên. |
-| **Đề xuất 0.1** (X) | Chi tiết mở rộng để dựng cảnh, cơ chế thử nghiệm, Tập 6–7, lộ trình mở rộng `ELYSIUM` và biến thể *Thiên đường chưa hoàn tất*. | Được, khi cảnh hoặc thử nghiệm cần. |
+| **Duyệt 30-12-2026** | Bản chất `UTOPIA Core`, hướng mở rộng xã hội ảo `ELYSIUM`, ba ngưỡng đồng thuận và định hướng quy mô thế giới–chiến đấu trong [tài liệu bàn giao, nay là bản lịch sử](../DELUTOPIA_Ban_giao_Antigravity.md). | Như trên. |
+| **Đề xuất 0.1** (X) | Chi tiết mở rộng để dựng cảnh, cơ chế thử nghiệm, Tập 6–7, lộ trình mở rộng `ELYSIUM` và chi tiết cảnh, thông số của biến thể *Thiên đường chưa hoàn tất*. | Được, khi cảnh hoặc thử nghiệm cần. |
 
 Trong các hồ sơ cũ, `[CANON ĐÃ KHÓA]`, `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`, `[WB-0.1 MỞ RỘNG]` và `[ĐỀ XUẤT 0.1]` tương ứng với các mức trên.
 
@@ -46,7 +46,7 @@ Bốn bản gốc vẫn còn thiếu, liệt kê trong [PROJECT_PROGRESS](../../
 |---|---|---|
 | **Biên kịch** | Tập 5 mục 2–3, Tập 2 mục 4.3–5, rồi Tập 1 mục 4 | Cho Core lên tiếng quá sớm hoặc gán ác ý cho nó. Đọc tên biến trong thoại. Đánh đồng ba ngưỡng đồng thuận của `ELYSIUM`. |
 | **Level designer** | Tập 3 mục 1–2, Tập 7 mục 2–3, rồi Tập 2 mục 3 | Rau mọc trong 72 giờ. Trạm `DREAM` thiếu đồng hồ, dây, ống làm mát hoặc cần gạt. Dựng cỗ máy đáng sợ mà quên cảnh nó cứu người. |
-| **Combat, hệ thống** | Tập 6, Tập 7 mục 1, Tập 2 mục 8, rồi [Hệ thống Chiến đấu 0.1](../../02_Kich_ban_hien_co/DELUTOPIA_He_thong_Chien_dau_0.1.md) | Đưa Seraphine vào trận trước Arc IV. Cho bảo vệ tập đoàn dùng súng. Biến trận đấu thành một kịch bản bấm nút duy nhất. |
+| **Combat, hệ thống** | Tập 6, Tập 7 mục 1, Tập 2 mục 8, rồi [Hệ thống Chiến đấu 0.2](../../02_Kich_ban_hien_co/DELUTOPIA_He_thong_Chien_dau_0.2.md) | Đưa Seraphine vào trận trước Arc IV. Cho bảo vệ tập đoàn dùng súng. Biến trận đấu thành một kịch bản bấm nút duy nhất. |
 | **Mỹ thuật, âm thanh** | Tập 5 mục 3.3 và 5, Tập 3 mục 2, Tập 7 mục 3 | Thay máy ghi âm của Dr. Voss bằng một bức ảnh. Vẽ UTOPIA trên mặt đất quá tăm tối khiến người chơi không muốn sống ở đó. |
 
 ---
@@ -61,7 +61,7 @@ Bốn bản gốc vẫn còn thiếu, liệt kê trong [PROJECT_PROGRESS](../../
 | Sao không tắt Core đi? | Cắt nguồn cần `6/6`. Đóng trạm chỉ cần `4/6` nhưng không ai gạt nổi hàng nghìn cầu dao. | Tập 2, mục 6.2 |
 | `ELYSIUM` có thay đổi giới hạn `DREAM` không? | Không. Vẫn cần trạm nối dây, điện, làm mát và không dùng `Seed` chuyển ý thức. Bỏ thân xác không có đường về cơ thể cũ. | Tập 2, mục 5 |
 | Khác biệt giữa Dr. Voss và cư dân `ELYSIUM`? | Cơ thể Dr. Voss còn được giữ trong buồng bảo tồn hôn mê nên ông có thể cắt liên kết để tỉnh lại. Cư dân định cư vĩnh viễn tại `ELYSIUM` từ bỏ hẳn thân xác. | Tập 2, mục 4.1 và 5.3 |
-| Có kết thúc thứ tư không? | Không. *Thiên đường chưa hoàn tất* là biến thể thử nghiệm `[ĐỀ XUẤT 0.1]` trong phạm vi Ending III. | Tập 2, mục 5.4 |
+| Có kết thúc thứ tư không? | Không. *Thiên đường chưa hoàn tất* (IIIb) là biến thể trong Ending III. Điều kiện mở đã khóa 30-12-2026; số liệu và chi tiết cảnh vẫn là `[ĐỀ XUẤT 0.1]`. | Tập 2, mục 5.4 |
 | Có ai được phủ quyết không? | Không. Người ta chỉ giữ lại phiếu hoặc từ chối trong quyền của mình. | Tập 4, mục 1 |
 | Đồ `UTOPIA`, `Ngoại tuyến`, `Tiền chiến` khác nhau ở đâu? | Mạnh và phụ thuộc quyền truy cập · tự chủ nhưng nặng và cần bảo trì · xuyên giáp mạnh nhưng dễ quá nhiệt và hiếm phụ tùng. | Tập 6, mục 3 |
 | Số phận Rin và Seraphine? | Tra bảng, đừng nhớ. | [Hồ sơ 05](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md) và [hồ sơ 02](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/02_Ho_so_Orin_Seraphine.md) |

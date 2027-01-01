@@ -276,7 +276,7 @@
 
 ### D03 — “Người được cứu không phải bằng chứng của ta” · Hành lang sáng sớm
 - **Mục đích:** Để người chơi đi lại chính con đường đêm qua dưới ánh sáng ban ngày, chạm vào từng đồ vật thể hiện hậu quả thật và quay lại gặp hai mẹ con Khu 7.
-- **Diễn biến — Hành lang sau cao trào:** Trời hửng sáng. Hành lang `C03` không còn rào chắn; tấm khiên xung chấn dựng gọn sát tường. Nếu **Ysen Hale** đã tự hạ khiên mở cửa, anh đang đứng giữ lối cho xe đẩy đi qua — và vẫn thẳng thắn từ chối ký vào đơn ủng hộ công bố chuẩn mở rộng. Nếu anh bị khống chế cưỡng bức, một đồng nghiệp khác đứng thay ca. Ở quầy tiếp nhận, người mang thiết bị đời cũ từ `A04` vẫn lặng lẽ tới rút số khám như mọi tuần.
+- **Diễn biến — Hành lang sau cao trào:** Trời hửng sáng. Hành lang `C03` không còn rào chắn; tấm khiên xung chấn dựng gọn sát tường. Nếu **Ysen Hale** đã tự hạ khiên mở cửa, anh đang đứng giữ lối cho xe đẩy đi qua — và vẫn thẳng thắn từ chối ký vào đơn ủng hộ công bố chuẩn mở rộng. Nếu anh bị khống chế cưỡng bức, một đồng nghiệp khác đứng thay ca. Nếu Nia đã phải đi lối khẩn cấp, Ysen vẫn đứng ở cánh cửa anh không mở, khiên dựng bên chân; anh nhìn chiếc xe đẩy trống đi qua mà không hỏi ca mổ ra sao. Ở quầy tiếp nhận, người mang thiết bị đời cũ từ `A04` vẫn lặng lẽ tới rút số khám như mọi tuần.
 
 | Kết quả `D02` (`NIA_STATUS`) | Vật người chơi chạm vào | Cảnh & Phản ứng cụ thể |
 |---|---|---|
@@ -303,7 +303,7 @@
 | ID | Tên nhiệm vụ | Nội dung chơi | Hậu quả lâu dài |
 |---|---|---|---|
 | **V-S01** | **Vật tư có người chịu trách nhiệm** | Cùng Orin (hoặc tổ kỹ thuật) nhận phụ tùng, tìm người hiệu chuẩn và chọn tuyến giữ vô trùng qua rìa Khu Mô Bỏ Ngỏ | Tăng `MEDICAL_REDUNDANCY`; mở tuyến phụ tùng độc lập của Orin cho về sau |
-| **V-S02** | **Sổ theo dõi không bỏ tên** | Truy hồ sơ bệnh nhân bỏ tái khám vì nợ; lấy lời chứng tự nguyện mà không ép công khai danh tính | Nâng `CLINICAL_EVIDENCE` lên *Bền vững*, tạo thế tranh luận công bằng với Selene |
+| **V-S02** | **Sổ theo dõi không bỏ tên** | Truy hồ sơ bệnh nhân bỏ tái khám vì nợ; lấy lời chứng tự nguyện mà không ép công khai danh tính. Trong chồng sổ chuyển viện cũ có một ca Đêm 47 mang mã `47-19`: giờ rời Trạm y tế phụ số 4 và giờ tới bệnh viện lệch mười bảy phút so với đường chạy thẳng, không ai ghi lý do. Lyra xin bản sao có dấu kiểm toán, chưa hỏi Kael | Nâng `CLINICAL_EVIDENCE` lên *Bền vững*, tạo thế tranh luận công bằng với Selene |
 | **V-S03** | **Quyền nói không** | Dựng ba quầy tư vấn riêng cho ba nhóm lập trường bệnh nhân ở `A04` và lập biên bản giám sát thử nghiệm | Nâng `PATIENT_OVERSIGHT` lên *Bền vững*; tạo đầu mối dân sự cho `LABORA` |
 | **V-S04** | **Một lá thư về trường** | Giúp Nia viết và gửi thư về lớp ở Khu 7 mà không cho ai dùng hồ sơ em làm áp phích tuyên truyền | Cảnh đời thường; mở chi tiết lá thư ở `D03` và bức vẽ sân sau có nét bút bạn bè ở Arc III `P03` nếu Nia ổn định (không cộng điểm cứu mạng cơ học) |
 
@@ -363,7 +363,7 @@ Thang chuẩn bị gồm ***Thiếu / Đủ cục bộ / Bền vững*** (áp d�
 | Mất khả năng duy trì sự sống, **cả hai cảnh báo (`C01` & `D02`) đã hiện** và người chơi chủ động bỏ qua cơ hội cứu hộ cuối sau khi xác nhận lần hai | **Thiếu** | **Không qua khỏi** *(khóa bỏ mọi cảnh gặp Nia về sau; không hạ tầng nào đảo ngược được)* |
 
 - **Luật bảo vệ chống lỗi logic:** Nếu đầu vào chưa xác định, giữ cảnh điều phối và mở lại đường cứu hộ — không bao giờ lấy dòng *Không qua khỏi* làm mặc định. Nguồn vận chuyển tạm ở `C04` chỉ đủ đưa Nia qua hành lang; cứu hộ ở `D02` hoàn tất khi bộ thứ hai đến nơi, và **một khi bàn giao thành công, khóa vĩnh viễn nhánh tử vong**.
-- **Foldback sang Arc II (`LABORA`):** Sau `D03`, chỉ giữ lại đúng 3 biến trường tồn (`MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`) và cờ số phận `NIA_STATUS`. Bốn biến điều tra–giám sát gập vào tình trạng bệnh viện; `NIA_CARE` khép lại tại `D02`; tình trạng rò rỉ của Edda lưu dưới dạng sự kiện `B06–C05` cho Arc II và IV.
+- **Foldback sang Arc II (`LABORA`):** Sau `D03`, chỉ giữ lại đúng 3 biến trường tồn (`MEDICAL_REDUNDANCY`, `CIVIL_MANDATE`, `RIN_RECORD`) và cờ số phận `NIA_STATUS`. Bốn biến điều tra–giám sát gập vào tình trạng bệnh viện; `NIA_CARE` khép lại tại `D02`; tình trạng rò rỉ của Edda lưu dưới dạng sự kiện `B06–C05` cho Arc II và IV. Bản sao sổ chuyển viện `47-19` *(chỉ có khi `CLINICAL_EVIDENCE` đạt Bền vững)* lưu dưới dạng sự kiện `V-S02` cho Arc V.
 
 ### 5.3. Sáu đường thử trên giấy (bảo toàn 100% từ bản `0.1`)
 1. **Bỏ cả ba tuyến chuẩn bị và bốn việc phụ:** `B01` lưu nguồn, `B06` giữ hồ sơ, `C01` thử đúng đời van → giữ máy và đối chiếu lệnh ở `C04` để Ysen mở cửa. Đường A chỉ nhận đăng ký nếu thiếu giám sát; ca mổ vẫn có thể ổn định nhờ tuyến thường VITA.
