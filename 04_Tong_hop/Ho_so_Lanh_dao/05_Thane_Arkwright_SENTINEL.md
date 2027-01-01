@@ -70,7 +70,7 @@ Năm 10 tuổi (`Năm -4`, cuối Chiến tranh Tài nguyên), Thane chứng ki�
 
 | Đối tượng | Mối quan hệ & Động lực thực tế |
 |---|---|
-| **Dr. Selene Vey (`VITA`)** | Đồng minh lạnh nhạt — đề nghị đưa đặc nhiệm vào `VITA` ở Arc I khi có rò rỉ firmware nhưng bị Selene từ chối (giao **Ysen Hale** phong tỏa nội bộ phi sát thương). |
+| **Dr. Selene Vey (`VITA`)** | Đồng minh lạnh nhạt — đề nghị đưa đặc nhiệm vào `VITA` ở Arc I khi có rò rỉ firmware nhưng bị Selene từ chối (bà để bảo vệ nội bộ giữ máy; **Ysen Hale** tự hiểu thành phong tỏa kín). |
 | **Garrick Sol (`LABORA`)** | Đưa tối hậu thư `4/6` 48 giờ với hàng rào đèn đỏ hệt Đêm 47 ngoài cổng `LABORA` ở Arc II; bị Garrick cảnh báo rút tổ điện lạnh nếu dùi cui bước qua cổng. |
 | **Mara Quell (`DOMUS`)** | Cùng Darius bỏ phiếu chống đề nghị mở kho Khu 7 của Selene ở Arc III vì sợ dòng người tị nạn gây bạo loạn. Đề nghị dừng ở ba phiếu thuận khi Mara để trống ghế. |
 | **Darius Dune (`AURUM`)** | Cộng sinh giữ **con tin chéo**: Darius tài trợ ngân sách & quỹ đen `Lệnh 7`; Thane giữ hồ sơ thao túng biên độ nợ của Darius và bảo vệ vòng ngoài máy chủ `AURUM`. |
@@ -83,7 +83,7 @@ Năm 10 tuổi (`Năm -4`, cuối Chiến tranh Tài nguyên), Thane chứng ki�
 
 - **Arc I–IV (Can thiệp chéo):** Đề nghị đưa đặc nhiệm ở `VITA` (Arc I); tối hậu thư `4/6` 48 giờ ở `LABORA` (Arc II); bỏ phiếu chống mở kho Khu 7 ở `DOMUS` (Arc III); bảo vệ vòng ngoài máy chủ & bị lộ quỹ đen Lệnh 7 ở `AURUM` (Arc IV) `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc V (`SENTINEL` — Xét xử / Phán quyết):**
-  - Boss trực diện 3 pha tại Sảnh Điều phối cũ (không dùng drone vô hồn làm lá chắn). Pha 2: **Draxen Mael** cắt quyền phòng kính tấn công hành lang nhằm thủ tiêu **Rin Ahn** và bảng 47 hồ sơ; nếu `SENTINEL_REFORM` ≥ *Đủ cục bộ*, **Vela Korr** phá khóa vào trợ chiến.
+  - Boss trực diện 3 pha tại Sảnh Điều phối cũ (không dùng drone vô hồn làm lá chắn). Pha 2: **Draxen Mael** cắt quyền phòng kính tấn công hành lang nhằm thủ tiêu **Rin Ahn** và bảng 47 hồ sơ; nếu `A05` đã chốt Vela mở được kho nội bộ, **Vela Korr** phá khóa vào trợ chiến.
   - Pha 3: Kael tuyên phán quyết (*Giết / Không giết Thane*). *(Tra cứu đầy đủ **18 tổ hợp số phận Rin Ahn** và **3 trạng thái Thane — Giữ lời / Trung lập rút lui / Phản bội ở Arc VII** tại [05_Boss_Cam_xuc_va_Bieu_hien_Bien.md §1.5](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md); không mặc định Rin tử vong vì Thane bị giết và không mặc định Thane phản bội vì được tha.)*
 - **Chuyển giao Arc V → VI (Đối chất Hồ sơ Voss):** Lyra ghép nhật ký mở tệp trong kho bản cứng (**độ trễ 14 phút `03:58 → 04:12`**) với bản gốc trong két của Thane (chân trang *3/4*). Câu thoại lộ hiểu nhầm của Thane về tù nhân chuyển sang `MNEMOS` đẩy nhóm (kể cả khi rạn nứt sâu, do ràng buộc thực dụng bắt buộc) bước sang Arc VI `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.
 - **Arc VII (Ghế bản lề số 5 của `6/6`):** Thane ký khi còn tại vị, có thể ép điều khoản cứng nếu phản bội. Khi ông rút lui hoặc chết, chỉ người kế nhiệm được xác thực mới ký được. Vela Korr trợ chiến chưa đủ để nhận ghế. Nếu giết Thane khi `SENTINEL_REFORM` *Thiếu*, Phe Cực đoan chặn chuyển giao và **ghế số 5 khóa chặt khả năng đạt `6/6`**. Lo hỗn loạn vũ trang ở *Ending I* (nhất là khi `CIVIL_MANDATE` *Thiếu* để **Edda Vorn** tranh đoạt); phản đối *Ending III* khi hiểu rõ `Core` thay thế trật tự con người `[ĐỀ XUẤT 1.2 — ĐÃ DUYỆT VÁ]`.

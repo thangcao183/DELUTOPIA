@@ -34,7 +34,7 @@ Hiến chương để lại ba thứ còn dùng tới hôm nay:
 
 - **Ba ngưỡng phiếu.** `4/6` cho vận hành, `5/6` cho quyền truy cập dữ liệu, `6/6` cho mục tiêu và kiến trúc của Core.
 - **Người dự khuyết.** Mỗi ghế đăng ký sẵn một Phó Chủ tịch giữ mã kế nhiệm, để cái chết của một CEO không thành cuộc chiến mới.
-- **Ban Hạ tầng Chung.** Điện trục, làm mát và cáp thuộc về cả sáu, để không ai một mình tắt được thành phố.
+- **Ban Hạ tầng Chung.** Điện trục, làm mát và cáp là tài sản chung, giao bốn tập đoàn cùng giữ, để không ai một mình tắt được thành phố.
 
 *Nguồn. Khóa: chiến tranh mười hai năm, Hiệp ước, ba ngưỡng phiếu. Duyệt 1.2: Mara và Tessa, người dự khuyết, Ban Hạ tầng Chung. Đề xuất 0.1: hậu quả của chiến tranh trong đời sống.*
 
@@ -135,7 +135,7 @@ Năm +43, Kael, 25 tuổi, được giao điều tra. Anh đọc hết ba trang,
 
 ## 4. Lịch của chiến dịch
 
-Từ `P01` tới cao trào Arc VII là khoảng 3,5–5 tháng, cộng dồn được 101–157 ngày. Mỗi Arc chỉ dài vài ngày. Phần lớn thời gian nằm ở những khoảng nghỉ, để vết mổ kịp lành, linh kiện kịp chậm và rau kịp mọc.
+Từ `P01` tới cao trào Arc VII là khoảng 3,5–5 tháng, cộng dồn được 107–159 ngày. Mỗi Arc chỉ dài vài ngày. Phần lớn thời gian nằm ở những khoảng nghỉ, để vết mổ kịp lành, linh kiện kịp chậm và rau kịp mọc.
 
 ### 4.1. Bảng lịch
 
@@ -150,9 +150,9 @@ Từ `P01` tới cao trào Arc VII là khoảng 3,5–5 tháng, cộng dồn đ�
 | *Nghỉ* | **2–3 tuần** | Tiệm Marcus bị ngưng thanh toán. | Tổng từ Arc I tới đây khoảng 3–4 tháng. |
 | **Arc IV · AURUM** | **9 ngày** *(gồm 72 giờ hậu quả thanh khoản ở Hồi D)* | Sora Lin, Corvus Bell, sáu giờ của Darius, Sổ cái Ẩn, buồng `DREAM` lậu, Mảnh 2. Seraphine chiến đấu cùng nhóm. | `CLEARING_BRIDGE`, số phận Seraphine, sổ bìa xám |
 | *Nghỉ* | **1–2 tuần** | Mạng đối ứng chạy thử. Rau Khu 7 bắt đầu xanh. | Thiết bị đối soát, nếu Seraphine vắng. |
-| **Arc V · SENTINEL** | 4–6 ngày | Phiên xử hai chữ ký. Vela và Draxen. Nhật ký mười bốn phút và bản gốc trong két. Kael đưa hồ sơ cho Lyra. | `SENTINEL_REFORM`, số phận Rin và Thane |
+| **Arc V · SENTINEL** | 5–6 ngày | Phiên xử hai chữ ký. Vela và Draxen. Nhật ký mười bốn phút và bản gốc trong két. Kael đưa hồ sơ cho Lyra. | `SENTINEL_REFORM`, số phận Rin và Thane |
 | *Nghỉ* | **3–7 ngày** | Không ai nói nhiều. | Hồ sơ được công bố hay giữ kín. |
-| **Arc VI · MNEMOS** | 3–5 ngày | Solen Vane, trang 4, Dr. Voss, Core lần đầu ra tay. | `DREAM_SAFEGUARD`, `LYRA_BOUNDARY_STANCE` |
+| **Arc VI · MNEMOS** | 4–5 ngày | Solen Vane, trang 4, Dr. Voss, Core lần đầu ra tay. | `DREAM_SAFEGUARD`, `LYRA_BOUNDARY_STANCE` |
 | *Nghỉ* | **2–5 ngày** | Hội đồng họp khẩn. Từng khu tự chuẩn bị. | Người chơi đi một vòng xem lại những nơi mình đã đổi. |
 | **Arc VII · Trung tâm** | 2–3 ngày | Hội đồng, Lyra trước Khóa Chống Nối Tầng, Core, ba kết thúc. | Hậu kỳ từ nhiều tháng tới nhiều năm |
 
@@ -170,7 +170,7 @@ Khoảng nghỉ Arc IV–VII có thể xê dịch khi viết đề cương. Tổ
 
 Trong nhánh em chưa tới lớp được, cảnh Kael sửa tủ ở Arc III chuyển sang tủ hồ sơ trạm xá Khu 7, và anh đặt lại hộp bút sáp lên kệ.
 
-Xem [đề cương Arc I](../../02_Kich_ban_hien_co/UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md) và [bảng `NIA_CARE`, mục A5](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md).
+Xem [đề cương Arc I](../../02_Kich_ban_hien_co/DELUTOPIA_Arc_I_VITA_Scene_Outline_0.2.md) và [bảng `NIA_CARE`, mục A5](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/05_Boss_Cam_xuc_va_Bieu_hien_Bien.md).
 
 *Nguồn mục 4. Duyệt 1.2: lịch bốn khoảng nghỉ đầu, các biến, lộ trình Hồ sơ Voss. Đề xuất 0.1: nhịp các khoảng nghỉ, cảnh thay thế ở trạm xá.*
 

@@ -55,8 +55,8 @@ Bảng dưới đây đối chiếu 7 vấn đề nghiêm trọng, 9 rủi ro tr
 
 | Arc / Tuyến | Nhân vật | Vai trò đã đồng bộ | Tệp nguồn |
 |---|---|---|---|
-| **Arc I (`VITA`)** | **Ysen Hale** · **Aris Thorne** | Đội trưởng bảo vệ VITA, đối thủ trực tiếp ở bệnh viện · Bác sĩ phụ trách ca ghép cho Nia. | `05`, [Arc I](../UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md) |
-| **Arc I (`VITA`)** | **Elin Senn** · **Dr. Ivo Park** | Người giám hộ của Nia, xác nhận phương án điều trị cùng Thorne · Bác sĩ độc lập đánh giá thử nghiệm bảo trì. | [Arc I](../UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md), P04, B04 và D02 |
+| **Arc I (`VITA`)** | **Ysen Hale** · **Aris Thorne** | Đội trưởng bảo vệ VITA, đối thủ trực tiếp ở bệnh viện · Bác sĩ phụ trách ca ghép cho Nia. | `05`, [Arc I](../DELUTOPIA_Arc_I_VITA_Scene_Outline_0.2.md) |
+| **Arc I (`VITA`)** | **Elin Senn** · **Dr. Ivo Park** | Người giám hộ của Nia, xác nhận phương án điều trị cùng Thorne · Bác sĩ độc lập đánh giá thử nghiệm bảo trì. | [Arc I](../DELUTOPIA_Arc_I_VITA_Scene_Outline_0.2.md), P04, B04 và D02 |
 | **Arc II (`LABORA`)** | **Taro Vance** · **Dren Kolar** · **Kors Venn** | Nạn nhân Đấu Trường đối chất đời thường không tha thứ (`02`, giữ tách biệt với boss) · Đại diện thợ trẻ nhận bàn giao đình công rồi thất bại (`02`) · Tổ trưởng ca ép Phân xưởng 4, Boss cảm xúc Arc II (`05`). | `02`, `05` |
 | **Arc III (`DOMUS`)** | **Bram Tallow** · **Tessa Quell** | Thủ lĩnh dân phòng Khu 9, Boss sinh tồn đếm ngược nhiệt độ kho lạnh (`05`, đổi từ `Maren Tallow` tách âm `Mara`) · Em gái 14t quá cố của Mara Quell ở Năm -4 (`04`). | `04`, `05` *(đồng bộ `01`, `03`)* |
 | **Arc IV (`AURUM`)** | **Milo Krenn** · **Sora Lin** · **Corvus Bell** | Đồng nghiệp quá cố bị Seraphine báo cáo kỷ luật (`02`) · Chủ xưởng sửa máy lạnh nhỏ bị bản vá `CAP-V2.4-CROSS` khóa tài khoản mà không biết tác giả (`02`, `03`) · Trưởng đội cưỡng chế thanh khoản gánh bảo lãnh 18 hộ, Boss đấu trí 3 Trụ Thanh toán (`05`). | `02`, `03`, `05` |
@@ -78,5 +78,5 @@ Ghi mọi khác biệt vào [tiến độ dự án](../../PROJECT_PROGRESS.md) �
 
 ## 4. Đối chiếu khi cập nhật
 
-- [Đề cương Arc I](../UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md) và [đề cương Arc II](../UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md) nối sang [Arc III — DOMUS](../UTOPIA_Arc_III_DOMUS_Scene_Outline_0.1.md). [Đêm 47](../UTOPIA_Dem_47_Ban_luu_canh.md) lưu diễn biến và lời thoại trọng tâm.
+- [Đề cương Arc I](../DELUTOPIA_Arc_I_VITA_Scene_Outline_0.2.md) và [đề cương Arc II](../DELUTOPIA_Arc_II_LABORA_Scene_Outline_0.2.md) nối sang [Arc III — DOMUS](../DELUTOPIA_Arc_III_DOMUS_Scene_Outline_0.2.md). [Đêm 47](../UTOPIA_Dem_47_Ban_luu_canh.md) lưu diễn biến và lời thoại trọng tâm.
 - Đối chiếu [World Bible](../../04_Tong_hop/World_Bible/00_INDEX_UTOPIA_World_Bible.md) và chạy `python3 tools/check_utopia.py` từ thư mục gốc. Rà thủ công các điều kiện phụ của từng nhánh.

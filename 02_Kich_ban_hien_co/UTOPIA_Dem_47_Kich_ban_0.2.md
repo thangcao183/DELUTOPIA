@@ -356,4 +356,4 @@ Tốt. Vì tôi sẽ không làm vậy.
 
 ---
 
-**Ghi chú triển khai:** Đêm 47 là quá khứ bất biến; không nhánh chơi nào đảo ngược được chữ ký `47/47` lúc `21:08`. Khi triển khai Scene Script Arc I, Cảnh 08 có thể giữ nguyên làm vòng khép hồi tưởng hoặc đồng bộ trực tiếp vào cảnh `B02` của [UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md](./UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md).
+**Ghi chú triển khai:** Đêm 47 là quá khứ bất biến; không nhánh chơi nào đảo ngược được chữ ký `47/47` lúc `21:08`. Khi triển khai Scene Script Arc I, Cảnh 08 có thể giữ nguyên làm vòng khép hồi tưởng hoặc đồng bộ trực tiếp vào cảnh `B02` của [DELUTOPIA_Arc_I_VITA_Scene_Outline_0.2.md](./DELUTOPIA_Arc_I_VITA_Scene_Outline_0.2.md).

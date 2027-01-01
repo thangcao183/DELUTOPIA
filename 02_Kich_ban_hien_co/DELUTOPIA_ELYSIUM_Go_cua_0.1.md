@@ -2,7 +2,7 @@
 
 **Trạng thái** · [ĐỀ XUẤT 0.1] · Hậu kỳ III · ELYSIUM · Đoạn thử văn phong
 
-Ngày đầu tiên có lại hai bàn tay, mẹ tôi ngồi nhặt sạn trong gạo.
+Ngày đầu tiên tự ngồi dậy được, mẹ tôi đòi nhặt sạn trong gạo.
 
 Tôi mang cho bà cái đĩa men xanh. Bà đặt nó bên phải rá gạo, đúng chỗ tôi vẫn đặt nó hồi còn nhặt hộ bà. Chốc chốc lại nghe một tiếng *keng*.
 
@@ -36,7 +36,7 @@ Tôi dùng hết phút ấy để tháo cái đinh. Tôi sợ người dọn ph�
 
 ***
 
-Sang tháng thứ ba, mẹ muốn cho tôi biết cái tay mới sờ vào nước vo gạo thì thấy thế nào.
+Sang tháng thứ ba, mẹ muốn cho tôi biết bàn tay ở bên này sờ vào nước vo gạo thì thấy thế nào.
 
 Một ô nhỏ hiện lên trên mặt bàn. Tôi đọc kỹ. Chỉ hai bàn tay, đến khi nhấc khỏi chậu.
 

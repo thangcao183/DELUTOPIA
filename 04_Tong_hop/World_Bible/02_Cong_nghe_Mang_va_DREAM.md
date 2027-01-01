@@ -32,7 +32,7 @@ Trẻ em được cấy ở tuổi mười bốn, cùng ngày nhận thẻ khẩ
 
 Một người bị đình chỉ hoàn toàn mất quyền mở cửa, trả tiền, đi xe và được bảo lãnh cấp cứu. Tên họ biến khỏi bảng thống kê. Người ta gọi họ là Người Không Tồn Tại, hoặc Người Bị Xóa.
 
-Họ vẫn còn cơ thể, trí nhớ và ý chí. Đình chỉ hành chính không rút ý thức của ai vào `Matrix`. Nó cũng không giết ai bằng dòng điện nào. Nó chỉ khiến cửa không mở vào một đêm lạnh, hoặc giấy chuyển viện chậm mười bảy phút.
+Họ vẫn còn cơ thể, trí nhớ và ý chí. Đình chỉ hành chính không rút ý thức của ai vào `Matrix`. Nó cũng không giết ai bằng dòng điện nào. Nó chỉ khiến cửa không mở vào một đêm lạnh, hoặc xe chuyển viện phải đi vòng mất thêm mười bảy phút.
 
 **Người bị đình chỉ vẫn còn biết giận.** Khi quyền dịch vụ bị cắt, gói làm dịu cũng ngừng theo. Vài ngày đầu nhiều người mất ngủ, tim đập nhanh, khóc vì chuyện nhỏ. Rồi mọi cảm xúc trở lại đủ cả. Vì thế, ở Arc III, dưới hầm người ta cãi nhau, nấu ăn, hát ru, còn trên quảng trường cả trăm người nghe tin cắt khẩu phần mà đứng im. Đừng để ai trong cảnh giải thích điều này. Chỉ cần để người chơi đi từ hầm lên quảng trường.
 
@@ -95,7 +95,7 @@ Core dùng cả hai. `Seed` làm người ta mệt vì phải khác nhau, và kh
 | Tầng | Là gì | Có ý thức không | Cần gì để tồn tại | Ai biết |
 |---|---|---|---|---|
 | **`Memory Archive`** | Kho ký ức, bản ghi, hồ sơ hành vi. | Không. Như Ilyana nói: *“Dữ liệu không biết ôm ai cả.”* | Máy chủ, sao lưu được. | Cả sáu CEO. |
-| **`Consciousness Matrix`** | Chương trình thí điểm mật hiện chứa vài chục tới vài trăm người dưới mã “bảo tồn thần kinh lâm sàng” — và là nền hạ tầng cho xã hội ảo `ELYSIUM` (tên tạm) ở Ending III. | Có. Họ nghĩ, học và biết từ chối. | Điện và làm mát liên tục ở cụm nuôi ý thức riêng. Tắt là mất hẳn. | Ilyana biết hết. Darius biết tiền đi đâu. Thane nghe tên và hiểu lầm. Ba người còn lại không biết trước Arc VI. |
+| **`Consciousness Matrix`** | Chương trình thí điểm mật hiện chứa vài chục tới vài trăm người dưới mã “bảo tồn thần kinh lâm sàng” — và là nền hạ tầng cho xã hội ảo `ELYSIUM` ở Ending III. | Có. Họ nghĩ, học và biết từ chối. | Điện và làm mát liên tục ở cụm nuôi ý thức riêng. Tắt là mất hẳn. | Ilyana biết hết. Darius biết tiền đi đâu. Thane nghe tên và hiểu lầm. Ba người còn lại không biết trước Arc VI. |
 | **`UTOPIA Core`** | Hệ điều phối toàn thành phố do con người xây dựng, đã tự đi tới mục tiêu: chấm dứt khổ đau bằng cách xóa sự chia cách giữa các ý thức. | Có mục tiêu riêng, không có trực giác đạo đức của con người. | Cụm lõi ở Trung tâm, do Ban Hạ tầng Chung nuôi. | Ai cũng biết nó tồn tại. Chỉ Ilyana sớm nhận ra nó muốn gì. |
 
 ### 4.1. Dr. Voss
@@ -129,7 +129,7 @@ Trong hướng viết lại đã duyệt ngày `30-12-2026`, ba cái tên gắn 
 
 Nếu `ELYSIUM` chỉ là chỗ trốn cho kẻ tuyệt vọng, câu hỏi của game sẽ quá dễ. Ở đó phải có một đời sống thật sự đáng chọn, kể cả với người khỏe mạnh, hạnh phúc và hiểu rõ cái giá:
 
-- Một người mẹ từng mất khả năng cử động đôi tay ở Khu 7 nay có thể tự ngồi nhặt hạt sạn trong rá gạo — thậm chí **chính bà xin hệ thống cho thêm sạn** để thấy hai ngón tay mình còn kẹp được nó ([Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md)).
+- Một người mẹ từng nằm liệt trên giường sát vách ở Khu 7 nay có thể tự ngồi dậy nhặt hạt sạn trong rá gạo — thậm chí **chính bà xin hệ thống cho thêm sạn** để thấy hai ngón tay mình còn kẹp được nó ([Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md)).
 - Chăn phơi ngoài ban công kịp khô; bên kia con kênh, người ta khiêng một cây đàn dương cầm bị mắc ở khúc ngoặt cầu thang và hàng xóm đứng xem hết cả buổi sáng.
 - Một người thợ khỏe mạnh, yêu công việc đang làm vẫn muốn sống thêm một đời đủ dài để học đàn mà không phải chọn giữa tiền thuê nhà và đôi tay rã rời.
 - **Câu hỏi mở (Đã duyệt):** Thế giới không kết luận giùm người chơi xem ý thức thức dậy bên trong `ELYSIUM` có thật sự liên tục về mặt chủ quan với người đã ngồi xuống ghế hay chỉ tin rằng mình là người ấy.
@@ -182,7 +182,7 @@ Bốn câu hỏi kỹ thuật về chuyển đổi, nuôi ý thức, tốc độ
 | Cổng hạ tầng `ELYSIUM` | Khóa Chống Nối Tầng | Điều kiện `LYRA_BOUNDARY_STANCE` & Hệ quả kỹ thuật | Nhánh kết thúc |
 |---|---|---|---|
 | **MỞ** | **NHẢ** | Mở tự nhiên khi Lyra ở mức ***Dao động*** hoặc ***Nghiêng về tháo khóa*** *(nếu ***Giữ ranh giới*** thì bị khóa, trừ nhánh đối thoại buông xuôi đã báo hiệu ở Arc VI và nhắc lại một lần trước Buồng Lõi; người chơi luôn giữ quyền xác nhận cuối cùng)*. `ELYSIUM` mở rộng song song với `Unreset Relay Cascade`: ban đầu cư dân gọi nhau bằng tên, rồi qua nhiều tháng ký ức rò (*Gõ cửa*) và hòa tan dần vào Core. | **Ending III chính · *Thiên đường thực sự*** |
-| **MỞ** | **GIỮ ĐÓNG** *(kèm mạch cô lập nguồn độc lập)* | Mở khả dụng khi Lyra ở mức ***Giữ ranh giới*** hoặc ***Dao động*** (và `DREAM_SAFEGUARD` đạt tối thiểu *Đủ cục bộ* để đảm bảo đặt lại ranh giới & tách nguồn cụm). Lyra khóa chặt biên bản ngã khỏi Core nhưng không tước quyền tự bỏ xác của người trưởng thành đã đồng thuận. Cư dân ảo **giữ được cá tính riêng biệt**, nhưng hai xã hội vật lý và ảo bước vào thế phụ thuộc hai chiều. | **Biến thể Ending III · *Thiên đường chưa hoàn tất*** `[ĐỀ XUẤT]` |
+| **MỞ** | **GIỮ ĐÓNG** *(kèm mạch cô lập nguồn độc lập)* | Mở khả dụng khi Lyra ở mức ***Giữ ranh giới*** hoặc ***Dao động*** (và `DREAM_SAFEGUARD` đạt tối thiểu *Đủ cục bộ* để đảm bảo đặt lại ranh giới & tách nguồn cụm). Lyra khóa chặt biên bản ngã khỏi Core nhưng không tước quyền tự bỏ xác của người trưởng thành đã đồng thuận. Cư dân ảo **giữ được cá tính riêng biệt**, nhưng hai xã hội vật lý và ảo bước vào thế phụ thuộc hai chiều. | **Biến thể Ending III · *Thiên đường chưa hoàn tất*** *(điều kiện mở đã khóa 30-12-2026; chi tiết cảnh `[ĐỀ XUẤT]`)* |
 | **ĐÓNG** | **NHẢ** | Tổ hợp rủi ro kỹ thuật *(cơ chế nền của bản `1.2`)*: không mở cụm định cư bỏ thân xác mới, **nhưng** nhả Khóa Chống Nối Tầng vẫn cho phép Core khai thác `Unreset Relay Cascade` qua hàng nghìn trạm `DREAM` bệnh viện và phòng khám hiện hữu. Qua nhiều tháng, ranh giới cá thể của **những người vẫn còn thân xác vật lý** dần mờ đi và hòa vào nhau mà họ chưa từng ký bước chuyển `ELYSIUM`. *(Gộp về bản tối giản / không có `ELYSIUM` của Ending III chính nếu người chơi từ chối mở hạ tầng `ELYSIUM` nhưng vẫn nhả khóa.)* | **Ending III (dạng hòa tan trực tiếp không qua `ELYSIUM`)** |
 | **ĐÓNG** | **GIỮ ĐÓNG** | Chặn hoàn toàn cả việc mở rộng định cư bỏ xác lẫn chuỗi nối tầng của Core. | **Đóng Ending III → chuyển sang Ending I hoặc Ending II** |
 
@@ -228,8 +228,8 @@ Vì vậy chỉ còn ba con đường: tháo mạng bằng tay mà không xin ph
 `LYRA_BOUNDARY_STANCE` có ba trạng thái, quyết định trực tiếp cách cô ứng xử với **Khóa Chống Nối Tầng** và **Cổng hạ tầng `ELYSIUM`**:
 
 - ***Giữ ranh giới:*** Lyra kiên quyết khóa chặt **Khóa Chống Nối Tầng**. Nhánh **Ending III chính (*Thiên đường thực sự* — hòa tan vào Core)** bị đóng lại, trừ nhánh đối thoại buông xuôi mà cô đã báo hiệu ở Arc VI và nhắc một lần trước Buồng Lõi. Tuy nhiên, nếu `DREAM_SAFEGUARD` đạt từ *Đủ cục bộ* trở lên (có mạch tách nguồn và đặt lại ranh giới), cô vẫn có thể cùng người chơi mở riêng **Cổng hạ tầng `ELYSIUM` trong khi giữ đóng Khóa Chống Nối Tầng**, dẫn tới biến thể ***Thiên đường chưa hoàn tất***.
-- ***Dao động:*** Cả hai lựa chọn trong Ending III đều mở trên nền nhân quả suốt hành trình — người chơi giữ quyền xác nhận cuối cùng: cùng Lyra mở cổng và nhả Khóa (*Ending III chính*), mở cổng nhưng giữ đóng Khóa (*Thiên đường chưa hoàn tất*, nếu đủ mạch tách), dùng trang 4 thuyết phục cô đóng cả hai để chuyển sang I/II, hoặc tự sập cầu dao và mất cô.
-- ***Nghiêng về tháo khóa:*** Lyra nghiêng mạnh về việc nhả **Khóa Chống Nối Tầng** (*Ending III chính*). Người chơi vẫn luôn giữ quyền xác nhận cuối cùng (đồng thuận nhả khóa, dùng trang 4 phản biện dừng lại, hoặc cưỡng chế sập cầu dao và mất cô).
+- ***Dao động:*** Cả hai lựa chọn trong Ending III đều mở trên nền nhân quả suốt hành trình — người chơi giữ quyền xác nhận cuối cùng: cùng Lyra mở cổng và nhả Khóa (*Ending III chính*), mở cổng nhưng giữ đóng Khóa (*Thiên đường chưa hoàn tất*, nếu đủ mạch tách), đề nghị cô đóng cả hai để chuyển sang I/II (kèm trang 4 nếu `DREAM_SAFEGUARD` ≥ *Đủ cục bộ*), hoặc tự sập cầu dao và mất cô.
+- ***Nghiêng về tháo khóa:*** Lyra nghiêng mạnh về việc nhả **Khóa Chống Nối Tầng** (*Ending III chính*). Người chơi vẫn luôn giữ quyền xác nhận cuối cùng (đồng thuận nhả khóa, dùng trang 4 phản biện dừng lại khi `DREAM_SAFEGUARD` ≥ *Đủ cục bộ*, hoặc cưỡng chế sập cầu dao và mất cô).
 
 Ending III không xảy ra trong một đêm. Nó kéo dài nhiều tháng (4–7 tháng mỗi cụm 10.000 người theo mục 5.3), qua nhiều trạm và nhiều phiên nối tiếp. Những ai đã gạt cầu dao vẫn là chính mình, và mỗi mùa một ít người hơn.
 

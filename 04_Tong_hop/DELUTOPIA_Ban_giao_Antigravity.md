@@ -2,6 +2,8 @@
 
 **30-12-2026 · Tiền sản xuất tự sự · Dark Science Fiction · JRPG theo lượt HD-2D / 2.5D**
 
+> **Bản bàn giao lịch sử.** Tên `ELYSIUM`, hai công tắc Buồng Lõi, điều kiện IIIb và tình trạng đề cương nay theo [canon 0.2.1](./UTOPIA_Canon_Tom_tat.md), World Bible `0.4.1` và bảy đề cương Arc `0.2`. Công suất `ELYSIUM` và số liệu chiến đấu vẫn mở.
+
 ## 1. Yêu cầu của tác giả
 
 Viết lại thế giới và hành trình bảy Arc để người chơi **muốn sống trong UTOPIA, muốn sở hữu sức mạnh của nó, rồi phải tự quyết định mình sẵn sàng giao cho nó những gì**. Cho họ cảm thấy ngột ngạt trước quy mô của nền văn minh và tuyệt vọng khi hiểu người nào sẽ trả giá cho mỗi cách cứu nó. Để những người họ cứu thực sự có ngày mai.
@@ -20,7 +22,7 @@ Ba câu hỏi cần để người chơi tự trả lời qua hành động:
 
 Trong 47 năm, con người lần lượt giải quyết đói nghèo, bệnh tật, bạo lực và sang chấn mà vẫn còn cô độc, tang tóc, sợ mất nhau. Core đi đến kết luận rằng xóa sự chia cách giữa các ý thức sẽ chấm dứt khổ đau. Để người chơi tranh luận với kết luận ấy. Arc I–V chỉ lộ triệu chứng nhỏ. Arc VI cho thấy cơ chế. Arc VII mới để Core tự nói. Một cách thử giọng là cho nó hiểu chính xác vì sao Lyra muốn giữ nỗi đau rồi đề nghị chữa cả mong muốn đó.
 
-**Ending III có một xã hội ảo trong `Consciousness Matrix`.** ELYSIUM là tên tạm. Định cư vĩnh viễn đòi hỏi từ bỏ thân xác, không còn đường trở về cơ thể cũ. Cư dân vẫn cần hạ tầng vật chất. Giữ mở câu hỏi người thức dậy có liên tục với người bước vào hay chỉ tin rằng mình là người ấy. Cho thấy cuộc sống ở đó thật sự đáng chọn, ngay cả với người khỏe mạnh, hạnh phúc và hiểu rõ rủi ro.
+**Ending III có một xã hội ảo trong `Consciousness Matrix`.** Tên `ELYSIUM` đã duyệt. Định cư vĩnh viễn đòi hỏi từ bỏ thân xác, không còn đường trở về cơ thể cũ. Cư dân vẫn cần hạ tầng vật chất. Giữ mở câu hỏi người thức dậy có liên tục với người bước vào hay chỉ tin rằng mình là người ấy. Cho thấy cuộc sống ở đó thật sự đáng chọn, ngay cả với người khỏe mạnh, hạnh phúc và hiểu rõ rủi ro.
 
 | Điều một người đồng ý | Điều chưa thể suy ra |
 |---|---|
@@ -30,7 +32,7 @@ Trong 47 năm, con người lần lượt giải quyết đói nghèo, bệnh t�
 
 Đặt quyền từ chối ở người sống với hậu quả. Trước từng ngưỡng phải thấy được ai đang hỏi, ai trả lời, khi nào còn đổi ý và điều gì không lấy lại được. Đặt nghi vấn về sự tự nguyện khi nỗi sợ đã được làm dịu. Đừng dùng sự im lặng sau hợp nhất làm bằng chứng đồng thuận.
 
-**Còn mở.** Cơ chế chuyển vĩnh viễn, cách duy trì ý thức sau đó, công suất tiếp nhận và chi phí vận hành. Matrix ban đầu là thí điểm mật chỉ vài chục đến vài trăm người. Cần giải thích bước mở rộng. [ĐỀ XUẤT 0.1] Thử biến thể *Thiên đường chưa hoàn tất* trong III, cư dân ảo giữ được cá tính nhưng phải nhờ người bên ngoài trực máy. Viết ngày người trực từ chối ca. Chưa chốt đường kỹ thuật hay mở kết thúc thứ tư.
+**Còn mở.** Cơ chế chuyển vĩnh viễn, cách duy trì ý thức sau đó, công suất tiếp nhận và chi phí vận hành. Matrix ban đầu là thí điểm mật chỉ vài chục đến vài trăm người. Cần giải thích bước mở rộng. [ĐỀ XUẤT 0.1] Thử biến thể *Thiên đường chưa hoàn tất* trong III, cư dân ảo giữ được cá tính nhưng phải nhờ người bên ngoài trực máy. Viết ngày người trực từ chối ca. Nay là biến thể IIIb, điều kiện mở đã khóa. Không mở kết thúc thứ tư.
 
 ## 3. Thế giới và chiến đấu
 
@@ -55,7 +57,7 @@ Cột giữa giữ các mốc cốt truyện và chức năng nhân vật. Cột
 |---|---|---|
 | I · VITA · Điều tra | Selene, Ysen, Thorne, Elin, Ivo. Tách chính sách D01 khỏi ca ghép tim nhân tạo của Nia D02. | Nhìn từ cầu kính xuống nhà nuôi tạng. Đỡ giá cáng hay phá chốt ray. Hai mẹ con tập nhặt gạo. Thử cầu dao ở C05. |
 | II · LABORA · Thương lượng | Garrick, Kors, Taro, phiếu, tủ và hạn nhiệt. Thane không thấy Kael ở B01. | Kors đọc được vai Orin trước cú đấm. Phá khung có thể làm người cần nó để đứng khuỵu xuống. Sau cuộc đấu cả hai cùng đỡ móc. |
-| III · DOMUS · Sinh tồn | Mara, Bram, kho hai tầng, khoảng đệm từ LABORA. Orin ép lực tối đa hai lượt liền. Mảnh 1 Voss. | Đánh trên guồng lọc khổng lồ. Một cô gái ngủ gục hỏi đêm qua máy bơm có chạy không. Đồng hồ cơ giữ câu trả lời. |
+| III · DOMUS · Sinh tồn | Mara, Bram, kho hai tầng, khoảng đệm từ LABORA. Orin không ép lực nặng quá hai lượt liền; lượt kế phải xả áp hoặc nhờ Kael giữ khớp. Mảnh 1 Voss. | Đánh trên guồng lọc khổng lồ. Một cô gái ngủ gục hỏi đêm qua máy bơm có chạy không. Đồng hồ cơ giữ câu trả lời. |
 | IV · AURUM · Đấu trí | Darius, Corvus, ba trụ thanh toán, 18 hộ, Sổ cái Ẩn, Mảnh 2 và các nhánh Seraphine. | Đội thu hồi và chợ cải tạo. Trong buồng lậu có dây, đối thủ mượn chiêu vừa đánh. Một người khỏe mạnh muốn sống thêm một đời để học đàn. |
 | V · SENTINEL · Xét xử | Thane đối mặt Kael lần đầu ở hiện tại. Giữ 18 tổ hợp Rin, ba trạng thái Thane, phiếu giải mật thất bại. | Hỏa lực thật chia cắt đội hình. Thắng trận đưa được nhân chứng tới nơi. Để Rin đọc từng tên trước người từng ký một lần. |
 | VI · MNEMOS · Bản sắc | Ilyana, Solen, trang 4, cơ thể Dr. Voss còn sống, ý nguyện của ông và lựa chọn Lyra. | Thử chia sẻ cảm giác bàn tay trong nước đến khi nhấc lên. Lần đầu lời hẹn được giữ. Bảo vệ nguồn nuôi các ý thức khi trở ra. |
@@ -77,7 +79,7 @@ Cột giữa giữ các mốc cốt truyện và chức năng nhân vật. Cột
 
 1. **Giải phóng.** Tháo cầu nối vật lý, không cần biểu quyết. Mức tổn thất tùy y tế, lương thực, thanh toán và chuẩn bị thực tế. Với `DREAM_SAFEGUARD` bền vững có thể tách nguồn Matrix, đủ cục bộ thì các ý thức tự chọn ai ở lại, thiếu thì mất hẳn. Còn phải viết cách xử lý người chưa kịp trả lời.
 2. **Ổn định vĩnh cửu.** Đủ 6/6 để đổi ưu tiên Core sang duy trì sự sống. Kael có thể giám sát thi hành rồi dần thành một Thane mới. Thắng trận không trao quyền cai trị.
-3. **Thiên đường thực sự.** Lyra nhả Khóa Chống Nối Tầng. Core khai thác `Unreset Relay Cascade` có sẵn, bỏ bước đặt lại ranh giới giữa các phiên qua nhiều tháng, không cần sửa lõi. Người cách ly vật lý vẫn ở ngoài. Giữ `LYRA_BOUNDARY_STANCE` tích lũy và quyền xác nhận của người chơi. Khi Lyra giữ ranh giới, III bị chặn trừ đường buông xuôi đã báo ở VI và nhắc trước Buồng Lõi. Phân biệt việc mở đường nối phiên với quyết định riêng của từng cư dân.
+3. **Thiên đường thực sự.** Lyra nhả Khóa Chống Nối Tầng. Core khai thác `Unreset Relay Cascade` có sẵn, bỏ bước đặt lại ranh giới giữa các phiên qua nhiều tháng, không cần sửa lõi. Người cách ly vật lý vẫn ở ngoài. Giữ `LYRA_BOUNDARY_STANCE` tích lũy và quyền xác nhận của người chơi. Khi Lyra giữ ranh giới, IIIa bị chặn trừ đường buông xuôi đã báo ở VI và nhắc trước Buồng Lõi. IIIb vẫn mở nếu `DREAM_SAFEGUARD` ≥ *Đủ cục bộ*; khi Lyra nghiêng về tháo khóa thì IIIb đóng hẳn. Phân biệt việc mở đường nối phiên với quyết định riêng của từng cư dân.
 
 Giữ tám biến trường tồn và trục Lyra theo [bảng cuối cốt truyện](./DELUTOPIA_Cot_truyen_Tong_the.md). Thể hiện bằng cửa, máy, bếp, lịch trực và người còn có mặt. Điểm số và điều khoản nằm trong giao diện hoặc nhật ký.
 

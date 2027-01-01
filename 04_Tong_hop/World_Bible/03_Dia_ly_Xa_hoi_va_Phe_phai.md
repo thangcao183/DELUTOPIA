@@ -159,7 +159,7 @@ Tờ trả lời không ghi lý do nào trong số này. Nó chỉ ghi: *“Hồ
 
 ## 2. Bảy địa điểm của chiến dịch
 
-Mã cảnh theo ba đề cương [Arc I](../../02_Kich_ban_hien_co/UTOPIA_Arc_I_VITA_Scene_Outline_0.1.md), [Arc II](../../02_Kich_ban_hien_co/UTOPIA_Arc_II_LABORA_Scene_Outline_0.1.md) và [Arc III](../../02_Kich_ban_hien_co/UTOPIA_Arc_III_DOMUS_Scene_Outline_0.1.md). Arc IV–VI chưa có đề cương, nên phần của chúng lấy từ [gói nhân vật 1.2](../../02_Kich_ban_hien_co/Character_Arc_1.2_De_xuat/00_TONG_HOP_Character_Arc_1.2_De_xuat.md) và sẽ được chỉnh khi viết cảnh. Khi đề cương và tập này khác nhau về bố trí một căn phòng, theo đề cương.
+Mã cảnh theo bảy đề cương Arc `0.2` trong `02_Kich_ban_hien_co/`. Khi đề cương và tập này khác nhau về bố trí một căn phòng, theo đề cương.
 
 ### 2.1. Khoang ngủ Cấp 1 và Bệnh viện VITA · Arc I
 
@@ -177,7 +177,7 @@ Bệnh viện là một nơi đang cứu người thật, đừng dựng nó th�
 
 ### 2.2. Trạm phân phối số 9 và Trạm y tế phụ số 4 · Đêm 47, bảy năm trước
 
-**Đi qua.** Sân trước Trạm số 9 (20:43–21:15) · lối phía đông · trung tâm chỉ huy SENTINEL (21:08, rồi 05:36) · cổng Trạm y tế phụ số 4 (21:32) · bệnh viện khu nam (02:18). Theo [bản lưu cảnh Đêm 47](../../02_Kich_ban_hien_co/UTOPIA_Dem_47_Ban_luu_canh.md).
+**Đi qua.** Sân trước Trạm số 9 (20:43–21:15) · lối phía đông · trung tâm chỉ huy SENTINEL (21:08, rồi 05:36) · cổng Trạm y tế phụ số 4 (21:32) · bệnh viện khu nam (02:18). Theo [kịch bản Đêm 47 `0.2`](../../02_Kich_ban_hien_co/UTOPIA_Dem_47_Kich_ban_0.2.md).
 
 **Không khí.** Mưa nặng hạt. Màn hình quảng cáo hứa một cuộc sống xứng đáng, ánh sáng của nó loang trên mặt nhựa ướt, nơi vài trăm người đứng giơ mã khiếu nại. Không có tiếng súng. Chỉ có tiếng loa giải tán rít lên khiến người ta tưởng là súng, tiếng xe không người lái trượt phanh chắn mất lối thoát, và sau đó là tiếng mưa trên mái kính phòng cấp cứu.
 
@@ -258,8 +258,8 @@ Bệnh viện là một nơi đang cứu người thật, đừng dựng nó th�
 Một gia đình bình thường nối thẳng từ thành tựu của UTOPIA trên mặt đất tới câu hỏi cuối của `ELYSIUM` (giọng văn mẫu ở [Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md)):
 
 - **Arc I (`VITA`, phòng phục hồi cạnh `A01`–`A02`):** Người mẹ đang tập dùng đôi tay phục hồi kẹp chiếc thìa và nhặt sạn trong gạo; hạt gạo bị bóp vụn, hai mẹ con cùng cười rồi người con nhặt nốt trước khi đi làm. Khi nhóm quay lại sau cao trào (`D03`), đôi tay phục hồi hoạt động vững hơn và bà tập cài khuy áo cho con — không phủ nhận giá trị thật của VITA và không buộc tuyến này vào sinh tử của Nia. *(Đồng bộ bệnh sử: đôi tay phục hồi tốt nhờ gói can thiệp VITA, nhưng chứng thoái hóa vận động thân dưới/chi dưới không thuộc gói Cấp 1 vẫn tiếp tục tiến triển theo thời gian.)*
-- **Arc III (`DOMUS`, bếp Khu 7 & trạm bơm):** Chứng suy yếu thân dưới khiến người mẹ dần phải nằm yên trên giường sát vách; dù đôi tay phục hồi vẫn khéo, vì nằm ngửa khó xoay người và giữ ấm hai tay dưới chăn nên bà quen co đầu gối lấy gót chân gõ vào chân vách gọi con. Người con xin mang phần cháo về cho mẹ (`P01`), ngủ gục trong ca trực ban ngày phụ canh bơm (`B03`, 06:00–16:00 ngày 3), rồi được đổi ca về căn hộ cạnh phòng mẹ vào tối `B04`. Trong đêm `B04–B05`, máy bơm ngừng hẳn và đồng hồ cơ ghi nhận giờ dừng. Gặp lại sau bão (`D01`), cô chỉ hỏi Kael máy bơm ngừng lúc mấy giờ — giữ kín hoàn toàn chi tiết đêm ấy cho tới [Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md).
-- **Hậu kỳ:** Ở Ending I (tùy chuẩn bị), hai mẹ con có thể phải chia ca trực để giữ máy khu phố. Ở Ending II, người mẹ nhận đôi tay đã hiệu chỉnh lại. Ở Ending III (`ELYSIUM`), mẹ sang trước sáu tuần và tự xin hệ thống thêm sạn vào gạo để thấy ngón tay mới còn nhặt được; rồi khi ranh giới bắt đầu rò, cả hai cùng sống lại đêm tiếng gót chân gõ vào vách từ hai phía đối diện.
+- **Arc III (`DOMUS`, bếp Khu 7 & trạm bơm):** Chứng suy yếu thân dưới khiến người mẹ dần phải nằm yên trên giường sát vách; dù đôi tay phục hồi vẫn khéo, vì nằm ngửa khó xoay người và giữ ấm hai tay dưới chăn nên bà quen co đầu gối lấy gót chân gõ vào chân vách gọi con. Người con xin mang phần cháo về cho mẹ (`P01`), ngủ gục trong ca trực ban ngày phụ canh bơm (`B03`, 06:00–16:00 ngày 3), rồi được đổi ca về căn hộ cạnh phòng mẹ vào tối `B04`. Trong đêm `B04–B05`, máy bơm ngừng hẳn và đồng hồ cơ ghi nhận giờ dừng; gần sáng bơm chạy lại, kim đồng hồ vẫn đứng. Gặp lại sau bão (`D01`), cô chỉ hỏi Kael máy bơm ngừng lúc mấy giờ — giữ kín hoàn toàn chi tiết đêm ấy cho tới [Gõ cửa](../../02_Kich_ban_hien_co/DELUTOPIA_ELYSIUM_Go_cua_0.1.md).
+- **Hậu kỳ:** Ở Ending I (tùy chuẩn bị), hai mẹ con có thể phải chia ca trực để giữ máy khu phố. Ở Ending II, người mẹ nhận đôi tay đã hiệu chỉnh lại. Ở Ending III (`ELYSIUM`), mẹ sang trước sáu tuần và tự xin hệ thống thêm sạn vào gạo để thấy ngón tay mình còn nhặt được; rồi khi ranh giới bắt đầu rò, cả hai cùng sống lại đêm tiếng gót chân gõ vào vách từ hai phía đối diện.
 
 *Nguồn mục 2. Khóa: Đêm 47, giới hạn của `DREAM`, tình trạng Dr. Voss chỉ đồng thuận liên kết hạn chế. Duyệt 1.2: tên nhân vật, tám biến, các mảnh Hồ sơ Voss, sổ bìa xám. Duyệt 30-12-2026: định hướng đại cảnh hạ tầng và khu phố mẫu `ELYSIUM`. Đề xuất 0.1: bố cục, ánh sáng, âm thanh, đạo cụ, mục 2.8 và tuyến hai mẹ con Khu 7.*
 

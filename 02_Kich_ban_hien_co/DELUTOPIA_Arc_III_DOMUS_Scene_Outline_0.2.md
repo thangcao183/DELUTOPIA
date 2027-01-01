@@ -66,7 +66,7 @@
 | **Đủ cục bộ** | Van đã hiệu chuẩn và giấy hẹn gửi bơm sau | Orin lắp van ngay; còn thiếu người chạy thử áp suất bơm cũ (tốn **1 ca** nước ở Hồi B) |
 | **Bền vững** | Đủ van, bơm mới và lịch trực của thợ `LABORA` | Chạy thử nước ổn định ngay lập tức (**0 ca** nước ở Hồi B, và giữ nguyên cụm pin mồi sưởi nối xuống hầm) |
 
-- **Khoảnh khắc & Đạo cụ neo cảm xúc:** Kai đặt bút ký giấy nhận hàng, nhưng bàn tay vừa ghì van lâu ngày còn run nên nét chữ vạch dài ra khỏi ô vuông. Anh cười trừ, nhờ Kael cầm hộ cây bút tới tối. Trên tường trạm bơm có **bảng trực gồm hai ô tên** — mới một ô có chữ, và đó là tên Kai. Ngay cạnh bảng trực là **chiếc đồng hồ cơ lên dây cót** gắn kim chốt vào trục bơm, gõ nhịp đều theo mỗi vòng quay — vật chứng im lặng giữ câu trả lời về đêm máy bơm ngừng ở `D01`.
+- **Khoảnh khắc & Đạo cụ neo cảm xúc:** Kai đặt bút ký giấy nhận hàng, nhưng bàn tay vừa ghì van lâu ngày còn run nên nét chữ vạch dài ra khỏi ô vuông. Anh cười trừ, nhờ Kael cầm hộ cây bút tới tối. Trên tường trạm bơm có **bảng trực gồm hai ô tên** — mới một ô có chữ, và đó là tên Kai. Ngay cạnh bảng trực là **chiếc đồng hồ cơ lên dây cót** gắn kim chốt vào trục bơm, gõ nhịp đều theo mỗi vòng quay; trục dừng thì kim chốt khóa lại, phải có người lên dây mới chạy tiếp — vật chứng im lặng giữ câu trả lời về đêm máy bơm ngừng ở `D01`.
 
 ### P03 — “Bản lề” · Phòng học tạm hoặc Trạm xá Khu 7 · *(Đời thường #1)*
 - **Mục đích:** Phản ánh trung thực 100% ba kết cục `NIA_STATUS` từ `D02` Arc I mà không gian lận hay tự động làm khỏe nhân vật.
@@ -168,7 +168,7 @@
   > **Cô phụ bếp** — Người trực đêm.  
   > **Mara** — Hồi ấy tôi đong cho em tôi đến đây.
 - Mara cầm bút mực, gạch bỏ chữ *“trống”* trên tờ kiểm kho Khu 7 và viết gọn: *“đang có người ở”*. Lần đầu tiên sau bốn mươi ba năm, bà công nhận một cuốn sổ không do mình lập — nhưng **số gạo trong kho thì vẫn y nguyên**. *(Tuyệt đối không chen hồi tưởng dài về cái chết của Tessa giữa giờ cứu trợ.)*
-- **Đổi ca về nhà & Đêm máy bơm ngừng (`B04–B05`):** Đầu buổi tối, một thợ hầm vào nhận ca trực thay cho **người con gái Khu 7**; cô xách cặp lồng cháo nóng bước nhanh về **căn hộ nằm ngay cạnh phòng mẹ** và khép cửa nghỉ. **Trong đêm chuyển giữa `B04` và `B05`**, một cú sụt áp kéo dài làm **máy bơm chính Khu 7 ngừng hẳn từ khuya** trước khi kịp xả băng khởi động lại — kim chốt trên **chiếc đồng hồ cơ** gắn tường phòng bơm tự dừng lại, ghi nhận im lặng đúng thời điểm máy ngừng.
+- **Đổi ca về nhà & Đêm máy bơm ngừng (`B04–B05`):** Đầu buổi tối, một thợ hầm vào nhận ca trực thay cho **người con gái Khu 7**; cô xách cặp lồng cháo nóng bước nhanh về **căn hộ nằm ngay cạnh phòng mẹ** và khép cửa nghỉ. **Trong đêm chuyển giữa `B04` và `B05`**, một cú sụt áp kéo dài làm **máy bơm chính Khu 7 ngừng hẳn từ khuya** trước khi kịp xả băng khởi động lại — kim chốt trên **chiếc đồng hồ cơ** gắn tường phòng bơm tự dừng lại, ghi nhận im lặng đúng thời điểm máy ngừng. Gần sáng, tổ trực xả được băng và cho bơm chạy lại. Ở nhánh chưa khôi phục nước, thứ ngừng đêm ấy là chiếc bơm tay, khi người trực kiệt sức. Không ai còn sức nhớ tới việc lên dây đồng hồ, nên kim vẫn đứng ở đúng giờ bơm ngừng.
 
 ### B05 — “Cuộc gọi bị ngắt ở cửa kho” · Giờ 56–66
 - **Mục đích:** Cho thấy bi kịch thể chế `4/6` (Mara không dám lặp lại sai lầm mở cổng năm -4), kiểm tra trực quan điểm đứt trước khi bước vào trận sân kho và chốt thẻ trực thứ năm.
